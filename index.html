@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f6e56">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Lumeno App</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: ruhiges Cockpit, Zahlen zuerst
+   IDEA: Kontrollzentrum eines kleinen Senders
+   PICTURE: grosse Summen pro Plattform, darunter Videoliste
+   COLOUR+TYPE: Lumeno-Teal, Weiss, Akzent Orange; Inter
+   LAYOUT: eine Spalte am Handy, zwei ab 900px */
+:root{color-scheme:light dark;--bg:light-dark(#f4f7f6,#08231d);--card:light-dark(#fff,#0d3029);--ink:light-dark(#0b2a24,#e7f4f0);--mut:light-dark(#5c736d,#9fc2b8);--teal:#0f6e56;--acc:#ff8c28;--line:light-dark(#dce7e3,#1c4a40)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;padding:env(safe-area-inset-top) 0 40px}
+header{background:var(--teal);color:#fff;padding:22px max(5vw,16px) 26px}
+h1{margin:0;font-size:clamp(28px,6vw,40px);line-height:1.05}
+.sub{opacity:.85;font-size:14px;margin-top:4px}
+.tot{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px}
+.tot div{background:rgba(255,255,255,.12);border-radius:14px;padding:12px}
+.tot b{display:block;font-size:clamp(24px,7vw,36px);line-height:1.1}
+.tot span{font-size:13px;opacity:.9}
+main{padding:0 max(5vw,16px);display:grid;gap:18px;margin-top:18px}
+@media(min-width:900px){main{grid-template-columns:2fr 1fr}.side{grid-column:2;grid-row:1/4}}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+h2{font-size:18px;margin:0 0 10px}
+.v{border-top:1px solid var(--line);padding:12px 0;display:grid;gap:6px}
+.v:first-of-type{border-top:0}
+.vt{font-weight:600}.vm{font-size:13px;color:var(--mut)}
+.pl{display:flex;flex-wrap:wrap;gap:6px}
+.pl a,.pl span{font-size:13px;padding:4px 9px;border-radius:999px;background:var(--bg);color:var(--ink);text-decoration:none;border:1px solid var(--line);white-space:nowrap}
+.zero{color:var(--acc);font-weight:600}
+ul{margin:0;padding-left:18px}li{margin:6px 0}
+.row{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--line);font-size:14px}
+.row:first-child{border-top:0}
+.ok{color:var(--teal);font-weight:600}.wait{color:var(--mut)}
+button{font:inherit;font-size:15px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 12px;cursor:pointer;width:100%;text-align:left;margin:4px 0}
+button:focus-visible{outline:3px solid var(--acc)}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;display:none;max-width:90vw}
+.err{color:var(--acc)}
+</style>
+</head>
+<body>
+<header>
+  <h1>Lumeno.05</h1>
+  <div class="sub" id="stand">Lade Daten …</div>
+  <div class="tot">
+    <div><b id="t-yt">–</b><span>YouTube-Aufrufe</span></div>
+    <div><b id="t-fb">–</b><span>Facebook</span></div>
+    <div><b id="t-ig">–</b><span>Instagram</span></div>
+  </div>
+</header>
+<main>
+  <section><h2>Videos</h2><div id="videos"></div></section>
+  <section><h2>Zeitplan</h2><div id="plan"></div></section>
+  <div class="side">
+    <section><h2>Deine To-dos</h2><ul id="todos"></ul></section>
+    <section style="margin-top:18px"><h2>Steuerung</h2>
+      <div class="vm" style="margin-bottom:6px">Kopiert eine Nachricht – im Claude-Chat «Ki-money» einfügen und senden.</div>
+      <button data-m="Lumeno: Stoppe alle geplanten Uploads, bis ich wieder starte.">⏸ Alle Uploads stoppen</button>
+      <button data-m="Lumeno: Starte die Uploads wieder nach Plan.">▶ Uploads wieder starten</button>
+      <button data-m="Lumeno: Starte die Testphase (3 Videos/Tag).">🧪 Testphase starten</button>
+      <button data-m="Lumeno: Mach mir eine Auswertung der letzten Tage.">📊 Auswertung anfordern</button>
+      <button data-m="Lumeno: Erstelle heute ein zusätzliches Video.">➕ Zusätzliches Video</button>
+    </section>
+  </div>
+</main>
+<div id="toast"></div>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const n=v=>v==null?'–':Number(v).toLocaleString('de-CH');
+const safe=u=>/^https:\/\//.test(u||'')?u:null;
+function toast(t){const e=$('toast');e.textContent=t;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(()=>e.style.display='none',2600)}
+function render(d){
+  const st=new Date(d.stand);
+  $('stand').textContent=`Modus: ${d.modus} · Stand ${st.toLocaleString('de-CH',{dateStyle:'short',timeStyle:'short'})}`;
+  $('t-yt').textContent=n(d.summen.youtube);$('t-fb').textContent=n(d.summen.facebook);$('t-ig').textContent=n(d.summen.instagram);
+  const vids=[...d.videos].sort((a,b)=>String(b.datum).localeCompare(String(a.datum)));
+  $('videos').innerHTML=vids.map(v=>{
+    const y=v.youtube||{},f=v.facebook||{},i=v.instagram||{};
+    const links=['youtube','facebook','instagram'].map(p=>safe(v.links[p])?`<a href="${esc(v.links[p])}">${p[0].toUpperCase()+p.slice(1)}</a>`:'').join('');
+    const yv=y.aufrufe;
+    return `<div class="v"><div class="vt">${esc(v.titel)}</div>
+      <div class="vm">${esc(v.id)} · ${esc(v.datum||'')}</div>
+      <div class="vm">YouTube: <span class="${yv===0?'zero':''}">${n(yv)} Aufrufe</span>${y.bindung_prozent!=null?` · ${esc(y.bindung_prozent)} % Bindung`:''} · ${n(y.likes)} Likes · ${n(y.abos)} Abos<br>
+      Facebook: ${n(f.aufrufe)} · Instagram: ${n(i.aufrufe)} Aufrufe, ${n(i.likes)} Likes</div>
+      <div class="pl">${links}</div></div>`}).join('')||'<div class="vm">Noch keine Videos.</div>';
+  $('plan').innerHTML=d.zeitplan.map(p=>`<div class="row"><span>${esc(p.id)}</span><span class="${p.fertig?'ok':'wait'}">${p.fertig?'online':esc(p.zeit?p.zeit.replace('T',' '):'nächster Lauf')}</span></div>`).join('');
+  $('todos').innerHTML=d.todos.map(t=>`<li>${esc(t)}</li>`).join('');
+}
+fetch('status.json?'+Date.now()).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(render)
+ .catch(e=>{$('stand').innerHTML='<span class="err">Daten konnten nicht geladen werden.</span>'});
+document.querySelectorAll('button[data-m]').forEach(b=>b.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(b.dataset.m);toast('Kopiert – jetzt im Claude-Chat einfügen')}
+  catch(e){toast(b.dataset.m)}
+}));
+}
+</script>
+</body>
+</html>
