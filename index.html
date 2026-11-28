@@ -46,11 +46,39 @@ button:focus-visible{outline:3px solid var(--acc)}
 .err{color:var(--acc)}
 .chat{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:16px;min-height:48px;border-radius:14px;background:var(--acc);color:#fff;font-weight:800;text-decoration:none;font-size:16px}
 .chat:focus-visible{outline:3px solid #fff}
+
+header{position:relative}
+#mbtn{position:absolute;top:calc(14px + env(safe-area-inset-top));right:max(5vw,16px);width:46px;min-height:46px;margin:0;padding:0;border-radius:12px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);color:#fff;font-size:24px;text-align:center;line-height:1}
+#menu{position:absolute;top:calc(66px + env(safe-area-inset-top));right:max(5vw,16px);width:min(290px,calc(100vw - 32px));background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:16px;box-shadow:0 14px 40px rgba(0,0,0,.28);padding:8px;z-index:20;max-height:calc(100vh - 90px);overflow:auto}
+#menu[hidden]{display:none}
+#menu .mh{font-size:12px;font-weight:600;color:var(--mut);text-transform:uppercase;letter-spacing:.06em;padding:8px 10px 2px}
+#menu a,#menu button{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;margin:0;padding:8px 10px;border:0;border-radius:10px;background:none;color:var(--ink);font-size:15px;text-decoration:none;text-align:left}
+#menu a:hover,#menu button:hover,#menu a:focus-visible,#menu button:focus-visible{background:var(--bg);outline:none}
+#menu hr{border:0;border-top:1px solid var(--line);margin:6px 4px}
+section{scroll-margin-top:16px}
 </style>
 </head>
 <body>
-<header>
+<header id="top">
   <h1>Lumeno.05</h1>
+  <button id="mbtn" aria-label="Menü" aria-expanded="false" aria-controls="menu">☰</button>
+  <nav id="menu" hidden>
+    <div class="mh">Bereiche</div>
+    <a href="#top" data-go>📈 Übersicht</a>
+    <a href="#s-videos" data-go>🎬 Videos</a>
+    <a href="#s-plan" data-go>🗓 Zeitplan</a>
+    <a href="#s-todos" data-go>✅ To-dos</a>
+    <a href="#s-steuer" data-go>🎛 Steuerung</a>
+    <hr>
+    <a href="https://claude.ai/code/session_01HzAXsoapCqeUzKa5NHe4aj">💬 Chat mit Claude</a>
+    <button id="reload">🔄 Zahlen neu laden</button>
+    <hr>
+    <div class="mh">Plattformen</div>
+    <a href="https://www.youtube.com/channel/UCYpCRiyw1TdgPVWXMXN9cYA">▶️ YouTube-Kanal</a>
+    <a href="https://www.facebook.com/profile.php?id=61596972600908">📘 Facebook-Seite</a>
+    <a href="https://www.instagram.com/lumeno.05/">📷 Instagram</a>
+    <a href="https://academy.mosalingua.com/affiliate-area/">💶 MosaLingua Partnerbereich</a>
+  </nav>
   <div class="sub" id="stand">Lade Daten …</div>
   <div class="tot">
     <div><b id="t-yt">–</b><span>YouTube-Aufrufe</span></div>
@@ -60,11 +88,11 @@ button:focus-visible{outline:3px solid var(--acc)}
   <a class="chat" href="https://claude.ai/code/session_01HzAXsoapCqeUzKa5NHe4aj">💬 Chat mit Claude öffnen</a>
 </header>
 <main>
-  <section><h2>Videos</h2><div id="videos"></div></section>
-  <section><h2>Zeitplan</h2><div id="plan"></div></section>
+  <section id="s-videos"><h2>Videos</h2><div id="videos"></div></section>
+  <section id="s-plan"><h2>Zeitplan</h2><div id="plan"></div></section>
   <div class="side">
-    <section><h2>Deine To-dos</h2><ul id="todos"></ul></section>
-    <section style="margin-top:18px"><h2>Steuerung</h2>
+    <section id="s-todos"><h2>Deine To-dos</h2><ul id="todos"></ul></section>
+    <section id="s-steuer" style="margin-top:18px"><h2>Steuerung</h2>
       <div class="vm" style="margin-bottom:6px">Kopiert eine Nachricht – im Claude-Chat «Ki-money» einfügen und senden.</div>
       <button data-m="Lumeno: Stoppe alle geplanten Uploads, bis ich wieder starte.">⏸ Alle Uploads stoppen</button>
       <button data-m="Lumeno: Starte die Uploads wieder nach Plan.">▶ Uploads wieder starten</button>
@@ -99,8 +127,16 @@ function render(d){
   $('plan').innerHTML=d.zeitplan.map(p=>`<div class="row"><span>${esc(p.id)}</span><span class="${p.fertig?'ok':'wait'}">${p.fertig?'online':esc(p.zeit?p.zeit.replace('T',' '):'nächster Lauf')}</span></div>`).join('');
   $('todos').innerHTML=d.todos.map(t=>`<li>${esc(t)}</li>`).join('');
 }
-fetch('status.json?'+Date.now()).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(render)
- .catch(e=>{$('stand').innerHTML='<span class="err">Daten konnten nicht geladen werden.</span>'});
+function load(manual){return fetch('status.json?'+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{render(d);if(manual)toast('Zahlen neu geladen')})
+ .catch(e=>{$('stand').innerHTML='<span class="err">Daten konnten nicht geladen werden.</span>'})}
+load(false);
+const mb=$('mbtn'),mn=$('menu');
+function setMenu(open){mn.hidden=!open;mb.setAttribute('aria-expanded',open);mb.textContent=open?'✕':'☰';if(open)mn.querySelector('a,button').focus()}
+mb.addEventListener('click',e=>{e.stopPropagation();setMenu(mn.hidden)});
+document.addEventListener('click',e=>{if(!mn.hidden&&!mn.contains(e.target))setMenu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!mn.hidden){setMenu(false);mb.focus()}});
+mn.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();setMenu(false);document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth'})}));
+$('reload').addEventListener('click',()=>{setMenu(false);load(true)});
 document.querySelectorAll('button[data-m]').forEach(b=>b.addEventListener('click',async()=>{
   try{await navigator.clipboard.writeText(b.dataset.m);toast('Kopiert – jetzt im Claude-Chat einfügen')}
   catch(e){toast(b.dataset.m)}
