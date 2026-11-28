@@ -1,0 +1,182 @@
+{
+ "stand": "2026-11-28T15:40+00:00",
+ "modus": "Pausiert (Diagnose)",
+ "videos": [
+  {
+   "id": "003_stop_im_fine",
+   "titel": "Hör auf, I'm fine zu sagen",
+   "datum": "2026-11-24",
+   "links": {
+    "youtube": "https://youtube.com/shorts/sTMBhUxE8GA",
+    "facebook": "https://www.facebook.com/reel/1154776916914151",
+    "instagram": "https://www.instagram.com/reel/DgSj4dYy174/"
+   },
+   "youtube": {
+    "aufrufe": 103,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": 52.3,
+    "abos": 0
+   },
+   "facebook": {
+    "aufrufe": 0,
+    "follower": 0
+   },
+   "instagram": {
+    "aufrufe": null,
+    "likes": 0,
+    "kommentare": 0
+   }
+  },
+  {
+   "id": "004_quiz_handy",
+   "titel": "Weisst du, was Handy auf Englisch heisst?",
+   "datum": "2026-11-25",
+   "links": {
+    "youtube": "https://youtube.com/shorts/8C2slMdhU3w",
+    "facebook": "https://www.facebook.com/reel/2224786485103293",
+    "instagram": "https://www.instagram.com/reel/DgSj_IsTWBn/"
+   },
+   "youtube": {
+    "aufrufe": 171,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": 46.0,
+    "abos": 0
+   },
+   "facebook": {
+    "aufrufe": 0,
+    "follower": 0
+   },
+   "instagram": {
+    "aufrufe": null,
+    "likes": 0,
+    "kommentare": 0
+   }
+  },
+  {
+   "id": "005_sketch_steak",
+   "titel": "Wenn Deutsche im Restaurant bestellen",
+   "datum": "2026-11-26",
+   "links": {
+    "youtube": "https://youtube.com/shorts/m4CsJGVXcKg",
+    "facebook": "https://www.facebook.com/reel/1212429338111064",
+    "instagram": "https://www.instagram.com/reel/DgSkEDTsAGU/"
+   },
+   "youtube": {
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 0,
+    "follower": 0
+   },
+   "instagram": {
+    "aufrufe": null,
+    "likes": 0,
+    "kommentare": 0
+   }
+  },
+  {
+   "id": "006_i_agree",
+   "titel": "Dieser Fehler verrät dich sofort",
+   "datum": "2026-11-27",
+   "links": {
+    "youtube": "https://youtube.com/shorts/a3qPu29NerE",
+    "facebook": "https://www.facebook.com/reel/3009355166145723"
+   },
+   "youtube": {
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 1,
+    "follower": 0
+   },
+   "instagram": {
+    "aufrufe": null,
+    "likes": null,
+    "kommentare": null
+   }
+  },
+  {
+   "id": "016_kontrolle_become",
+   "titel": "«I become a pizza» – peinlich!",
+   "datum": "2026-11-27",
+   "links": {
+    "youtube": "https://youtube.com/shorts/NHWrKONQTzw",
+    "facebook": "https://www.facebook.com/reel/1839956177349263"
+   },
+   "youtube": {
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 0,
+    "follower": 0
+   },
+   "instagram": {
+    "aufrufe": null,
+    "likes": null,
+    "kommentare": null
+   }
+  }
+ ],
+ "zeitplan": [
+  {
+   "id": "003_stop_im_fine",
+   "zeit": null,
+   "fertig": true
+  },
+  {
+   "id": "004_quiz_handy",
+   "zeit": null,
+   "fertig": true
+  },
+  {
+   "id": "005_sketch_steak",
+   "zeit": null,
+   "fertig": true
+  },
+  {
+   "id": "016_kontrolle_become",
+   "zeit": "2026-11-27T17:00",
+   "fertig": true
+  },
+  {
+   "id": "006_i_agree",
+   "zeit": null,
+   "fertig": true
+  },
+  {
+   "id": "019_kontrolle_actual",
+   "zeit": "2026-11-28T17:00",
+   "fertig": false
+  },
+  {
+   "id": "021_stilb_drei_woerter",
+   "zeit": "2026-11-29T12:00",
+   "fertig": false
+  }
+ ],
+ "todos": [
+  "Meta-Schlüssel mit Recht instagram_manage_insights neu holen (am PC)",
+  "Diagnose: 022 per Hand auf YouTube hochladen (29.11., 12:00)",
+  "Meta-Schlüssel spätestens 18.01.2027 erneuern",
+  "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
+ ],
+ "summen": {
+  "youtube": 274,
+  "facebook": 1,
+  "instagram": 0
+ }
+}
