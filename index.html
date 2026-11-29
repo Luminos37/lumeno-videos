@@ -76,6 +76,7 @@ main{display:block!important;padding-bottom:calc(90px + env(safe-area-inset-bott
 :root{--c-ig:#e8590c;--c-yt:#0f6e56;--c-fb:#3b6fd4}
 .lg{display:flex;gap:14px;font-size:12px;color:var(--mut);margin:6px 0 10px;flex-wrap:wrap}
 .lg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.gl{stroke:var(--line);stroke-width:1}.ax{font-size:10px;fill:var(--mut)}
 .cr{padding:8px 0;border-top:1px solid var(--line)}
 .cl{font-size:13px;font-weight:700;margin-bottom:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cl small{font-weight:400;color:var(--mut)}
@@ -96,9 +97,10 @@ main{display:block!important;padding-bottom:calc(90px + env(safe-area-inset-bott
       <div><b id="t-yt">–</b><span>YouTube</span></div>
       <div><b id="t-fb">–</b><span>Facebook</span></div>
     </div>
-    <section><h2>Aufrufe pro Video</h2>
+    <section><h2>Verlauf der Aufrufe</h2>
       <div class="lg"><span><i style="background:var(--c-ig)"></i>Instagram</span><span><i style="background:var(--c-yt)"></i>YouTube</span><span><i style="background:var(--c-fb)"></i>Facebook</span></div>
-      <div id="chart" role="img" aria-label="Balkendiagramm Aufrufe pro Video und Plattform"></div>
+      <div id="chart" role="img" aria-label="Liniendiagramm: Aufrufe pro Plattform über die Zeit"></div>
+      <div class="vm" id="chartnote"></div>
     </section>
     <section><h2>Beste Videos</h2><div id="top3"></div></section>
     <section><h2>Nächster Upload</h2><div id="next"></div></section>
@@ -143,7 +145,7 @@ main{display:block!important;padding-bottom:calc(90px + env(safe-area-inset-bott
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202611291259";
+const APP_VERSION="202611291730";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -181,11 +183,23 @@ function render(d){DATA=d;
   const nx=d.zeitplan.find(p=>!p.fertig);
   $('next').innerHTML=nx?`<div class="row"><span>${esc(nx.id)}</span><span class="wait">${esc(nx.zeit?nx.zeit.replace('T',' '):'nächster Lauf')}</span></div>`:'<div class="vm">Nichts geplant.</div>';
   videos();
-  const vs=[...d.videos].sort((a,b)=>String(b.datum).localeCompare(String(a.datum))||String(b.id).localeCompare(String(a.id)));
-  const mx=Math.max(1,...vs.flatMap(v=>['instagram','youtube','facebook'].map(p=>(v[p]||{}).aufrufe||0)));
-  const bar=(val,c)=>`<div class="br"><div class="bf" style="width:${val?Math.max(1.5,val/mx*100):0}%;background:var(${c})"></div><em>${n(val)}</em></div>`;
-  $('chart').innerHTML=vs.map(v=>`<div class="cr"><div class="cl">${esc(v.id.slice(0,3))} <small>${esc(v.titel)}</small></div>
-    ${bar((v.instagram||{}).aufrufe,'--c-ig')}${bar((v.youtube||{}).aufrufe,'--c-yt')}${bar((v.facebook||{}).aufrufe,'--c-fb')}</div>`).join('');
+  const vl=(d.verlauf||[]).filter(r=>['instagram','youtube','facebook'].some(p=>r[p]!=null));
+  const P=[['instagram','--c-ig'],['youtube','--c-yt'],['facebook','--c-fb']];
+  if(vl.length<2){$('chart').innerHTML='<div class="vm">Der Verlauf füllt sich ab morgen – pro Tag kommt ein Punkt dazu.</div>'}
+  else{
+    const W=340,H=190,L=36,R=12,T=12,B=26,mx=Math.max(10,...vl.flatMap(r=>P.map(([p])=>r[p]||0)));
+    const step=Math.pow(10,Math.floor(Math.log10(mx)));const top=Math.ceil(mx/step)*step;
+    const x=i=>L+(W-L-R)*(vl.length===1?0.5:i/(vl.length-1)),y=v=>T+(H-T-B)*(1-v/top);
+    let g='';for(let k=0;k<=4;k++){const v=top*k/4;g+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" class="gl"/><text x="${L-6}" y="${y(v)+4}" text-anchor="end" class="ax">${n(Math.round(v))}</text>`}
+    vl.forEach((r,i)=>{if(vl.length<=8||i%Math.ceil(vl.length/6)===0||i===vl.length-1)g+=`<text x="${x(i)}" y="${H-6}" text-anchor="middle" class="ax">${r.datum.slice(8,10)}.${r.datum.slice(5,7)}.</text>`});
+    P.forEach(([p,c])=>{const pts=vl.map((r,i)=>r[p]==null?null:[x(i),y(r[p])]).filter(Boolean);if(!pts.length)return;
+      g+=`<polyline fill="none" stroke="var(${c})" stroke-width="2.5" stroke-linejoin="round" points="${pts.map(q=>q.join(',')).join(' ')}"/>`;
+      pts.forEach(q=>g+=`<circle cx="${q[0]}" cy="${q[1]}" r="3.5" fill="var(${c})"/>`)});
+    $('chart').innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg>`;
+  }
+  const lt=vl[vl.length-1],pv=vl[vl.length-2];
+  const NM={instagram:'Instagram',youtube:'YouTube',facebook:'Facebook'};
+  $('chartnote').textContent=lt&&pv?'Seit dem letzten Tag: '+P.filter(([p])=>lt[p]!=null&&pv[p]!=null).map(([p])=>{const dd=lt[p]-pv[p];return `${NM[p]} ${dd>=0?'+':''}${n(dd)}`}).join(' · '):'';
   $('plan').innerHTML=d.zeitplan.map(p=>`<div class="row"><span>${esc(p.id)}</span><span class="${p.fertig?'ok':'wait'}">${p.fertig?'online':esc(p.zeit?p.zeit.replace('T',' '):'nächster Lauf')}</span></div>`).join('');
   $('todos').innerHTML=d.todos.map(t=>`<li>${esc(t)}</li>`).join('');
 }

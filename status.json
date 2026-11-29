@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-29T16:11+00:00",
+ "stand": "2026-11-29T16:29+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -274,5 +274,19 @@
   "youtube": 388,
   "facebook": 1,
   "instagram": 583
- }
+ },
+ "verlauf": [
+  {
+   "datum": "2026-11-28",
+   "youtube": 274,
+   "facebook": 1,
+   "instagram": null
+  },
+  {
+   "datum": "2026-11-29",
+   "youtube": 388,
+   "facebook": 1,
+   "instagram": 583
+  }
+ ]
 }
