@@ -56,52 +56,76 @@ header{position:relative}
 #menu a:hover,#menu button:hover,#menu a:focus-visible,#menu button:focus-visible{background:var(--bg);outline:none}
 #menu hr{border:0;border-top:1px solid var(--line);margin:6px 4px}
 section{scroll-margin-top:16px}
+
+main{display:block!important;padding-bottom:calc(90px + env(safe-area-inset-bottom))}
+.page section{margin-top:18px}
+.tabs{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:10}
+.tabs a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;min-height:58px;justify-content:center;font-size:12px;font-weight:600;color:var(--mut);text-decoration:none}
+.tabs a span{font-size:20px}
+.tabs a[aria-current=page]{color:var(--teal)}
+.tabs a:focus-visible{outline:3px solid var(--acc);outline-offset:-3px}
+.nums{display:flex;gap:8px;margin:8px 0}
+.nums div{flex:1;background:var(--bg);border-radius:10px;padding:8px;text-align:center}
+.nums b{display:block;font-size:20px}.nums span{font-size:11px;color:var(--mut)}
+.seg{display:flex;gap:6px;margin:14px 0 4px}
+.seg button{flex:1;margin:0;min-height:40px;border-radius:10px}
+.seg button[aria-pressed=true]{background:var(--teal);color:#fff;border-color:var(--teal)}
+.lnk{display:flex;align-items:center;min-height:48px;padding:0 12px;margin-top:8px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);text-decoration:none;font-weight:600}
+.page .tot{margin-top:16px}
 </style>
 </head>
 <body>
 <header id="top">
-  <h1>Lumeno.05</h1>
-  <button id="mbtn" aria-label="Menü" aria-expanded="false" aria-controls="menu">☰</button>
-  <nav id="menu" hidden>
-    <div class="mh">Bereiche</div>
-    <a href="#top" data-go>📈 Übersicht</a>
-    <a href="#s-videos" data-go>🎬 Videos</a>
-    <a href="#s-plan" data-go>🗓 Zeitplan</a>
-    <a href="#s-todos" data-go>✅ To-dos</a>
-    <a href="#s-steuer" data-go>🎛 Steuerung</a>
-    <hr>
-    <a href="https://claude.ai/code/session_01HzAXsoapCqeUzKa5NHe4aj">💬 Chat mit Claude</a>
-    <button id="reload">🔄 Zahlen neu laden</button>
-    <hr>
-    <div class="mh">Plattformen</div>
-    <a href="https://www.youtube.com/channel/UCYpCRiyw1TdgPVWXMXN9cYA">▶️ YouTube-Kanal</a>
-    <a href="https://www.facebook.com/profile.php?id=61596972600908">📘 Facebook-Seite</a>
-    <a href="https://www.instagram.com/lumeno.05/">📷 Instagram</a>
-    <a href="https://academy.mosalingua.com/affiliate-area/">💶 MosaLingua Partnerbereich</a>
-  </nav>
+  <h1 id="ptitle">Übersicht</h1>
   <div class="sub" id="stand">Lade Daten …</div>
-  <div class="tot">
-    <div><b id="t-yt">–</b><span>YouTube-Aufrufe</span></div>
-    <div><b id="t-fb">–</b><span>Facebook</span></div>
-    <div><b id="t-ig">–</b><span>Instagram</span></div>
-  </div>
-  <a class="chat" href="https://claude.ai/code/session_01HzAXsoapCqeUzKa5NHe4aj">💬 Chat mit Claude öffnen</a>
 </header>
 <main>
-  <section id="s-videos"><h2>Videos</h2><div id="videos"></div></section>
-  <section id="s-plan"><h2>Zeitplan</h2><div id="plan"></div></section>
-  <div class="side">
-    <section id="s-todos"><h2>Deine To-dos</h2><ul id="todos"></ul></section>
-    <section id="s-steuer" style="margin-top:18px"><h2>Steuerung</h2>
-      <div class="vm" style="margin-bottom:6px">Kopiert eine Nachricht – im Claude-Chat «Ki-money» einfügen und senden.</div>
-      <button data-m="Lumeno: Stoppe alle geplanten Uploads, bis ich wieder starte.">⏸ Alle Uploads stoppen</button>
-      <button data-m="Lumeno: Starte die Uploads wieder nach Plan.">▶ Uploads wieder starten</button>
-      <button data-m="Lumeno: Starte die Testphase (3 Videos/Tag).">🧪 Testphase starten</button>
+  <div class="page" id="p-home">
+    <div class="tot">
+      <div><b id="t-ig">–</b><span>Instagram</span></div>
+      <div><b id="t-yt">–</b><span>YouTube</span></div>
+      <div><b id="t-fb">–</b><span>Facebook</span></div>
+    </div>
+    <section><h2>Beste Videos</h2><div id="top3"></div></section>
+    <section><h2>Nächster Upload</h2><div id="next"></div></section>
+    <a class="chat" href="https://claude.ai/code/session_01HzAXsoapCqeUzKa5NHe4aj">💬 Chat mit Claude öffnen</a>
+  </div>
+  <div class="page" id="p-videos" hidden>
+    <div class="seg" role="group" aria-label="Sortieren">
+      <button data-sort="neu" aria-pressed="true">Neueste</button>
+      <button data-sort="top" aria-pressed="false">Meiste Aufrufe</button>
+    </div>
+    <div id="videos"></div>
+  </div>
+  <div class="page" id="p-plan" hidden>
+    <section><h2>Deine To-dos</h2><ul id="todos"></ul></section>
+    <section><h2>Zeitplan</h2><div id="plan"></div></section>
+  </div>
+  <div class="page" id="p-steuer" hidden>
+    <section><h2>Steuerung</h2>
+      <div class="vm" style="margin-bottom:6px">Kopiert eine Nachricht – im Claude-Chat einfügen und senden.</div>
       <button data-m="Lumeno: Mach mir eine Auswertung der letzten Tage.">📊 Auswertung anfordern</button>
       <button data-m="Lumeno: Erstelle heute ein zusätzliches Video.">➕ Zusätzliches Video</button>
+      <button data-m="Lumeno: Starte die Testphase (3 Videos/Tag).">🧪 Testphase starten</button>
+      <button data-m="Lumeno: Stoppe alle geplanten Uploads, bis ich wieder starte.">⏸ Alle Uploads stoppen</button>
+      <button data-m="Lumeno: Starte die Uploads wieder nach Plan.">▶ Uploads wieder starten</button>
+      <button id="reload">🔄 Zahlen neu laden</button>
+    </section>
+    <section><h2>Links</h2>
+      <a class="lnk" href="https://claude.ai/code/session_01HzAXsoapCqeUzKa5NHe4aj">💬 Chat mit Claude</a>
+      <a class="lnk" href="https://www.instagram.com/lumeno.05/">📷 Instagram</a>
+      <a class="lnk" href="https://www.youtube.com/channel/UCYpCRiyw1TdgPVWXMXN9cYA">▶️ YouTube-Kanal</a>
+      <a class="lnk" href="https://www.facebook.com/profile.php?id=61596972600908">📘 Facebook-Seite</a>
+      <a class="lnk" href="https://academy.mosalingua.com/affiliate-area/">💶 MosaLingua Partnerbereich</a>
     </section>
   </div>
 </main>
+<nav class="tabs" aria-label="Seiten">
+  <a href="#home" data-p="home"><span>📈</span>Übersicht</a>
+  <a href="#videos" data-p="videos"><span>🎬</span>Videos</a>
+  <a href="#plan" data-p="plan"><span>✅</span>Plan</a>
+  <a href="#steuer" data-p="steuer"><span>🎛</span>Steuerung</a>
+</nav>
 <div id="toast"></div>
 <script>
 {
@@ -110,33 +134,45 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const n=v=>v==null?'–':Number(v).toLocaleString('de-CH');
 const safe=u=>/^https:\/\//.test(u||'')?u:null;
 function toast(t){const e=$('toast');e.textContent=t;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(()=>e.style.display='none',2600)}
-function render(d){
+const TITLES={home:'Übersicht',videos:'Videos',plan:'To-dos & Plan',steuer:'Steuerung'};
+function show(p){if(!TITLES[p])p='home';document.querySelectorAll('.page').forEach(e=>e.hidden=e.id!=='p-'+p);
+  document.querySelectorAll('.tabs a').forEach(a=>a.setAttribute('aria-current',a.dataset.p===p?'page':'false'));
+  $('ptitle').textContent=TITLES[p];window.scrollTo(0,0)}
+window.addEventListener('hashchange',()=>show(location.hash.replace("#seite-","")));
+show(location.hash.replace("#seite-",""));
+let DATA=null,SORT='neu';
+const total=v=>((v.youtube||{}).aufrufe||0)+((v.facebook||{}).aufrufe||0)+((v.instagram||{}).aufrufe||0);
+function card(v){
+  const y=v.youtube||{},f=v.facebook||{},i=v.instagram||{};
+  const links=['instagram','youtube','facebook'].map(p=>safe(v.links[p])?`<a href="${esc(v.links[p])}">${p[0].toUpperCase()+p.slice(1)}</a>`:'').join('');
+  const z=x=>x===0?' class="zero"':'';
+  return `<div class="v"><div class="vt">${esc(v.titel)}</div>
+    <div class="vm">${esc(v.id)} · ${esc(v.datum||'')}</div>
+    <div class="nums"><div><b${z(i.aufrufe)}>${n(i.aufrufe)}</b><span>Instagram</span></div>
+    <div><b${z(y.aufrufe)}>${n(y.aufrufe)}</b><span>YouTube</span></div>
+    <div><b${z(f.aufrufe)}>${n(f.aufrufe)}</b><span>Facebook</span></div></div>
+    <div class="vm">${n((i.likes||0)+(y.likes||0))} Likes${y.bindung_prozent!=null?` · ${esc(y.bindung_prozent)} % YouTube-Bindung`:''}</div>
+    <div class="pl">${links}</div></div>`}
+function videos(){const v=[...DATA.videos];
+  v.sort(SORT==='top'?(a,b)=>total(b)-total(a):(a,b)=>String(b.datum).localeCompare(String(a.datum)));
+  $('videos').innerHTML=v.map(card).join('')||'<div class="vm">Noch keine Videos.</div>'}
+function render(d){DATA=d;
   const st=new Date(d.stand);
-  $('stand').textContent=`Modus: ${d.modus} · Stand ${st.toLocaleString('de-CH',{dateStyle:'short',timeStyle:'short'})}`;
+  $('stand').textContent=`Stand ${st.toLocaleString('de-CH',{dateStyle:'short',timeStyle:'short'})} · ${d.modus}`;
   $('t-yt').textContent=n(d.summen.youtube);$('t-fb').textContent=n(d.summen.facebook);$('t-ig').textContent=n(d.summen.instagram);
-  const vids=[...d.videos].sort((a,b)=>String(b.datum).localeCompare(String(a.datum)));
-  $('videos').innerHTML=vids.map(v=>{
-    const y=v.youtube||{},f=v.facebook||{},i=v.instagram||{};
-    const links=['youtube','facebook','instagram'].map(p=>safe(v.links[p])?`<a href="${esc(v.links[p])}">${p[0].toUpperCase()+p.slice(1)}</a>`:'').join('');
-    const yv=y.aufrufe;
-    return `<div class="v"><div class="vt">${esc(v.titel)}</div>
-      <div class="vm">${esc(v.id)} · ${esc(v.datum||'')}</div>
-      <div class="vm">YouTube: <span class="${yv===0?'zero':''}">${n(yv)} Aufrufe</span>${y.bindung_prozent!=null?` · ${esc(y.bindung_prozent)} % Bindung`:''} · ${n(y.likes)} Likes · ${n(y.abos)} Abos<br>
-      Facebook: ${n(f.aufrufe)} · Instagram: ${n(i.aufrufe)} Aufrufe, ${n(i.likes)} Likes</div>
-      <div class="pl">${links}</div></div>`}).join('')||'<div class="vm">Noch keine Videos.</div>';
+  $('top3').innerHTML=[...d.videos].sort((a,b)=>total(b)-total(a)).slice(0,3).map((v,k)=>`<div class="row"><span>${k+1}. ${esc(v.titel)}</span><b>${n(total(v))}</b></div>`).join('')||'<div class="vm">Noch keine Zahlen.</div>';
+  const nx=d.zeitplan.find(p=>!p.fertig);
+  $('next').innerHTML=nx?`<div class="row"><span>${esc(nx.id)}</span><span class="wait">${esc(nx.zeit?nx.zeit.replace('T',' '):'nächster Lauf')}</span></div>`:'<div class="vm">Nichts geplant.</div>';
+  videos();
   $('plan').innerHTML=d.zeitplan.map(p=>`<div class="row"><span>${esc(p.id)}</span><span class="${p.fertig?'ok':'wait'}">${p.fertig?'online':esc(p.zeit?p.zeit.replace('T',' '):'nächster Lauf')}</span></div>`).join('');
   $('todos').innerHTML=d.todos.map(t=>`<li>${esc(t)}</li>`).join('');
 }
+document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{SORT=b.dataset.sort;
+  document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(DATA)videos()}));
 function load(manual){return fetch('status.json?'+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{render(d);if(manual)toast('Zahlen neu geladen')})
  .catch(e=>{$('stand').innerHTML='<span class="err">Daten konnten nicht geladen werden.</span>'})}
 load(false);
-const mb=$('mbtn'),mn=$('menu');
-function setMenu(open){mn.hidden=!open;mb.setAttribute('aria-expanded',open);mb.textContent=open?'✕':'☰';if(open)mn.querySelector('a,button').focus()}
-mb.addEventListener('click',e=>{e.stopPropagation();setMenu(mn.hidden)});
-document.addEventListener('click',e=>{if(!mn.hidden&&!mn.contains(e.target))setMenu(false)});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!mn.hidden){setMenu(false);mb.focus()}});
-mn.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();setMenu(false);document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth'})}));
-$('reload').addEventListener('click',()=>{setMenu(false);load(true)});
+$('reload').addEventListener('click',()=>load(true));
 document.querySelectorAll('button[data-m]').forEach(b=>b.addEventListener('click',async()=>{
   try{await navigator.clipboard.writeText(b.dataset.m);toast('Kopiert – jetzt im Claude-Chat einfügen')}
   catch(e){toast(b.dataset.m)}
