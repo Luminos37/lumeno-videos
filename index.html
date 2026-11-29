@@ -72,6 +72,16 @@ main{display:block!important;padding-bottom:calc(90px + env(safe-area-inset-bott
 .seg button[aria-pressed=true]{background:var(--teal);color:#fff;border-color:var(--teal)}
 .lnk{display:flex;align-items:center;min-height:48px;padding:0 12px;margin-top:8px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);text-decoration:none;font-weight:600}
 .page .tot{margin-top:16px}
+
+:root{--c-ig:#e8590c;--c-yt:#0f6e56;--c-fb:#3b6fd4}
+.lg{display:flex;gap:14px;font-size:12px;color:var(--mut);margin:6px 0 10px;flex-wrap:wrap}
+.lg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.cr{padding:8px 0;border-top:1px solid var(--line)}
+.cl{font-size:13px;font-weight:700;margin-bottom:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cl small{font-weight:400;color:var(--mut)}
+.br{display:flex;align-items:center;gap:6px;height:12px;margin:3px 0}
+.bf{height:10px;border-radius:0 4px 4px 0}
+.br em{font-style:normal;font-size:11px;color:var(--mut);font-variant-numeric:tabular-nums}
 </style>
 </head>
 <body>
@@ -86,6 +96,10 @@ main{display:block!important;padding-bottom:calc(90px + env(safe-area-inset-bott
       <div><b id="t-yt">–</b><span>YouTube</span></div>
       <div><b id="t-fb">–</b><span>Facebook</span></div>
     </div>
+    <section><h2>Aufrufe pro Video</h2>
+      <div class="lg"><span><i style="background:var(--c-ig)"></i>Instagram</span><span><i style="background:var(--c-yt)"></i>YouTube</span><span><i style="background:var(--c-fb)"></i>Facebook</span></div>
+      <div id="chart" role="img" aria-label="Balkendiagramm Aufrufe pro Video und Plattform"></div>
+    </section>
     <section><h2>Beste Videos</h2><div id="top3"></div></section>
     <section><h2>Nächster Upload</h2><div id="next"></div></section>
     <a class="chat" href="https://claude.ai/code/session_01HzAXsoapCqeUzKa5NHe4aj">💬 Chat mit Claude öffnen</a>
@@ -164,6 +178,11 @@ function render(d){DATA=d;
   const nx=d.zeitplan.find(p=>!p.fertig);
   $('next').innerHTML=nx?`<div class="row"><span>${esc(nx.id)}</span><span class="wait">${esc(nx.zeit?nx.zeit.replace('T',' '):'nächster Lauf')}</span></div>`:'<div class="vm">Nichts geplant.</div>';
   videos();
+  const vs=[...d.videos].sort((a,b)=>String(b.datum).localeCompare(String(a.datum))||String(b.id).localeCompare(String(a.id)));
+  const mx=Math.max(1,...vs.flatMap(v=>['instagram','youtube','facebook'].map(p=>(v[p]||{}).aufrufe||0)));
+  const bar=(val,c)=>`<div class="br"><div class="bf" style="width:${val?Math.max(1.5,val/mx*100):0}%;background:var(${c})"></div><em>${n(val)}</em></div>`;
+  $('chart').innerHTML=vs.map(v=>`<div class="cr"><div class="cl">${esc(v.id.slice(0,3))} <small>${esc(v.titel)}</small></div>
+    ${bar((v.instagram||{}).aufrufe,'--c-ig')}${bar((v.youtube||{}).aufrufe,'--c-yt')}${bar((v.facebook||{}).aufrufe,'--c-fb')}</div>`).join('');
   $('plan').innerHTML=d.zeitplan.map(p=>`<div class="row"><span>${esc(p.id)}</span><span class="${p.fertig?'ok':'wait'}">${p.fertig?'online':esc(p.zeit?p.zeit.replace('T',' '):'nächster Lauf')}</span></div>`).join('');
   $('todos').innerHTML=d.todos.map(t=>`<li>${esc(t)}</li>`).join('');
 }
