@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28T15:40+00:00",
+ "stand": "2026-11-29T11:40+00:00",
  "modus": "Pausiert (Diagnose)",
  "videos": [
   {
@@ -15,16 +15,16 @@
     "aufrufe": 103,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": 52.3,
-    "abos": 0
+    "bindung_prozent": 52.4,
+    "abos": 1
    },
    "facebook": {
     "aufrufe": 0,
     "follower": 0
    },
    "instagram": {
-    "aufrufe": null,
-    "likes": 0,
+    "aufrufe": 157,
+    "likes": 1,
     "kommentare": 0
    }
   },
@@ -41,7 +41,7 @@
     "aufrufe": 171,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": 46.0,
+    "bindung_prozent": 46.3,
     "abos": 0
    },
    "facebook": {
@@ -49,8 +49,8 @@
     "follower": 0
    },
    "instagram": {
-    "aufrufe": null,
-    "likes": 0,
+    "aufrufe": 137,
+    "likes": 2,
     "kommentare": 0
    }
   },
@@ -75,7 +75,7 @@
     "follower": 0
    },
    "instagram": {
-    "aufrufe": null,
+    "aufrufe": 1,
     "likes": 0,
     "kommentare": 0
    }
@@ -86,10 +86,11 @@
    "datum": "2026-11-27",
    "links": {
     "youtube": "https://youtube.com/shorts/a3qPu29NerE",
-    "facebook": "https://www.facebook.com/reel/3009355166145723"
+    "facebook": "https://www.facebook.com/reel/3009355166145723",
+    "instagram": "https://www.instagram.com/reel/DgSw-YyMfJQ/"
    },
    "youtube": {
-    "aufrufe": 0,
+    "aufrufe": 1,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -100,9 +101,9 @@
     "follower": 0
    },
    "instagram": {
-    "aufrufe": null,
-    "likes": null,
-    "kommentare": null
+    "aufrufe": 139,
+    "likes": 0,
+    "kommentare": 0
    }
   },
   {
@@ -111,7 +112,8 @@
    "datum": "2026-11-27",
    "links": {
     "youtube": "https://youtube.com/shorts/NHWrKONQTzw",
-    "facebook": "https://www.facebook.com/reel/1839956177349263"
+    "facebook": "https://www.facebook.com/reel/1839956177349263",
+    "instagram": "https://www.instagram.com/reel/DgSw0uCTQ13/"
    },
    "youtube": {
     "aufrufe": 0,
@@ -123,6 +125,80 @@
    "facebook": {
     "aufrufe": 0,
     "follower": 0
+   },
+   "instagram": {
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   }
+  },
+  {
+   "id": "019_kontrolle_actual",
+   "titel": "«My actual job» – das heisst nicht, was du denkst!",
+   "datum": "2026-11-28",
+   "links": {
+    "youtube": "https://youtube.com/shorts/JGlWzlwmowk",
+    "facebook": "https://www.facebook.com/reel/1118032087904290",
+    "instagram": "https://www.instagram.com/reel/DgSxDxxAQOB/"
+   },
+   "youtube": {
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 0,
+    "follower": 0
+   },
+   "instagram": {
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0
+   }
+  },
+  {
+   "id": "021_stilb_drei_woerter",
+   "titel": "3 englische Wörter, die du falsch benutzt",
+   "datum": "2026-11-29",
+   "links": {
+    "youtube": "https://youtube.com/shorts/JR8PK-E47b0"
+   },
+   "youtube": {
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": null,
+    "follower": null
+   },
+   "instagram": {
+    "aufrufe": null,
+    "likes": null,
+    "kommentare": null
+   }
+  },
+  {
+   "id": "022_stilb_drei_saetze",
+   "titel": "Diese 3 Sätze verraten, dass du Deutsch sprichst",
+   "datum": "2026-11-29",
+   "links": {
+    "youtube": "https://youtube.com/shorts/8fjA6T0PkOQ"
+   },
+   "youtube": {
+    "aufrufe": 2,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": null,
+    "follower": null
    },
    "instagram": {
     "aufrufe": null,
@@ -160,23 +236,22 @@
   {
    "id": "019_kontrolle_actual",
    "zeit": "2026-11-28T17:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "021_stilb_drei_woerter",
    "zeit": "2026-11-29T12:00",
-   "fertig": false
+   "fertig": true
   }
  ],
  "todos": [
-  "Meta-Schlüssel mit Recht instagram_manage_insights neu holen (am PC)",
   "Diagnose: 022 per Hand auf YouTube hochladen (29.11., 12:00)",
   "Meta-Schlüssel spätestens 18.01.2027 erneuern",
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 274,
+  "youtube": 277,
   "facebook": 1,
-  "instagram": 0
+  "instagram": 434
  }
 }
