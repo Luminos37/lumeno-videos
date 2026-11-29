@@ -143,6 +143,9 @@ main{display:block!important;padding-bottom:calc(90px + env(safe-area-inset-bott
 <div id="toast"></div>
 <script>
 {
+const APP_VERSION="202611291259";
+fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
+  if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const n=v=>v==null?'–':Number(v).toLocaleString('de-CH');
