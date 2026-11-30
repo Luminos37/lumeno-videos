@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-29T16:29+00:00",
+ "stand": "2026-11-30T06:11+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -15,7 +15,7 @@
     "aufrufe": 103,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": 52.4,
+    "bindung_prozent": 53.5,
     "abos": 1
    },
    "facebook": {
@@ -90,7 +90,7 @@
     "instagram": "https://www.instagram.com/reel/DgSw-YyMfJQ/"
    },
    "youtube": {
-    "aufrufe": 1,
+    "aufrufe": 0,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -168,7 +168,7 @@
     "instagram": "https://www.instagram.com/reel/DgUzBA3h3od/"
    },
    "youtube": {
-    "aufrufe": 64,
+    "aufrufe": 78,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -179,7 +179,7 @@
     "follower": 0
    },
    "instagram": {
-    "aufrufe": 139,
+    "aufrufe": 142,
     "likes": 0,
     "kommentare": 0
    }
@@ -192,7 +192,7 @@
     "youtube": "https://youtube.com/shorts/8fjA6T0PkOQ"
    },
    "youtube": {
-    "aufrufe": 49,
+    "aufrufe": 57,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -264,6 +264,16 @@
    "id": "026_pov_please",
    "zeit": "2026-12-01T07:00",
    "fertig": false
+  },
+  {
+   "id": "027_serie_london_2_nearest",
+   "zeit": "2026-12-01T12:00",
+   "fertig": false
+  },
+  {
+   "id": "028_panne_buero_beamer",
+   "zeit": "2026-12-01T19:00",
+   "fertig": false
   }
  ],
  "todos": [
@@ -271,9 +281,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 388,
+  "youtube": 409,
   "facebook": 1,
-  "instagram": 583
+  "instagram": 586
  },
  "verlauf": [
   {
@@ -284,9 +294,15 @@
   },
   {
    "datum": "2026-11-29",
-   "youtube": 388,
+   "youtube": 403,
    "facebook": 1,
-   "instagram": 583
+   "instagram": 586
+  },
+  {
+   "datum": "2026-11-30",
+   "youtube": 409,
+   "facebook": 1,
+   "instagram": 586
   }
  ]
 }
