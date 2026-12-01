@@ -133,6 +133,7 @@ section .tot span{color:var(--mut)}
       <div class="tot" style="margin-top:6px"><div><b id="ml-b">–</b><span>Besuche (30 Tage)</span></div><div><b id="ml-v">–</b><span>Verkäufe</span></div><div><b id="ml-q">–</b><span>Klicks pro 100 Aufrufe</span></div></div>
       <div id="mlchart"></div>
       <div class="vm" id="mlnote"></div>
+      <a class="chat" style="margin-top:12px" href="https://academy.mosalingua.com/affiliate-area/">💶 Affiliate-Statistik öffnen</a>
     </section>
     <section><h2>Neue Aufrufe pro Tag</h2>
       <div class="lg"><span><i style="background:var(--c-ig)"></i>Instagram</span><span><i style="background:var(--c-yt)"></i>YouTube</span><span><i style="background:var(--c-fb)"></i>Facebook</span></div>
@@ -182,7 +183,7 @@ section .tot span{color:var(--mut)}
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612011338";
+const APP_VERSION="202612011340";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
