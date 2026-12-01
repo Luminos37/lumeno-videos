@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-30T06:11+00:00",
+ "stand": "2026-12-01T05:20+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -38,7 +38,7 @@
     "instagram": "https://www.instagram.com/reel/DgSj_IsTWBn/"
    },
    "youtube": {
-    "aufrufe": 171,
+    "aufrufe": 173,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": 46.3,
@@ -142,7 +142,7 @@
     "instagram": "https://www.instagram.com/reel/DgSxDxxAQOB/"
    },
    "youtube": {
-    "aufrufe": 0,
+    "aufrufe": 28,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -168,7 +168,7 @@
     "instagram": "https://www.instagram.com/reel/DgUzBA3h3od/"
    },
    "youtube": {
-    "aufrufe": 78,
+    "aufrufe": 89,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -192,7 +192,7 @@
     "youtube": "https://youtube.com/shorts/8fjA6T0PkOQ"
    },
    "youtube": {
-    "aufrufe": 57,
+    "aufrufe": 86,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -206,6 +206,84 @@
     "aufrufe": null,
     "likes": null,
     "kommentare": null
+   }
+  },
+  {
+   "id": "023_serie_london_1_ready",
+   "titel": "Max ist fertig – oder bereit?",
+   "datum": "2026-11-30",
+   "links": {
+    "youtube": "https://youtube.com/shorts/PzxdJbPssvY",
+    "facebook": "https://www.facebook.com/reel/2086582155345767",
+    "instagram": "https://www.instagram.com/reel/DgWwHXdBOc1/"
+   },
+   "youtube": {
+    "aufrufe": 61,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 0,
+    "follower": 0
+   },
+   "instagram": {
+    "aufrufe": 103,
+    "likes": 1,
+    "kommentare": 0
+   }
+  },
+  {
+   "id": "024_panne_apotheke_recipe",
+   "titel": "Rezept vom Arzt auf Englisch",
+   "datum": "2026-11-30",
+   "links": {
+    "youtube": "https://youtube.com/shorts/WWmZaAKXqqA",
+    "facebook": "https://www.facebook.com/reel/896440620192924",
+    "instagram": "https://www.instagram.com/reel/DgXYKZQhqVL/"
+   },
+   "youtube": {
+    "aufrufe": 29,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 0,
+    "follower": 0
+   },
+   "instagram": {
+    "aufrufe": 105,
+    "likes": 0,
+    "kommentare": 0
+   }
+  },
+  {
+   "id": "025_raetsel_quite_good",
+   "titel": "Quite good: Lob oder Kritik?",
+   "datum": "2026-11-30",
+   "links": {
+    "youtube": "https://youtube.com/shorts/y9uR9Tpq8qo",
+    "facebook": "https://www.facebook.com/reel/1891667041854051",
+    "instagram": "https://www.instagram.com/reel/DgYIkxOicNh/"
+   },
+   "youtube": {
+    "aufrufe": 63,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 0,
+    "follower": 0
+   },
+   "instagram": {
+    "aufrufe": 106,
+    "likes": 1,
+    "kommentare": 0
    }
   }
  ],
@@ -248,21 +326,21 @@
   {
    "id": "023_serie_london_1_ready",
    "zeit": "2026-11-30T07:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "024_panne_apotheke_recipe",
    "zeit": "2026-11-30T12:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "025_raetsel_quite_good",
    "zeit": "2026-11-30T19:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "026_pov_please",
-   "zeit": "2026-12-01T07:00",
+   "zeit": "2026-12-02T07:00",
    "fertig": false
   },
   {
@@ -272,7 +350,27 @@
   },
   {
    "id": "028_panne_buero_beamer",
+   "zeit": "2026-12-03T07:00",
+   "fertig": false
+  },
+  {
+   "id": "029_schick_es_weiter",
+   "zeit": "2026-12-01T07:00",
+   "fertig": false
+  },
+  {
+   "id": "030_kurz_falsche_englische_woerter",
    "zeit": "2026-12-01T19:00",
+   "fertig": false
+  },
+  {
+   "id": "031_kurz_bodybag_oldtimer",
+   "zeit": "2026-12-02T12:00",
+   "fertig": false
+  },
+  {
+   "id": "032_buero_homeoffice",
+   "zeit": "2026-12-02T19:00",
    "fertig": false
   }
  ],
@@ -281,9 +379,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 409,
+  "youtube": 632,
   "facebook": 1,
-  "instagram": 586
+  "instagram": 900
  },
  "verlauf": [
   {
@@ -300,9 +398,15 @@
   },
   {
    "datum": "2026-11-30",
-   "youtube": 409,
+   "youtube": 495,
    "facebook": 1,
-   "instagram": 586
+   "instagram": 752
+  },
+  {
+   "datum": "2026-12-01",
+   "youtube": 632,
+   "facebook": 1,
+   "instagram": 900
   }
  ]
 }
