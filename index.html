@@ -83,6 +83,38 @@ main{display:block!important;padding-bottom:calc(90px + env(safe-area-inset-bott
 .br{display:flex;align-items:center;gap:6px;height:12px;margin:3px 0}
 .bf{height:10px;border-radius:0 4px 4px 0}
 .br em{font-style:normal;font-size:11px;color:var(--mut);font-variant-numeric:tabular-nums}
+
+/* ===== Modern-Update 01.12. ===== */
+body{background:radial-gradient(1200px 600px at 100% -10%,light-dark(#d8f3ea,#0f3d33),transparent 60%),var(--bg);letter-spacing:-.005em}
+header{position:relative;overflow:hidden;background:linear-gradient(135deg,#0b5a47 0%,#0f6e56 45%,#13896b 100%);padding:26px max(5vw,18px) 30px;border-radius:0 0 28px 28px;box-shadow:0 12px 30px -12px rgba(15,110,86,.55)}
+header::before,header::after{content:"";position:absolute;border-radius:50%;filter:blur(2px);opacity:.35;pointer-events:none}
+header::before{width:220px;height:220px;right:-60px;top:-80px;background:radial-gradient(circle,#ff8c28,transparent 70%)}
+header::after{width:180px;height:180px;left:-50px;bottom:-110px;background:radial-gradient(circle,#9fe1cb,transparent 70%)}
+h1{font-weight:800;letter-spacing:-.02em;position:relative}
+.sub{position:relative;display:inline-block;margin-top:8px;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.14);backdrop-filter:blur(6px);font-size:13px}
+section{border:0;border-radius:22px;padding:18px;box-shadow:0 1px 2px rgba(0,0,0,.04),0 10px 28px -14px rgba(11,42,36,.25)}
+h2{font-size:17px;font-weight:750;letter-spacing:-.01em;display:flex;align-items:center;gap:8px}
+h2::before{content:"";width:6px;height:18px;border-radius:3px;background:linear-gradient(180deg,var(--acc),#facc15)}
+.page>.tot{gap:10px}
+.page>.tot div{position:relative;overflow:hidden;border-radius:20px;padding:14px 14px 12px;color:#fff;background:linear-gradient(145deg,#e8590c,#ff8c28);box-shadow:0 10px 22px -12px rgba(232,89,12,.7)}
+.page>.tot div:nth-child(2){background:linear-gradient(145deg,#0b5a47,#13896b);box-shadow:0 10px 22px -12px rgba(15,110,86,.7)}
+.page>.tot div:nth-child(3){background:linear-gradient(145deg,#2f5fc4,#4f86f0);box-shadow:0 10px 22px -12px rgba(59,111,212,.7)}
+.page>.tot div::after{content:"";position:absolute;right:-18px;top:-18px;width:70px;height:70px;border-radius:50%;background:rgba(255,255,255,.16)}
+.page>.tot b{font-weight:800;letter-spacing:-.02em}
+.page>.tot span{opacity:.92;font-weight:600}
+section .tot div{background:var(--bg);color:var(--ink);border-radius:16px}
+section .tot span{color:var(--mut)}
+.v{border:0;background:var(--bg);border-radius:16px;padding:12px 14px;margin-top:10px}
+.nums div{background:var(--card)}
+.row{border-top:1px dashed var(--line)}
+.tabs{left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));padding:4px;border:1px solid var(--line);border-radius:22px;background:color-mix(in srgb,var(--card) 82%,transparent);backdrop-filter:blur(14px);box-shadow:0 12px 30px -10px rgba(0,0,0,.3)}
+.tabs a{border-radius:18px;min-height:54px}
+.tabs a[aria-current=page]{background:light-dark(#e3f4ee,#134238);color:light-dark(#0f6e56,#9fe1cb)}
+.chat,button[data-m],#reload,.lnk{border-radius:16px!important}
+.chat{background:linear-gradient(135deg,#e8590c,#ff8c28);box-shadow:0 10px 22px -12px rgba(232,89,12,.8)}
+.seg button[aria-pressed=true]{background:linear-gradient(135deg,#0b5a47,#13896b)}
+@media (prefers-reduced-motion:no-preference){section,.page>.tot div{animation:rise .45s ease-out both}.page>.tot div:nth-child(2){animation-delay:.05s}.page>.tot div:nth-child(3){animation-delay:.1s}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}}
 </style>
 </head>
 <body>
@@ -93,10 +125,15 @@ main{display:block!important;padding-bottom:calc(90px + env(safe-area-inset-bott
 <main>
   <div class="page" id="p-home">
     <div class="tot">
-      <div><b id="t-ig">–</b><span>Instagram</span></div>
-      <div><b id="t-yt">–</b><span>YouTube</span></div>
-      <div><b id="t-fb">–</b><span>Facebook</span></div>
+      <div><b id="t-ig">–</b><span>📷 Instagram</span></div>
+      <div><b id="t-yt">–</b><span>▶️ YouTube</span></div>
+      <div><b id="t-fb">–</b><span>📘 Facebook</span></div>
     </div>
+    <section><h2>MosaLingua</h2>
+      <div class="tot" style="margin-top:6px"><div><b id="ml-b">–</b><span>Besuche (30 Tage)</span></div><div><b id="ml-v">–</b><span>Verkäufe</span></div><div><b id="ml-q">–</b><span>Klicks pro 100 Aufrufe</span></div></div>
+      <div id="mlchart"></div>
+      <div class="vm" id="mlnote"></div>
+    </section>
     <section><h2>Neue Aufrufe pro Tag</h2>
       <div class="lg"><span><i style="background:var(--c-ig)"></i>Instagram</span><span><i style="background:var(--c-yt)"></i>YouTube</span><span><i style="background:var(--c-fb)"></i>Facebook</span></div>
       <div id="chart" role="img" aria-label="Liniendiagramm: Aufrufe pro Plattform über die Zeit"></div>
@@ -145,7 +182,7 @@ main{display:block!important;padding-bottom:calc(90px + env(safe-area-inset-bott
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612011230";
+const APP_VERSION="202612011338";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -163,7 +200,7 @@ let DATA=null,SORT='neu';
 const total=v=>((v.youtube||{}).aufrufe||0)+((v.facebook||{}).aufrufe||0)+((v.instagram||{}).aufrufe||0);
 function card(v){
   const y=v.youtube||{},f=v.facebook||{},i=v.instagram||{};
-  const links=['instagram','youtube','facebook'].map(p=>safe(v.links[p])?`<a href="${esc(v.links[p])}">${p[0].toUpperCase()+p.slice(1)}</a>`:'').join('');
+  const links=['instagram','youtube','facebook'].map(p=>safe(v.links[p])?`<a href="${esc(v.links[p])}">${({instagram:'Instagram',youtube:'YouTube',facebook:'Facebook'})[p]}</a>`:'').join('');
   const z=x=>x===0?' class="zero"':'';
   return `<div class="v"><div class="vt">${esc(v.titel)}</div>
     <div class="vm">${esc(v.id)} · ${esc(v.datum||'')}</div>
@@ -199,6 +236,14 @@ function render(d){DATA=d;
       pts.forEach(q=>g+=`<circle cx="${q[0]}" cy="${q[1]}" r="3.5" fill="var(${c})"/>`)});
     $('chart').innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg>`;
   }
+  const ml=d.mosalingua||[];const mlt=ml[ml.length-1];
+  if(mlt){$('ml-b').textContent=n(mlt.besuche);$('ml-v').textContent=n(mlt.verkaeufe);
+    const vr=(d.verlauf||[]).find(r=>r.datum===mlt.datum)||{};const auf=(vr.youtube||0)+(vr.instagram||0)+(vr.facebook||0);
+    $('ml-q').textContent=auf?(mlt.besuche/auf*100).toLocaleString('de-CH',{maximumFractionDigits:1}):'–';
+    const mx2=Math.max(1,...ml.map(r=>r.besuche));
+    $('mlchart').innerHTML=ml.length>1?ml.map(r=>`<div class="cr"><div class="cl">${r.datum.slice(8,10)}.${r.datum.slice(5,7)}.</div><div class="br"><div class="bf" style="width:${Math.max(1.5,r.besuche/mx2*100)}%;background:var(--c-ig)"></div><em>${n(r.besuche)} Besuche · ${n(r.verkaeufe)} Verkäufe</em></div></div>`).join(''):'';
+    $('mlnote').textContent=`Stand ${mlt.datum.slice(8,10)}.${mlt.datum.slice(5,7)}. – aus deinem Screenshot. Neue Werte: Screenshot an Claude schicken.`}
+  else $('mlnote').textContent='Noch keine Werte – Screenshot an Claude schicken.';
   const lt=vl[vl.length-1];
   const NM={instagram:'Instagram',youtube:'YouTube',facebook:'Facebook'};
   $('chartnote').textContent=lt?`${lt.datum.slice(8,10)}.${lt.datum.slice(5,7)}.: `+P.filter(([p])=>lt[p]!=null).map(([p])=>`${NM[p]} +${n(lt[p])}`).join(' · '):'';

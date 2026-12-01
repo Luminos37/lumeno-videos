@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-01T05:25+00:00",
+ "stand": "2026-12-01T12:37+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -285,6 +285,58 @@
     "likes": 1,
     "kommentare": 0
    }
+  },
+  {
+   "id": "027_serie_london_2_nearest",
+   "titel": "Max fragt nach dem Weg",
+   "datum": "2026-12-01",
+   "links": {
+    "youtube": "https://youtube.com/shorts/ZPI9P9HbSbI",
+    "facebook": "https://www.facebook.com/reel/4991988497694839",
+    "instagram": "https://www.instagram.com/reel/DgZ3TkBtWKe/"
+   },
+   "youtube": {
+    "aufrufe": null,
+    "likes": null,
+    "kommentare": null,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": null,
+    "follower": null
+   },
+   "instagram": {
+    "aufrufe": null,
+    "likes": null,
+    "kommentare": null
+   }
+  },
+  {
+   "id": "029_schick_es_weiter",
+   "titel": "Kennst du jemanden, der das sagt?",
+   "datum": "2026-12-01",
+   "links": {
+    "youtube": "https://youtube.com/shorts/dAu_cYcKbrU",
+    "facebook": "https://www.facebook.com/reel/2215240052671332",
+    "instagram": "https://www.instagram.com/reel/DgZkEZ_tS76/"
+   },
+   "youtube": {
+    "aufrufe": null,
+    "likes": null,
+    "kommentare": null,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": null,
+    "follower": null
+   },
+   "instagram": {
+    "aufrufe": null,
+    "likes": null,
+    "kommentare": null
+   }
   }
  ],
  "zeitplan": [
@@ -346,7 +398,7 @@
   {
    "id": "027_serie_london_2_nearest",
    "zeit": "2026-12-01T12:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "028_panne_buero_beamer",
@@ -356,7 +408,7 @@
   {
    "id": "029_schick_es_weiter",
    "zeit": "2026-12-01T07:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "030_kurz_falsche_englische_woerter",
@@ -383,6 +435,18 @@
   "facebook": 1,
   "instagram": 900
  },
+ "mosalingua": [
+  {
+   "datum": "2026-11-28",
+   "besuche": 11,
+   "verkaeufe": 0
+  },
+  {
+   "datum": "2026-11-29",
+   "besuche": 13,
+   "verkaeufe": 0
+  }
+ ],
  "verlauf": [
   {
    "datum": "2026-11-28",
