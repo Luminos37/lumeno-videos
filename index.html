@@ -97,7 +97,7 @@ main{display:block!important;padding-bottom:calc(90px + env(safe-area-inset-bott
       <div><b id="t-yt">–</b><span>YouTube</span></div>
       <div><b id="t-fb">–</b><span>Facebook</span></div>
     </div>
-    <section><h2>Verlauf der Aufrufe</h2>
+    <section><h2>Neue Aufrufe pro Tag</h2>
       <div class="lg"><span><i style="background:var(--c-ig)"></i>Instagram</span><span><i style="background:var(--c-yt)"></i>YouTube</span><span><i style="background:var(--c-fb)"></i>Facebook</span></div>
       <div id="chart" role="img" aria-label="Liniendiagramm: Aufrufe pro Plattform über die Zeit"></div>
       <div class="vm" id="chartnote"></div>
@@ -145,7 +145,7 @@ main{display:block!important;padding-bottom:calc(90px + env(safe-area-inset-bott
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202611291730";
+const APP_VERSION="202612011230";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -183,9 +183,11 @@ function render(d){DATA=d;
   const nx=d.zeitplan.find(p=>!p.fertig);
   $('next').innerHTML=nx?`<div class="row"><span>${esc(nx.id)}</span><span class="wait">${esc(nx.zeit?nx.zeit.replace('T',' '):'nächster Lauf')}</span></div>`:'<div class="vm">Nichts geplant.</div>';
   videos();
-  const vl=(d.verlauf||[]).filter(r=>['instagram','youtube','facebook'].some(p=>r[p]!=null));
+  const raw=(d.verlauf||[]).filter(r=>['instagram','youtube','facebook'].some(p=>r[p]!=null));
+  // Tageswerte = Zuwachs gegenüber dem Vortag (nur wenn beide Tage einen Wert haben)
+  const vl=raw.slice(1).map((r,i)=>{const o={datum:r.datum};['instagram','youtube','facebook'].forEach(p=>{const a=raw[i][p],b=r[p];o[p]=(a!=null&&b!=null)?Math.max(0,b-a):null});return o});
   const P=[['instagram','--c-ig'],['youtube','--c-yt'],['facebook','--c-fb']];
-  if(vl.length<2){$('chart').innerHTML='<div class="vm">Der Verlauf füllt sich ab morgen – pro Tag kommt ein Punkt dazu.</div>'}
+  if(vl.length<1){$('chart').innerHTML='<div class="vm">Ab morgen gibt es den ersten Tageswert – pro Tag kommt ein Punkt dazu.</div>'}
   else{
     const W=340,H=190,L=36,R=12,T=12,B=26,mx=Math.max(10,...vl.flatMap(r=>P.map(([p])=>r[p]||0)));
     const step=Math.pow(10,Math.floor(Math.log10(mx)));const top=Math.ceil(mx/step)*step;
@@ -197,9 +199,9 @@ function render(d){DATA=d;
       pts.forEach(q=>g+=`<circle cx="${q[0]}" cy="${q[1]}" r="3.5" fill="var(${c})"/>`)});
     $('chart').innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg>`;
   }
-  const lt=vl[vl.length-1],pv=vl[vl.length-2];
+  const lt=vl[vl.length-1];
   const NM={instagram:'Instagram',youtube:'YouTube',facebook:'Facebook'};
-  $('chartnote').textContent=lt&&pv?'Seit dem letzten Tag: '+P.filter(([p])=>lt[p]!=null&&pv[p]!=null).map(([p])=>{const dd=lt[p]-pv[p];return `${NM[p]} ${dd>=0?'+':''}${n(dd)}`}).join(' · '):'';
+  $('chartnote').textContent=lt?`${lt.datum.slice(8,10)}.${lt.datum.slice(5,7)}.: `+P.filter(([p])=>lt[p]!=null).map(([p])=>`${NM[p]} +${n(lt[p])}`).join(' · '):'';
   $('plan').innerHTML=d.zeitplan.map(p=>`<div class="row"><span>${esc(p.id)}</span><span class="${p.fertig?'ok':'wait'}">${p.fertig?'online':esc(p.zeit?p.zeit.replace('T',' '):'nächster Lauf')}</span></div>`).join('');
   $('todos').innerHTML=d.todos.map(t=>`<li>${esc(t)}</li>`).join('');
 }
