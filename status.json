@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-01T12:37+00:00",
+ "stand": "2026-12-02T05:20+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -168,11 +168,11 @@
     "instagram": "https://www.instagram.com/reel/DgUzBA3h3od/"
    },
    "youtube": {
-    "aufrufe": 89,
+    "aufrufe": 97,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": null,
-    "abos": null
+    "bindung_prozent": 50.9,
+    "abos": 0
    },
    "facebook": {
     "aufrufe": 0,
@@ -192,11 +192,11 @@
     "youtube": "https://youtube.com/shorts/8fjA6T0PkOQ"
    },
    "youtube": {
-    "aufrufe": 86,
+    "aufrufe": 89,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": null,
-    "abos": null
+    "bindung_prozent": 58.3,
+    "abos": 1
    },
    "facebook": {
     "aufrufe": null,
@@ -218,11 +218,11 @@
     "instagram": "https://www.instagram.com/reel/DgWwHXdBOc1/"
    },
    "youtube": {
-    "aufrufe": 61,
+    "aufrufe": 88,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": null,
-    "abos": null
+    "bindung_prozent": 36.8,
+    "abos": 0
    },
    "facebook": {
     "aufrufe": 0,
@@ -244,7 +244,7 @@
     "instagram": "https://www.instagram.com/reel/DgXYKZQhqVL/"
    },
    "youtube": {
-    "aufrufe": 29,
+    "aufrufe": 40,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -255,7 +255,7 @@
     "follower": 0
    },
    "instagram": {
-    "aufrufe": 105,
+    "aufrufe": 106,
     "likes": 0,
     "kommentare": 0
    }
@@ -270,7 +270,7 @@
     "instagram": "https://www.instagram.com/reel/DgYIkxOicNh/"
    },
    "youtube": {
-    "aufrufe": 63,
+    "aufrufe": 68,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -281,7 +281,7 @@
     "follower": 0
    },
    "instagram": {
-    "aufrufe": 106,
+    "aufrufe": 107,
     "likes": 1,
     "kommentare": 0
    }
@@ -296,20 +296,20 @@
     "instagram": "https://www.instagram.com/reel/DgZ3TkBtWKe/"
    },
    "youtube": {
-    "aufrufe": null,
-    "likes": null,
-    "kommentare": null,
+    "aufrufe": 108,
+    "likes": 0,
+    "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": null,
-    "follower": null
+    "aufrufe": 0,
+    "follower": 0
    },
    "instagram": {
-    "aufrufe": null,
-    "likes": null,
-    "kommentare": null
+    "aufrufe": 91,
+    "likes": 1,
+    "kommentare": 0
    }
   },
   {
@@ -322,20 +322,46 @@
     "instagram": "https://www.instagram.com/reel/DgZkEZ_tS76/"
    },
    "youtube": {
-    "aufrufe": null,
-    "likes": null,
-    "kommentare": null,
+    "aufrufe": 275,
+    "likes": 0,
+    "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": null,
-    "follower": null
+    "aufrufe": 0,
+    "follower": 0
    },
    "instagram": {
-    "aufrufe": null,
-    "likes": null,
-    "kommentare": null
+    "aufrufe": 112,
+    "likes": 2,
+    "kommentare": 0
+   }
+  },
+  {
+   "id": "030_kurz_falsche_englische_woerter",
+   "titel": "2 Wörter, die nur Deutsche für Englisch halten",
+   "datum": "2026-12-01",
+   "links": {
+    "youtube": "https://youtube.com/shorts/VoaQp_zwWaE",
+    "facebook": "https://www.facebook.com/reel/1899047311528855",
+    "instagram": "https://www.instagram.com/reel/DgalUL1peq8/"
+   },
+   "youtube": {
+    "aufrufe": 185,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 0,
+    "follower": 0
+   },
+   "instagram": {
+    "aufrufe": 135,
+    "likes": 0,
+    "kommentare": 0
    }
   }
  ],
@@ -413,7 +439,7 @@
   {
    "id": "030_kurz_falsche_englische_woerter",
    "zeit": "2026-12-01T19:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "031_kurz_bodybag_oldtimer",
@@ -424,6 +450,16 @@
    "id": "032_buero_homeoffice",
    "zeit": "2026-12-02T19:00",
    "fertig": false
+  },
+  {
+   "id": "033_kurz_shooting_peeling",
+   "zeit": "2026-12-03T12:00",
+   "fertig": false
+  },
+  {
+   "id": "034_schick_es_weiter_2",
+   "zeit": "2026-12-03T19:00",
+   "fertig": false
   }
  ],
  "todos": [
@@ -431,9 +467,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 632,
+  "youtube": 1254,
   "facebook": 1,
-  "instagram": 900
+  "instagram": 1240
  },
  "mosalingua": [
   {
@@ -468,9 +504,15 @@
   },
   {
    "datum": "2026-12-01",
-   "youtube": 632,
+   "youtube": 840,
    "facebook": 1,
-   "instagram": 900
+   "instagram": 1026
+  },
+  {
+   "datum": "2026-12-02",
+   "youtube": 1254,
+   "facebook": 1,
+   "instagram": 1240
   }
  ]
 }
