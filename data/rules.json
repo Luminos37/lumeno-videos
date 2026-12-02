@@ -1,0 +1,33 @@
+{
+ "version": 1,
+ "updatedAt": "2026-12-02T15:10:00Z",
+ "risk": "Max. 1 % des Kontos (ca. 10 CHF) Verlust pro Trade bis zum Stop, skaliert mit dem Gewicht der Strategie (nie über 1.5 %). Max. 3 offene Positionen, max. 40 % des Kontos in einer Position. Daytrading: ab 21:50 (15:50 New York) wird alles automatisch geschlossen, nichts über Nacht. Nach 3 Verlusttrades in Folge an einem Tag: Pause bis zum nächsten Tag.",
+ "fees": "Krypto (BTC, ETH): 0.1 % pro Seite + 0.05 % Spread. Aktien/ETF (AAPL, TSLA, SPY): 1 USD pro Order + 0.05 % Spread. Umrechnung USD→CHF zum aktuellen Kurs.",
+ "strategies": [
+  {
+   "name": "Opening-Range-Breakout",
+   "weight": 0.3,
+   "active": true,
+   "rule": "Nur Aktien/SPY, Lauf 15:40. Spanne = Hoch/Tief der ersten 10 Min. (15:30–15:40). Long, wenn Kurs über dem Hoch und Volumen über Durchschnitt; Short, wenn unter dem Tief. Stop: andere Seite der Spanne. Ziel: 2× Risiko."
+  },
+  {
+   "name": "Mean Reversion",
+   "weight": 0.25,
+   "active": true,
+   "rule": "Kurs mehr als 1.5 % unter VWAP bzw. RSI(14, 5-Min) unter 25 ohne schlechte News → Long. Über VWAP +1.5 % / RSI über 75 → Short. Stop 0.8 %, Ziel: zurück zum VWAP."
+  },
+  {
+   "name": "Momentum Krypto",
+   "weight": 0.25,
+   "active": true,
+   "rule": "BTC/ETH: Kurs über EMA20 und EMA50 (15-Min) und neues 4-Std.-Hoch → Long; umgekehrt Short. Stop unter letztem Tief (max. 1.5 %), Ziel 2× Risiko."
+  },
+  {
+   "name": "News/Earnings-Gap",
+   "weight": 0.2,
+   "active": true,
+   "rule": "Aktie mit Gap über 3 % nach Quartalszahlen oder grosser News: Gap hält in den ersten 10 Min → in Gap-Richtung handeln; Gap wird zur Hälfte geschlossen → dagegen. Stop: Tagestief/-hoch bisher."
+  }
+ ],
+ "changelog": "v1 (02.12.2026): Startregeln aus dem Backtest-Plan. Gewichte fast gleichmässig, noch keine Erfahrung."
+}

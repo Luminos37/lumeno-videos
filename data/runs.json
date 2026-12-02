@@ -1,0 +1,7 @@
+[
+ {
+  "time": "2026-12-02T15:10:00Z",
+  "title": "Konto eröffnet",
+  "summary": "Paper-Trading-Konto mit 1'000 CHF Spielgeld eröffnet (umgezogen von claude.ai auf GitHub). Regeln v1. GitHub Actions holt alle 15 Min. Kurse und kontrolliert Stops; Claude analysiert und handelt 3× pro Börsentag."
+ }
+]
