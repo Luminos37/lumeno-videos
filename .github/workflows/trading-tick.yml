@@ -1,0 +1,41 @@
+name: Trading – Kurse & Stops (alle 15 Min)
+
+on:
+  schedule:
+    # 13:00–21:45 UTC Mo–Fr; das Skript prüft selbst die New-Yorker Börsenzeit
+    - cron: "*/15 13-21 * * 1-5"
+    - cron: "7,37 13-21 * * 1-5"   # Reserve, falls GitHub einen Lauf auslässt
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trading-write
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: trading
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kurse holen, Stops prüfen, Kontowert und Labor heute rechnen
+        run: |
+          git config user.name "paper-trading-bot"
+          git config user.email "paper-trading-bot@users.noreply.github.com"
+          for i in 1 2 3; do
+            git fetch origin trading && git reset --hard origin/trading
+            python scripts/tick.py
+            git add data
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Automatik: Kurse/Stops $(date -u +%H:%M) UTC"
+            git push origin HEAD:trading && exit 0
+            echo "Push abgelehnt, neuer Versuch ($i)"; sleep $((5 * i))
+          done
+          exit 1

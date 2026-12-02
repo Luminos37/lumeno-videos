@@ -123,6 +123,29 @@ section .tot span{color:var(--mut)}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chips span{font-size:12.5px;padding:3px 9px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
 .chips .nul{color:var(--acc);border-color:color-mix(in srgb,var(--acc) 40%,transparent)}
+
+/* ===== Trading (Spielgeld) ===== */
+.tr-find{font-size:17px;font-weight:750;line-height:1.3;margin:2px 0 6px}
+.tr-rank{display:grid;gap:8px;margin-top:6px}
+.tr-r{background:var(--bg);border-radius:16px;padding:10px 12px}
+.tr-r summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:8px;align-items:center;min-height:44px}
+.tr-r summary::-webkit-details-marker{display:none}
+.tr-r summary:focus-visible{outline:3px solid var(--acc);border-radius:10px}
+.tr-n{font-weight:800;color:var(--mut);text-align:center}
+.tr-nm{font-weight:700;font-size:14.5px;line-height:1.25}
+.tr-nm small{display:block;font-weight:400;font-size:12px;color:var(--mut)}
+.tr-v{text-align:right;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tr-v small{display:block;font-weight:600;font-size:11.5px;color:var(--mut)}
+.tr-bar{height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin:6px 0 2px}.tr-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--acc))}
+.tr-tag{display:inline-block;font-size:10.5px;font-weight:700;padding:1px 7px;border-radius:999px;margin-left:4px;vertical-align:1px;background:var(--line);color:var(--ink)}
+.tr-tag.neu{background:var(--acc);color:#fff}.tr-tag.mess{background:var(--teal);color:#fff}
+.tr-d{font-size:13px;color:var(--mut);margin-top:6px;display:grid;gap:4px}
+.pos{color:var(--teal)}.neg{color:#d6453d}
+@media(prefers-color-scheme:dark){.pos{color:#5fd0a7}.neg{color:#ff7a70}}
+:root[data-theme=dark] .pos{color:#5fd0a7}:root[data-theme=dark] .neg{color:#ff7a70}
+.tr-t{background:var(--bg);border-radius:16px;padding:10px 12px;margin-top:8px;font-size:14px}
+.tr-t b{font-size:15px}.tr-t .vm{margin-top:3px}
+.tabs a{font-size:11.5px}
 </style>
 </head>
 <body>
@@ -187,17 +210,42 @@ section .tot span{color:var(--mut)}
       <a class="lnk" href="https://academy.mosalingua.com/affiliate-area/">💶 MosaLingua Partnerbereich</a>
     </section>
   </div>
+  <div class="page" id="p-trading" hidden>
+    <div class="tot">
+      <div><b id="tr-eq">–</b><span>💰 Kontowert</span></div>
+      <div><b id="tr-chg">–</b><span>📈 seit Start</span></div>
+      <div><b id="tr-win">–</b><span>🎯 Treffer</span></div>
+    </div>
+    <section><h2>Strategie-Labor</h2>
+      <div class="tr-find" id="tr-find">Lade Auswertung …</div>
+      <div class="vm" id="tr-note"></div>
+      <div class="seg" id="lmode" role="group" aria-label="Gebühren"><button data-l="net" aria-pressed="true">💸 Mit Gebühren</button><button data-l="gross" aria-pressed="false">🔬 Vor Gebühren</button></div>
+      <div class="tr-rank" id="tr-rank"></div>
+      <details class="tr-r" style="margin-top:10px"><summary><span class="tr-n">?</span><span class="tr-nm">So liest du das</span><span></span></summary><div class="tr-d">
+        <span>Jede Strategie bekommt 1'000 CHF Spielgeld, riskiert 10 CHF pro Trade (max. 400 CHF pro Position) und handelt BTC, ETH, Apple, Tesla und SPY während der US-Börsenzeit. Test auf ca. 60 Börsentagen, danach läuft alles live mit festen Regeln weiter (seit 02.12.2026).</span>
+        <span><b>Score</b> (0–100, eigene Kennzahl): 40 Punkte Stärke des Vorteils (t-Wert), 25 Märkte im Plus, 20 Wochen im Plus, 15 kleiner Rückgang. Wer verliert, bekommt max. 30.</span>
+        <span><b>PF</b> = Profit-Faktor: Gewinne ÷ Verluste, über 1 verdient. <b>p</b> = Wahrscheinlichkeit, dass es nur Zufall ist; weil 14 Strategien getestet werden, gilt erst p × 14 unter 0.05 als gesichert ✓.</span>
+        <span><b>Zufall</b> und <b>Kaufen & halten</b> sind die Messlatte – eine echte Strategie muss beide klar schlagen.</span></div></details>
+    </section>
+    <section><h2>Hauptkonto – Verlauf</h2><div id="tr-chart" role="img" aria-label="Kontowert über die Zeit"></div><div class="vm" id="tr-cnote"></div></section>
+    <section><h2>Offene Positionen</h2><div id="tr-pos"></div></section>
+    <section><h2>Trade-Tagebuch</h2><div id="tr-trades"></div></section>
+    <section><h2>Kurse</h2><div id="tr-px"></div><div class="vm" id="tr-pxn"></div></section>
+    <section><h2>Läufe & Wochenberichte</h2><div id="tr-runs"></div></section>
+    <div class="vm" style="margin-top:14px">Nur Spielgeld, keine echten Orders, keine Anlageberatung.</div>
+  </div>
 </main>
 <nav class="tabs" aria-label="Seiten">
   <a href="#seite-home" data-p="home"><span>📈</span>Übersicht</a>
   <a href="#seite-videos" data-p="videos"><span>🎬</span>Videos</a>
   <a href="#seite-plan" data-p="plan"><span>✅</span>Plan</a>
+  <a href="#seite-trading" data-p="trading"><span>💹</span>Trading</a>
   <a href="#seite-steuer" data-p="steuer"><span>🎛</span>Steuerung</a>
 </nav>
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612021527";
+const APP_VERSION="202612021938";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -205,13 +253,14 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const n=v=>v==null?'–':Number(v).toLocaleString('de-CH');
 const safe=u=>/^https:\/\//.test(u||'')?u:null;
 function toast(t){const e=$('toast');e.textContent=t;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(()=>e.style.display='none',2600)}
-const TITLES={home:'Übersicht',videos:'Videos',plan:'To-dos & Plan',steuer:'Steuerung'};
+const TITLES={home:'Übersicht',videos:'Videos',plan:'To-dos & Plan',trading:'Trading (Spielgeld)',steuer:'Steuerung'};
 function show(p){if(!TITLES[p])p='home';document.querySelectorAll('.page').forEach(e=>e.hidden=e.id!=='p-'+p);
   document.querySelectorAll('.tabs a').forEach(a=>a.setAttribute('aria-current',a.dataset.p===p?'page':'false'));
-  $('ptitle').textContent=TITLES[p];window.scrollTo(0,0)}
+  $('ptitle').textContent=TITLES[p];window.scrollTo(0,0);if(p==='trading'){if(window.trLoad)window.trLoad()}else if(window.lumRender)window.lumRender()}
 window.addEventListener('hashchange',()=>show(location.hash.replace("#seite-","")));
 show(location.hash.replace("#seite-",""));
 let DATA=null,SORT='neu';
+window.lumRender=()=>{if(DATA)render(DATA)};
 const total=v=>((v.youtube||{}).aufrufe||0)+((v.facebook||{}).aufrufe||0)+((v.instagram||{}).aufrufe||0);
 function card(v){
   const y=v.youtube||{},f=v.facebook||{},i=v.instagram||{};
@@ -229,7 +278,7 @@ function videos(){const v=[...DATA.videos];
   $('videos').innerHTML=v.map(card).join('')||'<div class="vm">Noch keine Videos.</div>'}
 function render(d){DATA=d;
   const st=new Date(d.stand);
-  $('stand').textContent=`Stand ${st.toLocaleString('de-CH',{dateStyle:'short',timeStyle:'short'})} · ${d.modus}`;
+  if($('p-trading').hidden)$('stand').textContent=`Stand ${st.toLocaleString('de-CH',{dateStyle:'short',timeStyle:'short'})} · ${d.modus}`;
   $('t-yt').textContent=n(d.summen.youtube);$('t-fb').textContent=n(d.summen.facebook);$('t-ig').textContent=n(d.summen.instagram);
   $('top3').innerHTML=[...d.videos].sort((a,b)=>total(b)-total(a)).slice(0,3).map((v,k)=>`<div class="row"><span>${k+1}. ${esc(v.titel)}</span><b>${n(total(v))}</b></div>`).join('')||'<div class="vm">Noch keine Zahlen.</div>';
   const nx=d.zeitplan.find(p=>!p.fertig);
@@ -278,10 +327,75 @@ function render(d){DATA=d;
 document.querySelectorAll('#chmode button').forEach(b=>b.addEventListener('click',()=>{window.CHMODE=b.dataset.c;
   document.querySelectorAll('#chmode button').forEach(x=>x.setAttribute('aria-pressed',x===b));
   $('chtitle').textContent=b.dataset.c==='kum'?'Aufrufe – Verlauf wie ein Aktienkurs':'Neue Aufrufe pro Tag';if(DATA)render(DATA)}));
-document.querySelectorAll('.seg:not(#chmode) button').forEach(b=>b.addEventListener('click',()=>{SORT=b.dataset.sort;
-  document.querySelectorAll('.seg:not(#chmode) button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(DATA)videos()}));
+document.querySelectorAll('.seg:not(#chmode):not(#lmode) button').forEach(b=>b.addEventListener('click',()=>{SORT=b.dataset.sort;
+  document.querySelectorAll('.seg:not(#chmode):not(#lmode) button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(DATA)videos()}));
 function load(manual){return fetch('status.json?'+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{render(d);if(manual)toast('Zahlen neu geladen')})
  .catch(e=>{$('stand').innerHTML='<span class="err">Daten konnten nicht geladen werden.</span>'})}
+
+/* ===== Trading (Spielgeld) ===== */
+const TR='https://raw.githubusercontent.com/Luminos37/lumeno-videos/trading/data/';
+let TD=null,TMODE='net',TLAST=0;
+const chf=v=>v==null||isNaN(v)?'–':Number(v).toLocaleString('de-CH',{minimumFractionDigits:2,maximumFractionDigits:2});
+const pm=v=>(Number(v)>=0?'+':'')+chf(v);
+const cl=v=>Number(v)>=0?'pos':'neg';
+const tm=v=>{const d=new Date(typeof v==='number'?v*1000:v);return isNaN(d)?'':d.toLocaleString('de-CH',{timeZone:'Europe/Zurich',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})};
+function trRender(){const D=TD;if(!D)return;
+  const a=D.account||{},T=D.trades||[],eq=Number(a.equity??1000),d=eq-1000;
+  $('tr-eq').textContent=Math.round(eq).toLocaleString('de-CH');$('tr-chg').textContent=pm(d);
+  $('tr-win').textContent=T.length?Math.round(T.filter(t=>t.pnl>0).length/T.length*100)+' %':'–';
+  $('stand').textContent='Stand '+tm(a.updatedAt)+' · Spielgeld-Konto';
+  const L=D.lab;
+  if(L){const key=TMODE==='net'?'backtest':'beforeFees',ord=TMODE==='net'?L.ranking:L.rankingBeforeFees,by=Object.fromEntries(L.strategies.map(x=>[x.id,x]));
+    const real=ord.map(i=>by[i]).filter(x=>x&&!x.id.startsWith('B')),best=real[0],b0=by.B0,b1=by.B1;
+    const plus=real.some(x=>x[key].net>0);
+    $('tr-find').textContent=TMODE==='net'?(plus?`${best.name} liegt vorne: ${pm(best[key].net)} CHF.`:`Mit deinen Gebühren verliert jede Strategie – am wenigsten ${best.name} (${pm(best[key].net)} CHF).`)
+      :`Vor Gebühren vorne: ${best.name} – Score ${best[key].score??'–'}, ${pm(best[key].net)} CHF, PF ${best[key].pf}.`;
+    const nTr=L.strategies.reduce((s,x)=>s+(x.backtest.n||0),0);
+    $('tr-note').textContent=`${nTr.toLocaleString('de-CH')} Spielgeld-Trades bis ${(L.period?.SPY?.[1]||'').split('-').reverse().join('.')} · Messlatte Zufall ${pm(b0?.[key].net)} · Kaufen & halten ${pm(b1?.[key].net)} CHF · Auswertung ${tm(L.updatedAt)}`;
+    const TO=(D.labToday||{}).strategies||{};
+    $('tr-rank').innerHTML=ord.map((id,i)=>{const x=by[id];if(!x)return'';const b=x[key],lv=x.live||{},td=TO[id];
+      const tag=x.type==='Neu (Kombi)'?'<span class="tr-tag neu">neu</span>':x.type==='Basis'?'<span class="tr-tag mess">Messlatte</span>':`<span class="tr-tag">${esc(x.type)}</span>`;
+      const sc=b.score==null?0:Math.max(0,Math.min(100,b.score));
+      return `<details class="tr-r"><summary><span class="tr-n">${i+1}</span><span class="tr-nm">${esc(x.name)}${tag}<small>Score ${b.score??'–'} · ${b.n||0} Trades · ${b.n?esc(b.win)+' % Treffer · PF '+esc(b.pf):''}</small><span class="tr-bar"><i style="width:${sc}%"></i></span></span>
+        <span class="tr-v ${cl(b.net)}">${pm(b.net)}<small>${td?'heute '+pm(td.pnl):lv.n?'live '+pm(lv.net):''}</small></span></summary>
+        <div class="tr-d"><span>${esc(x.desc)}</span>
+        <span>p-Wert ${esc(b.p)}${b.sig?' ✓ gesichert':''} · Märkte im Plus ${esc(b.marketsPos)} % · Wochen im Plus ${esc(b.weeksPos)} % · max. Rückgang ${chf(b.maxDD)} CHF · Sharpe ${esc(b.sharpe)}</span>
+        <span>Ø Gewinn ${chf(b.avgWin)} · Ø Verlust ${chf(b.avgLoss)} · Gebühren total ${chf(x.backtest.fees)} CHF · Gebühren-Grenze: max. ${chf(Math.max(0,x.beforeFees?.exp||0))} CHF pro Trade, damit es sich lohnt</span>
+        <span>Pro Markt: ${esc(Object.entries(b.byMarket||{}).map(([m,v])=>m+' '+(v>=0?'+':'')+Number(v).toFixed(2)).join(' · '))}</span>
+        <span>Live seit 02.12.: ${lv.n?lv.n+' Trades, '+pm(lv.net)+' CHF':'noch keine abgeschlossenen Tage'}${td?' · heute: '+td.n+' Trades, '+pm(td.pnl)+' CHF':''}</span></div></details>`}).join('');
+  }else $('tr-find').textContent='Die erste Auswertung läuft noch.';
+  const E=(D.equity||[]).map(e=>[new Date(e.t).getTime(),Number(e.equity)]).filter(e=>e[0]).sort((a,b)=>a[0]-b[0]);
+  if(E.length<2){$('tr-chart').innerHTML='<div class="vm">Die Kurve erscheint, sobald die Börse offen ist.</div>'}
+  else{const W=340,H=170,Lp=40,R=10,Tp=10,B=22,vs=E.map(e=>e[1]).concat(1000),lo=Math.min(...vs),hi=Math.max(...vs),pad=(hi-lo||10)*.15,y0=lo-pad,y1=hi+pad,t0=E[0][0],t1=E[E.length-1][0]||t0+1;
+    const x=t=>Lp+(W-Lp-R)*(t-t0)/(t1-t0||1),y=v=>Tp+(H-Tp-B)*(1-(v-y0)/(y1-y0));
+    let g='';[y0+(y1-y0)*.2,y0+(y1-y0)*.5,y0+(y1-y0)*.8].forEach(v=>g+=`<line x1="${Lp}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" class="gl"/><text x="${Lp-5}" y="${y(v)+3}" text-anchor="end" class="ax">${Math.round(v)}</text>`);
+    g+=`<line x1="${Lp}" x2="${W-R}" y1="${y(1000)}" y2="${y(1000)}" stroke="var(--acc)" stroke-dasharray="4 3"/>`;
+    const pts=E.map(e=>x(e[0]).toFixed(1)+','+y(e[1]).toFixed(1)).join(' ');
+    g+=`<polygon fill="var(--teal)" fill-opacity=".12" points="${x(t0)},${H-B} ${pts} ${x(t1)},${H-B}"/><polyline fill="none" stroke="var(--teal)" stroke-width="2.5" points="${pts}"/>`;
+    g+=`<text x="${Lp}" y="${H-5}" class="ax">${tm(t0/1000)}</text><text x="${W-R}" y="${H-5}" text-anchor="end" class="ax">${tm(t1/1000)}</text>`;
+    $('tr-chart').innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg>`}
+  $('tr-cnote').textContent='Gestrichelt: Start 1\'000 CHF. Claude handelt um 15:40, die Automatik prüft alle 15 Min. Stops und schliesst um 21:50 alles.';
+  const P=D.positions||[];
+  $('tr-pos').innerHTML=P.length?P.map(p=>`<div class="tr-t"><b>${esc(p.symbol)} · ${esc(p.side)}</b> <span class="vm">${esc(p.strategy)}</span><div class="vm">Einstieg ${esc(p.entry)} · Stop ${esc(p.stop)} · Ziel ${esc(p.target)} · Einsatz ${chf(p.sizeChf)} CHF · ${tm(p.entryTime)}</div><div class="vm">${esc(p.reason)}</div></div>`).join(''):'<div class="vm">Keine offenen Positionen.</div>';
+  const TT=[...T].sort((a,b)=>String(b.exitTime).localeCompare(String(a.exitTime))).slice(0,25);
+  $('tr-trades').innerHTML=TT.length?TT.map(t=>`<div class="tr-t"><div class="row" style="border:0;padding:0"><b>${esc(t.symbol)} · ${esc(t.side)} · ${esc(t.strategy)}</b><b class="${cl(t.pnl)}">${pm(t.pnl)}</b></div><div class="vm">${tm(t.entryTime)} → ${tm(t.exitTime)} · ${esc(t.entry)} → ${esc(t.exit)} · Gebühren ${chf(t.fees)}</div><div class="vm">Grund: ${esc(t.reason)}</div><div class="vm">Ausstieg: ${esc(t.exitReason)}</div>${t.lesson?`<div style="margin-top:4px">💡 ${esc(t.lesson)}</div>`:''}</div>`).join(''):'<div class="vm">Noch keine abgeschlossenen Trades im Hauptkonto.</div>';
+  const X=D.prices||{},mk=X.markets||{};
+  $('tr-px').innerHTML=['BTC','ETH','AAPL','TSLA','SPY'].filter(k=>mk[k]).map(k=>{const m=mk[k],c=m.candles||[],ld=c.length?new Date(c[c.length-1][0]*1000).toDateString():'',td=c.filter(q=>new Date(q[0]*1000).toDateString()===ld),o=td.length?td[0][1]:m.price,ch=o?(m.price-o)/o*100:0;
+    return `<div class="row"><span><b>${k}</b></span><span>${Number(m.price).toLocaleString('de-CH',{maximumFractionDigits:2})} USD <b class="${cl(ch)}">${(ch>=0?'+':'')+ch.toFixed(2)} %</b></span></div>`}).join('');
+  $('tr-pxn').textContent=X.updatedAt?'Stand '+tm(X.updatedAt)+' · USD/CHF '+(X.fx?.USDCHF??'–')+' · Quellen: Coinbase, Yahoo Finance':'';
+  const RU=[...(D.runs||[])].sort((a,b)=>String(b.time).localeCompare(String(a.time))).slice(0,8),RE=[...(D.reports||[])].sort((a,b)=>String(b.week).localeCompare(String(a.week)));
+  $('tr-runs').innerHTML=RE.map(r=>`<details class="tr-r"><summary><span class="tr-n">📋</span><span class="tr-nm">Wochenbericht ${esc(r.week)}</span><span class="tr-v ${cl(r.pnl)}">${pm(r.pnl)}</span></summary><div class="tr-d" style="white-space:pre-wrap">${esc(r.text)}</div></details>`).join('')+
+    RU.map(r=>`<details class="tr-r"><summary><span class="tr-n">🕒</span><span class="tr-nm">${esc(r.title)}<small>${tm(r.time)}</small></span><span></span></summary><div class="tr-d" style="white-space:pre-wrap">${esc(r.summary)}</div></details>`).join('')||'<div class="vm">Noch keine Läufe.</div>';
+}
+window.trLoad=function(force){if(!force&&Date.now()-TLAST<60000&&TD){trRender();return}TLAST=Date.now();
+  const F=['account','positions','trades','equity','runs','reports','prices','lab/results','lab/today'];
+  Promise.all(F.map(f=>fetch(TR+f+'.json?t='+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null))).then(r=>{
+    TD={account:r[0],positions:r[1]||[],trades:r[2]||[],equity:r[3]||[],runs:r[4]||[],reports:r[5]||[],prices:r[6],lab:r[7],labToday:r[8]};
+    if(!r[0]){$('tr-find').textContent='Trading-Daten konnten nicht geladen werden.';return}trRender()})};
+document.querySelectorAll('#lmode button').forEach(b=>b.addEventListener('click',()=>{TMODE=b.dataset.l;
+  document.querySelectorAll('#lmode button').forEach(x=>x.setAttribute('aria-pressed',x===b));trRender()}));
+setInterval(()=>{if(!document.hidden&&!$('p-trading').hidden)window.trLoad(true)},120000);
+if(location.hash==='#seite-trading')window.trLoad();
 load(false);
 $('reload').addEventListener('click',()=>load(true));
 document.querySelectorAll('button[data-m]').forEach(b=>b.addEventListener('click',async()=>{

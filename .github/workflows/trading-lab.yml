@@ -1,0 +1,38 @@
+name: Trading – Strategie-Labor (täglich nach Börsenschluss)
+
+on:
+  schedule:
+    - cron: "20 21 * * 1-5"   # 22:20 Zürich (Winter) / 23:20 (Sommer)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trading-write
+  cancel-in-progress: false
+
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: trading
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 60 Tage testen, Statistik rechnen
+        run: |
+          git config user.name "paper-trading-bot"
+          git config user.email "paper-trading-bot@users.noreply.github.com"
+          python scripts/lab_run.py
+          git add data/lab
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Labor: Auswertung $(date -u +%Y-%m-%d)"
+          for i in 1 2 3 4; do
+            git push origin HEAD:trading && exit 0
+            sleep $((5 * i)); git pull -q --rebase -X theirs origin trading
+          done
+          exit 1
