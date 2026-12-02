@@ -115,6 +115,14 @@ section .tot span{color:var(--mut)}
 .seg button[aria-pressed=true]{background:linear-gradient(135deg,#0b5a47,#13896b)}
 @media (prefers-reduced-motion:no-preference){section,.page>.tot div{animation:rise .45s ease-out both}.page>.tot div:nth-child(2){animation-delay:.05s}.page>.tot div:nth-child(3){animation-delay:.1s}
 @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}}
+
+.kg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:8px}
+.kg div{background:var(--bg);border-radius:16px;padding:10px;display:grid;gap:2px}
+.kg span{font-size:18px}.kg b{font-size:22px;font-weight:800;line-height:1.1}.kg em{font-style:normal;font-size:12px;color:var(--mut)}
+.kg .nul b{color:var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:12.5px;padding:3px 9px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+.chips .nul{color:var(--acc);border-color:color-mix(in srgb,var(--acc) 40%,transparent)}
 </style>
 </head>
 <body>
@@ -129,6 +137,11 @@ section .tot span{color:var(--mut)}
       <div><b id="t-yt">–</b><span>▶️ YouTube</span></div>
       <div><b id="t-fb">–</b><span>📘 Facebook</span></div>
     </div>
+    <section><h2>Reaktionen</h2>
+      <div class="kg" id="kz"></div>
+      <div class="vm">Instagram verteilt Reels vor allem nach <b>Speichern</b> und <b>Teilen</b> – YouTube nach Wiedergabe-Dauer.</div>
+    </section>
+    <section><h2>Formate im Vergleich</h2><div id="fmt"></div><div class="vm">Ø Aufrufe pro Video (alle Plattformen). Wenige Videos pro Format = noch unsicher.</div></section>
     <section><h2>MosaLingua</h2>
       <div class="tot" style="margin-top:6px"><div><b id="ml-b">–</b><span>Besuche (30 Tage)</span></div><div><b id="ml-v">–</b><span>Verkäufe</span></div><div><b id="ml-q">–</b><span>Klicks pro 100 Aufrufe</span></div></div>
       <div id="mlchart"></div>
@@ -183,7 +196,7 @@ section .tot span{color:var(--mut)}
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612011343";
+const APP_VERSION="202612021524";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -208,7 +221,7 @@ function card(v){
     <div class="nums"><div><b${z(i.aufrufe)}>${n(i.aufrufe)}</b><span>Instagram</span></div>
     <div><b${z(y.aufrufe)}>${n(y.aufrufe)}</b><span>YouTube</span></div>
     <div><b${z(f.aufrufe)}>${n(f.aufrufe)}</b><span>Facebook</span></div></div>
-    <div class="vm">${n((i.likes||0)+(y.likes||0))} Likes${y.bindung_prozent!=null?` · ${esc(y.bindung_prozent)} % YouTube-Bindung`:''}</div>
+    <div class="chips"><span>❤️ ${n((i.likes||0)+(y.likes||0))}</span><span>💬 ${n((i.kommentare||0)+(y.kommentare||0))}</span><span${i.gespeichert?'':' class="nul"'}>📌 ${n(i.gespeichert||0)}</span><span${i.geteilt?'':' class="nul"'}>📲 ${n(i.geteilt||0)}</span>${i.reichweite!=null?`<span>👥 ${n(i.reichweite)} erreicht</span>`:''}${i.wiedergabe_s!=null?`<span>⏱ ${String(i.wiedergabe_s).replace('.',',')} s</span>`:''}${y.bindung_prozent!=null?`<span>📈 ${esc(y.bindung_prozent)} %</span>`:''}${v.format?`<span>🎞 ${esc(v.format)}</span>`:''}</div>
     <div class="pl">${links}</div></div>`}
 function videos(){const v=[...DATA.videos];
   v.sort(SORT==='top'?(a,b)=>total(b)-total(a):(a,b)=>String(b.datum).localeCompare(String(a.datum)));
@@ -237,6 +250,12 @@ function render(d){DATA=d;
       pts.forEach(q=>g+=`<circle cx="${q[0]}" cy="${q[1]}" r="3.5" fill="var(${c})"/>`)});
     $('chart').innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg>`;
   }
+  const kz=d.kennzahlen||{};
+  const K=[['❤️','Likes',kz.likes],['💬','Kommentare',kz.kommentare],['📌','Gespeichert',kz.gespeichert],['📲','Geteilt',kz.geteilt],
+    ['⏱','Ø Wiedergabe IG',kz.ig_wiedergabe_s!=null?kz.ig_wiedergabe_s.toLocaleString('de-CH')+' s':'–'],['📈','Ø Bindung YT',kz.yt_bindung!=null?kz.yt_bindung.toLocaleString('de-CH')+' %':'–']];
+  $('kz').innerHTML=K.map(([i,l,v])=>`<div class="${v===0?'nul':''}"><span>${i}</span><b>${typeof v==='number'?n(v):esc(v??'–')}</b><em>${l}</em></div>`).join('');
+  const fm=d.formate||[];const fx=Math.max(1,...fm.map(r=>r.schnitt));
+  $('fmt').innerHTML=fm.map(r=>`<div class="cr"><div class="cl">${esc(r.format)} <small>· ${r.videos} Video${r.videos>1?'s':''}</small></div><div class="br"><div class="bf" style="width:${Math.max(1.5,r.schnitt/fx*100)}%;background:var(--c-yt)"></div><em>${n(r.schnitt)}</em></div></div>`).join('');
   const ml=d.mosalingua||[];const mlt=ml[ml.length-1];
   if(mlt){$('ml-b').textContent=n(mlt.besuche);$('ml-v').textContent=n(mlt.verkaeufe);
     const vr=(d.verlauf||[]).find(r=>r.datum===mlt.datum)||{};const auf=(vr.youtube||0)+(vr.instagram||0)+(vr.facebook||0);

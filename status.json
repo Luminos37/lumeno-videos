@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-02T05:20+00:00",
+ "stand": "2026-12-02T14:24+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -22,10 +22,15 @@
     "aufrufe": 0,
     "follower": 0
    },
+   "format": "Sag nicht / sag lieber + Dialog",
    "instagram": {
     "aufrufe": 158,
+    "reichweite": 148,
     "likes": 1,
-    "kommentare": 0
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 6.6
    }
   },
   {
@@ -48,10 +53,15 @@
     "aufrufe": 0,
     "follower": 0
    },
+   "format": "Quiz",
    "instagram": {
     "aufrufe": 138,
+    "reichweite": 124,
     "likes": 2,
-    "kommentare": 0
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 7.6
    }
   },
   {
@@ -74,10 +84,15 @@
     "aufrufe": 0,
     "follower": 0
    },
+   "format": "Dialog-Sketch",
    "instagram": {
     "aufrufe": 3,
+    "reichweite": 1,
     "likes": 0,
-    "kommentare": 0
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 8.8
    }
   },
   {
@@ -100,10 +115,15 @@
     "aufrufe": 1,
     "follower": 0
    },
+   "format": "Sag nicht / sag lieber + Dialog",
    "instagram": {
     "aufrufe": 141,
+    "reichweite": 128,
     "likes": 0,
-    "kommentare": 0
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 6.2
    }
   },
   {
@@ -126,10 +146,15 @@
     "aufrufe": 0,
     "follower": 0
    },
+   "format": "Kontrolle: Dialog + Fehler + Lösung",
    "instagram": {
     "aufrufe": 2,
+    "reichweite": 1,
     "likes": 0,
-    "kommentare": 0
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 0.9
    }
   },
   {
@@ -152,10 +177,15 @@
     "aufrufe": 0,
     "follower": 0
    },
+   "format": "Kontrolle: Dialog + Fehler + Lösung",
    "instagram": {
     "aufrufe": 2,
+    "reichweite": 1,
     "likes": 0,
-    "kommentare": 0
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 2.5
    }
   },
   {
@@ -178,10 +208,15 @@
     "aufrufe": 0,
     "follower": 0
    },
+   "format": "Stil B: Fakten-Liste, ohne Figuren",
    "instagram": {
     "aufrufe": 142,
+    "reichweite": 126,
     "likes": 0,
-    "kommentare": 0
+    "kommentare": 0,
+    "gespeichert": 1,
+    "geteilt": 0,
+    "wiedergabe_s": 10.2
    }
   },
   {
@@ -202,10 +237,15 @@
     "aufrufe": null,
     "follower": null
    },
+   "format": "Stil B: Fakten-Liste, ohne Figuren",
    "instagram": {
     "aufrufe": null,
+    "reichweite": null,
     "likes": null,
-    "kommentare": null
+    "kommentare": null,
+    "gespeichert": null,
+    "geteilt": null,
+    "wiedergabe_s": null
    }
   },
   {
@@ -218,7 +258,7 @@
     "instagram": "https://www.instagram.com/reel/DgWwHXdBOc1/"
    },
    "youtube": {
-    "aufrufe": 88,
+    "aufrufe": 90,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": 36.8,
@@ -228,10 +268,15 @@
     "aufrufe": 0,
     "follower": 0
    },
+   "format": "Serie mit Folgen",
    "instagram": {
     "aufrufe": 103,
+    "reichweite": 93,
     "likes": 1,
-    "kommentare": 0
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 3.7
    }
   },
   {
@@ -254,10 +299,15 @@
     "aufrufe": 0,
     "follower": 0
    },
+   "format": "Panne-Sketch",
    "instagram": {
     "aufrufe": 106,
+    "reichweite": 99,
     "likes": 0,
-    "kommentare": 0
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 4.3
    }
   },
   {
@@ -270,7 +320,7 @@
     "instagram": "https://www.instagram.com/reel/DgYIkxOicNh/"
    },
    "youtube": {
-    "aufrufe": 68,
+    "aufrufe": 70,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -280,10 +330,46 @@
     "aufrufe": 0,
     "follower": 0
    },
+   "format": "Warte-auf-Auflösung",
    "instagram": {
     "aufrufe": 107,
+    "reichweite": 99,
     "likes": 1,
-    "kommentare": 0
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 2.3
+   }
+  },
+  {
+   "id": "026_pov_please",
+   "titel": "POV: Du sagst Bitte wie auf Deutsch",
+   "datum": "2026-12-02",
+   "links": {
+    "youtube": "https://youtube.com/shorts/gaz2vJprcrs",
+    "facebook": "https://www.facebook.com/reel/1025073429941367",
+    "instagram": "https://www.instagram.com/reel/DgcIo6xzcx2/"
+   },
+   "youtube": {
+    "aufrufe": 97,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 0,
+    "follower": 0
+   },
+   "format": "POV",
+   "instagram": {
+    "aufrufe": 124,
+    "reichweite": 106,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 8.5
    }
   },
   {
@@ -296,7 +382,7 @@
     "instagram": "https://www.instagram.com/reel/DgZ3TkBtWKe/"
    },
    "youtube": {
-    "aufrufe": 108,
+    "aufrufe": 111,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -306,10 +392,15 @@
     "aufrufe": 0,
     "follower": 0
    },
+   "format": "Serie mit Folgen",
    "instagram": {
-    "aufrufe": 91,
+    "aufrufe": 107,
+    "reichweite": 92,
     "likes": 1,
-    "kommentare": 0
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 3.8
    }
   },
   {
@@ -322,7 +413,7 @@
     "instagram": "https://www.instagram.com/reel/DgZkEZ_tS76/"
    },
    "youtube": {
-    "aufrufe": 275,
+    "aufrufe": 292,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -332,10 +423,15 @@
     "aufrufe": 0,
     "follower": 0
    },
+   "format": "Teilen-Challenge",
    "instagram": {
     "aufrufe": 112,
+    "reichweite": 95,
     "likes": 2,
-    "kommentare": 0
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 4.9
    }
   },
   {
@@ -348,7 +444,7 @@
     "instagram": "https://www.instagram.com/reel/DgalUL1peq8/"
    },
    "youtube": {
-    "aufrufe": 185,
+    "aufrufe": 215,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -358,10 +454,46 @@
     "aufrufe": 0,
     "follower": 0
    },
+   "format": "Liste (021-Muster)",
    "instagram": {
-    "aufrufe": 135,
+    "aufrufe": 136,
+    "reichweite": 112,
     "likes": 0,
-    "kommentare": 0
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 4.0
+   }
+  },
+  {
+   "id": "031_kurz_bodybag_oldtimer",
+   "titel": "2 Wörter, die auf Englisch makaber klingen",
+   "datum": "2026-12-02",
+   "links": {
+    "youtube": "https://youtube.com/shorts/Un9eQ8nUIyI",
+    "facebook": "https://www.facebook.com/reel/1630379512226063",
+    "instagram": "https://www.instagram.com/reel/DgccCHZBytf/"
+   },
+   "youtube": {
+    "aufrufe": 77,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 31,
+    "follower": 0
+   },
+   "format": "Liste kurz (021-Muster)",
+   "instagram": {
+    "aufrufe": 166,
+    "reichweite": 120,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 7.1
    }
   }
  ],
@@ -419,7 +551,7 @@
   {
    "id": "026_pov_please",
    "zeit": "2026-12-02T07:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "027_serie_london_2_nearest",
@@ -444,7 +576,7 @@
   {
    "id": "031_kurz_bodybag_oldtimer",
    "zeit": "2026-12-02T12:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "032_buero_homeoffice",
@@ -467,10 +599,80 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 1254,
-  "facebook": 1,
-  "instagram": 1240
+  "youtube": 1482,
+  "facebook": 32,
+  "instagram": 1547
  },
+ "kennzahlen": {
+  "likes": 8,
+  "kommentare": 0,
+  "gespeichert": 1,
+  "geteilt": 0,
+  "ig_wiedergabe_s": 5.4,
+  "yt_bindung": 49.2
+ },
+ "formate": [
+  {
+   "format": "Teilen-Challenge",
+   "videos": 1,
+   "schnitt": 404
+  },
+  {
+   "format": "Liste (021-Muster)",
+   "videos": 1,
+   "schnitt": 351
+  },
+  {
+   "format": "Quiz",
+   "videos": 1,
+   "schnitt": 311
+  },
+  {
+   "format": "Liste kurz (021-Muster)",
+   "videos": 1,
+   "schnitt": 274
+  },
+  {
+   "format": "POV",
+   "videos": 1,
+   "schnitt": 221
+  },
+  {
+   "format": "Serie mit Folgen",
+   "videos": 2,
+   "schnitt": 206
+  },
+  {
+   "format": "Sag nicht / sag lieber + Dialog",
+   "videos": 2,
+   "schnitt": 202
+  },
+  {
+   "format": "Warte-auf-Auflösung",
+   "videos": 1,
+   "schnitt": 177
+  },
+  {
+   "format": "Stil B: Fakten-Liste, ohne Figuren",
+   "videos": 2,
+   "schnitt": 164
+  },
+  {
+   "format": "Panne-Sketch",
+   "videos": 1,
+   "schnitt": 146
+  },
+  {
+   "format": "Kontrolle: Dialog + Fehler + Lösung",
+   "videos": 2,
+   "schnitt": 16
+  },
+  {
+   "format": "Dialog-Sketch",
+   "videos": 1,
+   "schnitt": 3
+  }
+ ],
  "mosalingua": [
   {
    "datum": "2026-11-28",
@@ -510,9 +712,9 @@
   },
   {
    "datum": "2026-12-02",
-   "youtube": 1254,
-   "facebook": 1,
-   "instagram": 1240
+   "youtube": 1482,
+   "facebook": 32,
+   "instagram": 1547
   }
  ]
 }
