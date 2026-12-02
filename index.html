@@ -137,6 +137,12 @@ section .tot span{color:var(--mut)}
       <div><b id="t-yt">–</b><span>▶️ YouTube</span></div>
       <div><b id="t-fb">–</b><span>📘 Facebook</span></div>
     </div>
+    <section><h2 id="chtitle">Aufrufe – Verlauf wie ein Aktienkurs</h2>
+      <div class="seg" id="chmode" role="group" aria-label="Diagrammart"><button data-c="kum" aria-pressed="true">📈 Gesamt (Kurs)</button><button data-c="tag" aria-pressed="false">📊 Pro Tag</button></div>
+      <div class="lg"><span><i style="background:var(--c-ig)"></i>Instagram</span><span><i style="background:var(--c-yt)"></i>YouTube</span><span><i style="background:var(--c-fb)"></i>Facebook</span></div>
+      <div id="chart" role="img" aria-label="Liniendiagramm: Aufrufe pro Plattform über die Zeit"></div>
+      <div class="vm" id="chartnote"></div>
+    </section>
     <section><h2>Reaktionen</h2>
       <div class="kg" id="kz"></div>
       <div class="vm">Instagram verteilt Reels vor allem nach <b>Speichern</b> und <b>Teilen</b> – YouTube nach Wiedergabe-Dauer.</div>
@@ -147,11 +153,6 @@ section .tot span{color:var(--mut)}
       <div id="mlchart"></div>
       <div class="vm" id="mlnote"></div>
       <a class="chat" style="margin-top:12px" href="https://academy.mosalingua.com/affiliate-area/">💶 Affiliate-Statistik öffnen</a>
-    </section>
-    <section><h2>Neue Aufrufe pro Tag</h2>
-      <div class="lg"><span><i style="background:var(--c-ig)"></i>Instagram</span><span><i style="background:var(--c-yt)"></i>YouTube</span><span><i style="background:var(--c-fb)"></i>Facebook</span></div>
-      <div id="chart" role="img" aria-label="Liniendiagramm: Aufrufe pro Plattform über die Zeit"></div>
-      <div class="vm" id="chartnote"></div>
     </section>
     <section><h2>Beste Videos</h2><div id="top3"></div></section>
     <section><h2>Nächster Upload</h2><div id="next"></div></section>
@@ -196,7 +197,7 @@ section .tot span{color:var(--mut)}
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612021524";
+const APP_VERSION="202612021527";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -235,8 +236,9 @@ function render(d){DATA=d;
   $('next').innerHTML=nx?`<div class="row"><span>${esc(nx.id)}</span><span class="wait">${esc(nx.zeit?nx.zeit.replace('T',' '):'nächster Lauf')}</span></div>`:'<div class="vm">Nichts geplant.</div>';
   videos();
   const raw=(d.verlauf||[]).filter(r=>['instagram','youtube','facebook'].some(p=>r[p]!=null));
+  const KUM=(window.CHMODE||'kum')==='kum';
   // Tageswerte = Zuwachs gegenüber dem Vortag (nur wenn beide Tage einen Wert haben)
-  const vl=raw.slice(1).map((r,i)=>{const o={datum:r.datum};['instagram','youtube','facebook'].forEach(p=>{const a=raw[i][p],b=r[p];o[p]=(a!=null&&b!=null)?Math.max(0,b-a):null});return o});
+  const vl=KUM?raw:raw.slice(1).map((r,i)=>{const o={datum:r.datum};['instagram','youtube','facebook'].forEach(p=>{const a=raw[i][p],b=r[p];o[p]=(a!=null&&b!=null)?Math.max(0,b-a):null});return o});
   const P=[['instagram','--c-ig'],['youtube','--c-yt'],['facebook','--c-fb']];
   if(vl.length<1){$('chart').innerHTML='<div class="vm">Ab morgen gibt es den ersten Tageswert – pro Tag kommt ein Punkt dazu.</div>'}
   else{
@@ -246,6 +248,7 @@ function render(d){DATA=d;
     let g='';for(let k=0;k<=4;k++){const v=top*k/4;g+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" class="gl"/><text x="${L-6}" y="${y(v)+4}" text-anchor="end" class="ax">${n(Math.round(v))}</text>`}
     vl.forEach((r,i)=>{if(vl.length<=8||i%Math.ceil(vl.length/6)===0||i===vl.length-1)g+=`<text x="${x(i)}" y="${H-6}" text-anchor="middle" class="ax">${r.datum.slice(8,10)}.${r.datum.slice(5,7)}.</text>`});
     P.forEach(([p,c])=>{const pts=vl.map((r,i)=>r[p]==null?null:[x(i),y(r[p])]).filter(Boolean);if(!pts.length)return;
+      if(KUM&&pts.length>1)g+=`<polygon fill="var(${c})" fill-opacity=".12" points="${pts[0][0]},${H-B} ${pts.map(q=>q.join(',')).join(' ')} ${pts[pts.length-1][0]},${H-B}"/>`;
       g+=`<polyline fill="none" stroke="var(${c})" stroke-width="2.5" stroke-linejoin="round" points="${pts.map(q=>q.join(',')).join(' ')}"/>`;
       pts.forEach(q=>g+=`<circle cx="${q[0]}" cy="${q[1]}" r="3.5" fill="var(${c})"/>`)});
     $('chart').innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg>`;
@@ -266,12 +269,17 @@ function render(d){DATA=d;
   else $('mlnote').textContent='Noch keine Werte – Screenshot an Claude schicken.';
   const lt=vl[vl.length-1];
   const NM={instagram:'Instagram',youtube:'YouTube',facebook:'Facebook'};
-  $('chartnote').textContent=lt?`${lt.datum.slice(8,10)}.${lt.datum.slice(5,7)}.: `+P.filter(([p])=>lt[p]!=null).map(([p])=>`${NM[p]} +${n(lt[p])}`).join(' · '):'';
+  const pv=raw[raw.length-2],la=raw[raw.length-1];
+  $('chartnote').textContent=KUM?(la&&pv?'Heute: '+P.filter(([p])=>la[p]!=null&&pv[p]!=null).map(([p])=>{const dd=la[p]-pv[p],pc=pv[p]?Math.round(dd/pv[p]*100):0;return `${NM[p]} ${dd>=0?'▲ +':'▼ '}${n(dd)} (${pc>=0?'+':''}${pc} %)`}).join(' · '):''):
+    (lt?`${lt.datum.slice(8,10)}.${lt.datum.slice(5,7)}.: `+P.filter(([p])=>lt[p]!=null).map(([p])=>`${NM[p]} +${n(lt[p])}`).join(' · '):'');
   $('plan').innerHTML=d.zeitplan.map(p=>`<div class="row"><span>${esc(p.id)}</span><span class="${p.fertig?'ok':'wait'}">${p.fertig?'online':esc(p.zeit?p.zeit.replace('T',' '):'nächster Lauf')}</span></div>`).join('');
   $('todos').innerHTML=d.todos.map(t=>`<li>${esc(t)}</li>`).join('');
 }
-document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{SORT=b.dataset.sort;
-  document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(DATA)videos()}));
+document.querySelectorAll('#chmode button').forEach(b=>b.addEventListener('click',()=>{window.CHMODE=b.dataset.c;
+  document.querySelectorAll('#chmode button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  $('chtitle').textContent=b.dataset.c==='kum'?'Aufrufe – Verlauf wie ein Aktienkurs':'Neue Aufrufe pro Tag';if(DATA)render(DATA)}));
+document.querySelectorAll('.seg:not(#chmode) button').forEach(b=>b.addEventListener('click',()=>{SORT=b.dataset.sort;
+  document.querySelectorAll('.seg:not(#chmode) button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(DATA)videos()}));
 function load(manual){return fetch('status.json?'+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{render(d);if(manual)toast('Zahlen neu geladen')})
  .catch(e=>{$('stand').innerHTML='<span class="err">Daten konnten nicht geladen werden.</span>'})}
 load(false);
