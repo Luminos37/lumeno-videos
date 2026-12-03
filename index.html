@@ -240,6 +240,13 @@ header{overflow:visible!important}
       <div id="sw-pos"></div>
       <details class="tr-r" style="margin-top:10px"><summary><span class="tr-n">?</span><span class="tr-nm">Warum ins Plus? Regeln & Test</span><span></span></summary><div class="tr-d" id="sw-why"></div></details>
     </section>
+    <section data-g="swing"><h2>🎲 4-Monats-Simulation (100 Durchläufe)</h2>
+      <div class="tr-find" id="mc-find">Lade …</div>
+      <div class="kg" id="mc-kg"></div>
+      <div id="mc-hist" role="img" aria-label="Verteilung der Ergebnisse der 100 Durchläufe"></div>
+      <div class="vm" id="mc-note"></div>
+      <details class="tr-r" style="margin-top:10px"><summary><span class="tr-n">📋</span><span class="tr-nm">Alle 100 Durchläufe<small>Start, Ende, Ergebnis, Trades, Vergleich kaufen & halten</small></span><span></span></summary><div class="tr-d" id="mc-list"></div></details>
+    </section>
     <section data-g="day"><h2>Strategie-Labor (Daytrading)</h2>
       <div class="tr-find" id="tr-find">Lade Auswertung …</div>
       <div class="vm" id="tr-note"></div>
@@ -269,7 +276,7 @@ header{overflow:visible!important}
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612032003";
+const APP_VERSION="202612032010";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -363,7 +370,7 @@ const chf=v=>v==null||isNaN(v)?'–':Number(v).toLocaleString('de-CH',{minimumFr
 const pm=v=>(Number(v)>=0?'+':'')+chf(v);
 const cl=v=>Number(v)>=0?'pos':'neg';
 const tm=v=>{const d=new Date(typeof v==='number'?v*1000:v);return isNaN(d)?'':d.toLocaleString('de-CH',{timeZone:'Europe/Zurich',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})};
-function trRender(){const D=TD;if(!D)return;try{swRender()}catch(e){console.error(e)}setTimeout(tselApply,0);
+function trRender(){const D=TD;if(!D)return;try{swRender()}catch(e){console.error(e)}try{mcRender()}catch(e){console.error(e)}setTimeout(tselApply,0);
   const a=D.account||{},T=D.trades||[],eq=Number(a.equity??1000),d=eq-1000;
   $('tr-eq').textContent=Math.round(eq).toLocaleString('de-CH');$('tr-chg').textContent=pm(d);
   $('tr-win').textContent=T.length?Math.round(T.filter(t=>t.pnl>0).length/T.length*100)+' %':'–';
@@ -437,10 +444,22 @@ function swRender(){const S=TD&&TD.swing;if(!S||!S.bt){$('sw-find').textContent=
     <span>Vergangene Ergebnisse sind keine Garantie. Das Live-Konto zeigt, ob es auch ab jetzt funktioniert.</span>`+
     (Object.keys(sig).length?`<span><b>Heutige Lage:</b> ${Object.entries(sig).map(([k,v])=>typeof v==='object'?`${esc(k)} ${v.close} (Kauf über ${v.hoch55}, Verkauf unter ${v.tief10})`:esc(k)+': '+esc(v)).join(' · ')}</span>`:'');
 }
+
+function mcRender(){const M=TD&&TD.swing&&TD.swing.mc;if(!M){$('mc-find').textContent='Noch keine Simulation.';return}
+  const S=M.summary,R=M.runs,f=v=>(v>=0?'+':'')+Math.round(v).toLocaleString('de-CH');
+  $('mc-find').textContent=`Mit 1'000 CHF über 4 Monate: im Schnitt ${f(S.mean)} CHF, typisch (Median) ${f(S.median)} CHF – ${S.posShare} von 100 Durchläufen im Plus.`;
+  $('mc-kg').innerHTML=[['📊','Durchschnitt',f(S.mean)+' CHF'],['⚖️','Median',f(S.median)+' CHF'],['✅','im Plus',S.posShare+' / 100'],
+    ['🚀','bester',f(S.best)+' CHF'],['🧯','schlechtester',f(S.worst)+' CHF'],['🔁','Ø Trades',String(S.avgTrades)]].map(([i,l,v])=>`<div><span>${i}</span><b>${esc(v)}</b><em>${l}</em></div>`).join('');
+  const bins=[[-1e9,-100,'< −100'],[-100,-50,'−100…−50'],[-50,0,'−50…0'],[0,50,'0…+50'],[50,100,'+50…+100'],[100,200,'+100…+200'],[200,500,'+200…+500'],[500,1e9,'> +500']];
+  const cnt=bins.map(b=>R.filter(r=>r.pnl>=b[0]&&r.pnl<b[1]).length),mx=Math.max(1,...cnt);
+  $('mc-hist').innerHTML=bins.map((b,i)=>`<div class="cr"><div class="cl">${b[2]} CHF</div><div class="br"><div class="bf" style="width:${Math.max(1.5,cnt[i]/mx*100)}%;background:${b[1]<=0?'#d6453d':'var(--teal)'}"></div><em>${cnt[i]} Durchläufe</em></div></div>`).join('');
+  $('mc-note').textContent=`So gerechnet: 100 zufällige Startdaten zwischen 2016 und Aug. 2026. Jeder Durchlauf startet mit 1'000 CHF ohne Position, die Strategie sieht nur die Kurse bis zum jeweiligen Tag und handelt nach ihren festen Regeln; nach 4 Monaten wird alles verkauft. Gebühren eingerechnet. Vergleich kaufen & halten (gleich verteilt): Ø ${f(S.bhMean)} CHF, ${S.bhPos}/100 im Plus, schlechtester ${f(S.bhWorst)} CHF; die Strategie war in ${S.beatBH} von 100 Fällen besser. Achtung: Die Regeln wurden mit Daten 2015–2022 gewählt. In den ${S.oosN} Durchläufen ab 2023 (echter Test) war der Schnitt ${f(S.oosMean)} CHF, davor ${f(S.isMean)} CHF. Der Durchschnitt wird von wenigen grossen Krypto-Trends hochgezogen – der Median ist realistischer.`;
+  $('mc-list').innerHTML=R.map(r=>`<div class="row"><span>${r.start.split('-').reverse().join('.')} → ${r.end.split('-').reverse().join('.')}${r.oos?' · Test':''}</span><span><b class="${cl(r.pnl)}">${f(r.pnl)}</b> <small class="vm">(${r.trades} Tr. · halten ${f(r.bh)})</small></span></div>`).join('');
+}
 window.trLoad=function(force){if(!force&&Date.now()-TLAST<60000&&TD){trRender();return}TLAST=Date.now();
-  const F=['account','positions','trades','equity','runs','reports','prices','lab/results','lab/today','swing/backtest','swing/account','swing/positions','swing/trades','swing/pending','swing/signals'];
+  const F=['account','positions','trades','equity','runs','reports','prices','lab/results','lab/today','swing/backtest','swing/account','swing/positions','swing/trades','swing/pending','swing/signals','swing/montecarlo'];
   Promise.all(F.map(f=>fetch(TR+f+'.json?t='+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null))).then(r=>{
-    TD={account:r[0],positions:r[1]||[],trades:r[2]||[],equity:r[3]||[],runs:r[4]||[],reports:r[5]||[],prices:r[6],lab:r[7],labToday:r[8],swing:{bt:r[9],account:r[10],positions:r[11]||[],trades:r[12]||[],pending:r[13]||[],signals:r[14]}};
+    TD={account:r[0],positions:r[1]||[],trades:r[2]||[],equity:r[3]||[],runs:r[4]||[],reports:r[5]||[],prices:r[6],lab:r[7],labToday:r[8],swing:{bt:r[9],account:r[10],positions:r[11]||[],trades:r[12]||[],pending:r[13]||[],signals:r[14],mc:r[15]}};
     if(!r[0]){$('tr-find').textContent='Trading-Daten konnten nicht geladen werden.';return}trRender()})};
 
 let TSEL='swing';try{TSEL=localStorage.getItem('tsel')||'swing'}catch(e){}if(TSEL!=='day')TSEL='swing';
