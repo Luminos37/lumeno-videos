@@ -112,14 +112,14 @@ def boll(closes, i, n=20, k=2.0):
 
 
 class Day:
-    def __init__(self, sym, date, bars, ctx):
+    def __init__(self, sym, date, bars, ctx, rmult=None):
         self.sym, self.date, self.bars, self.ctx = sym, date, bars, ctx
         self.o = bars[0][1]
         self.closes = [b[4] for b in bars]
         self.vwap = vwap_series(bars)
         self.rsi2 = rsi_series(self.closes, 2)
         self.prev = ctx.get("prevClose") or self.o
-        self.R = max(ctx.get("R") or self.o * 0.004, self.o * 0.0015) * R_MULT  # 1R Stop-Abstand
+        self.R = max(ctx.get("R") or self.o * 0.004, self.o * 0.0015) * (R_MULT if rmult is None else rmult)  # 1R Stop-Abstand
         sig = ctx.get("noise")  # 78 Werte: Ø |Close/Open-1| der letzten 14 Tage
         hi_ref, lo_ref = max(self.o, self.prev), min(self.o, self.prev)
         self.ub = [hi_ref * (1 + s) for s in sig] if sig else None
@@ -239,9 +239,14 @@ def exit_signal(sid, D, i, side):
     return False
 
 
-def run_day(sid, sym, date, bars, ctx, fx, upto=None):
+def run_day(sid, sym, date, bars, ctx, fx, upto=None, opt=None):
     """Simuliert einen Tag (oder bis Kerze 'upto', für live). Gibt Trades zurück (offene als open=True)."""
-    D = Day(sym, date, bars, ctx)
+    o_ = opt or {}
+    D = Day(sym, date, bars, ctx, o_.get("r"))
+    ff = o_.get("ff", FEE_FILTER)
+    tmul = o_.get("t", 1.0)
+    cap = o_.get("cap", MAX_NOTIONAL_CHF)
+    trend = o_.get("trend", False)
     rng = random.Random(f"{date}-{sym}-{sid}")
     n = len(bars) if upto is None else min(upto + 1, len(bars))
     trades, pos, pending = [], None, None
@@ -258,9 +263,9 @@ def run_day(sid, sym, date, bars, ctx, fx, upto=None):
                 stop = entry - side * D.R
             dist = abs(entry - stop) if stop > -1e8 else D.R * 3
             if dist > 0 and (side > 0 and stop < entry or side < 0 and stop > entry or stop <= -1e8):
-                qty = min(RISK_CHF / (dist * fx), MAX_NOTIONAL_CHF / (entry * fx))
-                target = entry + side * tgt * dist if tgt else None
-                if FEE_FILTER is not None and 2 * fee_chf(sym, qty * entry, fx) > FEE_FILTER * qty * dist * fx:
+                qty = min(RISK_CHF / (dist * fx), cap / (entry * fx))
+                target = entry + side * tgt * tmul * dist if tgt else None
+                if ff is not None and 2 * fee_chf(sym, qty * entry, fx) > ff * qty * dist * fx:
                     pending = None
                     continue
                 pos = {"side": side, "entry": entry, "stop": stop, "target": target, "qty": qty, "i": i, "ts": ts}
@@ -285,6 +290,8 @@ def run_day(sid, sym, date, bars, ctx, fx, upto=None):
         if pos is None and pending is None and i < EXIT_SLOT:
             if i <= LAST_ENTRY_SLOT or sid == "S5":
                 pending = entry_signal(sid, D, i, len(trades), rng)
+                if pending and trend and pending[0] * (D.closes[i] - D.prev) < 0:
+                    pending = None
     if pos:
         t = _trade(sid, sym, date, pos, bars[n - 1][4], "offen", bars[n - 1][0], fx)
         t["open"] = True

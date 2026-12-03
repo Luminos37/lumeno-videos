@@ -15,13 +15,29 @@ REAL = [s for s in lab.STRAT_IDS if not s.startswith("B")]
 NAMES = {s[0]: s[1] for s in lab.STRATS}
 
 
+PARAMS = None
+
+
+def params_for(sid, date):
+    """Optimierte Regeln (data/challenge/params.json) gelten ab dem Datum 'from'; davor die Grundregeln."""
+    global PARAMS
+    if PARAMS is None:
+        PARAMS = core.load("challenge/params", {}) or {}
+    if sid.startswith("B") or not PARAMS or date < PARAMS.get("from", "9999"):
+        return {"active": True, "markets": None, "opt": {"cap": NOTIONAL}, "v": 1}
+    p = PARAMS["strategies"].get(sid)
+    if not p or not p.get("active"):
+        return {"active": False, "v": 2}
+    return {"active": True, "markets": p["markets"], "opt": {"cap": NOTIONAL, "r": p["r"], "t": p["t"], "ff": p["ff"], "trend": p["trend"]}, "v": 2}
+
+
 def first_trade(sid, sym, date, bars, ctx, fx):
-    old = lab.MAX_NOTIONAL_CHF
-    lab.MAX_NOTIONAL_CHF = NOTIONAL
-    try:
-        tr = lab.run_day(sid, sym, date, bars, ctx, fx)
-    finally:
-        lab.MAX_NOTIONAL_CHF = old
+    pr = params_for(sid, date)
+    if not pr["active"] or (pr["markets"] and sym not in pr["markets"]):
+        return None
+    tr = lab.run_day(sid, sym, date, bars, ctx, fx, opt=pr["opt"])
+    if tr:
+        tr[0]["v"] = pr["v"]
     return tr[0] if tr else None
 
 
@@ -170,7 +186,8 @@ def write_summary(final, td):
     per = {}
     for sid in lab.STRAT_IDS:
         f = [t for t in final if t["s"] == sid]; l = [t for t in live if t["s"] == sid]
-        per[sid] = {"name": NAMES[sid], "cum": round(sum(t["pnl"] for t in f + l), 2), "closed": round(sum(t["pnl"] for t in f), 2),
+        pp = params_for(sid, "9999-12-31")
+        per[sid] = {"paused": not pp["active"], "name": NAMES[sid], "cum": round(sum(t["pnl"] for t in f + l), 2), "closed": round(sum(t["pnl"] for t in f), 2),
                     "today": round(sum(t["pnl"] for t in l), 2) if l else None, "n": len(f) + len(l), "base": sid.startswith("B")}
     days = sorted({t["d"] for t in allt})
     curve, run = [], 0.0
