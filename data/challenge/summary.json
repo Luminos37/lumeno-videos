@@ -1,50 +1,50 @@
 {
  "start": "2026-12-03",
- "updatedAt": "2026-12-03T20:22:50Z",
- "total": -42.09,
- "trades": 10,
- "wins": 0,
+ "updatedAt": "2026-12-03T21:29:55Z",
+ "total": -50.84,
+ "trades": 12,
+ "wins": 1,
  "days": 1,
  "curve": [
   [
    "2026-12-03",
-   -42.09
+   -50.84
   ]
  ],
  "per": {
   "B0": {
    "paused": false,
    "name": "Zufall (Kontrollgruppe)",
-   "cum": 1.06,
+   "cum": 2.9,
    "closed": 0,
-   "today": 1.06,
+   "today": 2.9,
    "n": 1,
    "base": true
   },
   "B1": {
    "paused": false,
    "name": "Kaufen und bis Schluss halten",
-   "cum": -4.17,
+   "cum": -2.85,
    "closed": 0,
-   "today": -4.17,
+   "today": -2.85,
    "n": 1,
    "base": true
   },
   "S1": {
    "paused": false,
    "name": "ORB 5 Min (Zarattini & Aziz)",
-   "cum": -0.29,
+   "cum": -2.12,
    "closed": 0,
-   "today": -0.29,
+   "today": -2.12,
    "n": 1,
    "base": false
   },
   "S2": {
    "paused": false,
    "name": "ORB 15 Min Ausbruch",
-   "cum": -4.71,
+   "cum": -6.2,
    "closed": 0,
-   "today": -4.71,
+   "today": -6.2,
    "n": 1,
    "base": false
   },
@@ -60,19 +60,19 @@
   "S4": {
    "paused": false,
    "name": "Noise-Area-Momentum (Zarattini, Aziz, Barbon)",
-   "cum": -5.45,
+   "cum": -5.18,
    "closed": 0,
-   "today": -5.45,
+   "today": -5.18,
    "n": 1,
    "base": false
   },
   "S5": {
    "paused": false,
    "name": "Schluss-Momentum (Gao et al.)",
-   "cum": 0,
+   "cum": -5.03,
    "closed": 0,
-   "today": null,
-   "n": 0,
+   "today": -5.03,
+   "n": 1,
    "base": false
   },
   "S6": {
@@ -105,36 +105,36 @@
   "K1": {
    "paused": false,
    "name": "ORB 15 + VWAP + Tagesrichtung",
-   "cum": -4.71,
+   "cum": -6.2,
    "closed": 0,
-   "today": -4.71,
+   "today": -6.2,
    "n": 1,
    "base": false
   },
   "K2": {
    "paused": false,
    "name": "Trend-Konsens 2 von 3",
-   "cum": -5.45,
+   "cum": -5.18,
    "closed": 0,
-   "today": -5.45,
+   "today": -5.18,
    "n": 1,
    "base": false
   },
   "K3": {
    "paused": false,
    "name": "RSI(2) nur mit dem Trend",
-   "cum": 0,
+   "cum": 0.27,
    "closed": 0,
-   "today": null,
-   "n": 0,
+   "today": 0.27,
+   "n": 1,
    "base": false
   },
   "K4": {
    "paused": false,
    "name": "Noise-Area + Schluss-Momentum",
-   "cum": -1.65,
+   "cum": -1.35,
    "closed": 0,
-   "today": -1.65,
+   "today": -1.35,
    "n": 1,
    "base": false
   }
