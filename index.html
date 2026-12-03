@@ -362,7 +362,7 @@ button{background:#111113;color:var(--ink);border-color:#2a2a2e}
       <div id="ch-chart" role="img" aria-label="Gewinn oder Verlust seit Start, kumuliert pro Tag"></div>
     </section>
     <section data-g="ch"><h2>📊 Stand pro Strategie seit Start</h2><div class="tr-rank" id="ch-rank"></div></section>
-    <section data-g="ch"><h2>🔧 Optimierung (ab 04.12.)</h2>
+    <section data-g="ch"><h2>🔧 Laufende Verbesserung</h2>
       <div class="tr-find" id="op-find">Lade …</div><div class="vm" id="op-note"></div><div class="tr-rank" id="op-list" style="margin-top:8px"></div>
     </section>
     <section data-g="ch"><h2>📝 Trades & Reflexion</h2><div id="ch-trades"></div></section>
@@ -431,7 +431,7 @@ button{background:#111113;color:var(--ink);border-color:#2a2a2e}
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612032119";
+const APP_VERSION="202612032124";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -650,17 +650,16 @@ function chCurves(C){const all=[...(C.trades||[]),...((C.today||{}).trades||[])]
   for(const t of all){(by[t.s]??={})[t.d]=((by[t.s]||{})[t.d]||0)+t.pnl}
   const out={};for(const [sid,d] of Object.entries(by)){let r=0;out[sid]=Object.keys(d).sort().map(k=>[k,Math.round((r+=d[k])*100)/100])}return out}
 
-function opRender(){const O=TD&&TD.ch&&TD.ch.params;if(!O){$('op-find').textContent='Noch keine Optimierung.';return}
-  const E=Object.entries(O.strategies),act=E.filter(e=>e[1].active),f=v=>(v>=0?'+':'')+Number(v).toLocaleString('de-CH',{minimumFractionDigits:2,maximumFractionDigits:2});
-  $('op-find').textContent=`${act.length} von ${E.length} Strategien handeln ab 04.12. weiter – ${E.length-act.length} setzen aus, weil sie keinen echten Vorteil hatten.`;
-  $('op-note').textContent=`So optimiert: ${O.days[2]} Börsentage (${O.days[0].split('-').reverse().join('.')}–${O.days[1].split('-').reverse().join('.')}). Pro Strategie 192 Varianten (Märkte, Stop-Abstand, Ziel, Gebühren-Filter, Trendfilter). Ausgewählt nur mit den Tagen bis ${O.split.split('-').reverse().join('.')}, geprüft auf den Tagen danach. Übernommen wird nur, was in beiden Zeiträumen im Plus war. Mit den echten Trades jeder Variante wurden 1'000 Trades simuliert. Die Regeln vom 03.12. bleiben für diesen Tag unverändert.`;
-  $('op-list').innerHTML=E.sort((a,b)=>b[1].active-a[1].active).map(([id,o])=>{const b=o.before;
-    const head=`<span class="tr-n">${o.active?'✅':'⏸'}</span><span class="tr-nm">${esc(o.name)}<small>${o.active?'handelt: '+esc(o.markets.join(', ')):'pausiert'}</small></span><span class="tr-v ${o.active?cl(o.test):'neg'}">${o.active?f(o.test):f(b.test)}<small>Test ${o.active?'neu':'vorher'}</small></span>`;
-    const body=o.active?`<span>Neu: Märkte ${esc(o.marketsLabel)}, Stop ${o.r}×, Ziel ${o.t}×, Gebühren-Filter ${o.ff?'an (Gebühren < 30 % des Risikos)':'aus'}, Trendfilter ${o.trend?'an (nur in Tagesrichtung)':'aus'}.</span>
-      <span>Training ${f(o.train)} CHF (${o.nTrain} Trades) · Test ${f(o.test)} CHF (${o.nTest} Trades). Vorher (alle Märkte): Training ${f(b.train)}, Test ${f(b.test)}.</span>
-      <span>🎲 1'000 simulierte Trades: Ø ${f(o.sim.avg)} CHF pro Trade, ${o.sim.win} % Gewinner. Nach 20 Trades in ${o.sim.p20} % der Fälle im Plus (Bereich ${f(o.sim.q05)} bis ${f(o.sim.q95)} CHF).</span>`
-      :`<span>${esc(o.reason)}</span><span>Vorher: Training ${f(b.train)} CHF, Test ${f(b.test)} CHF (${b.n} Trades).</span>`;
-    return `<details class="tr-r"><summary>${head}</summary><div class="tr-d">${body}</div></details>`}).join('');
+function opRender(){const O=TD&&TD.ch&&TD.ch.params;if(!O||!O.strategies){$('op-find').textContent='Noch keine Auswertung.';return}
+  const f=v=>(v>=0?'+':'')+Number(v).toLocaleString('de-CH',{minimumFractionDigits:2,maximumFractionDigits:2}),dd=x=>x?x.split('-').reverse().join('.'):'';
+  const E=Object.entries(O.strategies),chg=E.reduce((n,[,o])=>n+Math.max(0,(o.history||[]).length-1),0);
+  $('op-find').textContent=`Alle ${E.length} Strategien handeln. Jeden Abend wird jede Strategie neu analysiert und bei Bedarf angepasst.`;
+  $('op-note').textContent=`Letzte Analyse: ${tm(O.updatedAt)} mit den letzten ${O.window} Börsentagen. Pro Strategie werden 192 Varianten verglichen (Märkte, Stop, Ziel, Gebühren-Filter, Trendfilter). Gewechselt wird nur, wenn die neue Variante mind. 3 CHF besser ist – und immer erst ab dem nächsten Börsentag. Achtung: Die Fenster-Ergebnisse sind die Werte, mit denen die Variante ausgesucht wurde – die echte Challenge zeigt, ob es auch danach funktioniert.`;
+  const desc=v=>`Märkte ${esc(v.marketsLabel)} · Stop ${v.r}× · Ziel ${v.t}× · Gebühren-Filter ${v.ff?'an':'aus'} · Trendfilter ${v.trend?'an':'aus'}`;
+  $('op-list').innerHTML=E.map(([id,o])=>{const h=o.history||[],cur=h[h.length-1],w=o.window||{},sm=o.sim||{};
+    return `<details class="tr-r"><summary><span class="tr-n">✅</span><span class="tr-nm">${esc(o.name)}<small>${cur?desc(cur.v):'Grundregeln'}${cur?' · gilt ab '+dd(cur.from):''}</small></span><span class="tr-v ${cl(w.pnl||0)}">${f(w.pnl||0)}<small>letzte ${w.days||'–'} Tage</small></span></summary>
+      <div class="tr-d"><span>🎲 1'000 simulierte Trades: Ø ${f(sm.avg||0)} CHF pro Trade, ${sm.win??'–'} % Gewinner · nach 20 Trades in ${sm.p20??'–'} % der Fälle im Plus (Bereich ${f(sm.q05||0)} bis ${f(sm.q95||0)} CHF).</span>
+      ${h.slice().reverse().map(x=>`<span>🔧 <b>Ab ${dd(x.from)}:</b> ${desc(x.v)}<br>${esc(x.reason)}</span>`).join('')}</div></details>`}).join('');
 }
 function chRender(){const C=TD&&TD.ch,S=C&&C.summary;if(!S){$('ch-find').textContent='Die Challenge startet beim nächsten 15-Min-Lauf.';return}
   const f=v=>(v>=0?'+':'')+Number(v).toLocaleString('de-CH',{minimumFractionDigits:2,maximumFractionDigits:2});
