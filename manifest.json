@@ -1,1 +1,1 @@
-{"name":"Lumeno","short_name":"Lumeno","start_url":"./","display":"standalone","background_color":"#0f6e56","theme_color":"#0f6e56","icons":[{"src":"icon.png","sizes":"1080x1080","type":"image/png"}]}
+{"name": "Thronn", "short_name": "Thronn", "start_url": "./", "display": "standalone", "background_color": "#0a0a0b", "theme_color": "#0a0a0b", "icons": [{"src": "icon.png", "sizes": "1080x1080", "type": "image/png"}]}

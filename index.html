@@ -3,12 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0f6e56">
+<meta name="theme-color" content="#0a0a0b">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<title>Lumeno App</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<meta name="apple-mobile-web-app-title" content="Thronn">
+<meta name="application-name" content="Thronn">
+<title>Thronn</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE: ruhiges Cockpit, Zahlen zuerst
    IDEA: Kontrollzentrum eines kleinen Senders
@@ -155,11 +157,54 @@ header{overflow:visible!important}
 .tr-t{background:var(--bg);border-radius:16px;padding:10px 12px;margin-top:8px;font-size:14px}
 .tr-t b{font-size:15px}.tr-t .vm{margin-top:3px}
 .tabs a{font-size:11.5px}
+
+/* ===== Luxus-Design 03.12.: Schwarz, Grau, Weiss, Gold ===== */
+#tmbtn[hidden],#tmenu[hidden]{display:none!important}
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark;--bg:#0a0a0b;--card:#151517;--ink:#f4f4f5;--mut:#9b9ba1;--line:#2a2a2e;--teal:#d4af37;--acc:#d4af37;
+  --gold:#d4af37;--gold2:#f3e2a0;--c-ig:#d4af37;--c-yt:#f4f4f5;--c-fb:#7d7d84}
+body{background:radial-gradient(900px 500px at 100% -10%,#26262a,transparent 60%),radial-gradient(700px 400px at -10% 30%,#17171a,transparent 60%),#0a0a0b;color:var(--ink)}
+header{background:linear-gradient(160deg,#000 0%,#141416 55%,#1f1f22 100%)!important;border-bottom:1px solid rgba(212,175,55,.45);box-shadow:0 14px 34px -14px rgba(0,0,0,.9)!important;padding-left:max(5vw,18px)}
+header::before{background:radial-gradient(circle,rgba(212,175,55,.55),transparent 70%)!important;opacity:.22!important}
+header::after{background:radial-gradient(circle,rgba(255,255,255,.35),transparent 70%)!important;opacity:.08!important}
+.brand{display:flex;align-items:center;gap:12px;position:relative}
+.brand svg{width:48px;height:48px;flex:none;filter:drop-shadow(0 2px 6px rgba(212,175,55,.35))}
+.brand .bn{font-family:"Playfair Display",Georgia,serif;font-size:13px;letter-spacing:.32em;color:var(--gold2);text-transform:uppercase;opacity:.9}
+h1{font-family:"Playfair Display",Georgia,serif;font-weight:700;letter-spacing:.005em;color:#fff}
+.sub{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.14);color:#e6e6e8}
+section{background:linear-gradient(180deg,#18181b,#131315)!important;border:1px solid #26262a!important;box-shadow:0 1px 0 rgba(255,255,255,.04) inset,0 14px 30px -18px rgba(0,0,0,.9)!important}
+h2{color:#fff}
+h2::before{background:linear-gradient(180deg,var(--gold2),var(--gold))!important}
+.page>.tot div,.page>.tot div:nth-child(2),.page>.tot div:nth-child(3){background:linear-gradient(150deg,#1d1d20,#0f0f11)!important;border:1px solid rgba(212,175,55,.35);color:#fff;box-shadow:0 12px 26px -16px rgba(0,0,0,.9)!important}
+.page>.tot div:nth-child(1) b{color:var(--gold2)}
+.page>.tot div::after{background:radial-gradient(circle,rgba(212,175,55,.18),transparent 70%)!important}
+.page>.tot span{color:#c9c9ce}
+.v,.tr-r,.tr-t,.kg div,section .tot div{background:#0f0f11!important;border:1px solid #232327}
+.kg b{color:#fff}
+.tabs{background:rgba(14,14,16,.86)!important;border:1px solid #2a2a2e!important}
+.tabs a{color:#8d8d93}
+.tabs a[aria-current=page]{background:#1d1d20!important;color:#fff!important;box-shadow:inset 0 -2px 0 var(--gold)}
+.seg button{background:#111113;color:#e6e6e8;border-color:#2a2a2e}
+.seg button[aria-pressed=true]{background:linear-gradient(135deg,#f3e2a0,#d4af37 55%,#a8842a)!important;color:#0a0a0b!important;border-color:#d4af37!important;font-weight:700}
+.chat{background:linear-gradient(135deg,#f3e2a0,#d4af37 55%,#a8842a)!important;color:#0a0a0b!important;box-shadow:0 10px 24px -12px rgba(212,175,55,.6)!important}
+button{background:#111113;color:var(--ink);border-color:#2a2a2e}
+.lnk{background:#111113!important;border-color:#2a2a2e!important}
+.pl a,.pl span,.chips span{background:#0f0f11!important;border-color:#2a2a2e!important;color:#e6e6e8}
+.zero,.kg .nul b,.chips .nul{color:var(--gold)!important}
+.ok{color:var(--gold2)}
+.tr-bar i{background:linear-gradient(90deg,#8d8d93,var(--gold))!important}
+.tr-tag{background:#26262a;color:#e6e6e8}.tr-tag.neu{background:var(--gold);color:#0a0a0b}.tr-tag.mess{background:#f4f4f5;color:#0a0a0b}
+.pos,:root[data-theme=dark] .pos{color:var(--gold2)!important}.neg,:root[data-theme=dark] .neg{color:#ff8a80!important}
+#tmbtn{background:rgba(255,255,255,.06)!important;border:1px solid rgba(212,175,55,.6)!important;color:var(--gold2)!important}
+#tmenu{background:#151517!important;border:1px solid #2a2a2e}
+#tmenu button[aria-checked=true]{background:#1f1f22!important;box-shadow:inset 3px 0 0 var(--gold)}
+#toast{background:#f4f4f5;color:#0a0a0b}
+.gl{stroke:#26262a}.ax{fill:#8d8d93}
 </style>
 </head>
 <body>
 <header id="top">
-  <h1 id="ptitle">Übersicht</h1>
+  <div class="brand"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e7a1"/><stop offset=".4" stop-color="#d4af37"/><stop offset=".6" stop-color="#fff0b4"/><stop offset="1" stop-color="#a8842a"/></linearGradient></defs><circle cx="32" cy="32" r="29" fill="#0a0a0b" stroke="url(#lg)" stroke-width="2.2"/><circle cx="32" cy="32" r="25" fill="none" stroke="url(#lg)" stroke-width=".8"/><path d="M32 6.5l1.6 2.6-1.6 2.6-1.6-2.6z M32 52.3l1.6 2.6-1.6 2.6-1.6-2.6z" fill="url(#lg)"/><text x="32" y="43" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-weight="700" font-size="30" fill="url(#lg)">T</text></svg><span class="bn">Thronn</span></div>
+  <h1 id="ptitle" style="margin-top:10px">Übersicht</h1>
   <div class="sub" id="stand">Lade Daten …</div>
   <button id="tmbtn" hidden aria-haspopup="true" aria-expanded="false" aria-controls="tmenu"><span id="tmlabel">🏆 Swing-Strategie</span> ▾</button>
   <div id="tmenu" role="menu" hidden>
@@ -279,7 +324,7 @@ header{overflow:visible!important}
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612032014";
+const APP_VERSION="202612032026";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -455,7 +500,7 @@ function mcRender(){const M=TD&&TD.swing&&TD.swing.mc;if(!M){$('mc-find').textCo
     ['🚀','bester',f(S.best)+' CHF'],['🧯','schlechtester',f(S.worst)+' CHF'],['🔁','Ø Trades',String(S.avgTrades)]].map(([i,l,v])=>`<div><span>${i}</span><b>${esc(v)}</b><em>${l}</em></div>`).join('');
   const bins=[[-1e9,-100,'< −100'],[-100,-50,'−100…−50'],[-50,0,'−50…0'],[0,50,'0…+50'],[50,100,'+50…+100'],[100,200,'+100…+200'],[200,500,'+200…+500'],[500,1e9,'> +500']];
   const cnt=bins.map(b=>R.filter(r=>r.pnl>=b[0]&&r.pnl<b[1]).length),mx=Math.max(1,...cnt);
-  $('mc-hist').innerHTML=bins.map((b,i)=>`<div class="cr"><div class="cl">${b[2]} CHF</div><div class="br"><div class="bf" style="width:${Math.max(1.5,cnt[i]/mx*100)}%;background:${b[1]<=0?'#d6453d':'var(--teal)'}"></div><em>${cnt[i]} Durchläufe</em></div></div>`).join('');
+  $('mc-hist').innerHTML=bins.map((b,i)=>`<div class="cr"><div class="cl">${b[2]} CHF</div><div class="br"><div class="bf" style="width:${Math.max(1.5,cnt[i]/mx*100)}%;background:${b[1]<=0?'#ff8a80':'var(--gold)'}"></div><em>${cnt[i]} Durchläufe</em></div></div>`).join('');
   $('mc-note').textContent=`So gerechnet: 100 zufällige Startdaten zwischen 2016 und Aug. 2026. Jeder Durchlauf startet mit 1'000 CHF ohne Position, die Strategie sieht nur die Kurse bis zum jeweiligen Tag und handelt nach ihren festen Regeln; nach 4 Monaten wird alles verkauft. Gebühren eingerechnet. Vergleich kaufen & halten (gleich verteilt): Ø ${f(S.bhMean)} CHF, ${S.bhPos}/100 im Plus, schlechtester ${f(S.bhWorst)} CHF; die Strategie war in ${S.beatBH} von 100 Fällen besser. Achtung: Die Regeln wurden mit Daten 2015–2022 gewählt. In den ${S.oosN} Durchläufen ab 2023 (echter Test) war der Schnitt ${f(S.oosMean)} CHF, davor ${f(S.isMean)} CHF. Der Durchschnitt wird von wenigen grossen Krypto-Trends hochgezogen – der Median ist realistischer.`;
   $('mc-list').innerHTML=R.map(r=>`<div class="row"><span>${r.start.split('-').reverse().join('.')} → ${r.end.split('-').reverse().join('.')}${r.oos?' · Test':''}</span><span><b class="${cl(r.pnl)}">${f(r.pnl)}</b> <small class="vm">(${r.trades} Tr. · halten ${f(r.bh)})</small></span></div>`).join('');
 }
