@@ -102,6 +102,9 @@ def main():
         import challenge
         done = {sym: {d: days[d] for d in days if d != today_ny or session_done} for sym, days in data.items()}
         challenge.finalize(done, fx)
+        import challenge_opt
+        asof = max(d for v in done.values() for d in v)
+        challenge_opt.reoptimize(done, fx, asof)
     except Exception as e:
         print("Challenge: Fehler", e)
     for x in rank_bf:

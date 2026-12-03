@@ -19,16 +19,21 @@ PARAMS = None
 
 
 def params_for(sid, date):
-    """Optimierte Regeln (data/challenge/params.json) gelten ab dem Datum 'from'; davor die Grundregeln."""
+    """Regeln je Strategie: Verlauf in data/challenge/params.json; es gilt der letzte Eintrag mit from <= Datum."""
     global PARAMS
     if PARAMS is None:
         PARAMS = core.load("challenge/params", {}) or {}
-    if sid.startswith("B") or not PARAMS or date < PARAMS.get("from", "9999"):
-        return {"active": True, "markets": None, "opt": {"cap": NOTIONAL}, "v": 1}
-    p = PARAMS["strategies"].get(sid)
-    if not p or not p.get("active"):
-        return {"active": False, "v": 2}
-    return {"active": True, "markets": p["markets"], "opt": {"cap": NOTIONAL, "r": p["r"], "t": p["t"], "ff": p["ff"], "trend": p["trend"]}, "v": 2}
+    base = {"active": True, "markets": None, "opt": {"cap": NOTIONAL}, "v": 1}
+    if sid.startswith("B"):
+        return base
+    hist = (PARAMS.get("strategies", {}).get(sid) or {}).get("history") or []
+    cur = [h for h in hist if h["from"] <= date]
+    if not cur:
+        return base
+    v = cur[-1]["v"]
+    import challenge_opt
+    return {"active": True, "markets": challenge_opt.MK[v["marketsLabel"]],
+            "opt": {"cap": NOTIONAL, "r": v["r"], "t": v["t"], "ff": v["ff"], "trend": v["trend"]}, "v": len(cur) + 1}
 
 
 def first_trade(sid, sym, date, bars, ctx, fx):

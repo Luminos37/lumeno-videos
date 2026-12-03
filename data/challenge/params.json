@@ -1,1 +1,380 @@
-{"created":"2026-12-03T20:17:02Z","split":"2026-11-04","days":["2026-09-10","2026-12-02",60],"strategies":{"S1":{"name":"ORB 5 Min (Zarattini & Aziz)","before":{"train":-164.92,"test":31.96,"n":59},"active":false,"reason":"Keine Variante war im Training UND im Test im Plus – die Strategie setzt aus, statt Geld zu verlieren."},"S2":{"name":"ORB 15 Min Ausbruch","before":{"train":-156.74,"test":36.86,"n":59},"active":true,"markets":["ETH"],"marketsLabel":"ETH","r":1.0,"t":1.0,"ff":0.3,"trend":true,"train":4.49,"test":18.64,"nTrain":10,"nTest":15,"sim":{"trades":1000,"avg":0.304,"win":38.3,"p20":64.1,"q05":-53.28,"q95":90.84}},"S3":{"name":"VWAP-Trend (Zarattini & Aziz)","before":{"train":-116.42,"test":-42.37,"n":59},"active":false,"reason":"Keine Variante war im Training UND im Test im Plus – die Strategie setzt aus, statt Geld zu verlieren."},"S4":{"name":"Noise-Area-Momentum (Zarattini, Aziz, Barbon)","before":{"train":-73.55,"test":-35.33,"n":41},"active":false,"reason":"Keine Variante war im Training UND im Test im Plus – die Strategie setzt aus, statt Geld zu verlieren."},"S5":{"name":"Schluss-Momentum (Gao et al.)","before":{"train":-120.01,"test":-57.82,"n":59},"active":false,"reason":"Keine Variante war im Training UND im Test im Plus – die Strategie setzt aus, statt Geld zu verlieren."},"S6":{"name":"RSI(2) Mean Reversion (Connors)","before":{"train":-101.21,"test":-51.88,"n":59},"active":false,"reason":"Keine Variante war im Training UND im Test im Plus – die Strategie setzt aus, statt Geld zu verlieren."},"S7":{"name":"Bollinger Mean Reversion","before":{"train":-106.06,"test":-52.97,"n":59},"active":false,"reason":"Keine Variante war im Training UND im Test im Plus – die Strategie setzt aus, statt Geld zu verlieren."},"S8":{"name":"Gap & Go","before":{"train":-51.26,"test":-9.84,"n":39},"active":false,"reason":"Keine Variante war im Training UND im Test im Plus – die Strategie setzt aus, statt Geld zu verlieren."},"K1":{"name":"ORB 15 + VWAP + Tagesrichtung","before":{"train":-177.5,"test":-2.29,"n":59},"active":true,"markets":["ETH"],"marketsLabel":"ETH","r":1.0,"t":1.0,"ff":0.3,"trend":false,"train":4.49,"test":18.64,"nTrain":10,"nTest":15,"sim":{"trades":1000,"avg":0.304,"win":38.3,"p20":64.1,"q05":-53.28,"q95":90.84}},"K2":{"name":"Trend-Konsens 2 von 3","before":{"train":-131.4,"test":-75.3,"n":59},"active":false,"reason":"Keine Variante war im Training UND im Test im Plus – die Strategie setzt aus, statt Geld zu verlieren."},"K3":{"name":"RSI(2) nur mit dem Trend","before":{"train":-88.47,"test":-32.76,"n":48},"active":false,"reason":"Keine Variante war im Training UND im Test im Plus – die Strategie setzt aus, statt Geld zu verlieren."},"K4":{"name":"Noise-Area + Schluss-Momentum","before":{"train":-69.6,"test":-51.28,"n":37},"active":false,"reason":"Keine Variante war im Training UND im Test im Plus – die Strategie setzt aus, statt Geld zu verlieren."}},"from":"2026-12-04"}
+{
+ "strategies": {
+  "S1": {
+   "name": "ORB 5 Min (Zarattini & Aziz)",
+   "active": true,
+   "history": [
+    {
+     "from": "2026-12-04",
+     "v": {
+      "r": 1.0,
+      "t": 1.5,
+      "ff": null,
+      "trend": true,
+      "marketsLabel": "ETH"
+     },
+     "reason": "Letzte 40 Börsentage: alte Regeln -15.15 CHF, neue +101.60 CHF. Was falsch lief: 23 von 23 Verlusten gingen sofort gegen uns; bei 9 Trades waren die Gebühren grösser als die Bewegung.",
+     "asof": "2026-12-02"
+    }
+   ],
+   "window": {
+    "days": 40,
+    "pnl": 101.6,
+    "n": 24
+   },
+   "sim": {
+    "trades": 1000,
+    "avg": 3.494,
+    "win": 32.9,
+    "p20": 78.5,
+    "q05": -66.55,
+    "q95": 238.34
+   }
+  },
+  "S2": {
+   "name": "ORB 15 Min Ausbruch",
+   "active": true,
+   "history": [
+    {
+     "from": "2026-12-04",
+     "v": {
+      "r": 1.0,
+      "t": 1.5,
+      "ff": 0.3,
+      "trend": false,
+      "marketsLabel": "SPY"
+     },
+     "reason": "Letzte 40 Börsentage: alte Regeln -67.02 CHF, neue +40.81 CHF. Was falsch lief: 26 von 26 Verlusten gingen sofort gegen uns; bei 12 Trades waren die Gebühren grösser als die Bewegung.",
+     "asof": "2026-12-02"
+    }
+   ],
+   "window": {
+    "days": 40,
+    "pnl": 40.81,
+    "n": 12
+   },
+   "sim": {
+    "trades": 1000,
+    "avg": 3.288,
+    "win": 40.6,
+    "p20": 90.9,
+    "q05": -17.51,
+    "q95": 161.81
+   }
+  },
+  "S3": {
+   "name": "VWAP-Trend (Zarattini & Aziz)",
+   "active": true,
+   "history": [
+    {
+     "from": "2026-12-04",
+     "v": {
+      "r": 3.0,
+      "t": 1.0,
+      "ff": null,
+      "trend": true,
+      "marketsLabel": "ETH"
+     },
+     "reason": "Letzte 40 Börsentage: alte Regeln -99.68 CHF, neue -0.03 CHF. Was falsch lief: 34 von 34 Verlusten gingen sofort gegen uns; bei 25 Trades waren die Gebühren grösser als die Bewegung.",
+     "asof": "2026-12-02"
+    }
+   ],
+   "window": {
+    "days": 40,
+    "pnl": -0.03,
+    "n": 39
+   },
+   "sim": {
+    "trades": 1000,
+    "avg": -0.056,
+    "win": 16.9,
+    "p20": 45.8,
+    "q05": -13.34,
+    "q95": 16.49
+   }
+  },
+  "S4": {
+   "name": "Noise-Area-Momentum (Zarattini, Aziz, Barbon)",
+   "active": true,
+   "history": [
+    {
+     "from": "2026-12-04",
+     "v": {
+      "r": 1.0,
+      "t": 1.0,
+      "ff": null,
+      "trend": false,
+      "marketsLabel": "ETH"
+     },
+     "reason": "Letzte 40 Börsentage: alte Regeln -103.70 CHF, neue +14.79 CHF. Was falsch lief: 31 von 31 Verlusten gingen sofort gegen uns; bei 16 Trades waren die Gebühren grösser als die Bewegung.",
+     "asof": "2026-12-02"
+    }
+   ],
+   "window": {
+    "days": 40,
+    "pnl": 14.79,
+    "n": 11
+   },
+   "sim": {
+    "trades": 1000,
+    "avg": 1.458,
+    "win": 36.7,
+    "p20": 70.9,
+    "q05": -49.82,
+    "q95": 115.57
+   }
+  },
+  "S5": {
+   "name": "Schluss-Momentum (Gao et al.)",
+   "active": true,
+   "history": [
+    {
+     "from": "2026-12-04",
+     "v": {
+      "r": 3.0,
+      "t": 1.0,
+      "ff": null,
+      "trend": true,
+      "marketsLabel": "ETH"
+     },
+     "reason": "Letzte 40 Börsentage: alte Regeln -114.00 CHF, neue -18.52 CHF. Was falsch lief: 37 von 37 Verlusten gingen sofort gegen uns; bei 31 Trades waren die Gebühren grösser als die Bewegung.",
+     "asof": "2026-12-02"
+    }
+   ],
+   "window": {
+    "days": 40,
+    "pnl": -18.52,
+    "n": 34
+   },
+   "sim": {
+    "trades": 1000,
+    "avg": -0.546,
+    "win": 5.5,
+    "p20": 0.0,
+    "q05": -13.93,
+    "q95": -8.06
+   }
+  },
+  "S6": {
+   "name": "RSI(2) Mean Reversion (Connors)",
+   "active": true,
+   "history": [
+    {
+     "from": "2026-12-04",
+     "v": {
+      "r": 1.0,
+      "t": 1.0,
+      "ff": 0.3,
+      "trend": true,
+      "marketsLabel": "BTC"
+     },
+     "reason": "Letzte 40 Börsentage: alte Regeln -99.40 CHF, neue +2.75 CHF. Was falsch lief: 30 von 30 Verlusten gingen sofort gegen uns; bei 22 Trades waren die Gebühren grösser als die Bewegung.",
+     "asof": "2026-12-02"
+    }
+   ],
+   "window": {
+    "days": 40,
+    "pnl": 2.75,
+    "n": 9
+   },
+   "sim": {
+    "trades": 1000,
+    "avg": 0.35,
+    "win": 34.2,
+    "p20": 69.1,
+    "q05": -10.58,
+    "q95": 24.42
+   }
+  },
+  "S7": {
+   "name": "Bollinger Mean Reversion",
+   "active": true,
+   "history": [
+    {
+     "from": "2026-12-04",
+     "v": {
+      "r": 1.0,
+      "t": 1.0,
+      "ff": 0.3,
+      "trend": true,
+      "marketsLabel": "ETH"
+     },
+     "reason": "Letzte 40 Börsentage: alte Regeln -103.01 CHF, neue -13.35 CHF. Was falsch lief: 31 von 31 Verlusten gingen sofort gegen uns; bei 23 Trades waren die Gebühren grösser als die Bewegung.",
+     "asof": "2026-12-02"
+    }
+   ],
+   "window": {
+    "days": 40,
+    "pnl": -13.35,
+    "n": 18
+   },
+   "sim": {
+    "trades": 1000,
+    "avg": -0.666,
+    "win": 41.7,
+    "p20": 23.9,
+    "q05": -46.53,
+    "q95": 14.87
+   }
+  },
+  "S8": {
+   "name": "Gap & Go",
+   "active": true,
+   "history": [
+    {
+     "from": "2026-12-04",
+     "v": {
+      "r": 1.0,
+      "t": 1.5,
+      "ff": null,
+      "trend": false,
+      "marketsLabel": "ETH"
+     },
+     "reason": "Letzte 40 Börsentage: alte Regeln -52.11 CHF, neue +20.57 CHF. Was falsch lief: 20 von 20 Verlusten gingen sofort gegen uns; bei 9 Trades waren die Gebühren grösser als die Bewegung.",
+     "asof": "2026-12-02"
+    }
+   ],
+   "window": {
+    "days": 40,
+    "pnl": 20.57,
+    "n": 14
+   },
+   "sim": {
+    "trades": 1000,
+    "avg": 1.727,
+    "win": 36.3,
+    "p20": 66.0,
+    "q05": -64.77,
+    "q95": 138.86
+   }
+  },
+  "K1": {
+   "name": "ORB 15 + VWAP + Tagesrichtung",
+   "active": true,
+   "history": [
+    {
+     "from": "2026-12-04",
+     "v": {
+      "r": 1.0,
+      "t": 1.5,
+      "ff": 0.3,
+      "trend": false,
+      "marketsLabel": "krypto"
+     },
+     "reason": "Letzte 40 Börsentage: alte Regeln -122.83 CHF, neue +30.57 CHF. Was falsch lief: 27 von 27 Verlusten gingen sofort gegen uns; bei 10 Trades waren die Gebühren grösser als die Bewegung.",
+     "asof": "2026-12-02"
+    }
+   ],
+   "window": {
+    "days": 40,
+    "pnl": 30.57,
+    "n": 27
+   },
+   "sim": {
+    "trades": 1000,
+    "avg": 1.999,
+    "win": 50.7,
+    "p20": 65.5,
+    "q05": -55.34,
+    "q95": 106.63
+   }
+  },
+  "K2": {
+   "name": "Trend-Konsens 2 von 3",
+   "active": true,
+   "history": [
+    {
+     "from": "2026-12-04",
+     "v": {
+      "r": 3.0,
+      "t": 1.0,
+      "ff": null,
+      "trend": false,
+      "marketsLabel": "ETH"
+     },
+     "reason": "Letzte 40 Börsentage: alte Regeln -132.84 CHF, neue -7.26 CHF. Was falsch lief: 31 von 31 Verlusten gingen sofort gegen uns; bei 12 Trades waren die Gebühren grösser als die Bewegung.",
+     "asof": "2026-12-02"
+    }
+   ],
+   "window": {
+    "days": 40,
+    "pnl": -7.26,
+    "n": 38
+   },
+   "sim": {
+    "trades": 1000,
+    "avg": -0.189,
+    "win": 30.4,
+    "p20": 31.7,
+    "q05": -17.57,
+    "q95": 11.68
+   }
+  },
+  "K3": {
+   "name": "RSI(2) nur mit dem Trend",
+   "active": true,
+   "history": [
+    {
+     "from": "2026-12-04",
+     "v": {
+      "r": 3.0,
+      "t": 1.0,
+      "ff": null,
+      "trend": false,
+      "marketsLabel": "BTC"
+     },
+     "reason": "Letzte 40 Börsentage: alte Regeln -72.52 CHF, neue -8.93 CHF. Was falsch lief: 31 von 31 Verlusten gingen sofort gegen uns; bei 30 Trades waren die Gebühren grösser als die Bewegung.",
+     "asof": "2026-12-02"
+    }
+   ],
+   "window": {
+    "days": 40,
+    "pnl": -8.93,
+    "n": 9
+   },
+   "sim": {
+    "trades": 1000,
+    "avg": -1.008,
+    "win": 0.0,
+    "p20": 0.0,
+    "q05": -23.0,
+    "q95": -16.78
+   }
+  },
+  "K4": {
+   "name": "Noise-Area + Schluss-Momentum",
+   "active": true,
+   "history": [
+    {
+     "from": "2026-12-04",
+     "v": {
+      "r": 3.0,
+      "t": 1.0,
+      "ff": null,
+      "trend": false,
+      "marketsLabel": "ETH"
+     },
+     "reason": "Letzte 40 Börsentage: alte Regeln -99.50 CHF, neue -5.00 CHF. Was falsch lief: 25 von 25 Verlusten gingen sofort gegen uns; bei 12 Trades waren die Gebühren grösser als die Bewegung.",
+     "asof": "2026-12-02"
+    }
+   ],
+   "window": {
+    "days": 40,
+    "pnl": -5.0,
+    "n": 8
+   },
+   "sim": {
+    "trades": 1000,
+    "avg": -0.665,
+    "win": 24.7,
+    "p20": 14.2,
+    "q05": -30.36,
+    "q95": 7.32
+   }
+  }
+ },
+ "updatedAt": "2026-12-03T20:21:59Z",
+ "asof": "2026-12-02",
+ "window": 40,
+ "mode": "laufend"
+}
