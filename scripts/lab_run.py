@@ -98,6 +98,12 @@ def main():
     res["rankingBeforeFees"] = [x["id"] for x in rank_bf]
     json.dump(res, open(os.path.join(OUT, "results.json"), "w"), ensure_ascii=False, separators=(",", ":"))
     json.dump(context, open(os.path.join(OUT, "context.json"), "w"), separators=(",", ":"))
+    try:
+        import challenge
+        done = {sym: {d: days[d] for d in days if d != today_ny or session_done} for sym, days in data.items()}
+        challenge.finalize(done, fx)
+    except Exception as e:
+        print("Challenge: Fehler", e)
     for x in rank_bf:
         b = x["beforeFees"]
         print(f"{x['id']:3} {x['name'][:34]:34} n={b.get('n',0):4} win={b.get('win','-')} pf={b.get('pf','-')} net={b.get('net','-')} p={b.get('p','-')} score={b.get('score')}")

@@ -161,6 +161,11 @@ if __name__ == "__main__":
     except Exception as e:
         print("Labor heute: Fehler", e)
     try:
+        import challenge
+        challenge.today(core.load("prices", {}))
+    except Exception as e:
+        print("Challenge: Fehler", e)
+    try:
         import swing
         swing.fill(core.load("prices", {}))
     except Exception as e:
