@@ -1,0 +1,28 @@
+name: Trading – Kursdaten für Optimierung (manuell)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  bars:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: trading
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Daten holen und in Branch trading-bars legen (ohne Verlauf)
+        run: |
+          python scripts/dump_bars.py
+          git config user.name "paper-trading-bot"
+          git config user.email "paper-trading-bot@users.noreply.github.com"
+          git checkout -q --orphan trading-bars
+          git rm -rq --cached . && git add bars/bars.json.gz
+          git commit -q -m "Kursdaten $(date -u +%Y-%m-%d)"
+          git push -f origin trading-bars
