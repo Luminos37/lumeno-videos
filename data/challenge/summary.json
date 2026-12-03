@@ -1,50 +1,55 @@
 {
  "start": "2026-12-03",
- "updatedAt": "2026-12-03T19:36:15Z",
- "total": -41.88,
- "trades": 11,
- "wins": 1,
+ "updatedAt": "2026-12-03T20:18:14Z",
+ "total": -42.55,
+ "trades": 10,
+ "wins": 0,
  "days": 1,
  "curve": [
   [
    "2026-12-03",
-   -41.88
+   -42.55
   ]
  ],
  "per": {
   "B0": {
+   "paused": false,
    "name": "Zufall (Kontrollgruppe)",
-   "cum": 1.41,
+   "cum": 1.24,
    "closed": 0,
-   "today": 1.41,
+   "today": 1.24,
    "n": 1,
    "base": true
   },
   "B1": {
+   "paused": false,
    "name": "Kaufen und bis Schluss halten",
-   "cum": -3.92,
+   "cum": -4.05,
    "closed": 0,
-   "today": -3.92,
+   "today": -4.05,
    "n": 1,
    "base": true
   },
   "S1": {
+   "paused": true,
    "name": "ORB 5 Min (Zarattini & Aziz)",
-   "cum": -0.63,
+   "cum": -0.46,
    "closed": 0,
-   "today": -0.63,
+   "today": -0.46,
    "n": 1,
    "base": false
   },
   "S2": {
+   "paused": false,
    "name": "ORB 15 Min Ausbruch",
-   "cum": -4.99,
+   "cum": -4.85,
    "closed": 0,
-   "today": -4.99,
+   "today": -4.85,
    "n": 1,
    "base": false
   },
   "S3": {
+   "paused": true,
    "name": "VWAP-Trend (Zarattini & Aziz)",
    "cum": -1.59,
    "closed": 0,
@@ -53,14 +58,16 @@
    "base": false
   },
   "S4": {
+   "paused": true,
    "name": "Noise-Area-Momentum (Zarattini, Aziz, Barbon)",
-   "cum": -5.17,
+   "cum": -5.45,
    "closed": 0,
-   "today": -5.17,
+   "today": -5.45,
    "n": 1,
    "base": false
   },
   "S5": {
+   "paused": true,
    "name": "Schluss-Momentum (Gao et al.)",
    "cum": 0,
    "closed": 0,
@@ -69,6 +76,7 @@
    "base": false
   },
   "S6": {
+   "paused": true,
    "name": "RSI(2) Mean Reversion (Connors)",
    "cum": -3.18,
    "closed": 0,
@@ -77,6 +85,7 @@
    "base": false
   },
   "S7": {
+   "paused": true,
    "name": "Bollinger Mean Reversion",
    "cum": -3.46,
    "closed": 0,
@@ -85,6 +94,7 @@
    "base": false
   },
   "S8": {
+   "paused": true,
    "name": "Gap & Go",
    "cum": -11.61,
    "closed": 0,
@@ -93,34 +103,38 @@
    "base": false
   },
   "K1": {
+   "paused": false,
    "name": "ORB 15 + VWAP + Tagesrichtung",
-   "cum": -4.99,
+   "cum": -4.85,
    "closed": 0,
-   "today": -4.99,
+   "today": -4.85,
    "n": 1,
    "base": false
   },
   "K2": {
+   "paused": true,
    "name": "Trend-Konsens 2 von 3",
-   "cum": -5.17,
+   "cum": -5.45,
    "closed": 0,
-   "today": -5.17,
+   "today": -5.45,
    "n": 1,
    "base": false
   },
   "K3": {
+   "paused": true,
    "name": "RSI(2) nur mit dem Trend",
-   "cum": 0.28,
+   "cum": 0,
    "closed": 0,
-   "today": 0.28,
-   "n": 1,
+   "today": null,
+   "n": 0,
    "base": false
   },
   "K4": {
+   "paused": true,
    "name": "Noise-Area + Schluss-Momentum",
-   "cum": -1.35,
+   "cum": -1.65,
    "closed": 0,
-   "today": -1.35,
+   "today": -1.65,
    "n": 1,
    "base": false
   }
