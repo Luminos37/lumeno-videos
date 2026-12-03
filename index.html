@@ -125,6 +125,15 @@ section .tot span{color:var(--mut)}
 .chips .nul{color:var(--acc);border-color:color-mix(in srgb,var(--acc) 40%,transparent)}
 
 /* ===== Trading (Spielgeld) ===== */
+#tmbtn{position:relative;display:inline-flex;align-items:center;gap:6px;width:auto;margin:12px 0 0;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.18);color:#fff;font-weight:800;font-size:16px}
+#tmbtn:focus-visible{outline:3px solid #fff}
+#tmenu{position:absolute;left:max(5vw,18px);top:calc(100% - 14px);width:min(320px,calc(100vw - 36px));background:var(--card);color:var(--ink);border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.3);padding:8px;z-index:30}
+#tmenu .mh{font-size:12px;font-weight:600;color:var(--mut);padding:6px 10px 4px}
+#tmenu button{display:flex;gap:12px;align-items:center;margin:2px 0;border:0;background:none;border-radius:12px;padding:10px;min-height:56px}
+#tmenu button[aria-checked=true]{background:light-dark(#e3f4ee,#134238)}
+#tmenu button:hover,#tmenu button:focus-visible{background:var(--bg);outline:none}
+#tmenu .ti{font-size:22px}#tmenu b{display:block;font-size:15px}#tmenu small{display:block;font-size:12.5px;color:var(--mut)}
+header{overflow:visible!important}
 .tr-find{font-size:17px;font-weight:750;line-height:1.3;margin:2px 0 6px}
 .tr-rank{display:grid;gap:8px;margin-top:6px}
 .tr-r{background:var(--bg);border-radius:16px;padding:10px 12px}
@@ -152,6 +161,12 @@ section .tot span{color:var(--mut)}
 <header id="top">
   <h1 id="ptitle">Übersicht</h1>
   <div class="sub" id="stand">Lade Daten …</div>
+  <button id="tmbtn" hidden aria-haspopup="true" aria-expanded="false" aria-controls="tmenu"><span id="tmlabel">🏆 Swing-Strategie</span> ▾</button>
+  <div id="tmenu" role="menu" hidden>
+    <div class="mh">Strategie wählen</div>
+    <button role="menuitemradio" data-g="swing" aria-checked="true"><span class="ti">🏆</span><span><b>Swing (optimiert)</b><small>Automatisch, hält Trends über Wochen</small></span></button>
+    <button role="menuitemradio" data-g="day" aria-checked="false"><span class="ti">⚡</span><span><b>Daytrading</b><small>Claude-Konto + Strategie-Labor</small></span></button>
+  </div>
 </header>
 <main>
   <div class="page" id="p-home">
@@ -211,7 +226,6 @@ section .tot span{color:var(--mut)}
     </section>
   </div>
   <div class="page" id="p-trading" hidden>
-    <div class="seg" id="tsel" role="group" aria-label="Strategie wählen"><button data-g="swing" aria-pressed="true">🏆 Swing</button><button data-g="day" aria-pressed="false">⚡ Daytrading</button><button data-g="lab" aria-pressed="false">🔬 Labor</button></div>
     <div class="vm" id="tsel-note" style="margin:2px 2px 0"></div>
     <div class="tot">
       <div><b id="tr-eq">–</b><span id="tr-eql">💰 Kontowert</span></div>
@@ -226,7 +240,7 @@ section .tot span{color:var(--mut)}
       <div id="sw-pos"></div>
       <details class="tr-r" style="margin-top:10px"><summary><span class="tr-n">?</span><span class="tr-nm">Warum ins Plus? Regeln & Test</span><span></span></summary><div class="tr-d" id="sw-why"></div></details>
     </section>
-    <section data-g="lab"><h2>Strategie-Labor (Daytrading)</h2>
+    <section data-g="day"><h2>Strategie-Labor (Daytrading)</h2>
       <div class="tr-find" id="tr-find">Lade Auswertung …</div>
       <div class="vm" id="tr-note"></div>
       <div class="seg" id="lmode" role="group" aria-label="Gebühren"><button data-l="net" aria-pressed="true">💸 Mit Gebühren</button><button data-l="gross" aria-pressed="false">🔬 Vor Gebühren</button></div>
@@ -255,7 +269,7 @@ section .tot span{color:var(--mut)}
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612032001";
+const APP_VERSION="202612032003";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -266,7 +280,7 @@ function toast(t){const e=$('toast');e.textContent=t;e.style.display='block';cle
 const TITLES={home:'Übersicht',videos:'Videos',plan:'To-dos & Plan',trading:'Trading (Spielgeld)',steuer:'Steuerung'};
 function show(p){if(!TITLES[p])p='home';document.querySelectorAll('.page').forEach(e=>e.hidden=e.id!=='p-'+p);
   document.querySelectorAll('.tabs a').forEach(a=>a.setAttribute('aria-current',a.dataset.p===p?'page':'false'));
-  $('ptitle').textContent=TITLES[p];window.scrollTo(0,0);if(p==='trading'){if(window.trLoad)window.trLoad()}else if(window.lumRender)window.lumRender()}
+  $('ptitle').textContent=TITLES[p];window.scrollTo(0,0);$('tmbtn').hidden=p!=='trading';if(p!=='trading')$('tmenu').hidden=true;if(p==='trading'){if(window.trLoad)window.trLoad()}else if(window.lumRender)window.lumRender()}
 window.addEventListener('hashchange',()=>show(location.hash.replace("#seite-","")));
 show(location.hash.replace("#seite-",""));
 let DATA=null,SORT='neu';
@@ -429,25 +443,22 @@ window.trLoad=function(force){if(!force&&Date.now()-TLAST<60000&&TD){trRender();
     TD={account:r[0],positions:r[1]||[],trades:r[2]||[],equity:r[3]||[],runs:r[4]||[],reports:r[5]||[],prices:r[6],lab:r[7],labToday:r[8],swing:{bt:r[9],account:r[10],positions:r[11]||[],trades:r[12]||[],pending:r[13]||[],signals:r[14]}};
     if(!r[0]){$('tr-find').textContent='Trading-Daten konnten nicht geladen werden.';return}trRender()})};
 
-let TSEL='swing';try{TSEL=localStorage.getItem('tsel')||'swing'}catch(e){}
-const TNOTE={swing:'Automatisch, ohne Claude: hält Trends über Wochen. Im Test 2023–heute im Plus.',day:'Claude handelt 1× pro Börsentag um 15:40, die Automatik prüft Stops. Wegen der Gebühren bisher schwierig.',lab:'14 Daytrading-Strategien im Vergleich – Rangliste mit und ohne Gebühren.'};
+let TSEL='swing';try{TSEL=localStorage.getItem('tsel')||'swing'}catch(e){}if(TSEL!=='day')TSEL='swing';
+const TNOTE={swing:'Automatisch, ohne Claude: hält Trends über Wochen. Im Test 2023–heute im Plus.',day:'Claude handelt 1× pro Börsentag um 15:40, die Automatik prüft Stops. Darunter das Labor mit 14 Strategien.'};
+function tmClose(){$('tmenu').hidden=true;$('tmbtn').setAttribute('aria-expanded','false')}
 function tselApply(){document.querySelectorAll('#p-trading section[data-g]').forEach(e=>e.hidden=e.dataset.g!==TSEL);
-  document.querySelectorAll('#tsel button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g===TSEL));
+  document.querySelectorAll('#tmenu button').forEach(b=>b.setAttribute('aria-checked',b.dataset.g===TSEL));
+  $('tmlabel').textContent=TSEL==='swing'?'🏆 Swing-Strategie':'⚡ Daytrading';
   $('tsel-note').textContent=TNOTE[TSEL];
   const D=TD;if(!D)return;
-  if(TSEL==='swing'){const a=(D.swing||{}).account||{equity:1000},t=(D.swing||{}).trades||[];
-    $('tr-eq').textContent=Math.round(a.equity).toLocaleString('de-CH');$('tr-chg').textContent=pm(a.equity-1000);
-    $('tr-win').textContent=t.length?Math.round(t.filter(x=>x.pnl>0).length/t.length*100)+' %':'–';
-    $('tr-eql').textContent='💰 Swing-Konto';$('tr-chgl').textContent='📈 seit Start';$('tr-winl').textContent='🎯 Treffer'}
-  else if(TSEL==='day'){const a=D.account||{},T=D.trades||[],eq=Number(a.equity??1000);
-    $('tr-eq').textContent=Math.round(eq).toLocaleString('de-CH');$('tr-chg').textContent=pm(eq-1000);
-    $('tr-win').textContent=T.length?Math.round(T.filter(t=>t.pnl>0).length/T.length*100)+' %':'–';
-    $('tr-eql').textContent='💰 Daytrading-Konto';$('tr-chgl').textContent='📈 seit Start';$('tr-winl').textContent='🎯 Treffer'}
-  else{const L=D.lab;if(L){const n=L.strategies.reduce((s,x)=>s+(x.backtest.n||0),0),bf=L.strategies.find(x=>x.id===L.rankingBeforeFees[0]),pl=L.strategies.filter(x=>x.backtest.net>0).length;
-    $('tr-eq').textContent=String(L.strategies.length);$('tr-eql').textContent='🧪 Strategien';
-    $('tr-chg').textContent=n.toLocaleString('de-CH');$('tr-chgl').textContent='🔁 Test-Trades';
-    $('tr-win').textContent=pl+'/'+L.strategies.length;$('tr-winl').textContent='✅ im Plus (netto)'}}}
-document.querySelectorAll('#tsel button').forEach(b=>b.addEventListener('click',()=>{TSEL=b.dataset.g;try{localStorage.setItem('tsel',TSEL)}catch(e){}tselApply();window.scrollTo(0,0)}));
+  const acc=TSEL==='swing'?((D.swing||{}).account||{equity:1000}):(D.account||{equity:1000}),T=TSEL==='swing'?((D.swing||{}).trades||[]):(D.trades||[]),eq=Number(acc.equity??1000);
+  $('tr-eq').textContent=Math.round(eq).toLocaleString('de-CH');$('tr-chg').textContent=pm(eq-1000);
+  $('tr-win').textContent=T.length?Math.round(T.filter(x=>x.pnl>0).length/T.length*100)+' %':'–';
+  $('tr-eql').textContent=TSEL==='swing'?'💰 Swing-Konto':'💰 Daytrading-Konto'}
+$('tmbtn').addEventListener('click',e=>{e.stopPropagation();const o=$('tmenu').hidden;$('tmenu').hidden=!o;$('tmbtn').setAttribute('aria-expanded',String(o));if(o)$('tmenu').querySelector('[aria-checked=true]').focus()});
+document.querySelectorAll('#tmenu button').forEach(b=>b.addEventListener('click',()=>{TSEL=b.dataset.g;try{localStorage.setItem('tsel',TSEL)}catch(e){}tmClose();tselApply();window.scrollTo(0,0)}));
+document.addEventListener('click',e=>{if(!$('tmenu').hidden&&!$('tmenu').contains(e.target))tmClose()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('tmenu').hidden){tmClose();$('tmbtn').focus()}});
 tselApply();
 document.querySelectorAll('#lmode button').forEach(b=>b.addEventListener('click',()=>{TMODE=b.dataset.l;
   document.querySelectorAll('#lmode button').forEach(x=>x.setAttribute('aria-pressed',x===b));trRender()}));
