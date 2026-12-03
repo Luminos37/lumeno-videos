@@ -232,6 +232,9 @@ header{overflow:visible!important}
       <div><b id="tr-chg">–</b><span id="tr-chgl">📈 seit Start</span></div>
       <div><b id="tr-win">–</b><span id="tr-winl">🎯 Treffer</span></div>
     </div>
+    <section data-g="swing"><h2>📝 Zusammenfassung</h2>
+      <div class="tr-d" id="sum-txt" style="color:var(--ink);font-size:14.5px;gap:10px"></div>
+    </section>
     <section data-g="swing"><h2>🏆 Optimierte Strategie (Swing)</h2>
       <div class="tr-find" id="sw-find">Lade …</div>
       <div class="kg" id="sw-kg"></div>
@@ -276,7 +279,7 @@ header{overflow:visible!important}
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612032010";
+const APP_VERSION="202612032014";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -370,7 +373,7 @@ const chf=v=>v==null||isNaN(v)?'–':Number(v).toLocaleString('de-CH',{minimumFr
 const pm=v=>(Number(v)>=0?'+':'')+chf(v);
 const cl=v=>Number(v)>=0?'pos':'neg';
 const tm=v=>{const d=new Date(typeof v==='number'?v*1000:v);return isNaN(d)?'':d.toLocaleString('de-CH',{timeZone:'Europe/Zurich',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})};
-function trRender(){const D=TD;if(!D)return;try{swRender()}catch(e){console.error(e)}try{mcRender()}catch(e){console.error(e)}setTimeout(tselApply,0);
+function trRender(){const D=TD;if(!D)return;try{swRender()}catch(e){console.error(e)}try{mcRender()}catch(e){console.error(e)}try{sumRender()}catch(e){console.error(e)}setTimeout(tselApply,0);
   const a=D.account||{},T=D.trades||[],eq=Number(a.equity??1000),d=eq-1000;
   $('tr-eq').textContent=Math.round(eq).toLocaleString('de-CH');$('tr-chg').textContent=pm(d);
   $('tr-win').textContent=T.length?Math.round(T.filter(t=>t.pnl>0).length/T.length*100)+' %':'–';
@@ -455,6 +458,19 @@ function mcRender(){const M=TD&&TD.swing&&TD.swing.mc;if(!M){$('mc-find').textCo
   $('mc-hist').innerHTML=bins.map((b,i)=>`<div class="cr"><div class="cl">${b[2]} CHF</div><div class="br"><div class="bf" style="width:${Math.max(1.5,cnt[i]/mx*100)}%;background:${b[1]<=0?'#d6453d':'var(--teal)'}"></div><em>${cnt[i]} Durchläufe</em></div></div>`).join('');
   $('mc-note').textContent=`So gerechnet: 100 zufällige Startdaten zwischen 2016 und Aug. 2026. Jeder Durchlauf startet mit 1'000 CHF ohne Position, die Strategie sieht nur die Kurse bis zum jeweiligen Tag und handelt nach ihren festen Regeln; nach 4 Monaten wird alles verkauft. Gebühren eingerechnet. Vergleich kaufen & halten (gleich verteilt): Ø ${f(S.bhMean)} CHF, ${S.bhPos}/100 im Plus, schlechtester ${f(S.bhWorst)} CHF; die Strategie war in ${S.beatBH} von 100 Fällen besser. Achtung: Die Regeln wurden mit Daten 2015–2022 gewählt. In den ${S.oosN} Durchläufen ab 2023 (echter Test) war der Schnitt ${f(S.oosMean)} CHF, davor ${f(S.isMean)} CHF. Der Durchschnitt wird von wenigen grossen Krypto-Trends hochgezogen – der Median ist realistischer.`;
   $('mc-list').innerHTML=R.map(r=>`<div class="row"><span>${r.start.split('-').reverse().join('.')} → ${r.end.split('-').reverse().join('.')}${r.oos?' · Test':''}</span><span><b class="${cl(r.pnl)}">${f(r.pnl)}</b> <small class="vm">(${r.trades} Tr. · halten ${f(r.bh)})</small></span></div>`).join('');
+}
+
+function sumRender(){const W=TD&&TD.swing;if(!W||!W.bt)return;const B=W.bt,M=(W.mc||{}).summary,f=v=>(v>=0?'+':'')+Math.round(v).toLocaleString('de-CH');
+  const L=[
+   ['💡 Idee','Die Strategie folgt Trends: Wenn ein Kurs stark steigt, steigt er oft noch eine Weile weiter. Sie steigt erst ein, wenn ein Aufwärtstrend klar ist, und aus, sobald er bricht.'],
+   ['🟢 Kaufen','Tagesschluss über dem Hoch der letzten 55 Tage (Ausbruch) und über dem 200-Tage-Durchschnitt (langfristiger Aufwärtstrend).'],
+   ['🔴 Verkaufen','Tagesschluss unter dem Tief der letzten 10 Tage – Gewinne laufen lassen, Verluste früh begrenzen.'],
+   ['📏 Regeln','Max. 2 Positionen, je die Hälfte des Kontos, nur kaufen. Märkte: SPY, QQQ, Apple, Tesla, BTC, ETH. Läuft automatisch ohne Claude.'],
+   ['💸 Warum Plus statt Minus','Beim Daytrading sind die Bewegungen pro Trade kleiner als die Gebühren (ca. 1.80 CHF pro Trade). Bei Trends über rund einen Monat sind die Bewegungen viel grösser und es gibt nur wenige Trades.'],
+   ['🧪 Test',`Regeln gewählt mit 2015–2022, geprüft 2023–heute: aus 1'000 wurden ${B.test.end.toLocaleString('de-CH')} CHF (${B.test.trades} Trades, max. Rückgang ${B.test.maxDD} %). Kaufen & halten: ${B.test.buyHold.toLocaleString('de-CH')} CHF.`]];
+  if(M)L.push(['🎲 4-Monats-Simulation',`100 zufällige Zeiträume 2016–2026: im Schnitt ${f(M.mean)} CHF, Median ${f(M.median)} CHF, ${M.posShare}/100 im Plus, schlechtester ${f(M.worst)} CHF (kaufen & halten: Ø ${f(M.bhMean)}, schlechtester ${f(M.bhWorst)}). Ab 2023 (echter Test) Ø ${f(M.oosMean)} CHF.`]);
+  L.push(['⚠️ Ehrlich','Der Durchschnitt wird von wenigen grossen Krypto-Trends hochgezogen – realistisch eher der tiefere Wert. Etwa jeder dritte 4-Monats-Zeitraum endet im Minus. Oft wartet die Strategie wochenlang ohne Position. Vergangene Ergebnisse sind keine Garantie – das Live-Konto zeigt, ob es weiter funktioniert.']);
+  $('sum-txt').innerHTML=L.map(([h,t])=>`<span><b>${h}</b><br>${esc(t)}</span>`).join('');
 }
 window.trLoad=function(force){if(!force&&Date.now()-TLAST<60000&&TD){trRender();return}TLAST=Date.now();
   const F=['account','positions','trades','equity','runs','reports','prices','lab/results','lab/today','swing/backtest','swing/account','swing/positions','swing/trades','swing/pending','swing/signals','swing/montecarlo'];
