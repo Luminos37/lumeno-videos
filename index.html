@@ -216,7 +216,15 @@ section .tot span{color:var(--mut)}
       <div><b id="tr-chg">–</b><span>📈 seit Start</span></div>
       <div><b id="tr-win">–</b><span>🎯 Treffer</span></div>
     </div>
-    <section><h2>Strategie-Labor</h2>
+    <section><h2>🏆 Optimierte Strategie (Swing)</h2>
+      <div class="tr-find" id="sw-find">Lade …</div>
+      <div class="kg" id="sw-kg"></div>
+      <div id="sw-chart" role="img" aria-label="Test 2023 bis heute: Kontowert der optimierten Strategie"></div>
+      <div class="vm" id="sw-cnote"></div>
+      <div id="sw-pos"></div>
+      <details class="tr-r" style="margin-top:10px"><summary><span class="tr-n">?</span><span class="tr-nm">Warum ins Plus? Regeln & Test</span><span></span></summary><div class="tr-d" id="sw-why"></div></details>
+    </section>
+    <section><h2>Strategie-Labor (Daytrading)</h2>
       <div class="tr-find" id="tr-find">Lade Auswertung …</div>
       <div class="vm" id="tr-note"></div>
       <div class="seg" id="lmode" role="group" aria-label="Gebühren"><button data-l="net" aria-pressed="true">💸 Mit Gebühren</button><button data-l="gross" aria-pressed="false">🔬 Vor Gebühren</button></div>
@@ -245,7 +253,7 @@ section .tot span{color:var(--mut)}
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612021938";
+const APP_VERSION="202612031955";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -339,7 +347,7 @@ const chf=v=>v==null||isNaN(v)?'–':Number(v).toLocaleString('de-CH',{minimumFr
 const pm=v=>(Number(v)>=0?'+':'')+chf(v);
 const cl=v=>Number(v)>=0?'pos':'neg';
 const tm=v=>{const d=new Date(typeof v==='number'?v*1000:v);return isNaN(d)?'':d.toLocaleString('de-CH',{timeZone:'Europe/Zurich',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})};
-function trRender(){const D=TD;if(!D)return;
+function trRender(){const D=TD;if(!D)return;try{swRender()}catch(e){console.error(e)}
   const a=D.account||{},T=D.trades||[],eq=Number(a.equity??1000),d=eq-1000;
   $('tr-eq').textContent=Math.round(eq).toLocaleString('de-CH');$('tr-chg').textContent=pm(d);
   $('tr-win').textContent=T.length?Math.round(T.filter(t=>t.pnl>0).length/T.length*100)+' %':'–';
@@ -387,10 +395,36 @@ function trRender(){const D=TD;if(!D)return;
   $('tr-runs').innerHTML=RE.map(r=>`<details class="tr-r"><summary><span class="tr-n">📋</span><span class="tr-nm">Wochenbericht ${esc(r.week)}</span><span class="tr-v ${cl(r.pnl)}">${pm(r.pnl)}</span></summary><div class="tr-d" style="white-space:pre-wrap">${esc(r.text)}</div></details>`).join('')+
     RU.map(r=>`<details class="tr-r"><summary><span class="tr-n">🕒</span><span class="tr-nm">${esc(r.title)}<small>${tm(r.time)}</small></span><span></span></summary><div class="tr-d" style="white-space:pre-wrap">${esc(r.summary)}</div></details>`).join('')||'<div class="vm">Noch keine Läufe.</div>';
 }
+
+function swRender(){const S=TD&&TD.swing;if(!S||!S.bt){$('sw-find').textContent='Wird eingerichtet …';return}
+  const B=S.bt,a=S.account||{equity:1000},te=B.test,tr=B.train;
+  $('sw-find').textContent=`Getestet 2023–heute: aus 1'000 CHF wurden ${te.end.toLocaleString('de-CH')} CHF (${pm((te.end/te.start-1)*100).replace(/\.\d\d$/,'')} %).`;
+  $('sw-kg').innerHTML=[['💰','Konto live',Math.round(a.equity).toLocaleString('de-CH')],['📈','seit Start',pm(a.equity-1000)],['🔁','Trades live',String((S.trades||[]).length)],
+    ['🧪','Test-Rückgang max.',te.maxDD+' %'],['🎯','Treffer Test',te.win+' %'],['💸','Gebühren Test',te.fees+' CHF']].map(([i,l,v])=>`<div><span>${i}</span><b>${esc(v)}</b><em>${l}</em></div>`).join('');
+  const C=(B.testCurve||[]).map(x=>[new Date(x[0]).getTime(),Number(x[1])]);
+  if(C.length>1){const W=340,H=150,Lp=40,R=10,Tp=10,Bm=20,vs=C.map(c=>c[1]).concat(1000),lo=Math.min(...vs),hi=Math.max(...vs),t0=C[0][0],t1=C[C.length-1][0];
+    const x=t=>Lp+(W-Lp-R)*(t-t0)/(t1-t0||1),y=v=>Tp+(H-Tp-Bm)*(1-(v-lo)/((hi-lo)||1));
+    let g='';[lo,(lo+hi)/2,hi].forEach(v=>g+=`<line x1="${Lp}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" class="gl"/><text x="${Lp-5}" y="${y(v)+3}" text-anchor="end" class="ax">${Math.round(v)}</text>`);
+    const pts=C.map(c=>x(c[0]).toFixed(1)+','+y(c[1]).toFixed(1)).join(' ');
+    g+=`<line x1="${Lp}" x2="${W-R}" y1="${y(1000)}" y2="${y(1000)}" stroke="var(--acc)" stroke-dasharray="4 3"/><polygon fill="var(--teal)" fill-opacity=".12" points="${x(t0)},${H-Bm} ${pts} ${x(t1)},${H-Bm}"/><polyline fill="none" stroke="var(--teal)" stroke-width="2.5" points="${pts}"/>`;
+    g+=`<text x="${Lp}" y="${H-4}" class="ax">${new Date(t0).getFullYear()}</text><text x="${W-R}" y="${H-4}" text-anchor="end" class="ax">${new Date(t1).getFullYear()}</text>`;
+    $('sw-chart').innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg>`}
+  $('sw-cnote').textContent=`Kurve: Test mit Daten, die bei der Auswahl nicht benutzt wurden. Zum Vergleich: einfach kaufen & halten (gleich verteilt) hätte in derselben Zeit ${te.buyHold.toLocaleString('de-CH')} CHF ergeben – die Strategie verdient weniger, verkauft aber bei Abwärtstrends.`;
+  const P=S.positions||[],Q=S.pending||[],T=[...(S.trades||[])].reverse();
+  $('sw-pos').innerHTML=(Q.length?Q.map(o=>`<div class="tr-t"><b>⏳ ${esc(o.action)} ${esc(o.symbol)}</b> – morgen zur Eröffnung<div class="vm">${esc(o.reason)}</div></div>`).join(''):'')+
+    (P.length?P.map(p=>`<div class="tr-t"><b>${esc(p.symbol)} · Long</b> <span class="vm">seit ${tm(p.entryTime)}</span><div class="vm">Einstieg ${esc(p.entry)} · Einsatz ${chf(p.sizeChf)} CHF</div><div class="vm">${esc(p.reason)}</div></div>`).join(''):'<div class="tr-t vm">Gerade keine Position – die Strategie wartet auf einen Ausbruch (das ist normal, oft wochenlang).</div>')+
+    T.slice(0,10).map(t=>`<div class="tr-t"><div class="row" style="border:0;padding:0"><b>${esc(t.symbol)}</b><b class="${cl(t.pnl)}">${pm(t.pnl)}</b></div><div class="vm">${tm(t.entryTime)} → ${tm(t.exitTime)} · ${esc(t.exitReason)}</div></div>`).join('');
+  const sig=(S.signals||{}).markets||{};
+  $('sw-why').innerHTML=`<span><b>Warum Daytrading ins Minus geht:</b> ${esc(B.why)}</span><span>${esc(B.intraday)}</span><span><b>Regeln:</b> ${esc(B.rules)}</span><span><b>Wie gefunden:</b> ${esc(B.search)}</span>
+    <span><b>Training ${esc(tr.period)}:</b> 1'000 → ${tr.end.toLocaleString('de-CH')} CHF, ${tr.trades} Trades, max. Rückgang ${tr.maxDD} % (kaufen & halten: ${tr.buyHold.toLocaleString('de-CH')})</span>
+    <span><b>Test ${esc(te.period)}:</b> 1'000 → ${te.end.toLocaleString('de-CH')} CHF, ${te.trades} Trades, max. Rückgang ${te.maxDD} % (kaufen & halten: ${te.buyHold.toLocaleString('de-CH')})</span>
+    <span>Vergangene Ergebnisse sind keine Garantie. Das Live-Konto zeigt, ob es auch ab jetzt funktioniert.</span>`+
+    (Object.keys(sig).length?`<span><b>Heutige Lage:</b> ${Object.entries(sig).map(([k,v])=>typeof v==='object'?`${esc(k)} ${v.close} (Kauf über ${v.hoch55}, Verkauf unter ${v.tief10})`:esc(k)+': '+esc(v)).join(' · ')}</span>`:'');
+}
 window.trLoad=function(force){if(!force&&Date.now()-TLAST<60000&&TD){trRender();return}TLAST=Date.now();
-  const F=['account','positions','trades','equity','runs','reports','prices','lab/results','lab/today'];
+  const F=['account','positions','trades','equity','runs','reports','prices','lab/results','lab/today','swing/backtest','swing/account','swing/positions','swing/trades','swing/pending','swing/signals'];
   Promise.all(F.map(f=>fetch(TR+f+'.json?t='+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null))).then(r=>{
-    TD={account:r[0],positions:r[1]||[],trades:r[2]||[],equity:r[3]||[],runs:r[4]||[],reports:r[5]||[],prices:r[6],lab:r[7],labToday:r[8]};
+    TD={account:r[0],positions:r[1]||[],trades:r[2]||[],equity:r[3]||[],runs:r[4]||[],reports:r[5]||[],prices:r[6],lab:r[7],labToday:r[8],swing:{bt:r[9],account:r[10],positions:r[11]||[],trades:r[12]||[],pending:r[13]||[],signals:r[14]}};
     if(!r[0]){$('tr-find').textContent='Trading-Daten konnten nicht geladen werden.';return}trRender()})};
 document.querySelectorAll('#lmode button').forEach(b=>b.addEventListener('click',()=>{TMODE=b.dataset.l;
   document.querySelectorAll('#lmode button').forEach(x=>x.setAttribute('aria-pressed',x===b));trRender()}));
