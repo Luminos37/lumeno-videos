@@ -248,11 +248,78 @@ button{background:#111113;color:var(--ink);border-color:#2a2a2e}
 .seg button[aria-pressed=true] .ico,.chat .ico,.tr-tag .ico{color:inherit}
 .page>.tot span .ico{color:var(--gold2)}
 #tmenu .ti .ico{width:24px;height:24px}
+
+/* ===== Royal-Update 03.12.: Krone, Gold-Animationen, Knöpfe ===== */
+html,body{overflow-x:clip}
+.rx-hero{display:flex;justify-content:center;margin:6px 0 -6px}
+.rx-hero svg{width:min(240px,62vw);height:auto;filter:drop-shadow(0 6px 18px rgba(212,175,55,.28))}
+.st-hi{text-align:center;font-size:24px;background:linear-gradient(180deg,#fff,#f3e2a0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.st-grp{display:flex;align-items:center;gap:10px;justify-content:center;text-align:center}
+.st-grp::before,.st-grp::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(212,175,55,.7))}
+.st-grp::after{background:linear-gradient(90deg,rgba(212,175,55,.7),transparent)}
+/* Karten: Gold-Rahmen, Ecken-Ornamente, Glanz */
+.st-card{overflow:hidden;isolation:isolate;border:1px solid rgba(212,175,55,.28)!important;transition:transform .35s cubic-bezier(.2,1.4,.4,1),border-color .25s,box-shadow .25s;-webkit-tap-highlight-color:transparent}
+.st-card::before{content:"";position:absolute;inset:7px;border-radius:18px;pointer-events:none;z-index:-1;
+ background:
+ linear-gradient(#d4af37,#d4af37) top left/16px 1.5px no-repeat,linear-gradient(#d4af37,#d4af37) top left/1.5px 14px no-repeat,
+ linear-gradient(#d4af37,#d4af37) top right/14px 1.5px no-repeat,linear-gradient(#d4af37,#d4af37) top right/1.5px 14px no-repeat,
+ linear-gradient(#d4af37,#d4af37) bottom left/14px 1.5px no-repeat,linear-gradient(#d4af37,#d4af37) bottom left/1.5px 14px no-repeat,
+ linear-gradient(#d4af37,#d4af37) bottom right/14px 1.5px no-repeat,linear-gradient(#d4af37,#d4af37) bottom right/1.5px 14px no-repeat;opacity:.9}
+.st-card::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;pointer-events:none;background:linear-gradient(100deg,transparent,rgba(255,240,180,.16),transparent);transform:skewX(-18deg)}
+.st-card:active{transform:scale(.955)!important;transition-duration:.12s}
+.st-card b{background:linear-gradient(180deg,#fff 30%,#f3e2a0);-webkit-background-clip:text;background-clip:text;color:transparent}
+/* Gold-Knöpfe mit Glanzstreifen */
+.st-go,.chat,.seg button[aria-pressed=true]{position:relative;overflow:hidden;isolation:isolate}
+.st-go{display:inline-flex;align-items:center;gap:6px;border:1px solid #fff0b4;box-shadow:0 8px 18px -10px rgba(212,175,55,.9),inset 0 1px 0 rgba(255,255,255,.6),inset 0 -2px 0 rgba(0,0,0,.18)!important}
+.st-go::after,.chat::after{content:"";position:absolute;top:-20%;bottom:-20%;left:-70%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.75),transparent);transform:skewX(-20deg);pointer-events:none}
+/* alle Knöpfe: Drück-Gefühl */
+button,.lnk,.chat,.tabs a,.st-go{transition:transform .3s cubic-bezier(.2,1.4,.4,1),background-color .2s,box-shadow .2s;-webkit-tap-highlight-color:transparent}
+button:active,.lnk:active,.chat:active{transform:scale(.96);transition-duration:.1s}
+.lnk{position:relative;overflow:hidden;border-color:rgba(212,175,55,.3)!important}
+.lnk::after{content:"›";margin-left:auto;font-size:22px;color:var(--gold);transition:transform .25s}
+.lnk:active::after{transform:translateX(4px)}
+/* Gold-Welle beim Antippen */
+.rx-rip{position:absolute;border-radius:50%;pointer-events:none;transform:translate(-50%,-50%) scale(0);background:radial-gradient(circle,rgba(255,240,180,.55),rgba(212,175,55,.25) 45%,transparent 70%);animation:rxrip .6s ease-out forwards;z-index:5}
+@keyframes rxrip{to{transform:translate(-50%,-50%) scale(1);opacity:0}}
+/* Untere Leiste: Gold-Punkt beim aktiven Tab */
+.tabs a{position:relative}
+.tabs a[aria-current=page]{box-shadow:none!important;background:linear-gradient(180deg,#232326,#18181b)!important}
+.tabs a[aria-current=page]::before{content:"";position:absolute;bottom:5px;left:50%;width:18px;height:3px;margin-left:-9px;border-radius:3px;background:linear-gradient(90deg,#a8842a,#f3e2a0,#a8842a);box-shadow:0 0 10px rgba(212,175,55,.8)}
+.tabs a:active{transform:scale(.9)}
+/* Abschnitte: Raute statt Balken */
+h2::before{width:9px!important;height:9px!important;border-radius:1px!important;transform:rotate(45deg);box-shadow:0 0 8px rgba(212,175,55,.6);flex:none}
+section{border-color:#2a2620!important}
+header{border-bottom:1px solid transparent!important;background-image:linear-gradient(160deg,#000 0%,#141416 55%,#1f1f22 100%),linear-gradient(90deg,transparent,#d4af37,#fff0b4,#d4af37,transparent)!important;background-origin:border-box!important;background-clip:padding-box,border-box!important}
+@media (prefers-reduced-motion:no-preference){
+ .st-go::after,.chat::after{animation:rxsh 4.2s ease-in-out infinite}
+ .st-two>.st-card:nth-child(2) .st-go::after{animation-delay:.7s}.st-wide .st-go::after{animation-delay:1.4s}.st-big .st-go::after{animation-delay:2.1s}
+ @keyframes rxsh{0%,62%{left:-70%}85%,100%{left:130%}}
+ .st-card:hover::after,.st-card:focus-visible::after,.st-card.rx-on::after{animation:rxcard .8s ease-out}
+ @keyframes rxcard{from{left:-60%}to{left:130%}}
+ .st-card:hover .st-go,.st-card.rx-on .st-go{transform:translateX(3px)}
+ .rx-shine{animation:rxcrown 5s ease-in-out infinite}
+ @keyframes rxcrown{0%,55%{transform:skewX(-20deg) translateX(0)}80%,100%{transform:skewX(-20deg) translateX(320px)}}
+ .rx-tw path{transform-box:fill-box;transform-origin:center;animation:rxtw 2.6s ease-in-out infinite}
+ .rx-tw path:nth-child(2){animation-delay:.9s}.rx-tw path:nth-child(3){animation-delay:1.7s}
+ @keyframes rxtw{0%,100%{opacity:.2;transform:scale(.5)}50%{opacity:1;transform:scale(1)}}
+ .rx-rays{animation:rxray 3.5s ease-in-out infinite}@keyframes rxray{50%{opacity:1}}
+ .rx-hero svg{animation:rxin .7s cubic-bezier(.2,1.3,.4,1) both}
+ @keyframes rxin{from{opacity:0;transform:translateY(-10px) scale(.85)}}
+ body:not(.on-start) .page:not([hidden]){animation:rxpage .35s ease-out both}
+ @keyframes rxpage{from{opacity:0;transform:translateY(8px)}}
+ #p-start:not([hidden]) .st-card{animation:rxcardin .55s cubic-bezier(.2,1.2,.4,1) both}
+ #p-start:not([hidden]) .st-two .st-card:nth-child(2){animation-delay:.07s}#p-start:not([hidden]) .st-wide{animation-delay:.14s}#p-start:not([hidden]) .st-big{animation-delay:.21s}#p-start:not([hidden]) .st-mini{animation-delay:.28s}
+ @keyframes rxcardin{from{opacity:0;transform:translateY(16px) scale(.97)}}
+ .tabs a[aria-current=page] .ico{animation:rxpop .45s cubic-bezier(.2,1.6,.4,1)}
+ @keyframes rxpop{40%{transform:scale(1.25) translateY(-2px)}}
+ .brand svg{animation:rxglow 4s ease-in-out infinite}
+ @keyframes rxglow{50%{filter:drop-shadow(0 2px 12px rgba(212,175,55,.7))}}
+}
 </style>
 </head>
 <body>
 <header id="top">
-  <a class="brand" href="#seite-start" aria-label="Zum Startmenü"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e7a1"/><stop offset=".4" stop-color="#d4af37"/><stop offset=".6" stop-color="#fff0b4"/><stop offset="1" stop-color="#a8842a"/></linearGradient></defs><circle cx="32" cy="32" r="29" fill="#0a0a0b" stroke="url(#lg)" stroke-width="2.2"/><circle cx="32" cy="32" r="25" fill="none" stroke="url(#lg)" stroke-width=".8"/><path d="M32 6.5l1.6 2.6-1.6 2.6-1.6-2.6z M32 52.3l1.6 2.6-1.6 2.6-1.6-2.6z" fill="url(#lg)"/><text x="32" y="43" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-weight="700" font-size="30" fill="url(#lg)">T</text></svg><span class="bn">Thronn</span></a>
+  <a class="brand" href="#seite-start" aria-label="Zum Startmenü"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset=".35" stop-color="#d4af37"/><stop offset=".6" stop-color="#fff0b4"/><stop offset="1" stop-color="#a8842a"/></linearGradient></defs><circle cx="32" cy="32" r="29" fill="#0a0a0b" stroke="url(#lg)" stroke-width="2.2"/><circle cx="32" cy="32" r="25" fill="none" stroke="url(#lg)" stroke-width=".8"/><path d="M19 23 L22.5 12.5 L27.5 18 L32 9.5 L36.5 18 L41.5 12.5 L45 23 Z" fill="url(#lg)"/><rect x="19" y="23.6" width="26" height="2.6" rx="1.2" fill="url(#lg)"/><circle cx="32" cy="9" r="1.7" fill="#fff6d0"/><circle cx="22.4" cy="12" r="1.3" fill="#fff6d0"/><circle cx="41.6" cy="12" r="1.3" fill="#fff6d0"/><text x="32" y="51" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-weight="700" font-size="24" fill="url(#lg)">T</text></svg><span class="bn">Thronn</span></a>
   <h1 id="ptitle" style="margin-top:10px">Übersicht</h1>
   <div class="sub" id="stand">Lade Daten …</div>
   <button id="tmbtn" hidden aria-haspopup="true" aria-expanded="false" aria-controls="tmenu"><span id="tmlabel">🏆 Swing-Strategie</span> ▾</button>
@@ -265,6 +332,17 @@ button{background:#111113;color:var(--ink);border-color:#2a2a2e}
 </header>
 <main>
   <div class="page" id="p-start" hidden>
+    <div class="rx-hero" aria-hidden="true"><svg viewBox="0 0 240 110"><defs><linearGradient id="rxg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset=".45" stop-color="#d4af37"/><stop offset=".7" stop-color="#f7e7a1"/><stop offset="1" stop-color="#8a6a1c"/></linearGradient><radialGradient id="rxh" cx=".5" cy=".55" r=".5"><stop offset="0" stop-color="#d4af37" stop-opacity=".35"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient><linearGradient id="rxs" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="rxc"><path d="M78 78 L68 34 L95 56 L120 20 L145 56 L172 34 L162 78 Z"/><rect x="76" y="80" width="88" height="12" rx="4"/></clipPath></defs>
+<ellipse cx="120" cy="60" rx="115" ry="52" fill="url(#rxh)"/>
+<g class="rx-rays" stroke="url(#rxg)" stroke-width="1.2" stroke-linecap="round" opacity=".55"><path d="M120 6 v8"/><path d="M84 12 l4 7"/><path d="M156 12 l-4 7"/><path d="M56 30 l7 4"/><path d="M184 30 l-7 4"/></g>
+<path d="M78 78 L68 34 L95 56 L120 20 L145 56 L172 34 L162 78 Z" fill="url(#rxg)" stroke="#6b5216" stroke-width="1"/>
+<rect x="76" y="80" width="88" height="12" rx="4" fill="url(#rxg)" stroke="#6b5216" stroke-width="1"/>
+<g fill="#0a0a0b"><circle cx="98" cy="86" r="2.6"/><circle cx="142" cy="86" r="2.6"/></g><path d="M120 81.5 l4.5 4.5 -4.5 4.5 -4.5 -4.5z" fill="#0a0a0b"/>
+<g fill="#fff6d0"><circle cx="68" cy="33" r="4"/><circle cx="172" cy="33" r="4"/><circle cx="120" cy="18" r="5"/></g>
+<path d="M120 46 l6 9 -6 9 -6 -9z" fill="#0a0a0b" stroke="#fff3c4" stroke-width="1"/>
+<g clip-path="url(#rxc)"><rect class="rx-shine" x="-60" y="0" width="40" height="110" fill="url(#rxs)" transform="skewX(-20)"/></g>
+<g class="rx-tw" fill="#fff3c4"><path d="M40 70 l1.6 4 4 1.6 -4 1.6 -1.6 4 -1.6 -4 -4 -1.6 4 -1.6z"/><path d="M200 66 l1.3 3.2 3.2 1.3 -3.2 1.3 -1.3 3.2 -1.3 -3.2 -3.2 -1.3 3.2 -1.3z"/><path d="M188 96 l1 2.4 2.4 1 -2.4 1 -1 2.4 -1 -2.4 -2.4 -1 2.4 -1z"/></g>
+</svg></div>
     <div class="st-hi">Wohin möchtest du?</div>
     <div class="st-grp">💰 Geld</div>
     <div class="st-two">
@@ -458,7 +536,7 @@ button{background:#111113;color:var(--ink);border-color:#2a2a2e}
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612032159";
+const APP_VERSION="202612032204";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -818,6 +896,15 @@ document.querySelectorAll('button[data-m]').forEach(b=>b.addEventListener('click
   catch(e){toast(b.dataset.m)}
 }));
 }
+
+/* ===== Royal: Gold-Welle + kurzes Vibrieren beim Antippen ===== */
+document.addEventListener('pointerdown',e=>{const t=e.target.closest('.st-card,.st-go,.chat,.lnk,button,.tabs a');if(!t)return;
+ const c=t.closest('.st-card')||t;const r=c.getBoundingClientRect();if(getComputedStyle(c).position==='static')c.style.position='relative';
+ if(getComputedStyle(c).overflow!=='hidden')c.style.overflow='hidden';
+ const d=Math.max(r.width,r.height)*2.2,i=document.createElement('span');i.className='rx-rip';
+ i.style.cssText=`width:${d}px;height:${d}px;left:${e.clientX-r.left}px;top:${e.clientY-r.top}px`;c.appendChild(i);setTimeout(()=>i.remove(),650);
+ if(c.classList.contains('st-card')){c.classList.add('rx-on');setTimeout(()=>c.classList.remove('rx-on'),800)}
+ try{navigator.vibrate&&navigator.vibrate(8)}catch(_){}},{passive:true});
 </script>
 </body>
 </html>
