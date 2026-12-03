@@ -86,6 +86,11 @@ def reoptimize(days, fx, asof):
         cur = hist[-1]["v"] if hist else BASE
         cur_r = res.get(key(cur), (float("-inf"), [], cur))
         name = dict((x[0], x[1]) for x in lab.STRATS)[sid]
+        for tr_list, v in ((cur_r[1], cur), (best[1], best[2])):
+            for t in tr_list:
+                if "refl" not in t:
+                    bars = days[t["m"]][t["d"]]
+                    t["refl"] = challenge.reflect(t, bars, lab.Day(t["m"], t["d"], bars, ctx[t["m"]][t["d"]], v["r"]).R)
         if not hist or (best[0] > cur_r[0] + HYST and key(best[2]) != key(cur)):
             ch_tr = [t for t in core.load("challenge/trades", []) if t["s"] == sid]
             reason = (f"Letzte {len(win)} Börsentage: alte Regeln {cur_r[0]:+.2f} CHF, neue {best[0]:+.2f} CHF. "

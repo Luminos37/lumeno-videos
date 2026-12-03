@@ -13,7 +13,7 @@
       "trend": true,
       "marketsLabel": "ETH"
      },
-     "reason": "Letzte 40 Börsentage: alte Regeln -15.15 CHF, neue +101.60 CHF. Was falsch lief: 23 von 23 Verlusten gingen sofort gegen uns; bei 9 Trades waren die Gebühren grösser als die Bewegung.",
+     "reason": "Letzte 40 Börsentage: alte Regeln -15.15 CHF, neue +101.60 CHF. Was falsch lief: 8 von 23 Verlusten gingen sofort gegen uns; 2 lagen vorher mind. +1R im Plus; bei 9 Trades waren die Gebühren grösser als die Bewegung.",
      "asof": "2026-12-02"
     }
    ],
@@ -44,7 +44,7 @@
       "trend": false,
       "marketsLabel": "SPY"
      },
-     "reason": "Letzte 40 Börsentage: alte Regeln -67.02 CHF, neue +40.81 CHF. Was falsch lief: 26 von 26 Verlusten gingen sofort gegen uns; bei 12 Trades waren die Gebühren grösser als die Bewegung.",
+     "reason": "Letzte 40 Börsentage: alte Regeln -67.02 CHF, neue +40.81 CHF. Was falsch lief: 9 von 26 Verlusten gingen sofort gegen uns; 4 lagen vorher mind. +1R im Plus; bei 12 Trades waren die Gebühren grösser als die Bewegung.",
      "asof": "2026-12-02"
     }
    ],
@@ -75,7 +75,7 @@
       "trend": true,
       "marketsLabel": "ETH"
      },
-     "reason": "Letzte 40 Börsentage: alte Regeln -99.68 CHF, neue -0.03 CHF. Was falsch lief: 34 von 34 Verlusten gingen sofort gegen uns; bei 25 Trades waren die Gebühren grösser als die Bewegung.",
+     "reason": "Letzte 40 Börsentage: alte Regeln -99.68 CHF, neue -0.03 CHF. Was falsch lief: 11 von 34 Verlusten gingen sofort gegen uns; 8 lagen vorher mind. +1R im Plus; bei 25 Trades waren die Gebühren grösser als die Bewegung.",
      "asof": "2026-12-02"
     }
    ],
@@ -106,7 +106,7 @@
       "trend": false,
       "marketsLabel": "ETH"
      },
-     "reason": "Letzte 40 Börsentage: alte Regeln -103.70 CHF, neue +14.79 CHF. Was falsch lief: 31 von 31 Verlusten gingen sofort gegen uns; bei 16 Trades waren die Gebühren grösser als die Bewegung.",
+     "reason": "Letzte 40 Börsentage: alte Regeln -103.70 CHF, neue +14.79 CHF. Was falsch lief: 11 von 31 Verlusten gingen sofort gegen uns; 7 lagen vorher mind. +1R im Plus; bei 16 Trades waren die Gebühren grösser als die Bewegung.",
      "asof": "2026-12-02"
     }
    ],
@@ -137,7 +137,7 @@
       "trend": true,
       "marketsLabel": "ETH"
      },
-     "reason": "Letzte 40 Börsentage: alte Regeln -114.00 CHF, neue -18.52 CHF. Was falsch lief: 37 von 37 Verlusten gingen sofort gegen uns; bei 31 Trades waren die Gebühren grösser als die Bewegung.",
+     "reason": "Letzte 40 Börsentage: alte Regeln -114.00 CHF, neue -18.52 CHF. Was falsch lief: 20 von 37 Verlusten gingen sofort gegen uns; bei 31 Trades waren die Gebühren grösser als die Bewegung.",
      "asof": "2026-12-02"
     }
    ],
@@ -168,7 +168,7 @@
       "trend": true,
       "marketsLabel": "BTC"
      },
-     "reason": "Letzte 40 Börsentage: alte Regeln -99.40 CHF, neue +2.75 CHF. Was falsch lief: 30 von 30 Verlusten gingen sofort gegen uns; bei 22 Trades waren die Gebühren grösser als die Bewegung.",
+     "reason": "Letzte 40 Börsentage: alte Regeln -99.40 CHF, neue +2.75 CHF. Was falsch lief: 19 von 30 Verlusten gingen sofort gegen uns; bei 22 Trades waren die Gebühren grösser als die Bewegung.",
      "asof": "2026-12-02"
     }
    ],
@@ -199,7 +199,7 @@
       "trend": true,
       "marketsLabel": "ETH"
      },
-     "reason": "Letzte 40 Börsentage: alte Regeln -103.01 CHF, neue -13.35 CHF. Was falsch lief: 31 von 31 Verlusten gingen sofort gegen uns; bei 23 Trades waren die Gebühren grösser als die Bewegung.",
+     "reason": "Letzte 40 Börsentage: alte Regeln -103.01 CHF, neue -13.35 CHF. Was falsch lief: 17 von 31 Verlusten gingen sofort gegen uns; 1 lagen vorher mind. +1R im Plus; bei 23 Trades waren die Gebühren grösser als die Bewegung.",
      "asof": "2026-12-02"
     }
    ],
@@ -230,7 +230,7 @@
       "trend": false,
       "marketsLabel": "ETH"
      },
-     "reason": "Letzte 40 Börsentage: alte Regeln -52.11 CHF, neue +20.57 CHF. Was falsch lief: 20 von 20 Verlusten gingen sofort gegen uns; bei 9 Trades waren die Gebühren grösser als die Bewegung.",
+     "reason": "Letzte 40 Börsentage: alte Regeln -52.11 CHF, neue +20.57 CHF. Was falsch lief: 9 von 20 Verlusten gingen sofort gegen uns; 3 lagen vorher mind. +1R im Plus; bei 9 Trades waren die Gebühren grösser als die Bewegung.",
      "asof": "2026-12-02"
     }
    ],
@@ -261,7 +261,7 @@
       "trend": false,
       "marketsLabel": "krypto"
      },
-     "reason": "Letzte 40 Börsentage: alte Regeln -122.83 CHF, neue +30.57 CHF. Was falsch lief: 27 von 27 Verlusten gingen sofort gegen uns; bei 10 Trades waren die Gebühren grösser als die Bewegung.",
+     "reason": "Letzte 40 Börsentage: alte Regeln -122.83 CHF, neue +30.57 CHF. Was falsch lief: 8 von 27 Verlusten gingen sofort gegen uns; 4 lagen vorher mind. +1R im Plus; bei 10 Trades waren die Gebühren grösser als die Bewegung.",
      "asof": "2026-12-02"
     }
    ],
@@ -292,7 +292,7 @@
       "trend": false,
       "marketsLabel": "ETH"
      },
-     "reason": "Letzte 40 Börsentage: alte Regeln -132.84 CHF, neue -7.26 CHF. Was falsch lief: 31 von 31 Verlusten gingen sofort gegen uns; bei 12 Trades waren die Gebühren grösser als die Bewegung.",
+     "reason": "Letzte 40 Börsentage: alte Regeln -132.84 CHF, neue -7.26 CHF. Was falsch lief: 12 von 31 Verlusten gingen sofort gegen uns; 6 lagen vorher mind. +1R im Plus; bei 12 Trades waren die Gebühren grösser als die Bewegung.",
      "asof": "2026-12-02"
     }
    ],
@@ -323,7 +323,7 @@
       "trend": false,
       "marketsLabel": "BTC"
      },
-     "reason": "Letzte 40 Börsentage: alte Regeln -72.52 CHF, neue -8.93 CHF. Was falsch lief: 31 von 31 Verlusten gingen sofort gegen uns; bei 30 Trades waren die Gebühren grösser als die Bewegung.",
+     "reason": "Letzte 40 Börsentage: alte Regeln -72.52 CHF, neue -8.93 CHF. Was falsch lief: 25 von 31 Verlusten gingen sofort gegen uns; bei 30 Trades waren die Gebühren grösser als die Bewegung.",
      "asof": "2026-12-02"
     }
    ],
@@ -354,7 +354,7 @@
       "trend": false,
       "marketsLabel": "ETH"
      },
-     "reason": "Letzte 40 Börsentage: alte Regeln -99.50 CHF, neue -5.00 CHF. Was falsch lief: 25 von 25 Verlusten gingen sofort gegen uns; bei 12 Trades waren die Gebühren grösser als die Bewegung.",
+     "reason": "Letzte 40 Börsentage: alte Regeln -99.50 CHF, neue -5.00 CHF. Was falsch lief: 13 von 25 Verlusten gingen sofort gegen uns; 2 lagen vorher mind. +1R im Plus; bei 12 Trades waren die Gebühren grösser als die Bewegung.",
      "asof": "2026-12-02"
     }
    ],
@@ -373,7 +373,7 @@
    }
   }
  },
- "updatedAt": "2026-12-03T20:21:59Z",
+ "updatedAt": "2026-12-03T20:22:22Z",
  "asof": "2026-12-02",
  "window": 40,
  "mode": "laufend"
