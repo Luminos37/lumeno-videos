@@ -162,6 +162,13 @@ header{overflow:visible!important}
 
 /* ===== Luxus-Design 03.12.: Schwarz, Grau, Weiss, Gold ===== */
 #tmbtn[hidden],#tmenu[hidden]{display:none!important}
+.nv-bar{height:8px;border-radius:999px;background:#0f0f11;border:1px solid #232327;overflow:hidden;margin:2px 0 10px}
+.nv-bar i{display:block;height:100%;background:linear-gradient(90deg,#8d8d93,var(--gold,#d4af37))}
+.nv-ph{display:flex;gap:10px;align-items:center;padding:7px 0;border-top:1px dashed var(--line);font-size:14px}
+.nv-ph:first-child{border-top:0}
+.nv-ph b{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:12px;border:1px solid #2a2a2e;color:#8d8d93}
+.nv-ph.on b{border-color:var(--gold,#d4af37);color:var(--gold2,#f3e2a0)}.nv-ph.ok b{background:var(--gold,#d4af37);color:#0a0a0b;border-color:var(--gold,#d4af37)}
+.nv-ph.on span{color:#fff;font-weight:600}.nv-ph.wait span{color:var(--mut)}
 :root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark;--bg:#0a0a0b;--card:#151517;--ink:#f4f4f5;--mut:#9b9ba1;--line:#2a2a2e;--teal:#d4af37;--acc:#d4af37;
   --gold:#d4af37;--gold2:#f3e2a0;--c-ig:#d4af37;--c-yt:#f4f4f5;--c-fb:#7d7d84}
 body{background:radial-gradient(900px 500px at 100% -10%,#26262a,transparent 60%),radial-gradient(700px 400px at -10% 30%,#17171a,transparent 60%),#0a0a0b;color:var(--ink)}
@@ -336,18 +343,35 @@ button{background:#111113;color:var(--ink);border-color:#2a2a2e}
     <section data-g="day"><h2>Läufe & Wochenberichte</h2><div id="tr-runs"></div></section>
     <div class="vm" style="margin-top:14px">Nur Spielgeld, keine echten Orders, keine Anlageberatung.</div>
   </div>
+  <div class="page" id="p-nova" hidden>
+    <div class="tot">
+      <div><b id="nv-ph">–</b><span>🧭 Phase</span></div>
+      <div><b id="nv-ag">–</b><span>🤖 Agenten</span></div>
+      <div><b id="nv-bu">–</b><span>💰 CHF/Monat</span></div>
+    </div>
+    <a class="chat" id="nv-open" href="https://claude.ai/artifact/Gc88geqiXzZw8Pan64Ynmd">🤖 Nova öffnen</a>
+    <section><h2>Fortschritt</h2><div class="nv-bar"><i id="nv-bar"></i></div><div id="nv-phasen"></div></section>
+    <section><h2>Nächste Schritte</h2><ul id="nv-next"></ul></section>
+    <section><h2>Entscheide</h2><div id="nv-ent"></div></section>
+    <section><h2>Schon gebaut</h2><ul id="nv-done"></ul></section>
+    <section><h2>Links</h2>
+      <a class="lnk" id="nv-arch" href="https://claude.ai/artifact/Wv7fGxjx3c8V2rSWxRabuB">📄 Technische Gesamtarchitektur</a>
+    </section>
+    <div class="vm" id="nv-stand" style="margin-top:14px"></div>
+  </div>
 </main>
 <nav class="tabs" aria-label="Seiten">
   <a href="#seite-home" data-p="home"><span>📈</span>Übersicht</a>
   <a href="#seite-videos" data-p="videos"><span>🎬</span>Videos</a>
   <a href="#seite-plan" data-p="plan"><span>✅</span>Plan</a>
   <a href="#seite-trading" data-p="trading"><span>💹</span>Trading</a>
+  <a href="#seite-nova" data-p="nova"><span>🤖</span>Nova</a>
   <a href="#seite-steuer" data-p="steuer"><span>🎛</span>Steuerung</a>
 </nav>
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612032042";
+const APP_VERSION="202612032105";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -355,10 +379,23 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const n=v=>v==null?'–':Number(v).toLocaleString('de-CH');
 const safe=u=>/^https:\/\//.test(u||'')?u:null;
 function toast(t){const e=$('toast');e.textContent=t;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(()=>e.style.display='none',2600)}
-const TITLES={home:'Übersicht',videos:'Videos',plan:'To-dos & Plan',trading:'Trading (Spielgeld)',steuer:'Steuerung'};
+const TITLES={home:'Übersicht',videos:'Videos',plan:'To-dos & Plan',trading:'Trading (Spielgeld)',nova:'Nova – KI-Assistentin',steuer:'Steuerung'};
 function show(p){if(!TITLES[p])p='home';document.querySelectorAll('.page').forEach(e=>e.hidden=e.id!=='p-'+p);
   document.querySelectorAll('.tabs a').forEach(a=>a.setAttribute('aria-current',a.dataset.p===p?'page':'false'));
-  $('ptitle').textContent=TITLES[p];window.scrollTo(0,0);$('tmbtn').hidden=p!=='trading';if(p!=='trading')$('tmenu').hidden=true;if(p==='trading'){if(window.trLoad)window.trLoad()}else if(window.lumRender)window.lumRender()}
+  $('ptitle').textContent=TITLES[p];window.scrollTo(0,0);$('tmbtn').hidden=p!=='trading';if(p!=='trading')$('tmenu').hidden=true;if(p==='trading'){if(window.trLoad)window.trLoad()}else if(p==='nova'){if(window.nvLoad)window.nvLoad()}else if(window.lumRender)window.lumRender()}
+/* ===== Nova ===== */
+let NV=null;
+window.nvLoad=function(){if(NV){nvRender();return}fetch('nova.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{if(!d){$('nv-stand').textContent='Nova-Daten konnten nicht geladen werden.';return}NV=d;nvRender()}).catch(()=>{$('nv-stand').textContent='Nova-Daten konnten nicht geladen werden.'})};
+function nvRender(){const d=NV,ph=d.phase||1,P=d.phasen||[];
+  $('nv-ph').textContent=ph+' / '+P.length;$('nv-ag').textContent=String((d.entscheide||[]).find(e=>e[0]==='Agenten')?.[1].split(',').length||'–');
+  const bu=(d.entscheide||[]).find(e=>e[0]==='Budget');$('nv-bu').textContent=bu?bu[1].replace(/[^0-9]/g,''):'–';
+  $('nv-bar').style.width=Math.round((ph-1)/Math.max(1,P.length)*100+100/Math.max(1,P.length)/2)+'%';
+  $('nv-phasen').innerHTML=P.map((t,i)=>{const k=i+1<ph?'ok':i+1===ph?'on':'wait';return `<div class="nv-ph ${k}"><b>${k==='ok'?'✓':i+1}</b><span>${esc(t)}${k==='on'?' · in Arbeit':''}</span></div>`}).join('');
+  $('nv-next').innerHTML=(d.naechste||[]).map(t=>`<li>${esc(t)}</li>`).join('');
+  $('nv-done').innerHTML=(d.fertig||[]).map(t=>`<li>${esc(t)}</li>`).join('');
+  $('nv-ent').innerHTML=(d.entscheide||[]).map(e=>`<div class="row"><span style="flex:none;width:6.2em">${esc(e[0])}</span><b style="text-align:right">${esc(e[1])}</b></div>`).join('');
+  const L=d.links||{};if(safe(L.nova))$('nv-open').href=L.nova;if(safe(L.architektur))$('nv-arch').href=L.architektur;
+  $('nv-stand').textContent='Stand: '+(d.stand||'–')}
 window.addEventListener('hashchange',()=>show(location.hash.replace("#seite-","")));
 show(location.hash.replace("#seite-",""));
 let DATA=null,SORT='neu';

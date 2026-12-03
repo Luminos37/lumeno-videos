@@ -1,0 +1,42 @@
+{
+  "stand": "03.12.2026",
+  "phase": 1,
+  "phasen": [
+    "Bestandsaufnahme & Grundsystem",
+    "KI-Anbindung & erste Konversation",
+    "Supervisor & Aufgabenverwaltung",
+    "Erste Agenten",
+    "Automatische Aufgabenverteilung",
+    "Sprache: «Hey Nova», Stimme",
+    "Web-App fürs iPhone",
+    "Gedächtnis & Personalisierung",
+    "Werkzeuge & Automatisierung",
+    "Qualität, Optimierung, Doku"
+  ],
+  "fertig": [
+    "Plan & Startpaket für den PC (Projektregeln, Architektur, Systemcheck)",
+    "Probenova: Chats mit Ordnern, Gedächtnis mit Grundprofil, Selbstständigkeits-Stufen",
+    "Probenova: Internet über Parallel Search, Vorlesen, Benachrichtigungen (Desktop)",
+    "Probenova: Video-Studio mit 3D (Turbolader, Zahnräder) und Sprecherstimme",
+    "Nova-Symbol mit eigenem Logo auf dem iPhone"
+  ],
+  "entscheide": [
+    ["Name", "Nova · «Hey Nova»"],
+    ["Gerät", "HP ProBook, Windows 11"],
+    ["KI", "Ollama lokal + Claude-API"],
+    ["Budget", "max. 50 CHF / Monat"],
+    ["Agenten", "Main, Research, Coding, System, Memory, Planning, Security"],
+    ["Autonomie", "am PC möglichst autonom, kritische Aktionen nachfragen"],
+    ["iPhone", "Web-App, Anruf «Nova ruft an»"],
+    ["Stimme", "gratis (PC: Piper)"]
+  ],
+  "naechste": [
+    "Architektur auf den neuen Stand bringen (Ollama + Claude-API, 7 Agenten, Anrufe)",
+    "Probenova an die neuen Entscheide anpassen",
+    "Am PC: Python 3.12, Git, VS Code installieren und Systemcheck laufen lassen"
+  ],
+  "links": {
+    "nova": "https://claude.ai/artifact/Gc88geqiXzZw8Pan64Ynmd",
+    "architektur": "https://claude.ai/artifact/Wv7fGxjx3c8V2rSWxRabuB"
+  }
+}
