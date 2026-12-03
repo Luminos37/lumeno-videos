@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-02T14:24+00:00",
+ "stand": "2026-12-03T18:42+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -46,7 +46,7 @@
     "aufrufe": 173,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": 46.3,
+    "bindung_prozent": 48.4,
     "abos": 0
    },
    "facebook": {
@@ -108,8 +108,8 @@
     "aufrufe": 0,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": null,
-    "abos": null
+    "bindung_prozent": 0,
+    "abos": 0
    },
    "facebook": {
     "aufrufe": 1,
@@ -170,8 +170,8 @@
     "aufrufe": 28,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": null,
-    "abos": null
+    "bindung_prozent": 29.5,
+    "abos": 0
    },
    "facebook": {
     "aufrufe": 0,
@@ -201,7 +201,7 @@
     "aufrufe": 97,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": 50.9,
+    "bindung_prozent": 54.4,
     "abos": 0
    },
    "facebook": {
@@ -230,7 +230,7 @@
     "aufrufe": 89,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": 58.3,
+    "bindung_prozent": 61.8,
     "abos": 1
    },
    "facebook": {
@@ -258,10 +258,10 @@
     "instagram": "https://www.instagram.com/reel/DgWwHXdBOc1/"
    },
    "youtube": {
-    "aufrufe": 90,
+    "aufrufe": 89,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": 36.8,
+    "bindung_prozent": 54.2,
     "abos": 0
    },
    "facebook": {
@@ -289,11 +289,11 @@
     "instagram": "https://www.instagram.com/reel/DgXYKZQhqVL/"
    },
    "youtube": {
-    "aufrufe": 40,
+    "aufrufe": 39,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": null,
-    "abos": null
+    "bindung_prozent": 44.7,
+    "abos": 0
    },
    "facebook": {
     "aufrufe": 0,
@@ -320,11 +320,11 @@
     "instagram": "https://www.instagram.com/reel/DgYIkxOicNh/"
    },
    "youtube": {
-    "aufrufe": 70,
+    "aufrufe": 75,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": null,
-    "abos": null
+    "bindung_prozent": 55.3,
+    "abos": 0
    },
    "facebook": {
     "aufrufe": 0,
@@ -351,7 +351,7 @@
     "instagram": "https://www.instagram.com/reel/DgcIo6xzcx2/"
    },
    "youtube": {
-    "aufrufe": 97,
+    "aufrufe": 114,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -382,7 +382,7 @@
     "instagram": "https://www.instagram.com/reel/DgZ3TkBtWKe/"
    },
    "youtube": {
-    "aufrufe": 111,
+    "aufrufe": 133,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -404,6 +404,37 @@
    }
   },
   {
+   "id": "028_panne_buero_beamer",
+   "titel": "Beamer im Meeting",
+   "datum": "2026-12-03",
+   "links": {
+    "youtube": "https://youtube.com/shorts/aybEXTbxXEw",
+    "facebook": "https://www.facebook.com/reel/1025812199858974",
+    "instagram": "https://www.instagram.com/reel/DgeuITToBhN/"
+   },
+   "youtube": {
+    "aufrufe": 32,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 148,
+    "follower": 0
+   },
+   "format": "Panne-Sketch",
+   "instagram": {
+    "aufrufe": 148,
+    "reichweite": 132,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 8.9
+   }
+  },
+  {
    "id": "029_schick_es_weiter",
    "titel": "Kennst du jemanden, der das sagt?",
    "datum": "2026-12-01",
@@ -413,7 +444,7 @@
     "instagram": "https://www.instagram.com/reel/DgZkEZ_tS76/"
    },
    "youtube": {
-    "aufrufe": 292,
+    "aufrufe": 347,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -444,7 +475,7 @@
     "instagram": "https://www.instagram.com/reel/DgalUL1peq8/"
    },
    "youtube": {
-    "aufrufe": 215,
+    "aufrufe": 302,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -475,25 +506,117 @@
     "instagram": "https://www.instagram.com/reel/DgccCHZBytf/"
    },
    "youtube": {
-    "aufrufe": 77,
+    "aufrufe": 307,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 31,
+    "aufrufe": 211,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 166,
-    "reichweite": 120,
+    "aufrufe": 173,
+    "reichweite": 129,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 7.1
+    "wiedergabe_s": 7.4
+   }
+  },
+  {
+   "id": "032_buero_homeoffice",
+   "titel": "3 Büro-Wörter, die auf Englisch peinlich werden",
+   "datum": "2026-12-02",
+   "links": {
+    "youtube": "https://youtube.com/shorts/z5ZrTF8BM6c",
+    "facebook": "https://www.facebook.com/reel/1505546108096562",
+    "instagram": "https://www.instagram.com/reel/DgdXk0hh7hz/"
+   },
+   "youtube": {
+    "aufrufe": 96,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 153,
+    "follower": 0
+   },
+   "format": "Büro-Liste (021-Muster)",
+   "instagram": {
+    "aufrufe": 123,
+    "reichweite": 113,
+    "likes": 2,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 7.3
+   }
+  },
+  {
+   "id": "033_kurz_shooting_peeling",
+   "titel": "2 Wörter, die auf Englisch gefährlich klingen",
+   "datum": "2026-12-03",
+   "links": {
+    "youtube": "https://youtube.com/shorts/Ydu5a26aAH0",
+    "facebook": "https://www.facebook.com/reel/2305718963303689",
+    "instagram": "https://www.instagram.com/reel/DgfBoRpyfCe/"
+   },
+   "youtube": {
+    "aufrufe": 52,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 212,
+    "follower": 0
+   },
+   "format": "Liste kurz (021-Muster)",
+   "instagram": {
+    "aufrufe": 162,
+    "reichweite": 131,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 6.4
+   }
+  },
+  {
+   "id": "034_schick_es_weiter_2",
+   "titel": "Kennst du jemanden, der im Urlaub so redet?",
+   "datum": null,
+   "links": {
+    "facebook": "https://www.facebook.com/reel/1174904662160170",
+    "instagram": "https://www.instagram.com/reel/DgfvAmNMr95/"
+   },
+   "youtube": {
+    "aufrufe": null,
+    "likes": null,
+    "kommentare": null,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 0,
+    "follower": 0
+   },
+   "format": "Teilen-Challenge",
+   "instagram": {
+    "aufrufe": 0,
+    "reichweite": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": null
    }
   }
  ],
@@ -561,7 +684,7 @@
   {
    "id": "028_panne_buero_beamer",
    "zeit": "2026-12-03T07:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "029_schick_es_weiter",
@@ -581,16 +704,26 @@
   {
    "id": "032_buero_homeoffice",
    "zeit": "2026-12-02T19:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "033_kurz_shooting_peeling",
    "zeit": "2026-12-03T12:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "034_schick_es_weiter_2",
    "zeit": "2026-12-03T19:00",
+   "fertig": false
+  },
+  {
+   "id": "035_vergleich_welche_app",
+   "zeit": "2026-12-04T07:00",
+   "fertig": false
+  },
+  {
+   "id": "036_kurz_warum_vergisst_du",
+   "zeit": "2026-12-04T12:00",
    "fertig": false
   }
  ],
@@ -599,28 +732,33 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 1482,
-  "facebook": 32,
-  "instagram": 1547
+  "youtube": 2076,
+  "facebook": 725,
+  "instagram": 1987
  },
  "kennzahlen": {
-  "likes": 8,
+  "likes": 10,
   "kommentare": 0,
   "gespeichert": 1,
   "geteilt": 0,
-  "ig_wiedergabe_s": 5.4,
-  "yt_bindung": 49.2
+  "ig_wiedergabe_s": 5.8,
+  "yt_bindung": 50.2
  },
  "formate": [
   {
-   "format": "Teilen-Challenge",
-   "videos": 1,
-   "schnitt": 404
+   "format": "Liste kurz (021-Muster)",
+   "videos": 2,
+   "schnitt": 558
   },
   {
    "format": "Liste (021-Muster)",
    "videos": 1,
-   "schnitt": 351
+   "schnitt": 438
+  },
+  {
+   "format": "Büro-Liste (021-Muster)",
+   "videos": 1,
+   "schnitt": 372
   },
   {
    "format": "Quiz",
@@ -628,19 +766,24 @@
    "schnitt": 311
   },
   {
-   "format": "Liste kurz (021-Muster)",
-   "videos": 1,
-   "schnitt": 274
-  },
-  {
    "format": "POV",
    "videos": 1,
-   "schnitt": 221
+   "schnitt": 238
+  },
+  {
+   "format": "Panne-Sketch",
+   "videos": 2,
+   "schnitt": 236
+  },
+  {
+   "format": "Teilen-Challenge",
+   "videos": 2,
+   "schnitt": 230
   },
   {
    "format": "Serie mit Folgen",
    "videos": 2,
-   "schnitt": 206
+   "schnitt": 216
   },
   {
    "format": "Sag nicht / sag lieber + Dialog",
@@ -650,17 +793,12 @@
   {
    "format": "Warte-auf-Auflösung",
    "videos": 1,
-   "schnitt": 177
+   "schnitt": 182
   },
   {
    "format": "Stil B: Fakten-Liste, ohne Figuren",
    "videos": 2,
    "schnitt": 164
-  },
-  {
-   "format": "Panne-Sketch",
-   "videos": 1,
-   "schnitt": 146
   },
   {
    "format": "Kontrolle: Dialog + Fehler + Lösung",
@@ -712,9 +850,15 @@
   },
   {
    "datum": "2026-12-02",
-   "youtube": 1482,
-   "facebook": 32,
-   "instagram": 1547
+   "youtube": 1889,
+   "facebook": 269,
+   "instagram": 1601
+  },
+  {
+   "datum": "2026-12-03",
+   "youtube": 2076,
+   "facebook": 725,
+   "instagram": 1987
   }
  ]
 }
