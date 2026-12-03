@@ -211,12 +211,14 @@ section .tot span{color:var(--mut)}
     </section>
   </div>
   <div class="page" id="p-trading" hidden>
+    <div class="seg" id="tsel" role="group" aria-label="Strategie wählen"><button data-g="swing" aria-pressed="true">🏆 Swing</button><button data-g="day" aria-pressed="false">⚡ Daytrading</button><button data-g="lab" aria-pressed="false">🔬 Labor</button></div>
+    <div class="vm" id="tsel-note" style="margin:2px 2px 0"></div>
     <div class="tot">
-      <div><b id="tr-eq">–</b><span>💰 Kontowert</span></div>
-      <div><b id="tr-chg">–</b><span>📈 seit Start</span></div>
-      <div><b id="tr-win">–</b><span>🎯 Treffer</span></div>
+      <div><b id="tr-eq">–</b><span id="tr-eql">💰 Kontowert</span></div>
+      <div><b id="tr-chg">–</b><span id="tr-chgl">📈 seit Start</span></div>
+      <div><b id="tr-win">–</b><span id="tr-winl">🎯 Treffer</span></div>
     </div>
-    <section><h2>🏆 Optimierte Strategie (Swing)</h2>
+    <section data-g="swing"><h2>🏆 Optimierte Strategie (Swing)</h2>
       <div class="tr-find" id="sw-find">Lade …</div>
       <div class="kg" id="sw-kg"></div>
       <div id="sw-chart" role="img" aria-label="Test 2023 bis heute: Kontowert der optimierten Strategie"></div>
@@ -224,7 +226,7 @@ section .tot span{color:var(--mut)}
       <div id="sw-pos"></div>
       <details class="tr-r" style="margin-top:10px"><summary><span class="tr-n">?</span><span class="tr-nm">Warum ins Plus? Regeln & Test</span><span></span></summary><div class="tr-d" id="sw-why"></div></details>
     </section>
-    <section><h2>Strategie-Labor (Daytrading)</h2>
+    <section data-g="lab"><h2>Strategie-Labor (Daytrading)</h2>
       <div class="tr-find" id="tr-find">Lade Auswertung …</div>
       <div class="vm" id="tr-note"></div>
       <div class="seg" id="lmode" role="group" aria-label="Gebühren"><button data-l="net" aria-pressed="true">💸 Mit Gebühren</button><button data-l="gross" aria-pressed="false">🔬 Vor Gebühren</button></div>
@@ -235,11 +237,11 @@ section .tot span{color:var(--mut)}
         <span><b>PF</b> = Profit-Faktor: Gewinne ÷ Verluste, über 1 verdient. <b>p</b> = Wahrscheinlichkeit, dass es nur Zufall ist; weil 14 Strategien getestet werden, gilt erst p × 14 unter 0.05 als gesichert ✓.</span>
         <span><b>Zufall</b> und <b>Kaufen & halten</b> sind die Messlatte – eine echte Strategie muss beide klar schlagen.</span></div></details>
     </section>
-    <section><h2>Hauptkonto – Verlauf</h2><div id="tr-chart" role="img" aria-label="Kontowert über die Zeit"></div><div class="vm" id="tr-cnote"></div></section>
-    <section><h2>Offene Positionen</h2><div id="tr-pos"></div></section>
-    <section><h2>Trade-Tagebuch</h2><div id="tr-trades"></div></section>
+    <section data-g="day"><h2>Daytrading-Konto (Claude) – Verlauf</h2><div id="tr-chart" role="img" aria-label="Kontowert über die Zeit"></div><div class="vm" id="tr-cnote"></div></section>
+    <section data-g="day"><h2>Offene Positionen</h2><div id="tr-pos"></div></section>
+    <section data-g="day"><h2>Trade-Tagebuch</h2><div id="tr-trades"></div></section>
     <section><h2>Kurse</h2><div id="tr-px"></div><div class="vm" id="tr-pxn"></div></section>
-    <section><h2>Läufe & Wochenberichte</h2><div id="tr-runs"></div></section>
+    <section data-g="day"><h2>Läufe & Wochenberichte</h2><div id="tr-runs"></div></section>
     <div class="vm" style="margin-top:14px">Nur Spielgeld, keine echten Orders, keine Anlageberatung.</div>
   </div>
 </main>
@@ -253,7 +255,7 @@ section .tot span{color:var(--mut)}
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612031955";
+const APP_VERSION="202612032001";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -335,8 +337,8 @@ function render(d){DATA=d;
 document.querySelectorAll('#chmode button').forEach(b=>b.addEventListener('click',()=>{window.CHMODE=b.dataset.c;
   document.querySelectorAll('#chmode button').forEach(x=>x.setAttribute('aria-pressed',x===b));
   $('chtitle').textContent=b.dataset.c==='kum'?'Aufrufe – Verlauf wie ein Aktienkurs':'Neue Aufrufe pro Tag';if(DATA)render(DATA)}));
-document.querySelectorAll('.seg:not(#chmode):not(#lmode) button').forEach(b=>b.addEventListener('click',()=>{SORT=b.dataset.sort;
-  document.querySelectorAll('.seg:not(#chmode):not(#lmode) button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(DATA)videos()}));
+document.querySelectorAll('.seg:not(#chmode):not(#lmode):not(#tsel) button').forEach(b=>b.addEventListener('click',()=>{SORT=b.dataset.sort;
+  document.querySelectorAll('.seg:not(#chmode):not(#lmode):not(#tsel) button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(DATA)videos()}));
 function load(manual){return fetch('status.json?'+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{render(d);if(manual)toast('Zahlen neu geladen')})
  .catch(e=>{$('stand').innerHTML='<span class="err">Daten konnten nicht geladen werden.</span>'})}
 
@@ -347,7 +349,7 @@ const chf=v=>v==null||isNaN(v)?'–':Number(v).toLocaleString('de-CH',{minimumFr
 const pm=v=>(Number(v)>=0?'+':'')+chf(v);
 const cl=v=>Number(v)>=0?'pos':'neg';
 const tm=v=>{const d=new Date(typeof v==='number'?v*1000:v);return isNaN(d)?'':d.toLocaleString('de-CH',{timeZone:'Europe/Zurich',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})};
-function trRender(){const D=TD;if(!D)return;try{swRender()}catch(e){console.error(e)}
+function trRender(){const D=TD;if(!D)return;try{swRender()}catch(e){console.error(e)}setTimeout(tselApply,0);
   const a=D.account||{},T=D.trades||[],eq=Number(a.equity??1000),d=eq-1000;
   $('tr-eq').textContent=Math.round(eq).toLocaleString('de-CH');$('tr-chg').textContent=pm(d);
   $('tr-win').textContent=T.length?Math.round(T.filter(t=>t.pnl>0).length/T.length*100)+' %':'–';
@@ -426,6 +428,27 @@ window.trLoad=function(force){if(!force&&Date.now()-TLAST<60000&&TD){trRender();
   Promise.all(F.map(f=>fetch(TR+f+'.json?t='+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null))).then(r=>{
     TD={account:r[0],positions:r[1]||[],trades:r[2]||[],equity:r[3]||[],runs:r[4]||[],reports:r[5]||[],prices:r[6],lab:r[7],labToday:r[8],swing:{bt:r[9],account:r[10],positions:r[11]||[],trades:r[12]||[],pending:r[13]||[],signals:r[14]}};
     if(!r[0]){$('tr-find').textContent='Trading-Daten konnten nicht geladen werden.';return}trRender()})};
+
+let TSEL='swing';try{TSEL=localStorage.getItem('tsel')||'swing'}catch(e){}
+const TNOTE={swing:'Automatisch, ohne Claude: hält Trends über Wochen. Im Test 2023–heute im Plus.',day:'Claude handelt 1× pro Börsentag um 15:40, die Automatik prüft Stops. Wegen der Gebühren bisher schwierig.',lab:'14 Daytrading-Strategien im Vergleich – Rangliste mit und ohne Gebühren.'};
+function tselApply(){document.querySelectorAll('#p-trading section[data-g]').forEach(e=>e.hidden=e.dataset.g!==TSEL);
+  document.querySelectorAll('#tsel button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g===TSEL));
+  $('tsel-note').textContent=TNOTE[TSEL];
+  const D=TD;if(!D)return;
+  if(TSEL==='swing'){const a=(D.swing||{}).account||{equity:1000},t=(D.swing||{}).trades||[];
+    $('tr-eq').textContent=Math.round(a.equity).toLocaleString('de-CH');$('tr-chg').textContent=pm(a.equity-1000);
+    $('tr-win').textContent=t.length?Math.round(t.filter(x=>x.pnl>0).length/t.length*100)+' %':'–';
+    $('tr-eql').textContent='💰 Swing-Konto';$('tr-chgl').textContent='📈 seit Start';$('tr-winl').textContent='🎯 Treffer'}
+  else if(TSEL==='day'){const a=D.account||{},T=D.trades||[],eq=Number(a.equity??1000);
+    $('tr-eq').textContent=Math.round(eq).toLocaleString('de-CH');$('tr-chg').textContent=pm(eq-1000);
+    $('tr-win').textContent=T.length?Math.round(T.filter(t=>t.pnl>0).length/T.length*100)+' %':'–';
+    $('tr-eql').textContent='💰 Daytrading-Konto';$('tr-chgl').textContent='📈 seit Start';$('tr-winl').textContent='🎯 Treffer'}
+  else{const L=D.lab;if(L){const n=L.strategies.reduce((s,x)=>s+(x.backtest.n||0),0),bf=L.strategies.find(x=>x.id===L.rankingBeforeFees[0]),pl=L.strategies.filter(x=>x.backtest.net>0).length;
+    $('tr-eq').textContent=String(L.strategies.length);$('tr-eql').textContent='🧪 Strategien';
+    $('tr-chg').textContent=n.toLocaleString('de-CH');$('tr-chgl').textContent='🔁 Test-Trades';
+    $('tr-win').textContent=pl+'/'+L.strategies.length;$('tr-winl').textContent='✅ im Plus (netto)'}}}
+document.querySelectorAll('#tsel button').forEach(b=>b.addEventListener('click',()=>{TSEL=b.dataset.g;try{localStorage.setItem('tsel',TSEL)}catch(e){}tselApply();window.scrollTo(0,0)}));
+tselApply();
 document.querySelectorAll('#lmode button').forEach(b=>b.addEventListener('click',()=>{TMODE=b.dataset.l;
   document.querySelectorAll('#lmode button').forEach(x=>x.setAttribute('aria-pressed',x===b));trRender()}));
 setInterval(()=>{if(!document.hidden&&!$('p-trading').hidden)window.trLoad(true)},120000);
