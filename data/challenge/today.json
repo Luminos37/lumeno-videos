@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "updatedAt": "2026-12-03T21:29:55Z",
+ "updatedAt": "2026-12-03T21:30:36Z",
  "trades": [
   {
    "s": "B0",
@@ -123,20 +123,20 @@
    "d": "2026-12-03",
    "side": "Short",
    "in": 344.83,
-   "out": 345.682,
+   "out": 345.7751,
    "t0": 1796310000,
-   "t1": 1796315100,
+   "t1": 1796318700,
    "why": "Signal",
-   "gross": -2.471,
+   "gross": -2.741,
    "fees": 2.706,
-   "pnl": -5.177,
+   "pnl": -5.447,
    "v": 1,
    "name": "Noise-Area-Momentum (Zarattini, Aziz, Barbon)",
    "refl": {
     "mfe": 0.69,
     "mae": -1.24,
-    "mins": 85,
-    "text": "Ausstieg durch Gegensignal nach 85 Min. (bestes +0.7R). Die Gebühren (2.71 CHF) waren grösser als die Kursbewegung (-2.47 CHF).",
+    "mins": 145,
+    "text": "Ausstieg durch Gegensignal nach 145 Min. (bestes +0.7R).",
     "lesson": "Signal-Ausstieg hat das Risiko begrenzt."
    }
   },
@@ -215,20 +215,20 @@
    "d": "2026-12-03",
    "side": "Short",
    "in": 344.83,
-   "out": 345.682,
+   "out": 345.7751,
    "t0": 1796310000,
-   "t1": 1796315100,
+   "t1": 1796318700,
    "why": "Signal",
-   "gross": -2.471,
+   "gross": -2.741,
    "fees": 2.706,
-   "pnl": -5.177,
+   "pnl": -5.447,
    "v": 1,
    "name": "Trend-Konsens 2 von 3",
    "refl": {
     "mfe": 0.69,
     "mae": -1.24,
-    "mins": 85,
-    "text": "Ausstieg durch Gegensignal nach 85 Min. (bestes +0.7R). Die Gebühren (2.71 CHF) waren grösser als die Kursbewegung (-2.47 CHF).",
+    "mins": 145,
+    "text": "Ausstieg durch Gegensignal nach 145 Min. (bestes +0.7R).",
     "lesson": "Signal-Ausstieg hat das Risiko begrenzt."
    }
   },
@@ -237,21 +237,21 @@
    "m": "AAPL",
    "d": "2026-12-03",
    "side": "Short",
-   "in": 346.15,
-   "out": 345.682,
+   "in": 346.14,
+   "out": 345.7751,
    "t0": 1796311800,
-   "t1": 1796315100,
+   "t1": 1796318700,
    "why": "Signal",
-   "gross": 1.352,
+   "gross": 1.054,
    "fees": 2.704,
-   "pnl": -1.352,
+   "pnl": -1.65,
    "v": 1,
    "name": "Noise-Area + Schluss-Momentum",
    "refl": {
-    "mfe": 1.52,
-    "mae": -0.37,
-    "mins": 55,
-    "text": "Ausstieg durch Gegensignal nach 55 Min. (bestes +1.5R). Die Gebühren (2.70 CHF) waren grösser als die Kursbewegung (+1.35 CHF).",
+    "mfe": 1.51,
+    "mae": -0.38,
+    "mins": 115,
+    "text": "Ausstieg durch Gegensignal nach 115 Min. (bestes +1.5R). Die Gebühren (2.70 CHF) waren grösser als die Kursbewegung (+1.05 CHF).",
     "lesson": "Signal-Ausstieg hat das Risiko begrenzt."
    }
   },
@@ -276,29 +276,6 @@
     "mins": 115,
     "text": "Ausstieg durch Gegensignal nach 115 Min. (bestes +0.7R). Die Gebühren (2.71 CHF) waren grösser als die Kursbewegung (-0.76 CHF).",
     "lesson": "Signal-Ausstieg hat das Risiko begrenzt."
-   }
-  },
-  {
-   "s": "K3",
-   "m": "TSLA",
-   "d": "2026-12-03",
-   "side": "Long",
-   "in": 426.14,
-   "out": 427.41,
-   "t0": 1796318400,
-   "t1": 1796318700,
-   "why": "Signal",
-   "gross": 2.98,
-   "fees": 2.706,
-   "pnl": 0.274,
-   "v": 1,
-   "name": "RSI(2) nur mit dem Trend",
-   "refl": {
-    "mfe": 0.51,
-    "mae": -0.04,
-    "mins": 5,
-    "text": "Ausstieg durch Gegensignal nach 5 Min. (bestes +0.5R).",
-    "lesson": "Signal-Ausstieg hat den Gewinn gesichert."
    }
   },
   {
