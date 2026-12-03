@@ -163,6 +163,10 @@ header{overflow:visible!important}
 /* ===== Luxus-Design 03.12.: Schwarz, Grau, Weiss, Gold ===== */
 #tmbtn[hidden],#tmenu[hidden]{display:none!important}
 /* ===== Startmenü ===== */
+.tabs a[hidden]{display:none!important}
+.tabs a.t-home{flex:0 0 64px;margin-right:4px;position:relative}
+.tabs a.t-home::after{content:"";position:absolute;right:-3px;top:12px;bottom:12px;width:1px;background:#2a2a2e}
+.tabs a.t-home .ico{color:var(--gold)}
 a.brand{text-decoration:none;color:inherit}
 body.on-start .tabs{display:none}
 body.on-start #stand{display:none}
@@ -413,17 +417,18 @@ button{background:#111113;color:var(--ink);border-color:#2a2a2e}
   </div>
 </main>
 <nav class="tabs" aria-label="Seiten">
-  <a href="#seite-home" data-p="home"><span>📈</span>Übersicht</a>
-  <a href="#seite-videos" data-p="videos"><span>🎬</span>Videos</a>
-  <a href="#seite-plan" data-p="plan"><span>✅</span>Plan</a>
-  <a href="#seite-trading" data-p="trading"><span>💹</span>Trading</a>
-  <a href="#seite-nova" data-p="nova"><span>🤖</span>Nova</a>
-  <a href="#seite-steuer" data-p="steuer"><span>🎛</span>Steuerung</a>
+  <a href="#seite-start" data-p="start" data-g="all" class="t-home"><span>🏠</span>Start</a>
+  <a href="#seite-home" data-p="home" data-g="lumeno"><span>📈</span>Übersicht</a>
+  <a href="#seite-videos" data-p="videos" data-g="lumeno"><span>🎬</span>Videos</a>
+  <a href="#seite-plan" data-p="plan" data-g="lumeno"><span>✅</span>Plan</a>
+  <a href="#seite-steuer" data-p="steuer" data-g="lumeno"><span>🎛</span>Steuerung</a>
+  <a href="#seite-trading" data-p="trading" data-g="trading"><span>💹</span>Trading</a>
+  <a href="#seite-nova" data-p="nova" data-g="nova"><span>🤖</span>Nova</a>
 </nav>
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612032109";
+const APP_VERSION="202612032112";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -432,7 +437,9 @@ const n=v=>v==null?'–':Number(v).toLocaleString('de-CH');
 const safe=u=>/^https:\/\//.test(u||'')?u:null;
 function toast(t){const e=$('toast');e.textContent=t;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(()=>e.style.display='none',2600)}
 const TITLES={start:'Startmenü',home:'Übersicht',videos:'Videos',plan:'To-dos & Plan',trading:'Trading (Spielgeld)',nova:'Nova – KI-Assistentin',steuer:'Steuerung'};
-function show(p){if(!TITLES[p])p='start';document.body.classList.toggle('on-start',p==='start');document.querySelectorAll('.page').forEach(e=>e.hidden=e.id!=='p-'+p);
+const GRP={home:'lumeno',videos:'lumeno',plan:'lumeno',steuer:'lumeno',trading:'trading',nova:'nova'};
+function show(p){if(!TITLES[p])p='start';document.body.classList.toggle('on-start',p==='start');
+  document.querySelectorAll('.tabs a').forEach(a=>a.hidden=!(a.dataset.g==='all'||a.dataset.g===GRP[p]));document.querySelectorAll('.page').forEach(e=>e.hidden=e.id!=='p-'+p);
   document.querySelectorAll('.tabs a').forEach(a=>a.setAttribute('aria-current',a.dataset.p===p?'page':'false'));
   $('ptitle').textContent=TITLES[p];window.scrollTo(0,0);$('tmbtn').hidden=p!=='trading';if(p!=='trading')$('tmenu').hidden=true;if(p==='trading'){if(window.trLoad)window.trLoad()}else if(p==='nova'||p==='start'){if(window.nvLoad)window.nvLoad()}else if(window.lumRender)window.lumRender()}
 /* ===== Nova ===== */
@@ -734,8 +741,10 @@ const IP={
  shield:'<path d="M12 3l8 3v6c0 4.5-3.5 8-8 9-4.5-1-8-4.5-8-9V6z"/>',
  repeat:'<path d="M4 9a5 5 0 015-5h10M15 1l4 3-4 3M20 15a5 5 0 01-5 5H5M9 23l-4-3 4-3"/>',
  scale:'<path d="M12 3v18M7 21h10M5 7h14M5 7l-3 7a3 3 0 006 0zM19 7l-3 7a3 3 0 006 0z"/>',
+ home:'<path d="M3 11l9-7 9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/>',
+ bot:'<rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9 13h0M15 13h0M9.5 16.5h5"/><circle cx="12" cy="3.5" r="1"/>',
  dot:'<path d="M12 4l4 8-4 8-4-8z"/>'};
-const EM={'📈':'up','📊':'bar','🎬':'film','✅':'check','💹':'candle','🎛':'sliders','📷':'cam','▶':'play','📘':'fb','❤':'heart','💬':'chat','📌':'pin','📲':'share','⏱':'timer','👥':'users','🎞':'film',
+const EM={'🏠':'home','🤖':'bot','📈':'up','📊':'bar','🎬':'film','✅':'check','💹':'candle','🎛':'sliders','📷':'cam','▶':'play','📘':'fb','❤':'heart','💬':'chat','📌':'pin','📲':'share','⏱':'timer','👥':'users','🎞':'film',
  '💶':'coin','💰':'coin','➕':'plus','🧪':'flask','⏸':'pause','🔄':'refresh','🏆':'trophy','⚡':'bolt','🔬':'lens','💸':'fee','🎲':'dice','🎯':'target','📝':'note','📋':'clip','🕒':'clock','⏳':'hour',
  '💡':'bulb','🟢':'arrup','🔴':'arrdn','📏':'ruler','⚠':'alert','🚀':'rocket','🧯':'shield','🔁':'repeat','⚖':'scale'};
 const ERX=/(\p{Extended_Pictographic}|[▶⏱⏸⏳])️?/gu;
