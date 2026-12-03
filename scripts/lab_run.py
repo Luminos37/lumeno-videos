@@ -106,3 +106,8 @@ def main():
 
 if __name__ == "__main__":
     main()
+    try:
+        import swing
+        swing.signals()
+    except Exception as e:
+        print("Swing-Signale: Fehler", e)

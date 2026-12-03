@@ -11,7 +11,7 @@ ZH = ZoneInfo("Europe/Zurich")
 NY = ZoneInfo("America/New_York")
 
 CRYPTO = {"BTC", "ETH"}
-STOCKS = {"AAPL", "TSLA", "SPY"}
+STOCKS = {"AAPL", "TSLA", "SPY", "QQQ"}
 SYMBOLS = ["BTC", "ETH", "AAPL", "TSLA", "SPY"]
 
 MAX_POS = 3

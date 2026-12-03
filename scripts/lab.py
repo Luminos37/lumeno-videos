@@ -10,6 +10,8 @@ from zoneinfo import ZoneInfo
 NY = ZoneInfo("America/New_York")
 RISK_CHF = 10.0
 MAX_NOTIONAL_CHF = 400.0
+FEE_FILTER = None      # z. B. 0.25: Trade nur, wenn Gebühren < 25 % des Risikos
+R_MULT = 1.0           # Skalierung des Stop-Abstands 1R
 CRYPTO = {"BTC", "ETH"}
 EXIT_SLOT = 77          # Kerze 15:55 -> Ausstieg zum Schlusskurs
 LAST_ENTRY_SLOT = 74    # nach 15:40 keine neuen Einstiege (ausser Schluss-Momentum)
@@ -117,7 +119,7 @@ class Day:
         self.vwap = vwap_series(bars)
         self.rsi2 = rsi_series(self.closes, 2)
         self.prev = ctx.get("prevClose") or self.o
-        self.R = max(ctx.get("R") or self.o * 0.004, self.o * 0.0015)  # 1R Stop-Abstand
+        self.R = max(ctx.get("R") or self.o * 0.004, self.o * 0.0015) * R_MULT  # 1R Stop-Abstand
         sig = ctx.get("noise")  # 78 Werte: Ø |Close/Open-1| der letzten 14 Tage
         hi_ref, lo_ref = max(self.o, self.prev), min(self.o, self.prev)
         self.ub = [hi_ref * (1 + s) for s in sig] if sig else None
@@ -258,6 +260,9 @@ def run_day(sid, sym, date, bars, ctx, fx, upto=None):
             if dist > 0 and (side > 0 and stop < entry or side < 0 and stop > entry or stop <= -1e8):
                 qty = min(RISK_CHF / (dist * fx), MAX_NOTIONAL_CHF / (entry * fx))
                 target = entry + side * tgt * dist if tgt else None
+                if FEE_FILTER is not None and 2 * fee_chf(sym, qty * entry, fx) > FEE_FILTER * qty * dist * fx:
+                    pending = None
+                    continue
                 pos = {"side": side, "entry": entry, "stop": stop, "target": target, "qty": qty, "i": i, "ts": ts}
             pending = None
         if pos:

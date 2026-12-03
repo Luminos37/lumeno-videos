@@ -50,7 +50,7 @@ def fetch_prices(old):
             prices["markets"][s] = crypto(s)
         except Exception as e:
             prices["errors"].append(f"{s}: {e}")
-    for s in ("AAPL", "TSLA", "SPY"):
+    for s in ("AAPL", "TSLA", "SPY", "QQQ"):
         try:
             prices["markets"][s] = yahoo(s)
         except Exception as e:
@@ -160,3 +160,8 @@ if __name__ == "__main__":
         lab_today(core.load("prices", {}))
     except Exception as e:
         print("Labor heute: Fehler", e)
+    try:
+        import swing
+        swing.fill(core.load("prices", {}))
+    except Exception as e:
+        print("Swing: Fehler", e)
