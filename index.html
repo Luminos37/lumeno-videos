@@ -223,6 +223,7 @@ button{background:#111113;color:var(--ink);border-color:#2a2a2e}
   <div id="tmenu" role="menu" hidden>
     <div class="mh">Strategie wählen</div>
     <button role="menuitemradio" data-g="swing" aria-checked="true"><span class="ti">🏆</span><span><b>Swing (optimiert)</b><small>Automatisch, hält Trends über Wochen</small></span></button>
+    <button role="menuitemradio" data-g="ch" aria-checked="false"><span class="ti">🎯</span><span><b>Tages-Challenge</b><small>Jede Strategie 1 Trade pro Tag, seit 03.12.</small></span></button>
     <button role="menuitemradio" data-g="day" aria-checked="false"><span class="ti">⚡</span><span><b>Daytrading</b><small>Claude-Konto + Strategie-Labor</small></span></button>
   </div>
 </header>
@@ -290,6 +291,13 @@ button{background:#111113;color:var(--ink);border-color:#2a2a2e}
       <div><b id="tr-chg">–</b><span id="tr-chgl">📈 seit Start</span></div>
       <div><b id="tr-win">–</b><span id="tr-winl">🎯 Treffer</span></div>
     </div>
+    <section data-g="ch"><h2>🎯 Tages-Challenge</h2>
+      <div class="tr-find" id="ch-find">Lade …</div>
+      <div class="vm" id="ch-note"></div>
+      <div id="ch-chart" role="img" aria-label="Gewinn oder Verlust seit Start, kumuliert pro Tag"></div>
+    </section>
+    <section data-g="ch"><h2>📊 Stand pro Strategie seit Start</h2><div class="tr-rank" id="ch-rank"></div></section>
+    <section data-g="ch"><h2>📝 Trades & Reflexion</h2><div id="ch-trades"></div></section>
     <section data-g="swing"><h2>📝 Zusammenfassung</h2>
       <div class="tr-d" id="sum-txt" style="color:var(--ink);font-size:14.5px;gap:10px"></div>
     </section>
@@ -337,7 +345,7 @@ button{background:#111113;color:var(--ink);border-color:#2a2a2e}
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612032029";
+const APP_VERSION="202612032037";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -431,7 +439,7 @@ const chf=v=>v==null||isNaN(v)?'–':Number(v).toLocaleString('de-CH',{minimumFr
 const pm=v=>(Number(v)>=0?'+':'')+chf(v);
 const cl=v=>Number(v)>=0?'pos':'neg';
 const tm=v=>{const d=new Date(typeof v==='number'?v*1000:v);return isNaN(d)?'':d.toLocaleString('de-CH',{timeZone:'Europe/Zurich',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})};
-function trRender(){const D=TD;if(!D)return;try{swRender()}catch(e){console.error(e)}try{mcRender()}catch(e){console.error(e)}try{sumRender()}catch(e){console.error(e)}setTimeout(tselApply,0);
+function trRender(){const D=TD;if(!D)return;try{swRender()}catch(e){console.error(e)}try{mcRender()}catch(e){console.error(e)}try{sumRender()}catch(e){console.error(e)}try{chRender()}catch(e){console.error(e)}setTimeout(tselApply,0);
   const a=D.account||{},T=D.trades||[],eq=Number(a.equity??1000),d=eq-1000;
   $('tr-eq').textContent=Math.round(eq).toLocaleString('de-CH');$('tr-chg').textContent=pm(d);
   $('tr-win').textContent=T.length?Math.round(T.filter(t=>t.pnl>0).length/T.length*100)+' %':'–';
@@ -530,26 +538,53 @@ function sumRender(){const W=TD&&TD.swing;if(!W||!W.bt)return;const B=W.bt,M=(W.
   L.push(['⚠️ Ehrlich','Der Durchschnitt wird von wenigen grossen Krypto-Trends hochgezogen – realistisch eher der tiefere Wert. Etwa jeder dritte 4-Monats-Zeitraum endet im Minus. Oft wartet die Strategie wochenlang ohne Position. Vergangene Ergebnisse sind keine Garantie – das Live-Konto zeigt, ob es weiter funktioniert.']);
   $('sum-txt').innerHTML=L.map(([h,t])=>`<span><b>${h}</b><br>${esc(t)}</span>`).join('');
 }
+
+function chRender(){const C=TD&&TD.ch,S=C&&C.summary;if(!S){$('ch-find').textContent='Die Challenge startet beim nächsten 15-Min-Lauf.';return}
+  const f=v=>(v>=0?'+':'')+Number(v).toLocaleString('de-CH',{minimumFractionDigits:2,maximumFractionDigits:2});
+  $('ch-find').textContent=`Seit Start (${S.start.split('-').reverse().join('.')}): ${f(S.total)} CHF mit ${S.trades} Trades an ${S.days} Börsentag${S.days===1?'':'en'}.`;
+  $('ch-note').textContent='Jede der 12 Strategien macht pro Börsentag genau einen Trade (ihr erstes Signal), Position bis 1\'000 CHF, Risiko 10 CHF, Gebühren eingerechnet. Die Zahl oben ist immer die Summe seit Start – heute zählt live mit (offene Trades zum aktuellen Kurs). Zufall und Kaufen & halten laufen als Messlatte mit, zählen aber nicht zur Summe.';
+  const cv=S.curve||[];
+  if(cv.length){const W=340,H=150,Lp=44,R=10,Tp=10,B=20,vs=cv.map(c=>c[1]).concat(0),lo=Math.min(...vs),hi=Math.max(...vs),pad=(hi-lo||10)*.15,y0=lo-pad,y1=hi+pad;
+    const x=i=>Lp+(W-Lp-R)*(cv.length===1?0.5:i/(cv.length-1)),y=v=>Tp+(H-Tp-B)*(1-(v-y0)/(y1-y0));
+    let g=`<line x1="${Lp}" x2="${W-R}" y1="${y(0)}" y2="${y(0)}" stroke="#8d8d93" stroke-dasharray="4 3"/><text x="${Lp-5}" y="${y(0)+3}" text-anchor="end" class="ax">0</text>`;
+    [y0,y1].forEach(v=>g+=`<text x="${Lp-5}" y="${y(v)+3}" text-anchor="end" class="ax">${Math.round(v)}</text>`);
+    const pts=cv.map((c,i)=>x(i).toFixed(1)+','+y(c[1]).toFixed(1)).join(' ');
+    g+=`<polyline fill="none" stroke="var(--gold)" stroke-width="2.5" points="${pts}"/>`+cv.map((c,i)=>`<circle cx="${x(i)}" cy="${y(c[1])}" r="3.5" fill="var(--gold)"/>`).join('');
+    cv.forEach((c,i)=>{if(cv.length<=8||i===0||i===cv.length-1)g+=`<text x="${x(i)}" y="${H-4}" text-anchor="middle" class="ax">${c[0].slice(8,10)}.${c[0].slice(5,7)}.</text>`});
+    $('ch-chart').innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg>`}
+  const P=Object.entries(S.per||{}).sort((a,b)=>(a[1].base-b[1].base)||(b[1].cum-a[1].cum)),I=S.insights||{};
+  $('ch-rank').innerHTML=P.map(([id,p],i)=>`<details class="tr-r"><summary><span class="tr-n">${p.base?'–':i+1}</span><span class="tr-nm">${esc(p.name)}${p.base?'<span class="tr-tag mess">Messlatte</span>':''}<small>${p.n} Trade${p.n===1?'':'s'}${I[id]?' · '+I[id].win+' % Treffer':''}</small></span><span class="tr-v ${cl(p.cum)}">${f(p.cum)}<small>${p.today!=null?'heute '+f(p.today):''}</small></span></summary>
+    <div class="tr-d">${(I[id]?.notes||['Noch keine abgeschlossenen Trades.']).map(n=>`<span>💡 ${esc(n)}</span>`).join('')}</div></details>`).join('');
+  const all=[...(C.trades||[]),...((C.today||{}).trades||[])].sort((a,b)=>b.t0-a.t0).slice(0,40);
+  $('ch-trades').innerHTML=all.length?all.map(t=>`<div class="tr-t"><div class="row" style="border:0;padding:0"><b>${esc(t.name)}</b><b class="${cl(t.pnl)}">${f(t.pnl)}${t.open?' · offen':''}</b></div>
+    <div class="vm">${tm(t.t0)} → ${t.open?'jetzt':tm(t.t1)} · ${esc(t.m)} ${esc(t.side)} · ${esc(t.in)} → ${esc(t.out)} · Gebühren ${chf(t.fees)}</div>
+    <div style="margin-top:4px">${esc(t.refl?.text||'')}</div>${t.refl?.lesson?`<div class="vm" style="margin-top:2px">💡 ${esc(t.refl.lesson)}</div>`:''}</div>`).join(''):'<div class="vm">Heute noch keine Signale.</div>';
+}
 window.trLoad=function(force){if(!force&&Date.now()-TLAST<60000&&TD){trRender();return}TLAST=Date.now();
-  const F=['account','positions','trades','equity','runs','reports','prices','lab/results','lab/today','swing/backtest','swing/account','swing/positions','swing/trades','swing/pending','swing/signals','swing/montecarlo'];
+  const F=['account','positions','trades','equity','runs','reports','prices','lab/results','lab/today','swing/backtest','swing/account','swing/positions','swing/trades','swing/pending','swing/signals','swing/montecarlo','challenge/summary','challenge/trades','challenge/today'];
   Promise.all(F.map(f=>fetch(TR+f+'.json?t='+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null))).then(r=>{
-    TD={account:r[0],positions:r[1]||[],trades:r[2]||[],equity:r[3]||[],runs:r[4]||[],reports:r[5]||[],prices:r[6],lab:r[7],labToday:r[8],swing:{bt:r[9],account:r[10],positions:r[11]||[],trades:r[12]||[],pending:r[13]||[],signals:r[14],mc:r[15]}};
+    TD={account:r[0],positions:r[1]||[],trades:r[2]||[],equity:r[3]||[],runs:r[4]||[],reports:r[5]||[],prices:r[6],lab:r[7],labToday:r[8],swing:{bt:r[9],account:r[10],positions:r[11]||[],trades:r[12]||[],pending:r[13]||[],signals:r[14],mc:r[15]},ch:{summary:r[16],trades:r[17]||[],today:r[18]}};
     if(!r[0]){$('tr-find').textContent='Trading-Daten konnten nicht geladen werden.';return}trRender()})};
 
-let TSEL='swing';try{TSEL=localStorage.getItem('tsel')||'swing'}catch(e){}if(TSEL!=='day')TSEL='swing';
-const TNOTE={swing:'Automatisch, ohne Claude: hält Trends über Wochen. Im Test 2023–heute im Plus.',day:'Claude handelt 1× pro Börsentag um 15:40, die Automatik prüft Stops. Darunter das Labor mit 14 Strategien.'};
+let TSEL='ch';try{TSEL=localStorage.getItem('tsel2')||'ch'}catch(e){}if(!['swing','day','ch'].includes(TSEL))TSEL='ch';
+const TNOTE={ch:'Jeden Börsentag macht jede Strategie einen Trade. Oben steht der Gewinn oder Verlust seit dem Start – alles zusammengezählt.',swing:'Automatisch, ohne Claude: hält Trends über Wochen. Im Test 2023–heute im Plus.',day:'Claude handelt 1× pro Börsentag um 15:40, die Automatik prüft Stops. Darunter das Labor mit 14 Strategien.'};
 function tmClose(){$('tmenu').hidden=true;$('tmbtn').setAttribute('aria-expanded','false')}
 function tselApply(){document.querySelectorAll('#p-trading section[data-g]').forEach(e=>e.hidden=e.dataset.g!==TSEL);
   document.querySelectorAll('#tmenu button').forEach(b=>b.setAttribute('aria-checked',b.dataset.g===TSEL));
-  $('tmlabel').textContent=TSEL==='swing'?'🏆 Swing-Strategie':'⚡ Daytrading';
+  $('tmlabel').textContent={swing:'🏆 Swing-Strategie',day:'⚡ Daytrading',ch:'🎯 Tages-Challenge'}[TSEL];
   $('tsel-note').textContent=TNOTE[TSEL];
   const D=TD;if(!D)return;
+  if(TSEL==='ch'){const S=(D.ch||{}).summary;const tot=S?S.total:0;
+    $('tr-eq').textContent=S?String(S.trades):'0';$('tr-eql').textContent='🔁 Trades';
+    $('tr-chg').textContent=pm(tot);$('tr-chgl').textContent='📈 seit Start (CHF)';
+    $('tr-win').textContent=S&&S.trades?Math.round(S.wins/S.trades*100)+' %':'–';$('tr-winl').textContent='🎯 Treffer';return}
+  $('tr-chgl').textContent='📈 seit Start';$('tr-winl').textContent='🎯 Treffer';
   const acc=TSEL==='swing'?((D.swing||{}).account||{equity:1000}):(D.account||{equity:1000}),T=TSEL==='swing'?((D.swing||{}).trades||[]):(D.trades||[]),eq=Number(acc.equity??1000);
   $('tr-eq').textContent=Math.round(eq).toLocaleString('de-CH');$('tr-chg').textContent=pm(eq-1000);
   $('tr-win').textContent=T.length?Math.round(T.filter(x=>x.pnl>0).length/T.length*100)+' %':'–';
   $('tr-eql').textContent=TSEL==='swing'?'💰 Swing-Konto':'💰 Daytrading-Konto'}
 $('tmbtn').addEventListener('click',e=>{e.stopPropagation();const o=$('tmenu').hidden;$('tmenu').hidden=!o;$('tmbtn').setAttribute('aria-expanded',String(o));if(o)$('tmenu').querySelector('[aria-checked=true]').focus()});
-document.querySelectorAll('#tmenu button').forEach(b=>b.addEventListener('click',()=>{TSEL=b.dataset.g;try{localStorage.setItem('tsel',TSEL)}catch(e){}tmClose();tselApply();window.scrollTo(0,0)}));
+document.querySelectorAll('#tmenu button').forEach(b=>b.addEventListener('click',()=>{TSEL=b.dataset.g;try{localStorage.setItem('tsel2',TSEL)}catch(e){}tmClose();tselApply();window.scrollTo(0,0)}));
 document.addEventListener('click',e=>{if(!$('tmenu').hidden&&!$('tmenu').contains(e.target))tmClose()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('tmenu').hidden){tmClose();$('tmbtn').focus()}});
 tselApply();
