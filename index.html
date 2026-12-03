@@ -362,6 +362,9 @@ button{background:#111113;color:var(--ink);border-color:#2a2a2e}
       <div id="ch-chart" role="img" aria-label="Gewinn oder Verlust seit Start, kumuliert pro Tag"></div>
     </section>
     <section data-g="ch"><h2>📊 Stand pro Strategie seit Start</h2><div class="tr-rank" id="ch-rank"></div></section>
+    <section data-g="ch"><h2>🔧 Optimierung (ab 04.12.)</h2>
+      <div class="tr-find" id="op-find">Lade …</div><div class="vm" id="op-note"></div><div class="tr-rank" id="op-list" style="margin-top:8px"></div>
+    </section>
     <section data-g="ch"><h2>📝 Trades & Reflexion</h2><div id="ch-trades"></div></section>
     <section data-g="swing"><h2>📝 Zusammenfassung</h2>
       <div class="tr-d" id="sum-txt" style="color:var(--ink);font-size:14.5px;gap:10px"></div>
@@ -428,7 +431,7 @@ button{background:#111113;color:var(--ink);border-color:#2a2a2e}
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612032112";
+const APP_VERSION="202612032119";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -537,7 +540,7 @@ const chf=v=>v==null||isNaN(v)?'–':Number(v).toLocaleString('de-CH',{minimumFr
 const pm=v=>(Number(v)>=0?'+':'')+chf(v);
 const cl=v=>Number(v)>=0?'pos':'neg';
 const tm=v=>{const d=new Date(typeof v==='number'?v*1000:v);return isNaN(d)?'':d.toLocaleString('de-CH',{timeZone:'Europe/Zurich',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})};
-function trRender(){const D=TD;if(!D)return;try{swRender()}catch(e){console.error(e)}try{mcRender()}catch(e){console.error(e)}try{sumRender()}catch(e){console.error(e)}try{chRender()}catch(e){console.error(e)}setTimeout(tselApply,0);
+function trRender(){const D=TD;if(!D)return;try{swRender()}catch(e){console.error(e)}try{mcRender()}catch(e){console.error(e)}try{sumRender()}catch(e){console.error(e)}try{chRender()}catch(e){console.error(e)}try{opRender()}catch(e){console.error(e)}setTimeout(tselApply,0);
   const a=D.account||{},T=D.trades||[],eq=Number(a.equity??1000),d=eq-1000;
   $('tr-eq').textContent=Math.round(eq).toLocaleString('de-CH');$('tr-chg').textContent=pm(d);
   $('tr-win').textContent=T.length?Math.round(T.filter(t=>t.pnl>0).length/T.length*100)+' %':'–';
@@ -646,6 +649,19 @@ function chSpark(pts){/* pts: [[datum, kumuliert]] ab Start, beginnt bei 0 */
 function chCurves(C){const all=[...(C.trades||[]),...((C.today||{}).trades||[])],by={};
   for(const t of all){(by[t.s]??={})[t.d]=((by[t.s]||{})[t.d]||0)+t.pnl}
   const out={};for(const [sid,d] of Object.entries(by)){let r=0;out[sid]=Object.keys(d).sort().map(k=>[k,Math.round((r+=d[k])*100)/100])}return out}
+
+function opRender(){const O=TD&&TD.ch&&TD.ch.params;if(!O){$('op-find').textContent='Noch keine Optimierung.';return}
+  const E=Object.entries(O.strategies),act=E.filter(e=>e[1].active),f=v=>(v>=0?'+':'')+Number(v).toLocaleString('de-CH',{minimumFractionDigits:2,maximumFractionDigits:2});
+  $('op-find').textContent=`${act.length} von ${E.length} Strategien handeln ab 04.12. weiter – ${E.length-act.length} setzen aus, weil sie keinen echten Vorteil hatten.`;
+  $('op-note').textContent=`So optimiert: ${O.days[2]} Börsentage (${O.days[0].split('-').reverse().join('.')}–${O.days[1].split('-').reverse().join('.')}). Pro Strategie 192 Varianten (Märkte, Stop-Abstand, Ziel, Gebühren-Filter, Trendfilter). Ausgewählt nur mit den Tagen bis ${O.split.split('-').reverse().join('.')}, geprüft auf den Tagen danach. Übernommen wird nur, was in beiden Zeiträumen im Plus war. Mit den echten Trades jeder Variante wurden 1'000 Trades simuliert. Die Regeln vom 03.12. bleiben für diesen Tag unverändert.`;
+  $('op-list').innerHTML=E.sort((a,b)=>b[1].active-a[1].active).map(([id,o])=>{const b=o.before;
+    const head=`<span class="tr-n">${o.active?'✅':'⏸'}</span><span class="tr-nm">${esc(o.name)}<small>${o.active?'handelt: '+esc(o.markets.join(', ')):'pausiert'}</small></span><span class="tr-v ${o.active?cl(o.test):'neg'}">${o.active?f(o.test):f(b.test)}<small>Test ${o.active?'neu':'vorher'}</small></span>`;
+    const body=o.active?`<span>Neu: Märkte ${esc(o.marketsLabel)}, Stop ${o.r}×, Ziel ${o.t}×, Gebühren-Filter ${o.ff?'an (Gebühren < 30 % des Risikos)':'aus'}, Trendfilter ${o.trend?'an (nur in Tagesrichtung)':'aus'}.</span>
+      <span>Training ${f(o.train)} CHF (${o.nTrain} Trades) · Test ${f(o.test)} CHF (${o.nTest} Trades). Vorher (alle Märkte): Training ${f(b.train)}, Test ${f(b.test)}.</span>
+      <span>🎲 1'000 simulierte Trades: Ø ${f(o.sim.avg)} CHF pro Trade, ${o.sim.win} % Gewinner. Nach 20 Trades in ${o.sim.p20} % der Fälle im Plus (Bereich ${f(o.sim.q05)} bis ${f(o.sim.q95)} CHF).</span>`
+      :`<span>${esc(o.reason)}</span><span>Vorher: Training ${f(b.train)} CHF, Test ${f(b.test)} CHF (${b.n} Trades).</span>`;
+    return `<details class="tr-r"><summary>${head}</summary><div class="tr-d">${body}</div></details>`}).join('');
+}
 function chRender(){const C=TD&&TD.ch,S=C&&C.summary;if(!S){$('ch-find').textContent='Die Challenge startet beim nächsten 15-Min-Lauf.';return}
   const f=v=>(v>=0?'+':'')+Number(v).toLocaleString('de-CH',{minimumFractionDigits:2,maximumFractionDigits:2});
   $('ch-find').textContent=`Seit Start (${S.start.split('-').reverse().join('.')}): ${f(S.total)} CHF mit ${S.trades} Trades an ${S.days} Börsentag${S.days===1?'':'en'}.`;
@@ -660,7 +676,7 @@ function chRender(){const C=TD&&TD.ch,S=C&&C.summary;if(!S){$('ch-find').textCon
     cv.forEach((c,i)=>{if(cv.length<=8||i===0||i===cv.length-1)g+=`<text x="${x(i)}" y="${H-4}" text-anchor="middle" class="ax">${c[0].slice(8,10)}.${c[0].slice(5,7)}.</text>`});
     $('ch-chart').innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg>`}
   const P=Object.entries(S.per||{}).sort((a,b)=>(a[1].base-b[1].base)||(b[1].cum-a[1].cum)),I=S.insights||{},CV=chCurves(C);
-  $('ch-rank').innerHTML=P.map(([id,p],i)=>`<details class="tr-r"><summary><span class="tr-n">${p.base?'–':i+1}</span><span class="tr-nm">${esc(p.name)}${p.base?'<span class="tr-tag mess">Messlatte</span>':''}<small>${p.n} Trade${p.n===1?'':'s'}${I[id]?' · '+I[id].win+' % Treffer':''}</small></span><span class="tr-v ${cl(p.cum)}">${f(p.cum)}<small>seit Start${p.today!=null?' · heute '+f(p.today):''}</small></span>${chSpark(CV[id]||[])}</summary>
+  $('ch-rank').innerHTML=P.map(([id,p],i)=>`<details class="tr-r"><summary><span class="tr-n">${p.base?'–':i+1}</span><span class="tr-nm">${esc(p.name)}${p.base?'<span class="tr-tag mess">Messlatte</span>':''}${p.paused?'<span class="tr-tag">ab 04.12. pausiert</span>':''}<small>${p.n} Trade${p.n===1?'':'s'}${I[id]?' · '+I[id].win+' % Treffer':''}</small></span><span class="tr-v ${cl(p.cum)}">${f(p.cum)}<small>seit Start${p.today!=null?' · heute '+f(p.today):''}</small></span>${chSpark(CV[id]||[])}</summary>
     <div class="tr-d">${(I[id]?.notes||['Noch keine abgeschlossenen Trades.']).map(n=>`<span>💡 ${esc(n)}</span>`).join('')}</div></details>`).join('');
   const all=[...(C.trades||[]),...((C.today||{}).trades||[])].sort((a,b)=>b.t0-a.t0).slice(0,40);
   $('ch-trades').innerHTML=all.length?all.map(t=>`<div class="tr-t"><div class="row" style="border:0;padding:0"><b>${esc(t.name)}</b><b class="${cl(t.pnl)}">${f(t.pnl)}${t.open?' · offen':''}</b></div>
@@ -668,9 +684,9 @@ function chRender(){const C=TD&&TD.ch,S=C&&C.summary;if(!S){$('ch-find').textCon
     <div style="margin-top:4px">${esc(t.refl?.text||'')}</div>${t.refl?.lesson?`<div class="vm" style="margin-top:2px">💡 ${esc(t.refl.lesson)}</div>`:''}</div>`).join(''):'<div class="vm">Heute noch keine Signale.</div>';
 }
 window.trLoad=function(force){if(!force&&Date.now()-TLAST<60000&&TD){trRender();return}TLAST=Date.now();
-  const F=['account','positions','trades','equity','runs','reports','prices','lab/results','lab/today','swing/backtest','swing/account','swing/positions','swing/trades','swing/pending','swing/signals','swing/montecarlo','challenge/summary','challenge/trades','challenge/today'];
+  const F=['account','positions','trades','equity','runs','reports','prices','lab/results','lab/today','swing/backtest','swing/account','swing/positions','swing/trades','swing/pending','swing/signals','swing/montecarlo','challenge/summary','challenge/trades','challenge/today','challenge/params'];
   Promise.all(F.map(f=>fetch(TR+f+'.json?t='+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null))).then(r=>{
-    TD={account:r[0],positions:r[1]||[],trades:r[2]||[],equity:r[3]||[],runs:r[4]||[],reports:r[5]||[],prices:r[6],lab:r[7],labToday:r[8],swing:{bt:r[9],account:r[10],positions:r[11]||[],trades:r[12]||[],pending:r[13]||[],signals:r[14],mc:r[15]},ch:{summary:r[16],trades:r[17]||[],today:r[18]}};
+    TD={account:r[0],positions:r[1]||[],trades:r[2]||[],equity:r[3]||[],runs:r[4]||[],reports:r[5]||[],prices:r[6],lab:r[7],labToday:r[8],swing:{bt:r[9],account:r[10],positions:r[11]||[],trades:r[12]||[],pending:r[13]||[],signals:r[14],mc:r[15]},ch:{summary:r[16],trades:r[17]||[],today:r[18],params:r[19]}};
     if(!r[0]){$('tr-find').textContent='Trading-Daten konnten nicht geladen werden.';return}trRender()})};
 
 let TSEL='ch';try{TSEL=localStorage.getItem('tsel2')||'ch'}catch(e){}if(!['swing','day','ch'].includes(TSEL))TSEL='ch';
@@ -743,10 +759,11 @@ const IP={
  scale:'<path d="M12 3v18M7 21h10M5 7h14M5 7l-3 7a3 3 0 006 0zM19 7l-3 7a3 3 0 006 0z"/>',
  home:'<path d="M3 11l9-7 9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/>',
  bot:'<rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9 13h0M15 13h0M9.5 16.5h5"/><circle cx="12" cy="3.5" r="1"/>',
+ wrench:'<path d="M14.5 6.5a4 4 0 005 5l-9 9a2.1 2.1 0 01-3-3l9-9a4 4 0 01-2-2zM15 3a4 4 0 014 0l-3 3 2 2 3-3a4 4 0 010 4"/>',
  dot:'<path d="M12 4l4 8-4 8-4-8z"/>'};
 const EM={'🏠':'home','🤖':'bot','📈':'up','📊':'bar','🎬':'film','✅':'check','💹':'candle','🎛':'sliders','📷':'cam','▶':'play','📘':'fb','❤':'heart','💬':'chat','📌':'pin','📲':'share','⏱':'timer','👥':'users','🎞':'film',
  '💶':'coin','💰':'coin','➕':'plus','🧪':'flask','⏸':'pause','🔄':'refresh','🏆':'trophy','⚡':'bolt','🔬':'lens','💸':'fee','🎲':'dice','🎯':'target','📝':'note','📋':'clip','🕒':'clock','⏳':'hour',
- '💡':'bulb','🟢':'arrup','🔴':'arrdn','📏':'ruler','⚠':'alert','🚀':'rocket','🧯':'shield','🔁':'repeat','⚖':'scale'};
+ '💡':'bulb','🟢':'arrup','🔴':'arrdn','📏':'ruler','⚠':'alert','🚀':'rocket','🧯':'shield','🔁':'repeat','⚖':'scale','🔧':'wrench'};
 const ERX=/(\p{Extended_Pictographic}|[▶⏱⏸⏳])️?/gu;
 const icoHTML=n=>`<span class="ico${n==='arrdn'?' dn':''}" aria-hidden="true"><svg viewBox="0 0 24 24">${IP[n]||IP.dot}</svg></span>`;
 function emojiToIcons(root){const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>(n.parentNode&&!/^(SCRIPT|STYLE|TEXTAREA|text)$/i.test(n.parentNode.nodeName)&&ERX.test(n.nodeValue))?(ERX.lastIndex=0,NodeFilter.FILTER_ACCEPT):(ERX.lastIndex=0,NodeFilter.FILTER_REJECT)});
