@@ -376,6 +376,30 @@ body.sp-on .brand svg{visibility:hidden}
 .sp-m{position:absolute;width:34px;pointer-events:none;z-index:4;filter:drop-shadow(0 3px 6px rgba(0,0,0,.6))}
 .sp-m.n{width:60px}.sp-m.g{width:26px}.sp-m svg{display:block;width:100%;height:auto}
 .sp-hint{position:absolute;left:0;right:0;bottom:calc(28px + env(safe-area-inset-bottom));text-align:center;font-size:11px;letter-spacing:.14em;color:#6f6f75;text-transform:uppercase;transition:opacity .3s}
+
+/* ===== Aktien-Ansicht pro Strategie ===== */
+#stk{position:fixed;inset:0;z-index:60;background:#0a0a0b;overflow-y:auto;padding:max(env(safe-area-inset-top),14px) max(5vw,16px) 120px}
+#stk[hidden]{display:none}
+.stk-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.stk-tk{font-size:12px;letter-spacing:.18em;color:var(--gold2);text-transform:uppercase}
+.stk-nm{font-family:"Playfair Display",Georgia,serif;font-size:22px;line-height:1.15;margin:2px 0 0;color:#fff}
+#stk-x{width:44px;height:44px;border-radius:50%;flex:none;font-size:20px;background:#151517;border:1px solid #2a2a2e;color:#fff;margin:0}
+.stk-px{font-size:40px;font-weight:800;letter-spacing:-.02em;margin:14px 0 0;font-variant-numeric:tabular-nums;color:#fff}
+.stk-px small{font-size:15px;color:var(--mut);font-weight:600;margin-left:6px}
+.stk-ch{font-weight:700;font-size:15px;margin-top:2px}
+.stk-rg{display:flex;gap:6px;margin:14px 0 6px}
+.stk-rg button{width:auto;flex:1;margin:0;min-height:40px;border-radius:999px;font-size:14px;background:#111113;border:1px solid #2a2a2e;color:#cfcfd4}
+.stk-rg button[aria-pressed=true]{background:#f4f4f5;color:#0a0a0b;border-color:#f4f4f5}
+#stk-chart{background:#0f0f11;border:1px solid #232327;border-radius:16px;padding:8px 4px 4px}
+.stk-g{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;margin-top:14px;background:#0f0f11;border:1px solid #232327;border-radius:16px;padding:6px 14px}
+.stk-g div{display:flex;justify-content:space-between;gap:8px;padding:9px 0;border-bottom:1px solid #1f1f22;font-size:14px}
+.stk-g div span{color:var(--mut)}.stk-g div b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.stk-g div:nth-last-child(-n+2){border-bottom:0}
+.stk-h{font-size:13px;color:var(--mut);margin:18px 2px 6px;letter-spacing:.06em;text-transform:uppercase}
+.stk-d{background:#0f0f11;border:1px solid #232327;border-radius:16px;padding:2px 14px}
+.stk-d div{display:grid;grid-template-columns:62px minmax(0,1fr) auto;gap:8px;align-items:center;padding:10px 0;border-bottom:1px solid #1f1f22;font-size:14px}
+.stk-d div:last-child{border-bottom:0}.stk-d small{display:block;color:var(--mut);font-size:12px}
+.stk-btn{width:100%;margin:8px 0 2px;min-height:44px;border-radius:12px;background:#111113;border:1px solid rgba(212,175,55,.55);color:var(--gold2);font-weight:700}
 </style>
 </head>
 <body>
@@ -620,6 +644,15 @@ setTimeout(end,6000);
     <div class="vm" id="cl-stand" style="margin-top:14px"></div>
   </div>
 </main>
+<div id="stk" role="dialog" aria-modal="true" aria-labelledby="stk-nm" hidden>
+  <div class="stk-top"><div><div class="stk-tk" id="stk-tk"></div><div class="stk-nm" id="stk-nm"></div></div><button id="stk-x" aria-label="Schliessen">✕</button></div>
+  <div class="stk-px" id="stk-px"></div><div class="stk-ch" id="stk-ch"></div>
+  <div class="stk-rg" role="group" aria-label="Zeitraum"><button data-r="7" aria-pressed="false">1W</button><button data-r="22" aria-pressed="false">1M</button><button data-r="66" aria-pressed="false">3M</button><button data-r="0" aria-pressed="true">Alles</button></div>
+  <div id="stk-chart" role="img" aria-label="Kursverlauf als Kerzen pro Tag"></div>
+  <div class="stk-g" id="stk-g"></div>
+  <div class="stk-h">Alle Tage</div><div class="stk-d" id="stk-d"></div>
+  <div class="vm" style="margin-top:12px">Kurs = 1'000 CHF Spielgeld + Gewinn/Verlust seit Start. Eine Kerze = ein Börsentag mit dem Trade dieser Strategie: Eröffnung = Schluss vom Vortag, Schluss = nach dem Trade, Docht = bestes und schlechtestes Zwischenergebnis während des Trades. Gold = Tag im Plus, Rot = Tag im Minus.</div>
+</div>
 <nav class="tabs" aria-label="Seiten">
   <a href="#seite-start" data-p="start" data-g="all" class="t-home"><span>🏠</span>Start</a>
   <a href="#seite-home" data-p="home" data-g="lumeno"><span>📈</span>Übersicht</a>
@@ -759,7 +792,7 @@ const chf=v=>v==null||isNaN(v)?'–':Number(v).toLocaleString('de-CH',{minimumFr
 const pm=v=>(Number(v)>=0?'+':'')+chf(v);
 const cl=v=>Number(v)>=0?'pos':'neg';
 const tm=v=>{const d=new Date(typeof v==='number'?v*1000:v);return isNaN(d)?'':d.toLocaleString('de-CH',{timeZone:'Europe/Zurich',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})};
-function trRender(){const D=TD;if(!D)return;try{swRender()}catch(e){console.error(e)}try{mcRender()}catch(e){console.error(e)}try{sumRender()}catch(e){console.error(e)}try{chRender()}catch(e){console.error(e)}try{opRender()}catch(e){console.error(e)}setTimeout(tselApply,0);
+function trRender(){const D=TD;if(!D)return;try{swRender()}catch(e){console.error(e)}try{mcRender()}catch(e){console.error(e)}try{sumRender()}catch(e){console.error(e)}try{chRender()}catch(e){console.error(e)}try{stkRender()}catch(e){console.error(e)}try{opRender()}catch(e){console.error(e)}setTimeout(tselApply,0);
   const a=D.account||{},T=D.trades||[],eq=Number(a.equity??1000),d=eq-1000;
   $('tr-eq').textContent=Math.round(eq).toLocaleString('de-CH');$('tr-chg').textContent=pm(d);
   $('tr-win').textContent=T.length?Math.round(T.filter(t=>t.pnl>0).length/T.length*100)+' %':'–';
@@ -880,6 +913,45 @@ function opRender(){const O=TD&&TD.ch&&TD.ch.params;if(!O||!O.strategies){$('op-
       <div class="tr-d"><span>🎲 1'000 simulierte Trades: Ø ${f(sm.avg||0)} CHF pro Trade, ${sm.win??'–'} % Gewinner · nach 20 Trades in ${sm.p20??'–'} % der Fälle im Plus (Bereich ${f(sm.q05||0)} bis ${f(sm.q95||0)} CHF).</span>
       ${h.slice().reverse().map(x=>`<span>🔧 <b>Ab ${dd(x.from)}:</b> ${desc(x.v)}<br>${esc(x.reason)}</span>`).join('')}</div></details>`}).join('');
 }
+
+/* ===== Aktien-Ansicht ===== */
+let STK=null,STKR=0;
+function stkData(sid){const C=TD.ch,all=[...(C.trades||[]),...((C.today||{}).trades||[])].filter(t=>t.s===sid).sort((a,b)=>a.d.localeCompare(b.d)||a.t0-b.t0);
+  const start=(C.summary||{}).start||'2026-12-03',dates=[...new Set([...(C.summary?.curve||[]).map(c=>c[0]),...all.map(t=>t.d)])].filter(d=>d>=start).sort();
+  let px=1000;return dates.map(d=>{const ts=all.filter(t=>t.d===d),o=px,pnl=ts.reduce((a,t)=>a+t.pnl,0),c=o+pnl;
+    const hi=Math.max(o,c,...ts.map(t=>o+Math.max(0,(t.refl?.mfe||0)*10))),lo=Math.min(o,c,...ts.map(t=>o+Math.min(0,(t.refl?.mae||0)*10)));
+    px=c;return {d,o,h:hi,l:lo,c,pnl,t:ts[0]||null,open:ts.some(t=>t.open)}})}
+function stkOpen(sid){STK=sid;$('stk').hidden=false;document.body.style.overflow='hidden';stkRender();$('stk-x').focus()}
+function stkClose(){$('stk').hidden=true;document.body.style.overflow='';STK=null}
+function stkRender(){if(!STK||!TD||!TD.ch)return;const sid=STK,p=(TD.ch.summary?.per||{})[sid]||{},D=stkData(sid),f=v=>(v>=0?'+':'')+Number(v).toLocaleString('de-CH',{minimumFractionDigits:2,maximumFractionDigits:2}),n2=v=>Number(v).toLocaleString('de-CH',{minimumFractionDigits:2,maximumFractionDigits:2});
+  $('stk-tk').textContent=`${sid} · Strategie-Aktie`;$('stk-nm').textContent=p.name||sid;
+  const last=D[D.length-1],cur=last?last.c:1000,day=last?last.pnl:0;
+  $('stk-px').innerHTML=`${n2(cur)}<small>CHF</small>`;
+  $('stk-ch').innerHTML=`<span class="${cl(day)}">${f(day)} (${f(day/((last?last.o:1000))*100).replace(/,(\d\d)$/,'.$1')} %) heute${last&&last.open?' · live':''}</span> · <span class="${cl(cur-1000)}">${f(cur-1000)} seit Start</span>`;
+  document.querySelectorAll('.stk-rg button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.r===STKR)));
+  const V=STKR?D.slice(-STKR):D;
+  if(V.length){const W=340,H=210,L=46,R=8,T=12,B=24,lo=Math.min(...V.map(x=>x.l),1000),hi=Math.max(...V.map(x=>x.h),1000),pad=(hi-lo||10)*.1,y0=lo-pad,y1=hi+pad;
+    const n=V.length,cw=(W-L-R)/Math.max(n,4),x=i=>L+cw*(i+.5)+(n<4?(W-L-R-cw*n)/2:0),y=v=>T+(H-T-B)*(1-(v-y0)/(y1-y0));
+    let g='';[y0+(y1-y0)*.15,y0+(y1-y0)*.5,y0+(y1-y0)*.85].forEach(v=>g+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" class="gl"/><text x="${L-5}" y="${y(v)+3}" text-anchor="end" class="ax">${Math.round(v)}</text>`);
+    g+=`<line x1="${L}" x2="${W-R}" y1="${y(1000)}" y2="${y(1000)}" stroke="#5a5a60" stroke-dasharray="4 3"/>`;
+    V.forEach((k,i)=>{const up=k.c>=k.o,col=up?'#d4af37':'#ff8a80',bw=Math.max(3,Math.min(18,cw*.6)),top=y(Math.max(k.o,k.c)),bot=y(Math.min(k.o,k.c));
+      g+=`<line x1="${x(i)}" x2="${x(i)}" y1="${y(k.h)}" y2="${y(k.l)}" stroke="${col}" stroke-width="1.4"/><rect x="${x(i)-bw/2}" y="${top}" width="${bw}" height="${Math.max(1.5,bot-top)}" rx="1.5" fill="${up?col:'#0f0f11'}" stroke="${col}" stroke-width="1.4"${k.open?' stroke-dasharray="2 2"':''}/>`});
+    const step=Math.ceil(n/6);V.forEach((k,i)=>{if(i%step===0||i===n-1)g+=`<text x="${x(i)}" y="${H-6}" text-anchor="middle" class="ax">${k.d.slice(8,10)}.${k.d.slice(5,7)}.</text>`});
+    $('stk-chart').innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg>`}else $('stk-chart').innerHTML='<div class="vm" style="padding:30px;text-align:center">Noch keine Tage.</div>';
+  const closes=D.map(k=>k.c),ath=Math.max(1000,...closes),atl=Math.min(1000,...closes),pnls=D.map(k=>k.pnl),tr=D.filter(k=>k.t);
+  let pk=1000,dd=0;closes.forEach(c=>{pk=Math.max(pk,c);dd=Math.max(dd,pk-c)});
+  const fees=tr.reduce((a,k)=>a+k.t.fees,0),wins=tr.filter(k=>k.pnl>0).length;
+  const rows=[['Eröffnung',last?n2(last.o):'–'],['Schluss',n2(cur)],['Tageshoch',last?n2(last.h):'–'],['Tagestief',last?n2(last.l):'–'],
+    ['Allzeithoch',n2(ath)],['Allzeittief',n2(atl)],['Max. Rückgang',n2(dd)+' CHF'],['Ø pro Tag',D.length?f(pnls.reduce((a,b)=>a+b,0)/D.length):'–'],
+    ['Handelstage',String(D.length)],['Tage im Plus',D.length?D.filter(k=>k.pnl>0).length+' / '+D.length:'–'],['Treffer',tr.length?Math.round(wins/tr.length*100)+' %':'–'],['Gebühren',n2(fees)+' CHF'],
+    ['Bester Tag',D.length?f(Math.max(...pnls)):'–'],['Schlechtester Tag',D.length?f(Math.min(...pnls)):'–']];
+  $('stk-g').innerHTML=rows.map(r=>`<div><span>${r[0]}</span><b>${esc(r[1])}</b></div>`).join('');
+  $('stk-d').innerHTML=D.slice().reverse().map(k=>`<div><span>${k.d.slice(8,10)}.${k.d.slice(5,7)}.</span><span>${k.t?esc(k.t.m)+' '+esc(k.t.side)+(k.open?' · offen':'')+`<small>${esc(k.t.refl?.text||'')}</small>`:'<small>kein Trade</small>'}</span><b class="${cl(k.pnl)}">${f(k.pnl)}<small style="text-align:right">${n2(k.c)}</small></b></div>`).join('')||'<div><span></span><span class="vm">Noch keine Tage.</span><span></span></div>';
+}
+$('stk-x').addEventListener('click',stkClose);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('stk').hidden)stkClose()});
+document.querySelectorAll('.stk-rg button').forEach(b=>b.addEventListener('click',()=>{STKR=+b.dataset.r;stkRender()}));
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-stk]');if(b){e.preventDefault();stkOpen(b.dataset.stk)}});
 function chRender(){const C=TD&&TD.ch,S=C&&C.summary;if(!S){$('ch-find').textContent='Die Challenge startet beim nächsten 15-Min-Lauf.';return}
   const f=v=>(v>=0?'+':'')+Number(v).toLocaleString('de-CH',{minimumFractionDigits:2,maximumFractionDigits:2});
   $('ch-find').textContent=`Seit Start (${S.start.split('-').reverse().join('.')}): ${f(S.total)} CHF mit ${S.trades} Trades an ${S.days} Börsentag${S.days===1?'':'en'}.`;
@@ -894,7 +966,7 @@ function chRender(){const C=TD&&TD.ch,S=C&&C.summary;if(!S){$('ch-find').textCon
     cv.forEach((c,i)=>{if(cv.length<=8||i===0||i===cv.length-1)g+=`<text x="${x(i)}" y="${H-4}" text-anchor="middle" class="ax">${c[0].slice(8,10)}.${c[0].slice(5,7)}.</text>`});
     $('ch-chart').innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg>`}
   const P=Object.entries(S.per||{}).sort((a,b)=>(a[1].base-b[1].base)||(b[1].cum-a[1].cum)),I=S.insights||{},CV=chCurves(C);
-  $('ch-rank').innerHTML=P.map(([id,p],i)=>`<details class="tr-r"><summary><span class="tr-n">${p.base?'–':i+1}</span><span class="tr-nm">${esc(p.name)}${p.base?'<span class="tr-tag mess">Messlatte</span>':''}${p.paused?'<span class="tr-tag">ab 04.12. pausiert</span>':''}<small>${p.n} Trade${p.n===1?'':'s'}${I[id]?' · '+I[id].win+' % Treffer':''}</small></span><span class="tr-v ${cl(p.cum)}">${f(p.cum)}<small>seit Start${p.today!=null?' · heute '+f(p.today):''}</small></span>${chSpark(CV[id]||[])}</summary>
+  $('ch-rank').innerHTML=P.map(([id,p],i)=>`<details class="tr-r"><summary><span class="tr-n">${p.base?'–':i+1}</span><span class="tr-nm">${esc(p.name)}${p.base?'<span class="tr-tag mess">Messlatte</span>':''}${p.paused?'<span class="tr-tag">ab 04.12. pausiert</span>':''}<small>${p.n} Trade${p.n===1?'':'s'}${I[id]?' · '+I[id].win+' % Treffer':''}</small></span><span class="tr-v ${cl(p.cum)}">${f(p.cum)}<small>seit Start${p.today!=null?' · heute '+f(p.today):''}</small></span>${chSpark(CV[id]||[])}</summary><button class="stk-btn" data-stk="${id}">📈 Aktien-Ansicht: alle Tage</button>
     <div class="tr-d">${(I[id]?.notes||['Noch keine abgeschlossenen Trades.']).map(n=>`<span>💡 ${esc(n)}</span>`).join('')}</div></details>`).join('');
   const all=[...(C.trades||[]),...((C.today||{}).trades||[])].sort((a,b)=>b.t0-a.t0).slice(0,40);
   $('ch-trades').innerHTML=all.length?all.map(t=>`<div class="tr-t"><div class="row" style="border:0;padding:0"><b>${esc(t.name)}</b><b class="${cl(t.pnl)}">${f(t.pnl)}${t.open?' · offen':''}</b></div>
