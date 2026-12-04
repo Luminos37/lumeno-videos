@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
+<style>html{background:#000;color-scheme:dark}</style>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0a0a0b">
+<meta name="theme-color" content="#000000">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -319,7 +320,7 @@ header{border-bottom:1px solid transparent!important;background-image:linear-gra
 /* ===== Start-Animation (Schatztruhe + Uzis) ===== */
 #splash{position:fixed;inset:0;z-index:9999;overflow:hidden;-webkit-tap-highlight-color:transparent}
 #splash.out{opacity:0;transition:opacity .4s;pointer-events:none}
-.sp-bg{position:absolute;inset:0;background:#000;transition:opacity .6s}
+.sp-bg{position:absolute;inset:0;background:#000;transition:opacity 1.2s cubic-bezier(.45,0,.2,1)}
 .sp-bg.fade{opacity:0}
 body.sp-on .brand svg{visibility:hidden}
 .brand svg.sp-land{animation:spland 1s ease-out}
@@ -407,7 +408,7 @@ body.sp-on .brand svg{visibility:hidden}
 <script>
 /* ===== Start-Animation: Logo-Münze kommt von hinten nach vorne, glänzt und gleitet an ihren Platz (ca. 4,5 s) ===== */
 (function(){
-try{'serviceWorker' in navigator&&navigator.serviceWorker.register('sw.js')}catch(_){}
+try{'serviceWorker' in navigator&&navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(_){}
 const S=document.getElementById('splash');if(!S)return;
 document.body.classList.add('sp-on');
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -420,7 +421,7 @@ S.addEventListener('click',end);
 S.insertAdjacentHTML('beforeend','<div class="sp-big" id="sp-big">'+LOGO+'<div class="sp-shine"><i></i></div></div>');
 const big=document.getElementById('sp-big');
 /* erst prüfen, ob eine neue App-Version da ist: dann bleibt es schwarz, bis neu geladen ist (keine alte Animation) */
-const APP_VERSION="202612042040";
+const APP_VERSION="202612042042";
 new Promise(res=>{const t=setTimeout(()=>res(true),900);
  fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();clearTimeout(t);res(!(v&&v!==APP_VERSION&&!location.search.includes('v='+v)))}).catch(()=>{clearTimeout(t);res(true)})
 }).then(ok=>{if(ok&&!done)start()});
@@ -434,11 +435,11 @@ big.animate([{transform:'scale(.04) rotateY(0deg)',opacity:0,filter:'blur(3px) d
  {duration:2300,easing:'cubic-bezier(.35,.05,.2,1)',fill:'forwards'});
 setTimeout(()=>big.classList.add('shine'),2450);
 /* Hintergrund weg, Münze gleitet an ihren Platz oben links */
-setTimeout(()=>{if(done)return;S.querySelector('.sp-hint').style.opacity=0;
+setTimeout(()=>{if(done)return;S.querySelector('.sp-hint').style.opacity=0;document.getElementById('sp-bg').classList.add('fade');
  const t=document.querySelector('.brand svg'),g=big.getBoundingClientRect();
  if(!t){setTimeout(end,500);return}
  const tr=t.getBoundingClientRect(),dx=tr.left+tr.width/2-(g.left+g.width/2),dy=tr.top+tr.height/2-(g.top+g.height/2),sc=tr.width/g.width;
- big.animate([{transform:'scale(1) rotateY(720deg)'},{transform:`translate(${dx}px,${dy}px) scale(${sc}) rotateY(720deg)`}],{duration:1200,easing:'cubic-bezier(.45,0,.2,1)',fill:'forwards'}).onfinish=()=>{if(done)return;done=true;land();S.classList.add('out');setTimeout(()=>S.remove(),420)}},3350);
+ big.animate([{transform:'scale(1) rotateY(720deg)'},{transform:`translate(${dx}px,${dy}px) scale(${sc}) rotateY(720deg)`}],{duration:1200,easing:'cubic-bezier(.45,0,.2,1)',fill:'forwards'}).onfinish=()=>{if(done)return;done=true;land();S.remove()}},3350);
 setTimeout(end,6000);
 }
 })();
@@ -676,7 +677,7 @@ setTimeout(end,6000);
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612042040";
+const APP_VERSION="202612042042";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
