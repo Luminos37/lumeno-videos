@@ -1,143 +1,260 @@
 {
  "start": "2026-12-03",
- "updatedAt": "2026-12-04T19:06:08Z",
- "total": 46.69,
- "trades": 8,
+ "updatedAt": "2026-12-04T19:34:10Z",
+ "total": -10.37,
+ "trades": 20,
  "wins": 6,
- "days": 1,
+ "days": 2,
  "curve": [
   [
+   "2026-12-03",
+   -57.06
+  ],
+  [
    "2026-12-04",
-   46.69
+   -10.37
   ]
  ],
  "per": {
   "B0": {
    "paused": false,
    "name": "Zufall (Kontrollgruppe)",
-   "cum": -7.74,
-   "closed": 0,
+   "cum": -4.84,
+   "closed": 2.91,
    "today": -7.74,
-   "n": 1,
+   "n": 2,
    "base": true
   },
   "B1": {
    "paused": false,
    "name": "Kaufen und bis Schluss halten",
-   "cum": -9.81,
-   "closed": 0,
+   "cum": -12.66,
+   "closed": -2.85,
    "today": -9.81,
-   "n": 1,
+   "n": 2,
    "base": true
   },
   "S1": {
    "paused": false,
    "name": "ORB 5 Min (Zarattini & Aziz)",
-   "cum": 24.9,
-   "closed": 0,
+   "cum": 22.78,
+   "closed": -2.12,
    "today": 24.9,
-   "n": 1,
+   "n": 2,
    "base": false
   },
   "S2": {
    "paused": false,
    "name": "ORB 15 Min Ausbruch",
-   "cum": -1.77,
-   "closed": 0,
+   "cum": -7.97,
+   "closed": -6.2,
    "today": -1.77,
-   "n": 1,
+   "n": 2,
    "base": false
   },
   "S3": {
    "paused": false,
    "name": "VWAP-Trend (Zarattini & Aziz)",
-   "cum": 0.1,
-   "closed": 0,
+   "cum": -1.49,
+   "closed": -1.59,
    "today": 0.1,
-   "n": 1,
+   "n": 2,
    "base": false
   },
   "S4": {
    "paused": false,
    "name": "Noise-Area-Momentum (Zarattini, Aziz, Barbon)",
-   "cum": 0.23,
-   "closed": 0,
+   "cum": -6.3,
+   "closed": -6.53,
    "today": 0.23,
-   "n": 1,
+   "n": 2,
    "base": false
   },
   "S5": {
    "paused": false,
    "name": "Schluss-Momentum (Gao et al.)",
-   "cum": 0,
-   "closed": 0,
+   "cum": -5.03,
+   "closed": -5.03,
    "today": null,
-   "n": 0,
+   "n": 1,
    "base": false
   },
   "S6": {
    "paused": false,
    "name": "RSI(2) Mean Reversion (Connors)",
-   "cum": 0,
-   "closed": 0,
+   "cum": -3.18,
+   "closed": -3.18,
    "today": null,
-   "n": 0,
+   "n": 1,
    "base": false
   },
   "S7": {
    "paused": false,
    "name": "Bollinger Mean Reversion",
-   "cum": 0,
-   "closed": 0,
+   "cum": -3.46,
+   "closed": -3.46,
    "today": null,
-   "n": 0,
+   "n": 1,
    "base": false
   },
   "S8": {
    "paused": false,
    "name": "Gap & Go",
-   "cum": 6.22,
-   "closed": 0,
+   "cum": -5.39,
+   "closed": -11.61,
    "today": 6.22,
-   "n": 1,
+   "n": 2,
    "base": false
   },
   "K1": {
    "paused": false,
    "name": "ORB 15 + VWAP + Tagesrichtung",
-   "cum": 16.51,
-   "closed": 0,
+   "cum": 10.31,
+   "closed": -6.2,
    "today": 16.51,
-   "n": 1,
+   "n": 2,
    "base": false
   },
   "K2": {
    "paused": false,
    "name": "Trend-Konsens 2 von 3",
-   "cum": 0.95,
-   "closed": 0,
+   "cum": -5.58,
+   "closed": -6.53,
    "today": 0.95,
-   "n": 1,
+   "n": 2,
    "base": false
   },
   "K3": {
    "paused": false,
    "name": "RSI(2) nur mit dem Trend",
-   "cum": 0,
-   "closed": 0,
+   "cum": -1.87,
+   "closed": -1.87,
    "today": null,
-   "n": 0,
+   "n": 1,
    "base": false
   },
   "K4": {
    "paused": false,
    "name": "Noise-Area + Schluss-Momentum",
-   "cum": -0.46,
-   "closed": 0,
+   "cum": -3.19,
+   "closed": -2.73,
    "today": -0.46,
-   "n": 1,
+   "n": 2,
    "base": false
   }
  },
- "insights": {}
+ "insights": {
+  "B0": {
+   "n": 1,
+   "win": 100,
+   "cum": 2.91,
+   "notes": [
+    "Noch zu wenig Trades für Schlüsse (mind. 3)."
+   ]
+  },
+  "B1": {
+   "n": 1,
+   "win": 0,
+   "cum": -2.85,
+   "notes": [
+    "Noch zu wenig Trades für Schlüsse (mind. 3)."
+   ]
+  },
+  "S1": {
+   "n": 1,
+   "win": 0,
+   "cum": -2.12,
+   "notes": [
+    "Noch zu wenig Trades für Schlüsse (mind. 3)."
+   ]
+  },
+  "S2": {
+   "n": 1,
+   "win": 0,
+   "cum": -6.2,
+   "notes": [
+    "Noch zu wenig Trades für Schlüsse (mind. 3)."
+   ]
+  },
+  "S3": {
+   "n": 1,
+   "win": 0,
+   "cum": -1.59,
+   "notes": [
+    "Noch zu wenig Trades für Schlüsse (mind. 3)."
+   ]
+  },
+  "S4": {
+   "n": 1,
+   "win": 0,
+   "cum": -6.53,
+   "notes": [
+    "Noch zu wenig Trades für Schlüsse (mind. 3)."
+   ]
+  },
+  "S5": {
+   "n": 1,
+   "win": 0,
+   "cum": -5.03,
+   "notes": [
+    "Noch zu wenig Trades für Schlüsse (mind. 3)."
+   ]
+  },
+  "S6": {
+   "n": 1,
+   "win": 0,
+   "cum": -3.18,
+   "notes": [
+    "Noch zu wenig Trades für Schlüsse (mind. 3)."
+   ]
+  },
+  "S7": {
+   "n": 1,
+   "win": 0,
+   "cum": -3.46,
+   "notes": [
+    "Noch zu wenig Trades für Schlüsse (mind. 3)."
+   ]
+  },
+  "S8": {
+   "n": 1,
+   "win": 0,
+   "cum": -11.61,
+   "notes": [
+    "Noch zu wenig Trades für Schlüsse (mind. 3)."
+   ]
+  },
+  "K1": {
+   "n": 1,
+   "win": 0,
+   "cum": -6.2,
+   "notes": [
+    "Noch zu wenig Trades für Schlüsse (mind. 3)."
+   ]
+  },
+  "K2": {
+   "n": 1,
+   "win": 0,
+   "cum": -6.53,
+   "notes": [
+    "Noch zu wenig Trades für Schlüsse (mind. 3)."
+   ]
+  },
+  "K3": {
+   "n": 1,
+   "win": 0,
+   "cum": -1.87,
+   "notes": [
+    "Noch zu wenig Trades für Schlüsse (mind. 3)."
+   ]
+  },
+  "K4": {
+   "n": 1,
+   "win": 0,
+   "cum": -2.73,
+   "notes": [
+    "Noch zu wenig Trades für Schlüsse (mind. 3)."
+   ]
+  }
+ }
 }
