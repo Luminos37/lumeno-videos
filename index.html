@@ -324,21 +324,22 @@ header{border-bottom:1px solid transparent!important;background-image:linear-gra
 body.sp-on .brand svg{visibility:hidden}
 .brand svg.sp-land{animation:spland .7s ease-out}
 @keyframes spland{0%{transform:scale(1.25);filter:drop-shadow(0 0 18px rgba(255,230,150,1))}100%{transform:none}}
-.sp-box{position:absolute;left:50%;top:56%;width:min(62vw,240px);margin-left:calc(min(62vw,240px) / -2);aspect-ratio:160/126;animation:spdrop .55s cubic-bezier(.3,1.5,.5,1) both}
+.sp-box{position:absolute;left:50%;top:50%;width:min(44vw,170px);margin-left:calc(min(44vw,170px) / -2);margin-top:calc(min(44vw,170px) * -.39);aspect-ratio:160/126;animation:spdrop .55s cubic-bezier(.3,1.5,.5,1) both}
 @keyframes spdrop{from{transform:translateY(-80vh)}}
 .sp-box.hit{animation:sphit .07s}
 @keyframes sphit{30%{transform:translate(-3px,1px) rotate(-1.5deg)}70%{transform:translate(3px,-1px) rotate(1.5deg)}}
 .sp-box.gone{animation:spgone .55s ease-in forwards}
 @keyframes spgone{to{transform:translateY(40px) scale(.85);opacity:0}}
+.sp-seam{position:absolute;left:6%;right:6%;top:37.5%;height:4px;z-index:4;opacity:0;border-radius:3px;background:linear-gradient(90deg,transparent,#fff3c4 20%,#fff 50%,#fff3c4 80%,transparent);box-shadow:0 0 14px 4px rgba(255,220,120,.85)}
 .sp-lid{position:absolute;left:0;top:0;width:100%;z-index:3;transform-origin:50% 100%}
 .sp-body{position:absolute;left:0;top:36.5%;width:100%;z-index:2}
 .sp-lid svg,.sp-body svg{display:block;width:100%;height:auto;filter:drop-shadow(0 8px 16px rgba(0,0,0,.8))}
-.sp-hole{position:absolute;width:7px;height:7px;margin:-3.5px 0 0 -3.5px;border-radius:50%;background:radial-gradient(circle,#000 38%,#2a2008 55%,#d4af37 70%,transparent 78%)}
+.sp-hole{position:absolute;width:5px;height:5px;margin:-2.5px 0 0 -2.5px;border-radius:50%;background:radial-gradient(circle,#000 38%,#2a2008 55%,#d4af37 70%,transparent 78%)}
 .sp-glow{position:absolute;left:8%;right:8%;top:-40%;height:85%;z-index:1;opacity:0;border-radius:50% 50% 40% 40%;background:radial-gradient(ellipse at 50% 100%,rgba(255,240,180,.95),rgba(212,175,55,.45) 40%,transparent 72%);transition:opacity .25s}
 .sp-glow::before{content:"";position:absolute;left:25%;right:25%;bottom:30%;height:260%;background:linear-gradient(0deg,rgba(255,236,170,.55),transparent);filter:blur(6px)}
 .sp-box.open .sp-glow{opacity:1;animation:spgl 1s ease-in-out infinite alternate}
 @keyframes spgl{to{transform:scaleX(1.15)}}
-.sp-gun{position:absolute;top:74%;width:min(40vw,170px);aspect-ratio:120/70}
+.sp-gun{position:absolute;top:63%;width:min(40vw,170px);aspect-ratio:120/70}
 .sp-gun svg{width:100%;height:100%;display:block;filter:drop-shadow(0 6px 14px rgba(0,0,0,.85)) drop-shadow(0 0 10px rgba(212,175,55,.25))}
 .sp-gun.l{left:-3vw;transform-origin:20% 50%;transform:rotate(-16deg);animation:spinl .45s .25s ease-out both}
 .sp-gun.r{right:-3vw;transform-origin:80% 50%;transform:rotate(16deg);animation:spinr .45s .25s ease-out both}
@@ -392,14 +393,23 @@ const end=()=>{if(done)return;done=true;land();S.classList.add('out');setTimeout
 S.addEventListener('click',end);
 if(RM){S.insertAdjacentHTML('beforeend','<div class="sp-big">'+LOGO+'</div>');setTimeout(end,800);return}
 /* Truhe: Körper + Deckel getrennt */
-const BODY='<svg viewBox="0 0 160 80"><defs><linearGradient id="spw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26262a"/><stop offset="1" stop-color="#0c0c0e"/></linearGradient></defs>'+
- '<rect x="6" y="4" width="148" height="72" rx="6" fill="url(#spw)" stroke="url(#spg)" stroke-width="3"/>'+
- '<path d="M6 18 H154" stroke="url(#spg)" stroke-width="3"/><rect x="26" y="4" width="8" height="72" fill="url(#spg)"/><rect x="126" y="4" width="8" height="72" fill="url(#spg)"/>'+
- '<g fill="#fff6d0"><circle cx="30" cy="30" r="1.6"/><circle cx="30" cy="50" r="1.6"/><circle cx="30" cy="66" r="1.6"/><circle cx="130" cy="30" r="1.6"/><circle cx="130" cy="50" r="1.6"/><circle cx="130" cy="66" r="1.6"/></g>'+
- '<rect x="68" y="10" width="24" height="28" rx="4" fill="url(#spg)" stroke="#6b5216"/><circle cx="80" cy="21" r="3.6" fill="#0a0a0b"/><path d="M78.4 22 h3.2 l1 8 h-5.2z" fill="#0a0a0b"/></svg>';
+const BODY='<svg viewBox="0 0 160 80"><defs><linearGradient id="spw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2a2e"/><stop offset="1" stop-color="#0c0c0e"/></linearGradient><linearGradient id="spsh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>'+
+ '<rect x="6" y="4" width="148" height="72" rx="5" fill="url(#spw)" stroke="url(#spg)" stroke-width="3"/>'+
+ '<g stroke="#000" stroke-width="1" opacity=".7"><path d="M8 32 H152 M8 47 H152 M8 62 H152"/></g><g stroke="#3a3a40" stroke-width=".6"><path d="M8 33 H152 M8 48 H152 M8 63 H152"/><path d="M50 20 v12 M98 33 v14 M60 48 v14 M108 63 v12 M74 20 v0"/></g>'+
+ '<rect x="6" y="4" width="148" height="72" rx="5" fill="url(#spsh)"/>'+
+ '<path d="M6 18 H154" stroke="url(#spg)" stroke-width="3"/><path d="M6 72 H154" stroke="url(#spg)" stroke-width="2"/>'+
+ '<rect x="24" y="4" width="9" height="72" fill="url(#spg)" stroke="#6b5216" stroke-width=".6"/><rect x="127" y="4" width="9" height="72" fill="url(#spg)" stroke="#6b5216" stroke-width=".6"/>'+
+ '<path d="M6 60 V76 H22 Z M154 60 V76 H138 Z" fill="url(#spg)" stroke="#6b5216" stroke-width=".6"/><path d="M6 22 V8 Q6 4 10 4 H20 Z M154 22 V8 Q154 4 150 4 H140 Z" fill="url(#spg)" stroke="#6b5216" stroke-width=".6"/>'+
+ '<g fill="#6b5216"><circle cx="28.5" cy="10" r="1.5"/><circle cx="28.5" cy="24" r="1.5"/><circle cx="28.5" cy="38" r="1.5"/><circle cx="28.5" cy="52" r="1.5"/><circle cx="28.5" cy="66" r="1.5"/><circle cx="131.5" cy="10" r="1.5"/><circle cx="131.5" cy="24" r="1.5"/><circle cx="131.5" cy="38" r="1.5"/><circle cx="131.5" cy="52" r="1.5"/><circle cx="131.5" cy="66" r="1.5"/></g>'+
+ '<path d="M2 38 h4 v12 h-4 q-2 -6 0 -12z M158 38 h-4 v12 h4 q2 -6 0 -12z" fill="url(#spg)"/>'+
+ '<path d="M66 8 H94 V34 Q80 44 66 34 Z" fill="url(#spg)" stroke="#6b5216"/><path d="M70 12 H90 V32 Q80 39 70 32 Z" fill="none" stroke="#6b5216" stroke-width=".8"/>'+
+ '<path d="M74 15 L76 11 L78 14 L80 10 L82 14 L84 11 L86 15 Z" fill="#6b5216"/><circle cx="80" cy="23" r="3.4" fill="#0a0a0b"/><path d="M78.5 24 h3 l1 7 h-5z" fill="#0a0a0b"/>'+
+ '<circle cx="69.5" cy="11.5" r="1.6" fill="#d8f3ff" stroke="#fff" stroke-width=".3"/><circle cx="90.5" cy="11.5" r="1.6" fill="#d8f3ff" stroke="#fff" stroke-width=".3"/></svg>';
 const LID='<svg viewBox="0 0 160 52"><path d="M6 50 V30 Q80 -10 154 30 V50 Z" fill="url(#spw)" stroke="url(#spg)" stroke-width="3" stroke-linejoin="round"/>'+
- '<path d="M26 50 V22 Q30 18 34 17 V50 Z M126 50 V17 Q130 18 134 22 V50 Z" fill="url(#spg)"/><path d="M6 44 H154" stroke="url(#spg)" stroke-width="3"/>'+
- '<path d="M80 6 v6" stroke="#fff6d0" stroke-width="2" stroke-linecap="round"/></svg>';
+ '<g fill="none" stroke="#000" stroke-width="1" opacity=".7"><path d="M8 38 Q80 4 152 38"/><path d="M8 44 Q80 14 152 44"/></g><path d="M6 50 V30 Q80 -10 154 30 V50 Z" fill="url(#spsh)"/>'+
+ '<path d="M24 50 V21 Q28 18.5 33 17 V50 Z M127 50 V17 Q132 18.5 136 21 V50 Z" fill="url(#spg)" stroke="#6b5216" stroke-width=".6"/><path d="M6 46 H154" stroke="url(#spg)" stroke-width="3"/>'+
+ '<g fill="#6b5216"><circle cx="28.5" cy="26" r="1.5"/><circle cx="28.5" cy="36" r="1.5"/><circle cx="131.5" cy="26" r="1.5"/><circle cx="131.5" cy="36" r="1.5"/></g>'+
+ '<path d="M70 10 Q80 4 90 10 L86 18 Q80 15 74 18 Z" fill="url(#spg)" stroke="#6b5216" stroke-width=".6"/><circle cx="80" cy="10.5" r="2" fill="#d8f3ff" stroke="#fff" stroke-width=".3"/></svg>';
 /* Uzi, Lauf nach rechts */
 const UZI='<svg viewBox="0 0 120 70"><defs><linearGradient id="uzg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset=".45" stop-color="#d4af37"/><stop offset="1" stop-color="#8a6a1c"/></linearGradient></defs>'+
  '<g fill="url(#uzg)" stroke="#3a2c0a" stroke-width="1" stroke-linejoin="round"><path d="M22 18 L4 20 L2 32 L6 32 L8 24 L22 24 Z"/><rect x="20" y="13" width="72" height="19" rx="3"/>'+
@@ -407,7 +417,7 @@ const UZI='<svg viewBox="0 0 120 70"><defs><linearGradient id="uzg" x1="0" y1="0
  '<path d="M46 31 L62 31 L60 62 L47 62 Z"/><rect x="47" y="60" width="13" height="9" rx="1.5"/><path d="M62 33 Q74 33 74 44 L66 44 L66 38 L62 38 Z"/></g>'+
  '<path d="M24 18 H88" stroke="#fff6d0" stroke-width="1" opacity=".5"/></svg>';
 S.insertAdjacentHTML('beforeend',
- '<div class="sp-box" id="sp-box"><div class="sp-glow"></div><div class="sp-lid" id="sp-lid">'+LID+'</div><div class="sp-body" id="sp-bd">'+BODY+'</div></div>'+
+ '<div class="sp-box" id="sp-box"><div class="sp-glow"></div><div class="sp-seam" id="sp-seam"></div><div class="sp-lid" id="sp-lid">'+LID+'</div><div class="sp-body" id="sp-bd">'+BODY+'</div></div>'+
  '<div class="sp-gun l">'+UZI+'<i class="sp-muz"></i><b class="sp-fl"></b></div><div class="sp-gun r">'+UZI+'<i class="sp-muz"></i><b class="sp-fl"></b></div>'+
  '<div class="sp-big" id="sp-big">'+LOGO+'<div class="sp-shine"><i></i></div></div><svg class="sp-fx" id="sp-fx"></svg>');
 const box=document.getElementById('sp-box'),bd=document.getElementById('sp-bd'),lid=document.getElementById('sp-lid'),big=document.getElementById('sp-big'),fx=document.getElementById('sp-fx'),guns=[...S.querySelectorAll('.sp-gun')];
@@ -422,31 +432,39 @@ function shot(k){const g=guns[k%2],m=g.querySelector('.sp-muz').getBoundingClien
   const h=document.createElement('i');h.className='sp-hole';h.style.left=(tx-r.left)/r.width*100+'%';h.style.top=(ty-r.top)/r.height*100+'%';bd.appendChild(h);
   box.classList.remove('hit');void box.offsetWidth;box.classList.add('hit')}}
 for(let k=0;k<18;k++)setTimeout(()=>shot(k),750+k*66);
-/* Truhe springt auf, Geld fliegt heraus */
-setTimeout(()=>{guns.forEach(g=>g.classList.add('away'));box.classList.add('open');
+/* Schütteln: da – da – da – da – da, immer stärker, Licht drückt aus der Fuge */
+setTimeout(()=>guns.forEach(g=>g.classList.add('away')),1950);
+const seam=document.getElementById('sp-seam');
+for(let i=0;i<5;i++)setTimeout(()=>{const a=2+i*1.6,d=i%2?1:-1;
+ box.animate([{transform:'none'},{transform:`translate(${d*a}px,${-a*1.4}px) rotate(${d*a*.9}deg) scaleY(.96)`},{transform:`translate(${-d*a*.5}px,0) rotate(${-d*a*.4}deg) scaleY(1.03)`},{transform:'none'}],{duration:170,easing:'ease-out'});
+ lid.animate([{transform:'none'},{transform:`translateY(${-(3+i*2)}px) rotate(${d*1.5}deg)`},{transform:'none'}],{duration:170,easing:'ease-out'});
+ seam.animate([{opacity:.25+i*.12,transform:'scaleX(.8)'},{opacity:1,transform:'scaleX(1.05)'},{opacity:.2+i*.15,transform:'scaleX(1)'}],{duration:170,fill:'forwards'});
+ try{navigator.vibrate&&navigator.vibrate(30)}catch(_){}},2050+i*190);
+/* Truhe springt auf, die ganze Beute fliegt heraus */
+setTimeout(()=>{box.classList.add('open');seam.style.display='none';
  lid.animate([{transform:'none'},{transform:'translate(18px,-150px) rotate(-38deg)',opacity:1,offset:.6},{transform:'translate(30px,-90px) rotate(-70deg)',opacity:0}],{duration:900,easing:'cubic-bezier(.2,.8,.4,1)',fill:'forwards'});
- burst()},1950);
+ burst(44,0);setTimeout(()=>burst(26,1),260)},3050);
 /* Logo steigt aus der Truhe und steht gross in der Mitte */
 setTimeout(()=>{const r=bd.getBoundingClientRect(),g=big.getBoundingClientRect(),dy=(r.top+10)-(g.top+g.height/2);
  big.style.visibility='visible';
- big.animate([{transform:`translateY(${dy}px) scale(.15)`,opacity:0},{transform:'translateY(-14px) scale(1.08)',opacity:1,offset:.7},{transform:'none',opacity:1}],{duration:700,easing:'cubic-bezier(.2,.9,.3,1)',fill:'forwards'})},2300);
-setTimeout(()=>{box.classList.add('gone')},2900);
-setTimeout(()=>big.classList.add('shine'),3050);
+ big.animate([{transform:`translateY(${dy}px) scale(.1)`,opacity:0},{transform:'translateY(-14px) scale(1.08)',opacity:1,offset:.7},{transform:'none',opacity:1}],{duration:700,easing:'cubic-bezier(.2,.9,.3,1)',fill:'forwards'})},3450);
+setTimeout(()=>{box.classList.add('gone')},4050);
+setTimeout(()=>big.classList.add('shine'),4200);
 /* Hintergrund weg, Logo fliegt an seinen Platz oben links */
 setTimeout(()=>{if(done)return;document.getElementById('sp-bg').classList.add('fade');S.querySelector('.sp-hint').style.opacity=0;
  const t=document.querySelector('.brand svg'),g=big.getBoundingClientRect();
  if(!t){setTimeout(end,500);return}
  const tr=t.getBoundingClientRect(),dx=tr.left+tr.width/2-(g.left+g.width/2),dy=tr.top+tr.height/2-(g.top+g.height/2),sc=tr.width/g.width;
- big.animate([{transform:'none'},{transform:`translate(${dx}px,${dy}px) scale(${sc})`}],{duration:700,easing:'cubic-bezier(.6,0,.2,1)',fill:'forwards'}).onfinish=()=>{if(done)return;done=true;land();S.remove()}},3900);
-setTimeout(end,5200);
+ big.animate([{transform:'none'},{transform:`translate(${dx}px,${dy}px) scale(${sc})`}],{duration:700,easing:'cubic-bezier(.6,0,.2,1)',fill:'forwards'}).onfinish=()=>{if(done)return;done=true;land();S.remove()}},5000);
+setTimeout(end,6300);
 /* Geld: Münzen, CHF-Scheine, Diamanten */
 const COIN='<svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="url(#spg)" stroke="#8a6a1c" stroke-width="2"/><circle cx="20" cy="20" r="13" fill="none" stroke="#8a6a1c" stroke-width="1.2"/><text x="20" y="24.5" text-anchor="middle" font-size="11" font-weight="800" fill="#6b5216" font-family="Inter,sans-serif">CHF</text></svg>';
 const NOTE='<svg viewBox="0 0 70 36"><rect x="1" y="1" width="68" height="34" rx="3" fill="#1d1d20" stroke="url(#spg)" stroke-width="2"/><circle cx="20" cy="18" r="9" fill="none" stroke="url(#spg)" stroke-width="1.5"/><text x="20" y="22" text-anchor="middle" font-size="10" font-weight="800" fill="#f3e2a0" font-family="Inter,sans-serif">+</text><text x="50" y="16" text-anchor="middle" font-size="11" font-weight="800" fill="#f3e2a0" font-family="Inter,sans-serif">100</text><text x="50" y="28" text-anchor="middle" font-size="8" font-weight="700" fill="#d4af37" font-family="Inter,sans-serif">CHF</text></svg>';
 const GEM='<svg viewBox="0 0 40 34"><path d="M10 2 H30 L39 12 L20 33 L1 12 Z" fill="#cfefff" stroke="#fff" stroke-width="1"/><path d="M1 12 H39 M10 2 L15 12 L20 33 L25 12 L30 2 M15 12 L20 2 L25 12" fill="none" stroke="#7fb8d6" stroke-width="1"/><path d="M10 2 L15 12 L1 12 Z" fill="#fff" opacity=".7"/></svg>';
-function burst(){const r=bd.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+6;
- for(let i=0;i<34;i++){const t=i%5,e=document.createElement('div');e.className='sp-m '+(t<2?'c':t<4?'n':'g');e.innerHTML=t<2?COIN:t<4?NOTE:GEM;
+function burst(n,w){const r=bd.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+6;
+ for(let i=0;i<n;i++){const t=i%5,e=document.createElement('div');e.className='sp-m '+(t<2?'c':t<4?'n':'g');e.innerHTML=t<2?COIN:t<4?NOTE:GEM;
   e.style.left=cx+'px';e.style.top=cy+'px';S.appendChild(e);
-  const vx=R(-240,240),vy=R(-820,-480),gr=1500,rot=R(-540,540),dur=R(1300,1700),kf=[];
+  const vx=R(-260,260)*(w?1.2:1),vy=R(-860,-460)*(w?.85:1),gr=1500,rot=R(-540,540),dur=R(1300,1700),kf=[];
   for(let s=0;s<=12;s++){const q=s/12,tt=q*dur/1000;kf.push({transform:`translate(-50%,-50%) translate(${vx*tt}px,${vy*tt+gr*tt*tt/2}px) rotate(${rot*q}deg) scale(${s===0?.2:1})`,opacity:q>.85?0:1})}
   e.animate(kf,{duration:dur,delay:R(0,220),easing:'linear',fill:'both'})}}
 })();
@@ -673,7 +691,7 @@ function burst(){const r=bd.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612041824";
+const APP_VERSION="202612041839";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
