@@ -1,64 +1,69 @@
 {
  "start": "2026-12-03",
- "updatedAt": "2026-12-04T14:20:06Z",
- "total": 0,
- "trades": 0,
- "wins": 0,
- "days": 0,
- "curve": [],
+ "updatedAt": "2026-12-04T15:24:24Z",
+ "total": 4.9,
+ "trades": 7,
+ "wins": 2,
+ "days": 1,
+ "curve": [
+  [
+   "2026-12-04",
+   4.9
+  ]
+ ],
  "per": {
   "B0": {
    "paused": false,
    "name": "Zufall (Kontrollgruppe)",
-   "cum": 0,
+   "cum": -7.74,
    "closed": 0,
-   "today": null,
-   "n": 0,
+   "today": -7.74,
+   "n": 1,
    "base": true
   },
   "B1": {
    "paused": false,
    "name": "Kaufen und bis Schluss halten",
-   "cum": 0,
+   "cum": -6.49,
    "closed": 0,
-   "today": null,
-   "n": 0,
+   "today": -6.49,
+   "n": 1,
    "base": true
   },
   "S1": {
    "paused": false,
    "name": "ORB 5 Min (Zarattini & Aziz)",
-   "cum": 0,
+   "cum": 11.19,
    "closed": 0,
-   "today": null,
-   "n": 0,
+   "today": 11.19,
+   "n": 1,
    "base": false
   },
   "S2": {
    "paused": false,
    "name": "ORB 15 Min Ausbruch",
-   "cum": 0,
+   "cum": -3.24,
    "closed": 0,
-   "today": null,
-   "n": 0,
+   "today": -3.24,
+   "n": 1,
    "base": false
   },
   "S3": {
    "paused": false,
    "name": "VWAP-Trend (Zarattini & Aziz)",
-   "cum": 0,
+   "cum": 0.12,
    "closed": 0,
-   "today": null,
-   "n": 0,
+   "today": 0.12,
+   "n": 1,
    "base": false
   },
   "S4": {
    "paused": false,
    "name": "Noise-Area-Momentum (Zarattini, Aziz, Barbon)",
-   "cum": 0,
+   "cum": -0.25,
    "closed": 0,
-   "today": null,
-   "n": 0,
+   "today": -0.25,
+   "n": 1,
    "base": false
   },
   "S5": {
@@ -91,28 +96,28 @@
   "S8": {
    "paused": false,
    "name": "Gap & Go",
-   "cum": 0,
+   "cum": -0.77,
    "closed": 0,
-   "today": null,
-   "n": 0,
+   "today": -0.77,
+   "n": 1,
    "base": false
   },
   "K1": {
    "paused": false,
    "name": "ORB 15 + VWAP + Tagesrichtung",
-   "cum": 0,
+   "cum": -2.06,
    "closed": 0,
-   "today": null,
-   "n": 0,
+   "today": -2.06,
+   "n": 1,
    "base": false
   },
   "K2": {
    "paused": false,
    "name": "Trend-Konsens 2 von 3",
-   "cum": 0,
+   "cum": -0.09,
    "closed": 0,
-   "today": null,
-   "n": 0,
+   "today": -0.09,
+   "n": 1,
    "base": false
   },
   "K3": {
