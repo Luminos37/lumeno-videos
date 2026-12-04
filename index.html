@@ -319,7 +319,7 @@ header{border-bottom:1px solid transparent!important;background-image:linear-gra
 /* ===== Start-Animation (Schatztruhe + Uzis) ===== */
 #splash{position:fixed;inset:0;z-index:9999;overflow:hidden;-webkit-tap-highlight-color:transparent}
 #splash.out{opacity:0;transition:opacity .4s;pointer-events:none}
-.sp-bg{position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,#221d10,#000 70%);transition:opacity .6s}
+.sp-bg{position:absolute;inset:0;background:#000;transition:opacity .6s}
 .sp-bg.fade{opacity:0}
 body.sp-on .brand svg{visibility:hidden}
 .brand svg.sp-land{animation:spland 1s ease-out}
@@ -417,7 +417,13 @@ function land(){document.body.classList.remove('sp-on');const b=document.querySe
 const end=()=>{if(done)return;done=true;land();S.classList.add('out');setTimeout(()=>S.remove(),420)};
 S.addEventListener('click',end);
 S.insertAdjacentHTML('beforeend','<div class="sp-big" id="sp-big">'+LOGO+'<div class="sp-shine"><i></i></div></div>');
-const big=document.getElementById('sp-big');big.style.visibility='visible';
+const big=document.getElementById('sp-big');
+/* erst prüfen, ob eine neue App-Version da ist: dann bleibt es schwarz, bis neu geladen ist (keine alte Animation) */
+const APP_VERSION="202612042038";
+new Promise(res=>{const t=setTimeout(()=>res(true),900);
+ fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();clearTimeout(t);res(!(v&&v!==APP_VERSION&&!location.search.includes('v='+v)))}).catch(()=>{clearTimeout(t);res(true)})
+}).then(ok=>{if(ok&&!done)start()});
+function start(){big.style.visibility='visible';
 if(RM){setTimeout(end,800);return}
 /* von hinten nach vorne: klein, weit weg, drehend, wird gross */
 big.animate([{transform:'scale(.04) rotateY(0deg)',opacity:0,filter:'blur(3px) drop-shadow(0 0 0 rgba(212,175,55,0))'},
@@ -427,12 +433,13 @@ big.animate([{transform:'scale(.04) rotateY(0deg)',opacity:0,filter:'blur(3px) d
  {duration:2300,easing:'cubic-bezier(.35,.05,.2,1)',fill:'forwards'});
 setTimeout(()=>big.classList.add('shine'),2450);
 /* Hintergrund weg, Münze gleitet an ihren Platz oben links */
-setTimeout(()=>{if(done)return;document.getElementById('sp-bg').classList.add('fade');S.querySelector('.sp-hint').style.opacity=0;
+setTimeout(()=>{if(done)return;S.querySelector('.sp-hint').style.opacity=0;
  const t=document.querySelector('.brand svg'),g=big.getBoundingClientRect();
  if(!t){setTimeout(end,500);return}
  const tr=t.getBoundingClientRect(),dx=tr.left+tr.width/2-(g.left+g.width/2),dy=tr.top+tr.height/2-(g.top+g.height/2),sc=tr.width/g.width;
- big.animate([{transform:'scale(1) rotateY(720deg)'},{transform:`translate(${dx}px,${dy}px) scale(${sc}) rotateY(720deg)`}],{duration:1200,easing:'cubic-bezier(.45,0,.2,1)',fill:'forwards'}).onfinish=()=>{if(done)return;done=true;land();S.remove()}},3350);
+ big.animate([{transform:'scale(1) rotateY(720deg)'},{transform:`translate(${dx}px,${dy}px) scale(${sc}) rotateY(720deg)`}],{duration:1200,easing:'cubic-bezier(.45,0,.2,1)',fill:'forwards'}).onfinish=()=>{if(done)return;done=true;land();S.classList.add('out');setTimeout(()=>S.remove(),420)}},3350);
 setTimeout(end,6000);
+}
 })();
 </script>
 <header id="top">
@@ -668,7 +675,7 @@ setTimeout(end,6000);
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612042037";
+const APP_VERSION="202612042038";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
