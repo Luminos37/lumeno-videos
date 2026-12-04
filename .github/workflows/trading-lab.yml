@@ -28,7 +28,7 @@ jobs:
           git config user.name "paper-trading-bot"
           git config user.email "paper-trading-bot@users.noreply.github.com"
           python scripts/lab_run.py
-          git add data/lab data/swing
+          git add data
           git diff --cached --quiet && exit 0
           git commit -q -m "Labor: Auswertung $(date -u +%Y-%m-%d)"
           for i in 1 2 3 4; do
