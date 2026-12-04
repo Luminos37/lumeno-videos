@@ -393,6 +393,10 @@ header{border-bottom:1px solid transparent!important;background-image:linear-gra
       <div id="chart" role="img" aria-label="Liniendiagramm: Aufrufe pro Plattform über die Zeit"></div>
       <div class="vm" id="chartnote"></div>
     </section>
+    <section><h2>Community</h2>
+      <div class="kg" id="fol"></div>
+      <div class="vm" id="folnote">Ziel bis 18.12.: neue Follower jeden Tag.</div>
+    </section>
     <section><h2>Reaktionen</h2>
       <div class="kg" id="kz"></div>
       <div class="vm">Instagram verteilt Reels vor allem nach <b>Speichern</b> und <b>Teilen</b> – YouTube nach Wiedergabe-Dauer.</div>
@@ -536,7 +540,7 @@ header{border-bottom:1px solid transparent!important;background-image:linear-gra
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612032204";
+const APP_VERSION="202612040803";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -621,6 +625,10 @@ function render(d){DATA=d;
       pts.forEach(q=>g+=`<circle cx="${q[0]}" cy="${q[1]}" r="3.5" fill="var(${c})"/>`)});
     $('chart').innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg>`;
   }
+  const fo=d.follower||{},fv=d.follower_verlauf||[],f0=fv[0]||{};
+  const FD=p=>{const a=+f0[p]||0,b=fo[p];return b==null?'':(b-a>0?` <small style="color:var(--c-yt)">▲ +${b-a}</small>`:'')};
+  $('fol').innerHTML=[['📷','Instagram','instagram'],['▶️','YouTube-Abos','youtube'],['📘','Facebook','facebook']].map(([i,l,p])=>`<div class="${fo[p]===0?'nul':''}"><span>${i}</span><b>${fo[p]==null?'–':n(fo[p])}${FD(p)}</b><em>${l}</em></div>`).join('');
+  if(fv.length>1)$('folnote').textContent=`Seit ${fv[0].datum.slice(8,10)}.${fv[0].datum.slice(5,7)}. – Ziel bis 18.12.: neue Follower jeden Tag.`;
   const kz=d.kennzahlen||{};
   const K=[['❤️','Likes',kz.likes],['💬','Kommentare',kz.kommentare],['📌','Gespeichert',kz.gespeichert],['📲','Geteilt',kz.geteilt],
     ['⏱','Ø Wiedergabe IG',kz.ig_wiedergabe_s!=null?kz.ig_wiedergabe_s.toLocaleString('de-CH')+' s':'–'],['📈','Ø Bindung YT',kz.yt_bindung!=null?kz.yt_bindung.toLocaleString('de-CH')+' %':'–']];
