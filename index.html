@@ -407,6 +407,7 @@ body.sp-on .brand svg{visibility:hidden}
 <script>
 /* ===== Start-Animation: Logo-Münze kommt von hinten nach vorne, glänzt und gleitet an ihren Platz (ca. 4,5 s) ===== */
 (function(){
+try{'serviceWorker' in navigator&&navigator.serviceWorker.register('sw.js')}catch(_){}
 const S=document.getElementById('splash');if(!S)return;
 document.body.classList.add('sp-on');
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -419,7 +420,7 @@ S.addEventListener('click',end);
 S.insertAdjacentHTML('beforeend','<div class="sp-big" id="sp-big">'+LOGO+'<div class="sp-shine"><i></i></div></div>');
 const big=document.getElementById('sp-big');
 /* erst prüfen, ob eine neue App-Version da ist: dann bleibt es schwarz, bis neu geladen ist (keine alte Animation) */
-const APP_VERSION="202612042038";
+const APP_VERSION="202612042040";
 new Promise(res=>{const t=setTimeout(()=>res(true),900);
  fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();clearTimeout(t);res(!(v&&v!==APP_VERSION&&!location.search.includes('v='+v)))}).catch(()=>{clearTimeout(t);res(true)})
 }).then(ok=>{if(ok&&!done)start()});
@@ -675,7 +676,7 @@ setTimeout(end,6000);
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612042038";
+const APP_VERSION="202612042040";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
