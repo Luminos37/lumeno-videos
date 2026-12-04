@@ -659,14 +659,16 @@ setTimeout(end,6000);
   <a href="#seite-videos" data-p="videos" data-g="lumeno"><span>🎬</span>Videos</a>
   <a href="#seite-plan" data-p="plan" data-g="lumeno"><span>✅</span>Plan</a>
   <a href="#seite-steuer" data-p="steuer" data-g="lumeno"><span>🎛</span>Steuerung</a>
-  <a href="#seite-trading" data-p="trading" data-g="trading"><span>💹</span>Trading</a>
+  <a href="#seite-trading" data-p="trading" data-g="trading" data-ts="ch"><span>🎯</span>Challenge</a>
+  <a href="#seite-trading" data-p="trading" data-g="trading" data-ts="swing"><span>🏆</span>Swing</a>
+  <a href="#seite-trading" data-p="trading" data-g="trading" data-ts="day"><span>⚡</span>Daytrading</a>
   <a href="#seite-nova" data-p="nova" data-g="nova"><span>🤖</span>Nova</a>
   <a href="#seite-clip" data-p="clip" data-g="clip"><span>🎬</span>Clipping</a>
 </nav>
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612042035";
+const APP_VERSION="202612042037";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -679,7 +681,7 @@ const GRP={home:'lumeno',videos:'lumeno',plan:'lumeno',steuer:'lumeno',trading:'
 function show(p){if(!TITLES[p])p='start';document.body.classList.toggle('on-start',p==='start');
   document.querySelectorAll('.tabs a').forEach(a=>a.hidden=!(a.dataset.g==='all'||a.dataset.g===GRP[p]));document.querySelectorAll('.page').forEach(e=>e.hidden=e.id!=='p-'+p);
   document.querySelectorAll('.tabs a').forEach(a=>a.setAttribute('aria-current',a.dataset.p===p?'page':'false'));
-  $('ptitle').textContent=TITLES[p];window.scrollTo(0,0);$('tmbtn').hidden=p!=='trading';if(p!=='trading')$('tmenu').hidden=true;if(p==='trading'){if(window.trLoad)window.trLoad()}else if(p==='nova'||p==='start'||p==='clip'){if(window.nvLoad)window.nvLoad();if(window.clLoad)window.clLoad()}else if(window.lumRender)window.lumRender()}
+  $('ptitle').textContent=TITLES[p];window.scrollTo(0,0);$('tmbtn').hidden=true;$('tmenu').hidden=true;if(p==='trading'){if(window.trLoad)window.trLoad()}else if(p==='nova'||p==='start'||p==='clip'){if(window.nvLoad)window.nvLoad();if(window.clLoad)window.clLoad()}else if(window.lumRender)window.lumRender()}
 /* ===== Clipping ===== */
 let CL=null;
 window.clLoad=function(){if(CL){clRender();return}fetch('clip.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{if(!d){$('cl-stand').textContent='Clipping-Daten konnten nicht geladen werden.';return}CL=d;clRender()}).catch(()=>{$('cl-stand').textContent='Clipping-Daten konnten nicht geladen werden.'})};
@@ -982,7 +984,7 @@ window.trLoad=function(force){if(!force&&Date.now()-TLAST<60000&&TD){trRender();
 let TSEL='ch';try{TSEL=localStorage.getItem('tsel2')||'ch'}catch(e){}if(!['swing','day','ch'].includes(TSEL))TSEL='ch';
 const TNOTE={ch:'Jeden Börsentag macht jede Strategie einen Trade. Oben steht der Gewinn oder Verlust seit dem Start – alles zusammengezählt.',swing:'Automatisch, ohne Claude: hält Trends über Wochen. Im Test 2023–heute im Plus.',day:'Claude handelt 1× pro Börsentag um 15:40, die Automatik prüft Stops. Darunter das Labor mit 14 Strategien.'};
 function tmClose(){$('tmenu').hidden=true;$('tmbtn').setAttribute('aria-expanded','false')}
-function tselApply(){document.querySelectorAll('#p-trading section[data-g]').forEach(e=>e.hidden=e.dataset.g!==TSEL);
+function tselApply(){document.querySelectorAll('.tabs a[data-ts]').forEach(a=>a.setAttribute('aria-current',(a.dataset.ts===TSEL&&!$('p-trading').hidden)?'page':'false'));document.querySelectorAll('#p-trading section[data-g]').forEach(e=>e.hidden=e.dataset.g!==TSEL);
   document.querySelectorAll('#tmenu button').forEach(b=>b.setAttribute('aria-checked',b.dataset.g===TSEL));
   $('tmlabel').textContent={swing:'🏆 Swing-Strategie',day:'⚡ Daytrading',ch:'🎯 Tages-Challenge'}[TSEL];
   $('tsel-note').textContent=TNOTE[TSEL];
@@ -999,6 +1001,7 @@ function tselApply(){document.querySelectorAll('#p-trading section[data-g]').for
 $('tmbtn').addEventListener('click',e=>{e.stopPropagation();const o=$('tmenu').hidden;$('tmenu').hidden=!o;$('tmbtn').setAttribute('aria-expanded',String(o));if(o)$('tmenu').querySelector('[aria-checked=true]').focus()});
 document.querySelectorAll('#tmenu button').forEach(b=>b.addEventListener('click',()=>{TSEL=b.dataset.g;try{localStorage.setItem('tsel2',TSEL)}catch(e){}tmClose();tselApply();window.scrollTo(0,0)}));
 document.addEventListener('click',e=>{if(!$('tmenu').hidden&&!$('tmenu').contains(e.target))tmClose()});
+document.querySelectorAll('.tabs a[data-ts]').forEach(a=>a.addEventListener('click',()=>{TSEL=a.dataset.ts;try{localStorage.setItem('tsel2',TSEL)}catch(e){}if(!$('p-trading').hidden){tselApply();window.scrollTo(0,0)}else setTimeout(tselApply,0)}));
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('tmenu').hidden){tmClose();$('tmbtn').focus()}});
 tselApply();
 document.querySelectorAll('#lmode button').forEach(b=>b.addEventListener('click',()=>{TMODE=b.dataset.l;
