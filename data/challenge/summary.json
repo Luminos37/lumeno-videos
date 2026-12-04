@@ -1,50 +1,50 @@
 {
  "start": "2026-12-03",
- "updatedAt": "2026-12-04T17:41:43Z",
- "total": 23.88,
+ "updatedAt": "2026-12-04T18:00:26Z",
+ "total": 27.38,
  "trades": 8,
  "wins": 6,
  "days": 1,
  "curve": [
   [
    "2026-12-04",
-   23.88
+   27.38
   ]
  ],
  "per": {
   "B0": {
    "paused": false,
    "name": "Zufall (Kontrollgruppe)",
-   "cum": -7.74,
+   "cum": -7.75,
    "closed": 0,
-   "today": -7.74,
+   "today": -7.75,
    "n": 1,
    "base": true
   },
   "B1": {
    "paused": false,
    "name": "Kaufen und bis Schluss halten",
-   "cum": -7.27,
+   "cum": -8.09,
    "closed": 0,
-   "today": -7.27,
+   "today": -8.09,
    "n": 1,
    "base": true
   },
   "S1": {
    "paused": false,
    "name": "ORB 5 Min (Zarattini & Aziz)",
-   "cum": 18.45,
+   "cum": 18.61,
    "closed": 0,
-   "today": 18.45,
+   "today": 18.61,
    "n": 1,
    "base": false
   },
   "S2": {
    "paused": false,
    "name": "ORB 15 Min Ausbruch",
-   "cum": -3.06,
+   "cum": -2.1,
    "closed": 0,
-   "today": -3.06,
+   "today": -2.1,
    "n": 1,
    "base": false
   },
@@ -96,27 +96,27 @@
   "S8": {
    "paused": false,
    "name": "Gap & Go",
-   "cum": 2.93,
+   "cum": 3.01,
    "closed": 0,
-   "today": 2.93,
+   "today": 3.01,
    "n": 1,
    "base": false
   },
   "K1": {
    "paused": false,
    "name": "ORB 15 + VWAP + Tagesrichtung",
-   "cum": 5.21,
+   "cum": 7.5,
    "closed": 0,
-   "today": 5.21,
+   "today": 7.5,
    "n": 1,
    "base": false
   },
   "K2": {
    "paused": false,
    "name": "Trend-Konsens 2 von 3",
-   "cum": 0.46,
+   "cum": 0.47,
    "closed": 0,
-   "today": 0.46,
+   "today": 0.47,
    "n": 1,
    "base": false
   },
