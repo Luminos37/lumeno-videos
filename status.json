@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-04T07:02+00:00",
+ "stand": "2026-12-04T16:14+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -413,7 +413,7 @@
     "instagram": "https://www.instagram.com/reel/DgeuITToBhN/"
    },
    "youtube": {
-    "aufrufe": 41,
+    "aufrufe": 45,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -506,7 +506,7 @@
     "instagram": "https://www.instagram.com/reel/DgccCHZBytf/"
    },
    "youtube": {
-    "aufrufe": 310,
+    "aufrufe": 311,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -568,14 +568,14 @@
     "instagram": "https://www.instagram.com/reel/DgfBoRpyfCe/"
    },
    "youtube": {
-    "aufrufe": 82,
+    "aufrufe": 87,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 224,
+    "aufrufe": 225,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
@@ -599,25 +599,87 @@
     "instagram": "https://www.instagram.com/reel/DgfvAmNMr95/"
    },
    "youtube": {
-    "aufrufe": 241,
+    "aufrufe": 260,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 234,
+    "aufrufe": 238,
     "follower": 0
    },
    "format": "Teilen-Challenge",
    "instagram": {
-    "aufrufe": 135,
-    "reichweite": 119,
+    "aufrufe": 136,
+    "reichweite": 121,
     "likes": 1,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 9.7
+    "wiedergabe_s": 9.6
+   }
+  },
+  {
+   "id": "035_vergleich_welche_app",
+   "titel": "3 Dinge, die MosaLingua anders macht",
+   "datum": "2026-12-04",
+   "links": {
+    "youtube": "https://youtube.com/shorts/9Ac7Oi3WaaU",
+    "facebook": "https://www.facebook.com/reel/2215987162603159",
+    "instagram": "https://www.instagram.com/reel/DghLPcGy-xL/"
+   },
+   "youtube": {
+    "aufrufe": 15,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 214,
+    "follower": 0
+   },
+   "format": "Vergleich (nur Stärken)",
+   "instagram": {
+    "aufrufe": 24,
+    "reichweite": 22,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 2.2
+   }
+  },
+  {
+   "id": "036_kurz_warum_vergisst_du",
+   "titel": "Warum du Vokabeln nach 2 Tagen vergisst",
+   "datum": "2026-12-04",
+   "links": {
+    "youtube": "https://youtube.com/shorts/OxKB9thnMzA",
+    "facebook": "https://www.facebook.com/reel/1029835409451387",
+    "instagram": "https://www.instagram.com/reel/DghrbEohcgH/"
+   },
+   "youtube": {
+    "aufrufe": 1,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 26,
+    "follower": 0
+   },
+   "format": "Liste kurz (021-Muster)",
+   "instagram": {
+    "aufrufe": 32,
+    "reichweite": 31,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 2.6
    }
   }
  ],
@@ -720,12 +782,12 @@
   {
    "id": "035_vergleich_welche_app",
    "zeit": "2026-12-04T07:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "036_kurz_warum_vergisst_du",
    "zeit": "2026-12-04T12:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "037_schick_es_weiter_3",
@@ -753,21 +815,21 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 2362,
-  "facebook": 974,
-  "instagram": 2122
+  "youtube": 2407,
+  "facebook": 1219,
+  "instagram": 2179
  },
  "follower": {
   "instagram": 1,
   "youtube": 1,
-  "facebook": 0
+  "facebook": 1
  },
  "follower_verlauf": [
   {
    "datum": "2026-12-04",
    "instagram": 1,
    "youtube": 1,
-   "facebook": 0
+   "facebook": 1
   }
  ],
  "kennzahlen": {
@@ -775,24 +837,24 @@
   "kommentare": 0,
   "gespeichert": 1,
   "geteilt": 0,
-  "ig_wiedergabe_s": 6.0,
+  "ig_wiedergabe_s": 5.7,
   "yt_bindung": 51.8
  },
  "formate": [
   {
-   "format": "Liste kurz (021-Muster)",
-   "videos": 2,
-   "schnitt": 581
-  },
-  {
    "format": "Teilen-Challenge",
    "videos": 2,
-   "schnitt": 534
+   "schnitt": 546
   },
   {
    "format": "Liste (021-Muster)",
    "videos": 1,
    "schnitt": 441
+  },
+  {
+   "format": "Liste kurz (021-Muster)",
+   "videos": 3,
+   "schnitt": 409
   },
   {
    "format": "Büro-Liste (021-Muster)",
@@ -805,9 +867,14 @@
    "schnitt": 312
   },
   {
+   "format": "Vergleich (nur Stärken)",
+   "videos": 1,
+   "schnitt": 253
+  },
+  {
    "format": "Panne-Sketch",
    "videos": 2,
-   "schnitt": 242
+   "schnitt": 244
   },
   {
    "format": "POV",
@@ -901,9 +968,9 @@
   },
   {
    "datum": "2026-12-04",
-   "youtube": 2362,
-   "facebook": 974,
-   "instagram": 2122
+   "youtube": 2407,
+   "facebook": 1219,
+   "instagram": 2179
   }
  ]
 }
