@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-04T16:14+00:00",
+ "stand": "2026-12-04T23:31+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -198,7 +198,7 @@
     "instagram": "https://www.instagram.com/reel/DgUzBA3h3od/"
    },
    "youtube": {
-    "aufrufe": 96,
+    "aufrufe": 97,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": 54.4,
@@ -323,7 +323,7 @@
     "aufrufe": 74,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": 56.7,
+    "bindung_prozent": 51.2,
     "abos": 0
    },
    "facebook": {
@@ -354,8 +354,8 @@
     "aufrufe": 114,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": null,
-    "abos": null
+    "bindung_prozent": 41.2,
+    "abos": 0
    },
    "facebook": {
     "aufrufe": 0,
@@ -385,7 +385,7 @@
     "aufrufe": 132,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": 34.4,
+    "bindung_prozent": 32.4,
     "abos": 0
    },
    "facebook": {
@@ -413,7 +413,7 @@
     "instagram": "https://www.instagram.com/reel/DgeuITToBhN/"
    },
    "youtube": {
-    "aufrufe": 45,
+    "aufrufe": 50,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -447,7 +447,7 @@
     "aufrufe": 347,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": 31.1,
+    "bindung_prozent": 29.3,
     "abos": 1
    },
    "facebook": {
@@ -475,10 +475,10 @@
     "instagram": "https://www.instagram.com/reel/DgalUL1peq8/"
    },
    "youtube": {
-    "aufrufe": 305,
+    "aufrufe": 304,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": 100.6,
+    "bindung_prozent": 101.2,
     "abos": 0
    },
    "facebook": {
@@ -509,8 +509,8 @@
     "aufrufe": 311,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": null,
-    "abos": null
+    "bindung_prozent": 77.4,
+    "abos": 0
    },
    "facebook": {
     "aufrufe": 211,
@@ -537,11 +537,11 @@
     "instagram": "https://www.instagram.com/reel/DgdXk0hh7hz/"
    },
    "youtube": {
-    "aufrufe": 100,
+    "aufrufe": 101,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": null,
-    "abos": null
+    "bindung_prozent": 53.5,
+    "abos": 0
    },
    "facebook": {
     "aufrufe": 154,
@@ -568,7 +568,7 @@
     "instagram": "https://www.instagram.com/reel/DgfBoRpyfCe/"
    },
    "youtube": {
-    "aufrufe": 87,
+    "aufrufe": 104,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -599,7 +599,7 @@
     "instagram": "https://www.instagram.com/reel/DgfvAmNMr95/"
    },
    "youtube": {
-    "aufrufe": 260,
+    "aufrufe": 292,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -630,25 +630,25 @@
     "instagram": "https://www.instagram.com/reel/DghLPcGy-xL/"
    },
    "youtube": {
-    "aufrufe": 15,
+    "aufrufe": 23,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 214,
+    "aufrufe": 221,
     "follower": 0
    },
    "format": "Vergleich (nur Stärken)",
    "instagram": {
-    "aufrufe": 24,
-    "reichweite": 22,
+    "aufrufe": 30,
+    "reichweite": 28,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 2.2
+    "wiedergabe_s": 2.4
    }
   },
   {
@@ -661,7 +661,7 @@
     "instagram": "https://www.instagram.com/reel/DghrbEohcgH/"
    },
    "youtube": {
-    "aufrufe": 1,
+    "aufrufe": 74,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -673,13 +673,44 @@
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 32,
-    "reichweite": 31,
+    "aufrufe": 41,
+    "reichweite": 36,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 2.6
+    "wiedergabe_s": 3.1
+   }
+  },
+  {
+   "id": "037_schick_es_weiter_3",
+   "titel": "Kennst du jemanden, der seit Jahren so redet?",
+   "datum": "2026-12-04",
+   "links": {
+    "youtube": "https://youtube.com/shorts/yJdMX0KgOyo",
+    "facebook": "https://www.facebook.com/reel/1667159978189924",
+    "instagram": "https://www.instagram.com/reel/Dgib36GuMX2/"
+   },
+   "youtube": {
+    "aufrufe": 231,
+    "likes": 1,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 249,
+    "follower": 1
+   },
+   "format": "Teilen-Challenge",
+   "instagram": {
+    "aufrufe": 40,
+    "reichweite": 35,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 2.8
    }
   }
  ],
@@ -792,7 +823,7 @@
   {
    "id": "037_schick_es_weiter_3",
    "zeit": "2026-12-04T19:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "038_liste_pickel_brav",
@@ -811,55 +842,61 @@
   }
  ],
  "todos": [
-  "Meta-Schlüssel erneuern bis 27.02.2027 (noch 85 Tage)",
+  "Meta-Schlüssel erneuern bis 27.02.2027 (noch 84 Tage)",
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 2407,
-  "facebook": 1219,
-  "instagram": 2179
+  "youtube": 2774,
+  "facebook": 1475,
+  "instagram": 2234
  },
  "follower": {
   "instagram": 1,
   "youtube": 1,
-  "facebook": 1
+  "facebook": 2
  },
  "follower_verlauf": [
   {
    "datum": "2026-12-04",
+   "instagram": "1",
+   "youtube": "1",
+   "facebook": "2"
+  },
+  {
+   "datum": "2026-12-05",
    "instagram": 1,
    "youtube": 1,
-   "facebook": 1
+   "facebook": 2
   }
  ],
  "kennzahlen": {
-  "likes": 11,
+  "likes": 12,
   "kommentare": 0,
   "gespeichert": 1,
   "geteilt": 0,
-  "ig_wiedergabe_s": 5.7,
-  "yt_bindung": 51.8
+  "ig_wiedergabe_s": 5.6,
+  "yt_bindung": 52.3
  },
  "formate": [
   {
    "format": "Teilen-Challenge",
-   "videos": 2,
-   "schnitt": 546
-  },
-  {
-   "format": "Liste (021-Muster)",
-   "videos": 1,
-   "schnitt": 441
+   "videos": 3,
+   "schnitt": 548
   },
   {
    "format": "Liste kurz (021-Muster)",
    "videos": 3,
-   "schnitt": 409
+   "schnitt": 442
+  },
+  {
+   "format": "Liste (021-Muster)",
+   "videos": 1,
+   "schnitt": 440
   },
   {
    "format": "Büro-Liste (021-Muster)",
    "videos": 1,
-   "schnitt": 377
+   "schnitt": 378
   },
   {
    "format": "Quiz",
@@ -869,12 +906,12 @@
   {
    "format": "Vergleich (nur Stärken)",
    "videos": 1,
-   "schnitt": 253
+   "schnitt": 274
   },
   {
    "format": "Panne-Sketch",
    "videos": 2,
-   "schnitt": 244
+   "schnitt": 246
   },
   {
    "format": "POV",
@@ -968,9 +1005,15 @@
   },
   {
    "datum": "2026-12-04",
-   "youtube": 2407,
-   "facebook": 1219,
-   "instagram": 2179
+   "youtube": 2774,
+   "facebook": 1475,
+   "instagram": 2234
+  },
+  {
+   "datum": "2026-12-05",
+   "youtube": 2774,
+   "facebook": 1475,
+   "instagram": 2234
   }
  ]
 }
