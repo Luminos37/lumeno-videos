@@ -1,7 +1,7 @@
 {
  "start": "2026-12-03",
- "updatedAt": "2026-12-04T20:45:20Z",
- "total": 15.8,
+ "updatedAt": "2026-12-04T21:26:27Z",
+ "total": 7.57,
  "trades": 22,
  "wins": 7,
  "days": 2,
@@ -12,7 +12,7 @@
   ],
   [
    "2026-12-04",
-   15.81
+   7.58
   ]
  ],
  "per": {
@@ -28,27 +28,27 @@
   "B1": {
    "paused": false,
    "name": "Kaufen und bis Schluss halten",
-   "cum": -14.26,
+   "cum": -13.21,
    "closed": -2.85,
-   "today": -11.41,
+   "today": -10.36,
    "n": 2,
    "base": true
   },
   "S1": {
    "paused": false,
    "name": "ORB 5 Min (Zarattini & Aziz)",
-   "cum": 30.22,
+   "cum": 25.41,
    "closed": -2.12,
-   "today": 32.34,
+   "today": 27.53,
    "n": 2,
    "base": false
   },
   "S2": {
    "paused": false,
    "name": "ORB 15 Min Ausbruch",
-   "cum": -6.72,
+   "cum": -6.96,
    "closed": -6.2,
-   "today": -0.52,
+   "today": -0.76,
    "n": 2,
    "base": false
   },
@@ -73,9 +73,9 @@
   "S5": {
    "paused": false,
    "name": "Schluss-Momentum (Gao et al.)",
-   "cum": -5.99,
+   "cum": -6.35,
    "closed": -5.03,
-   "today": -0.96,
+   "today": -1.32,
    "n": 2,
    "base": false
   },
@@ -100,9 +100,9 @@
   "S8": {
    "paused": false,
    "name": "Gap & Go",
-   "cum": -1.6,
+   "cum": -4.05,
    "closed": -11.61,
-   "today": 10.01,
+   "today": 7.56,
    "n": 2,
    "base": false
   },
@@ -118,9 +118,9 @@
   "K2": {
    "paused": false,
    "name": "Trend-Konsens 2 von 3",
-   "cum": -5.02,
+   "cum": -5.39,
    "closed": -6.53,
-   "today": 1.51,
+   "today": 1.15,
    "n": 2,
    "base": false
   },
