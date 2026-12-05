@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-04T23:31+00:00",
+ "stand": "2026-12-05T05:23+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -382,7 +382,7 @@
     "instagram": "https://www.instagram.com/reel/DgZ3TkBtWKe/"
    },
    "youtube": {
-    "aufrufe": 132,
+    "aufrufe": 133,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": 32.4,
@@ -413,7 +413,7 @@
     "instagram": "https://www.instagram.com/reel/DgeuITToBhN/"
    },
    "youtube": {
-    "aufrufe": 50,
+    "aufrufe": 53,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -568,7 +568,7 @@
     "instagram": "https://www.instagram.com/reel/DgfBoRpyfCe/"
    },
    "youtube": {
-    "aufrufe": 104,
+    "aufrufe": 114,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -599,7 +599,7 @@
     "instagram": "https://www.instagram.com/reel/DgfvAmNMr95/"
    },
    "youtube": {
-    "aufrufe": 292,
+    "aufrufe": 307,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -630,25 +630,25 @@
     "instagram": "https://www.instagram.com/reel/DghLPcGy-xL/"
    },
    "youtube": {
-    "aufrufe": 23,
+    "aufrufe": 29,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 221,
+    "aufrufe": 226,
     "follower": 0
    },
    "format": "Vergleich (nur Stärken)",
    "instagram": {
-    "aufrufe": 30,
-    "reichweite": 28,
+    "aufrufe": 31,
+    "reichweite": 29,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 2.4
+    "wiedergabe_s": 2.3
    }
   },
   {
@@ -661,8 +661,8 @@
     "instagram": "https://www.instagram.com/reel/DghrbEohcgH/"
    },
    "youtube": {
-    "aufrufe": 74,
-    "likes": 0,
+    "aufrufe": 120,
+    "likes": 1,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
@@ -673,13 +673,13 @@
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 41,
-    "reichweite": 36,
+    "aufrufe": 43,
+    "reichweite": 38,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 3.1
+    "wiedergabe_s": 3.0
    }
   },
   {
@@ -692,25 +692,25 @@
     "instagram": "https://www.instagram.com/reel/Dgib36GuMX2/"
    },
    "youtube": {
-    "aufrufe": 231,
-    "likes": 1,
+    "aufrufe": 283,
+    "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 249,
+    "aufrufe": 250,
     "follower": 1
    },
    "format": "Teilen-Challenge",
    "instagram": {
-    "aufrufe": 40,
-    "reichweite": 35,
+    "aufrufe": 49,
+    "reichweite": 42,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 2.8
+    "wiedergabe_s": 3.0
    }
   }
  ],
@@ -839,6 +839,21 @@
    "id": "040_schick_es_weiter_telefon",
    "zeit": "2026-12-05T19:00",
    "fertig": false
+  },
+  {
+   "id": "041_kurz_body_slip",
+   "zeit": "2026-12-06T07:00",
+   "fertig": false
+  },
+  {
+   "id": "042_liste_basecap_wellness",
+   "zeit": "2026-12-06T12:00",
+   "fertig": false
+  },
+  {
+   "id": "043_schick_es_weiter_winter",
+   "zeit": "2026-12-06T19:00",
+   "fertig": false
   }
  ],
  "todos": [
@@ -846,9 +861,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 2774,
-  "facebook": 1475,
-  "instagram": 2234
+  "youtube": 2907,
+  "facebook": 1481,
+  "instagram": 2246
  },
  "follower": {
   "instagram": 1,
@@ -881,12 +896,12 @@
   {
    "format": "Teilen-Challenge",
    "videos": 3,
-   "schnitt": 548
+   "schnitt": 574
   },
   {
    "format": "Liste kurz (021-Muster)",
    "videos": 3,
-   "schnitt": 442
+   "schnitt": 462
   },
   {
    "format": "Liste (021-Muster)",
@@ -906,12 +921,12 @@
   {
    "format": "Vergleich (nur Stärken)",
    "videos": 1,
-   "schnitt": 274
+   "schnitt": 286
   },
   {
    "format": "Panne-Sketch",
    "videos": 2,
-   "schnitt": 246
+   "schnitt": 248
   },
   {
    "format": "POV",
@@ -1011,9 +1026,9 @@
   },
   {
    "datum": "2026-12-05",
-   "youtube": 2774,
-   "facebook": 1475,
-   "instagram": 2234
+   "youtube": 2907,
+   "facebook": 1481,
+   "instagram": 2246
   }
  ]
 }
