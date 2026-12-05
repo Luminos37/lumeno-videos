@@ -1,9 +1,5 @@
 {
-<<<<<<< Updated upstream
- "stand": "2026-12-05T05:23+00:00",
-=======
- "stand": "2026-12-05T16:39+00:00",
->>>>>>> Stashed changes
+ "stand": "2026-12-05T16:40+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -572,11 +568,7 @@
     "instagram": "https://www.instagram.com/reel/DgfBoRpyfCe/"
    },
    "youtube": {
-<<<<<<< Updated upstream
-    "aufrufe": 114,
-=======
     "aufrufe": 115,
->>>>>>> Stashed changes
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -607,11 +599,7 @@
     "instagram": "https://www.instagram.com/reel/DgfvAmNMr95/"
    },
    "youtube": {
-<<<<<<< Updated upstream
-    "aufrufe": 307,
-=======
     "aufrufe": 318,
->>>>>>> Stashed changes
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -642,11 +630,7 @@
     "instagram": "https://www.instagram.com/reel/DghLPcGy-xL/"
    },
    "youtube": {
-<<<<<<< Updated upstream
-    "aufrufe": 29,
-=======
     "aufrufe": 32,
->>>>>>> Stashed changes
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -677,11 +661,7 @@
     "instagram": "https://www.instagram.com/reel/DghrbEohcgH/"
    },
    "youtube": {
-<<<<<<< Updated upstream
-    "aufrufe": 120,
-=======
     "aufrufe": 119,
->>>>>>> Stashed changes
     "likes": 1,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -693,22 +673,13 @@
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-<<<<<<< Updated upstream
-    "aufrufe": 43,
-    "reichweite": 38,
-=======
     "aufrufe": 56,
     "reichweite": 52,
->>>>>>> Stashed changes
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-<<<<<<< Updated upstream
-    "wiedergabe_s": 3.0
-=======
     "wiedergabe_s": 3.3
->>>>>>> Stashed changes
    }
   },
   {
@@ -721,40 +692,24 @@
     "instagram": "https://www.instagram.com/reel/Dgib36GuMX2/"
    },
    "youtube": {
-<<<<<<< Updated upstream
-    "aufrufe": 283,
-=======
     "aufrufe": 320,
->>>>>>> Stashed changes
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-<<<<<<< Updated upstream
-    "aufrufe": 250,
-=======
     "aufrufe": 252,
->>>>>>> Stashed changes
     "follower": 1
    },
    "format": "Teilen-Challenge",
    "instagram": {
-<<<<<<< Updated upstream
-    "aufrufe": 49,
-    "reichweite": 42,
-=======
     "aufrufe": 69,
     "reichweite": 61,
->>>>>>> Stashed changes
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-<<<<<<< Updated upstream
-    "wiedergabe_s": 3.0
-=======
     "wiedergabe_s": 3.8
    }
   },
@@ -818,7 +773,6 @@
     "gespeichert": 0,
     "geteilt": 0,
     "wiedergabe_s": 2.9
->>>>>>> Stashed changes
    }
   }
  ],
@@ -969,15 +923,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-<<<<<<< Updated upstream
-  "youtube": 2907,
-  "facebook": 1481,
-  "instagram": 2246
-=======
   "youtube": 3062,
   "facebook": 1924,
   "instagram": 2430
->>>>>>> Stashed changes
  },
  "follower": {
   "instagram": 1,
@@ -1010,21 +958,12 @@
   {
    "format": "Teilen-Challenge",
    "videos": 3,
-<<<<<<< Updated upstream
-   "schnitt": 574
-  },
-  {
-   "format": "Liste kurz (021-Muster)",
-   "videos": 3,
-   "schnitt": 462
-=======
    "schnitt": 597
   },
   {
    "format": "Liste kurz (021-Muster)",
    "videos": 4,
    "schnitt": 426
->>>>>>> Stashed changes
   },
   {
    "format": "Liste (021-Muster)",
@@ -1044,11 +983,7 @@
   {
    "format": "Vergleich (nur Stärken)",
    "videos": 1,
-<<<<<<< Updated upstream
-   "schnitt": 286
-=======
    "schnitt": 289
->>>>>>> Stashed changes
   },
   {
    "format": "Panne-Sketch",
@@ -1153,15 +1088,9 @@
   },
   {
    "datum": "2026-12-05",
-<<<<<<< Updated upstream
-   "youtube": 2907,
-   "facebook": 1481,
-   "instagram": 2246
-=======
    "youtube": 3062,
    "facebook": 1924,
    "instagram": 2430
->>>>>>> Stashed changes
   }
  ]
 }
