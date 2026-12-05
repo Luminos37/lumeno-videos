@@ -3,5 +3,10 @@
   "time": "2026-12-02T15:10:00Z",
   "title": "Konto eröffnet",
   "summary": "Paper-Trading-Konto mit 1'000 CHF Spielgeld eröffnet (umgezogen von claude.ai auf GitHub). Regeln v1. GitHub Actions holt alle 15 Min. Kurse und kontrolliert Stops; Claude analysiert und handelt 3× pro Börsentag."
+ },
+ {
+  "time": "2026-12-05T16:46:43Z",
+  "title": "Wochenbericht KW 49",
+  "summary": "Challenge nach 2 Tagen +7.58 CHF, vorne ORB 5 Min (+25.41). Swing ohne Signal wegen fallender Märkte – gewollt. Daytrading-Konto noch ohne Trades."
  }
 ]
