@@ -1,1 +1,82 @@
-{"stand": "04.12.2026", "schritt": 1, "einrichtung": ["E-Mail und Name festlegen", "YouTube-Kanal (zweiter Kanal)", "Instagram (Business) + Facebook-Seite", "Content Rewards: Konto, Konten verbinden, Auszahlung", "Zugänge für die Pipeline (GitHub, YouTube, Meta)", "Erster Test-Clip: freigeben, posten, einreichen"], "zahlen": {"clips": 0, "aufrufe": 0, "chf": 0}, "ablauf": [["Morgens", "Claude schickt den fertigen Clip zur Freigabe"], ["Bis 18:00", "Du antwortest «OK» oder «Nein»"], ["18:30", "Upload auf YouTube, Instagram, Facebook"], ["Bis 19:00", "Links bei Content Rewards einreichen (30-Min-Regel)"]], "entscheide": [["Quelle", "nur bezahlte Kampagnen (Content Rewards)"], ["Kampagnen", "Claude wählt per Recherche"], ["Plattformen", "YouTube Shorts, Instagram Reels, Facebook Reels"], ["Menge", "1 Clip pro Tag"], ["Uhrzeit", "18:30"], ["Freigabe", "jeder Clip mit OK"], ["Stil", "nach Kampagnen-Vorgabe"], ["Repo", "Luminos37/clip-pipeline (getrennt von Lumeno)"]], "naechste": ["Phase 1–4 der Anleitung erledigen (Konten einrichten)", "Claude «Konten fertig» schreiben", "Phase 5 zusammen: Repos und Zugänge, dann baut Claude die Pipeline"], "links": {"anleitung": "https://claude.ai/artifact/Dg4ov6HkhV3tJD4QSEDzrm", "rewards": "https://contentrewards.com"}}
+{
+  "stand": "06.12.2026",
+  "schritt": 1,
+  "einrichtung": [
+    "E-Mail und Name festlegen",
+    "YouTube-Kanal (zweiter Kanal)",
+    "Instagram (Business) + Facebook-Seite",
+    "Content Rewards: Konto, Konten verbinden, Auszahlung",
+    "Zugänge für die Pipeline (GitHub, YouTube, Meta)",
+    "Erster Test-Clip: freigeben, posten, einreichen"
+  ],
+  "zahlen": {
+    "clips": 0,
+    "aufrufe": 0,
+    "chf": 0
+  },
+  "ablauf": [
+    [
+      "Morgens",
+      "Claude schickt den fertigen Clip zur Freigabe"
+    ],
+    [
+      "Bis 18:00",
+      "Du antwortest «OK» oder «Nein»"
+    ],
+    [
+      "18:30",
+      "Upload auf YouTube, Instagram, Facebook"
+    ],
+    [
+      "Bis 19:00",
+      "Links bei Content Rewards einreichen (30-Min-Regel)"
+    ]
+  ],
+  "entscheide": [
+    [
+      "Quelle",
+      "nur bezahlte Kampagnen (Content Rewards)"
+    ],
+    [
+      "Kampagnen",
+      "Claude wählt immer automatisch: Satz × Restbudget + schnellster Erfolg"
+    ],
+    [
+      "Start",
+      "Lacy (Streamer), Ersatz: Samsung Galaxy"
+    ],
+    [
+      "Plattformen",
+      "YouTube Shorts, Instagram Reels, Facebook Reels"
+    ],
+    [
+      "Menge",
+      "1 Clip pro Tag"
+    ],
+    [
+      "Uhrzeit",
+      "18:30"
+    ],
+    [
+      "Freigabe",
+      "jeder Clip mit OK"
+    ],
+    [
+      "Stil",
+      "nach Kampagnen-Vorgabe"
+    ],
+    [
+      "Repo",
+      "Luminos37/clip-pipeline (getrennt von Lumeno)"
+    ]
+  ],
+  "naechste": [
+    "Konten einrichten (YouTube, Instagram, Facebook-Seite, Content Rewards, GitHub-Repos)",
+    "Claude «Konten fertig» schreiben (neuer Chat)",
+    "Claude prüft Lacy-Kampagne und schickt den Beitritts-Link"
+  ],
+  "links": {
+    "anleitung": "https://claude.ai/artifact/Dg4ov6HkhV3tJD4QSEDzrm",
+    "rewards": "https://contentrewards.com"
+  }
+}
