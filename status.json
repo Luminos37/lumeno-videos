@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06T05:27+00:00",
+ "stand": "2026-12-06T21:30+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -416,7 +416,7 @@
     "aufrufe": 53,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": 64.8,
+    "bindung_prozent": 63.7,
     "abos": 0
    },
    "facebook": {
@@ -506,7 +506,7 @@
     "instagram": "https://www.instagram.com/reel/DgccCHZBytf/"
    },
    "youtube": {
-    "aufrufe": 311,
+    "aufrufe": 310,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": 75.7,
@@ -568,10 +568,10 @@
     "instagram": "https://www.instagram.com/reel/DgfBoRpyfCe/"
    },
    "youtube": {
-    "aufrufe": 116,
+    "aufrufe": 117,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": 65.1,
+    "bindung_prozent": 64.6,
     "abos": 0
    },
    "facebook": {
@@ -602,7 +602,7 @@
     "aufrufe": 329,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": 38.8,
+    "bindung_prozent": 35.9,
     "abos": 0
    },
    "facebook": {
@@ -630,11 +630,11 @@
     "instagram": "https://www.instagram.com/reel/DghLPcGy-xL/"
    },
    "youtube": {
-    "aufrufe": 40,
+    "aufrufe": 41,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": null,
-    "abos": null
+    "bindung_prozent": 50.7,
+    "abos": 0
    },
    "facebook": {
     "aufrufe": 226,
@@ -661,11 +661,11 @@
     "instagram": "https://www.instagram.com/reel/DghrbEohcgH/"
    },
    "youtube": {
-    "aufrufe": 121,
+    "aufrufe": 125,
     "likes": 1,
     "kommentare": 0,
-    "bindung_prozent": null,
-    "abos": null
+    "bindung_prozent": 71.9,
+    "abos": 0
    },
    "facebook": {
     "aufrufe": 26,
@@ -692,11 +692,11 @@
     "instagram": "https://www.instagram.com/reel/Dgib36GuMX2/"
    },
    "youtube": {
-    "aufrufe": 336,
+    "aufrufe": 335,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": null,
-    "abos": null
+    "bindung_prozent": 44.0,
+    "abos": 0
    },
    "facebook": {
     "aufrufe": 253,
@@ -723,7 +723,7 @@
     "instagram": "https://www.instagram.com/reel/DgjuyB1A8jS/"
    },
    "youtube": {
-    "aufrufe": 61,
+    "aufrufe": 70,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -754,7 +754,7 @@
     "instagram": "https://www.instagram.com/reel/DgkOjzfQAtj/"
    },
    "youtube": {
-    "aufrufe": 120,
+    "aufrufe": 146,
     "likes": 1,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -785,25 +785,180 @@
     "instagram": "https://www.instagram.com/reel/Dgk-wurtV01/"
    },
    "youtube": {
-    "aufrufe": 108,
+    "aufrufe": 98,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 224,
+    "aufrufe": 235,
     "follower": 1
    },
    "format": "Teilen-Challenge",
    "instagram": {
-    "aufrufe": 140,
-    "reichweite": 120,
+    "aufrufe": 141,
+    "reichweite": 121,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
     "wiedergabe_s": 4.7
+   }
+  },
+  {
+   "id": "041_kurz_body_slip",
+   "titel": "2 Kleider-Wörter, die auf Englisch schiefgehen",
+   "datum": "2026-12-06",
+   "links": {
+    "youtube": "https://youtube.com/shorts/Hleuhod-cKo",
+    "facebook": "https://www.facebook.com/reel/2428733354535905",
+    "instagram": "https://www.instagram.com/reel/DgmTgrctfYF/"
+   },
+   "youtube": {
+    "aufrufe": 249,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 0,
+    "follower": 0
+   },
+   "format": "Liste kurz (021-Muster)",
+   "instagram": {
+    "aufrufe": 116,
+    "reichweite": 108,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 5.6
+   }
+  },
+  {
+   "id": "042_liste_basecap_wellness",
+   "titel": "Noch 3 Wörter, die nur Deutsche für Englisch halten",
+   "datum": "2026-12-06",
+   "links": {
+    "youtube": "https://youtube.com/shorts/yfzBuUU81x8",
+    "facebook": "https://www.facebook.com/reel/1514102270610975",
+    "instagram": "https://www.instagram.com/reel/DgmzCMNyoer/"
+   },
+   "youtube": {
+    "aufrufe": 219,
+    "likes": 1,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 162,
+    "follower": 1
+   },
+   "format": "Liste (021-Muster)",
+   "instagram": {
+    "aufrufe": 105,
+    "reichweite": 80,
+    "likes": 1,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 4.9
+   }
+  },
+  {
+   "id": "043_schick_es_weiter_winter",
+   "titel": "Teil 2: Kennst du jemanden, der im Winter so redet?",
+   "datum": "2026-12-06",
+   "links": {
+    "youtube": "https://youtube.com/shorts/z8Lr0p_yN8Y",
+    "facebook": "https://www.facebook.com/reel/1191401106808741",
+    "instagram": "https://www.instagram.com/reel/DgnjjJWycDH/"
+   },
+   "youtube": {
+    "aufrufe": 116,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 211,
+    "follower": 0
+   },
+   "format": "Teilen-Challenge",
+   "instagram": {
+    "aufrufe": 112,
+    "reichweite": 104,
+    "likes": 1,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 6.6
+   }
+  },
+  {
+   "id": "044_schick_es_weiter_restaurant",
+   "titel": "Kennst du jemanden, der im Restaurant so redet?",
+   "datum": "2026-12-06",
+   "links": {
+    "youtube": "https://youtube.com/shorts/Wgt-sFHX2P8",
+    "facebook": "https://www.facebook.com/reel/3017101201975120",
+    "instagram": "https://www.instagram.com/reel/Dgmlsslga6v/"
+   },
+   "youtube": {
+    "aufrufe": 111,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 216,
+    "follower": 0
+   },
+   "format": "Teilen-Challenge",
+   "instagram": {
+    "aufrufe": 117,
+    "reichweite": 105,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 6.9
+   }
+  },
+  {
+   "id": "045_kurz_flipper_pullunder",
+   "titel": "2 Wörter, die Engländer nicht verstehen",
+   "datum": "2026-12-06",
+   "links": {
+    "youtube": "https://youtube.com/shorts/eYoYLv__ig8",
+    "facebook": "https://www.facebook.com/reel/979319658354356",
+    "instagram": "https://www.instagram.com/reel/DgnVgujokdm/"
+   },
+   "youtube": {
+    "aufrufe": 584,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 225,
+    "follower": 1
+   },
+   "format": "Liste kurz (021-Muster)",
+   "instagram": {
+    "aufrufe": 134,
+    "reichweite": 121,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 5.6
    }
   }
  ],
@@ -936,27 +1091,27 @@
   {
    "id": "041_kurz_body_slip",
    "zeit": "2026-12-06T07:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "042_liste_basecap_wellness",
    "zeit": "2026-12-06T12:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "043_schick_es_weiter_winter",
    "zeit": "2026-12-06T19:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "044_schick_es_weiter_restaurant",
    "zeit": "2026-12-06T10:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "045_kurz_flipper_pullunder",
    "zeit": "2026-12-06T17:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "046_kurz_partnerlook_hometrainer",
@@ -989,14 +1144,14 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 3287,
-  "facebook": 2156,
-  "instagram": 2681
+  "youtube": 4595,
+  "facebook": 2981,
+  "instagram": 3266
  },
  "follower": {
   "instagram": 1,
   "youtube": 1,
-  "facebook": 3
+  "facebook": 5
  },
  "follower_verlauf": [
   {
@@ -1015,32 +1170,32 @@
    "datum": "2026-12-06",
    "instagram": 1,
    "youtube": 1,
-   "facebook": 3
+   "facebook": 5
   }
  ],
  "kennzahlen": {
-  "likes": 13,
+  "likes": 16,
   "kommentare": 0,
   "gespeichert": 1,
   "geteilt": 0,
-  "ig_wiedergabe_s": 5.6,
-  "yt_bindung": 52.9
+  "ig_wiedergabe_s": 5.7,
+  "yt_bindung": 53.1
  },
  "formate": [
   {
-   "format": "Teilen-Challenge",
-   "videos": 4,
-   "schnitt": 574
+   "format": "Liste kurz (021-Muster)",
+   "videos": 6,
+   "schnitt": 533
   },
   {
-   "format": "Liste kurz (021-Muster)",
-   "videos": 4,
-   "schnitt": 465
+   "format": "Teilen-Challenge",
+   "videos": 6,
+   "schnitt": 530
   },
   {
    "format": "Liste (021-Muster)",
-   "videos": 2,
-   "schnitt": 432
+   "videos": 3,
+   "schnitt": 453
   },
   {
    "format": "Büro-Liste (021-Muster)",
@@ -1055,7 +1210,7 @@
   {
    "format": "Vergleich (nur Stärken)",
    "videos": 1,
-   "schnitt": 297
+   "schnitt": 298
   },
   {
    "format": "Panne-Sketch",
@@ -1166,9 +1321,9 @@
   },
   {
    "datum": "2026-12-06",
-   "youtube": 3287,
-   "facebook": 2156,
-   "instagram": 2681
+   "youtube": 4595,
+   "facebook": 2981,
+   "instagram": 3266
   }
  ]
 }

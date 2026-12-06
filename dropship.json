@@ -1,0 +1,93 @@
+{
+  "stand": "06.12.2026",
+  "phase": 0,
+  "phasen": [
+    [
+      "Vor dem Start klären",
+      [
+        "Lehrbetrieb fragen",
+        "Alter (Volljährigkeit)",
+        "Einzelfirma",
+        "AHV-Anmeldung",
+        "EU-Mehrwertsteuer mit Treuhänder",
+        "EU-Produktsicherheit (GPSR)",
+        "Rechtstexte"
+      ],
+      2
+    ],
+    [
+      "Shop aufsetzen",
+      [],
+      0
+    ],
+    [
+      "Lieferant und Produkte",
+      [],
+      0
+    ],
+    [
+      "Produkte in den Shop",
+      [],
+      0
+    ],
+    [
+      "KI-Videos vorbereiten",
+      [],
+      0
+    ],
+    [
+      "Online stellen und Werbung",
+      [],
+      0
+    ],
+    [
+      "Laufender Betrieb",
+      [],
+      0
+    ]
+  ],
+  "zahlen": {
+    "produkte": 0,
+    "bestellungen": 0,
+    "umsatz_eur": 0
+  },
+  "naechste": [
+    "Phase 0 fertig machen: Einzelfirma, AHV, EU-MWST und GPSR mit Treuhänder klären, Rechtstexte",
+    "Shopnamen wählen: Lichtzeit, Abendglanz, Wohnglut, Stilles Licht oder Nordraum",
+    "Shopify-Konto eröffnen (Basic-Plan) und Shopify-Connector in Claude verbinden"
+  ],
+  "entscheide": [
+    [
+      "Nische",
+      "Wohndeko & Stimmungslicht (später Schmuck)"
+    ],
+    [
+      "Markt",
+      "Deutschland und EU, vorerst nicht Schweiz"
+    ],
+    [
+      "Lager",
+      "Lieferant mit EU-Lager"
+    ],
+    [
+      "Shop",
+      "Shopify + Claude-Connector"
+    ],
+    [
+      "Bestellungen",
+      "DSers, automatisch"
+    ],
+    [
+      "Werbung",
+      "KI-Videos auf TikTok & Reels"
+    ],
+    [
+      "Preise",
+      "20–60 €, mind. 60 % Marge"
+    ]
+  ],
+  "links": {
+    "anleitung": "https://claude.ai/artifact/XUv8FkerPsaAtkfuR4Z35s",
+    "rechner": "https://claude.ai/artifact/DZLhnzutkrVckojdqEZaZo"
+  }
+}

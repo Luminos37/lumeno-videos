@@ -1,6 +1,6 @@
 {
   "stand": "06.12.2026",
-  "schritt": 1,
+  "schritt": 2,
   "einrichtung": [
     "E-Mail und Name festlegen",
     "YouTube-Kanal (zweiter Kanal)",
@@ -33,6 +33,10 @@
     ]
   ],
   "entscheide": [
+    [
+      "Kanalname",
+      "ClipVault (Ersatz: ClipVault.HQ)"
+    ],
     [
       "Quelle",
       "nur bezahlte Kampagnen (Content Rewards)"
@@ -71,9 +75,9 @@
     ]
   ],
   "naechste": [
-    "Konten einrichten (YouTube, Instagram, Facebook-Seite, Content Rewards, GitHub-Repos)",
-    "Claude «Konten fertig» schreiben (neuer Chat)",
-    "Claude prüft Lacy-Kampagne und schickt den Beitritts-Link"
+    "YouTube-Kanal «ClipVault» am Handy erstellen und mit Handynummer bestätigen, dann «YouTube fertig» schreiben",
+    "Instagram «ClipVault» (Business), Facebook-Seite, Content Rewards und GitHub-Repos einrichten",
+    "Claude «Konten fertig» schreiben (neuer Chat): Lacy-Kampagne prüfen, Beitritts-Link, Pipeline bauen"
   ],
   "links": {
     "anleitung": "https://claude.ai/artifact/Dg4ov6HkhV3tJD4QSEDzrm",
