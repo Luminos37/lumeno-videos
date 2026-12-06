@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06T21:30+00:00",
+ "stand": "2026-12-06T21:35+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1267,6 +1267,11 @@
   {
    "datum": "2026-12-03",
    "besuche": 14,
+   "verkaeufe": 0
+  },
+  {
+   "datum": "2026-12-06",
+   "besuche": 13,
    "verkaeufe": 0
   }
  ],
