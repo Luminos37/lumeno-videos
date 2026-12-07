@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-07T13:33+00:00",
+ "stand": "2026-12-07T20:44+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -170,7 +170,7 @@
     "aufrufe": 28,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": 29.5,
+    "bindung_prozent": 17.8,
     "abos": 0
    },
    "facebook": {
@@ -201,7 +201,7 @@
     "aufrufe": 98,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": 54.4,
+    "bindung_prozent": 53.1,
     "abos": 0
    },
    "facebook": {
@@ -261,7 +261,7 @@
     "aufrufe": 90,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": 54.2,
+    "bindung_prozent": 54.7,
     "abos": 0
    },
    "facebook": {
@@ -292,7 +292,7 @@
     "aufrufe": 38,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": 44.7,
+    "bindung_prozent": 25.3,
     "abos": 0
    },
    "facebook": {
@@ -602,7 +602,7 @@
     "aufrufe": 328,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": 35.9,
+    "bindung_prozent": 38.2,
     "abos": 0
    },
    "facebook": {
@@ -633,7 +633,7 @@
     "aufrufe": 41,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": 50.7,
+    "bindung_prozent": 58.2,
     "abos": 0
    },
    "facebook": {
@@ -664,7 +664,7 @@
     "aufrufe": 125,
     "likes": 1,
     "kommentare": 0,
-    "bindung_prozent": 71.9,
+    "bindung_prozent": 73.6,
     "abos": 0
    },
    "facebook": {
@@ -695,7 +695,7 @@
     "aufrufe": 335,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": 44.0,
+    "bindung_prozent": 42.5,
     "abos": 0
    },
    "facebook": {
@@ -726,8 +726,8 @@
     "aufrufe": 78,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": null,
-    "abos": null
+    "bindung_prozent": 40.5,
+    "abos": 0
    },
    "facebook": {
     "aufrufe": 230,
@@ -754,11 +754,11 @@
     "instagram": "https://www.instagram.com/reel/DgkOjzfQAtj/"
    },
    "youtube": {
-    "aufrufe": 155,
+    "aufrufe": 156,
     "likes": 1,
     "kommentare": 0,
-    "bindung_prozent": null,
-    "abos": null
+    "bindung_prozent": 56.1,
+    "abos": 0
    },
    "facebook": {
     "aufrufe": 219,
@@ -788,8 +788,8 @@
     "aufrufe": 98,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": null,
-    "abos": null
+    "bindung_prozent": 59.6,
+    "abos": 0
    },
    "facebook": {
     "aufrufe": 235,
@@ -819,8 +819,8 @@
     "aufrufe": 352,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": null,
-    "abos": null
+    "bindung_prozent": 0,
+    "abos": 0
    },
    "facebook": {
     "aufrufe": 0,
@@ -847,7 +847,7 @@
     "instagram": "https://www.instagram.com/reel/DgmzCMNyoer/"
    },
    "youtube": {
-    "aufrufe": 338,
+    "aufrufe": 339,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -878,14 +878,14 @@
     "instagram": "https://www.instagram.com/reel/DgnjjJWycDH/"
    },
    "youtube": {
-    "aufrufe": 179,
+    "aufrufe": 180,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 211,
+    "aufrufe": 212,
     "follower": 0
    },
    "format": "Teilen-Challenge",
@@ -909,7 +909,7 @@
     "instagram": "https://www.instagram.com/reel/Dgmlsslga6v/"
    },
    "youtube": {
-    "aufrufe": 161,
+    "aufrufe": 162,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -940,14 +940,14 @@
     "instagram": "https://www.instagram.com/reel/DgnVgujokdm/"
    },
    "youtube": {
-    "aufrufe": 944,
+    "aufrufe": 962,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 5526,
+    "aufrufe": 5592,
     "follower": 3
    },
    "format": "Liste kurz (021-Muster)",
@@ -978,7 +978,7 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 134,
+    "aufrufe": 150,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
@@ -1002,25 +1002,25 @@
     "instagram": "https://www.instagram.com/reel/DgpN7iehVbx/"
    },
    "youtube": {
-    "aufrufe": 1,
+    "aufrufe": 2,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 211,
+    "aufrufe": 216,
     "follower": 0
    },
    "format": "Teilen-Challenge",
    "instagram": {
-    "aufrufe": 7,
-    "reichweite": 6,
+    "aufrufe": 15,
+    "reichweite": 13,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 6.4
+    "wiedergabe_s": 4.1
    }
   },
   {
@@ -1033,25 +1033,85 @@
     "instagram": "https://www.instagram.com/reel/DgpZYlfTogF/"
    },
    "youtube": {
-    "aufrufe": 0,
+    "aufrufe": 13,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 15,
+    "aufrufe": 200,
     "follower": 0
    },
    "format": "Liste (021-Muster)",
    "instagram": {
-    "aufrufe": 47,
-    "reichweite": 36,
+    "aufrufe": 63,
+    "reichweite": 47,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 8.6
+    "wiedergabe_s": 7.5
+   }
+  },
+  {
+   "id": "049_kurz_dressman_gully",
+   "titel": "2 «englische» Wörter, die es nicht gibt",
+   "datum": "2026-12-07",
+   "links": {
+    "youtube": "https://youtube.com/shorts/QTep0zg994g",
+    "facebook": "https://www.facebook.com/reel/2698455573935035",
+    "instagram": "https://www.instagram.com/reel/Dgp-KN-MdlV/"
+   },
+   "youtube": {
+    "aufrufe": 29,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 108,
+    "follower": 0
+   },
+   "format": "Liste kurz (021-Muster)",
+   "instagram": {
+    "aufrufe": 42,
+    "reichweite": 35,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 3.4
+   }
+  },
+  {
+   "id": "050_schick_es_weiter_ski",
+   "titel": "Teil 3: Kennst du jemanden, der beim Skifahren so redet?",
+   "datum": "2026-12-07",
+   "links": {
+    "youtube": "https://youtube.com/shorts/WdWygMM_27I"
+   },
+   "youtube": {
+    "aufrufe": 8,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": null,
+    "follower": null
+   },
+   "format": "Teilen-Challenge",
+   "instagram": {
+    "aufrufe": null,
+    "reichweite": null,
+    "likes": null,
+    "kommentare": null,
+    "gespeichert": null,
+    "geteilt": null,
+    "wiedergabe_s": null
    }
   }
  ],
@@ -1224,12 +1284,12 @@
   {
    "id": "049_kurz_dressman_gully",
    "zeit": "2026-12-07T17:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "050_schick_es_weiter_ski",
    "zeit": "2026-12-07T19:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "051_kurz_spleen_messie",
@@ -1262,9 +1322,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 5311,
-  "facebook": 8677,
-  "instagram": 3439
+  "youtube": 5384,
+  "facebook": 9058,
+  "instagram": 3505
  },
  "follower": {
   "instagram": 1,
@@ -1302,24 +1362,24 @@
   "kommentare": 0,
   "gespeichert": 1,
   "geteilt": 0,
-  "ig_wiedergabe_s": 5.8,
-  "yt_bindung": 53.1
+  "ig_wiedergabe_s": 5.6,
+  "yt_bindung": 52.0
  },
  "formate": [
   {
    "format": "Liste kurz (021-Muster)",
-   "videos": 7,
-   "schnitt": 1318
-  },
-  {
-   "format": "Teilen-Challenge",
-   "videos": 7,
-   "schnitt": 502
+   "videos": 8,
+   "schnitt": 1188
   },
   {
    "format": "Liste (021-Muster)",
    "videos": 4,
-   "schnitt": 396
+   "schnitt": 450
+  },
+  {
+   "format": "Teilen-Challenge",
+   "videos": 8,
+   "schnitt": 443
   },
   {
    "format": "Büro-Liste (021-Muster)",
@@ -1456,9 +1516,9 @@
   },
   {
    "datum": "2026-12-07",
-   "youtube": 5311,
-   "facebook": 8677,
-   "instagram": 3439
+   "youtube": 5384,
+   "facebook": 9058,
+   "instagram": 3505
   }
  ]
 }
