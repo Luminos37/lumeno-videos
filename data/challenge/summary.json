@@ -1,9 +1,9 @@
 {
  "start": "2026-12-03",
- "updatedAt": "2026-12-07T18:06:04Z",
- "total": -5.8,
- "trades": 28,
- "wins": 10,
+ "updatedAt": "2026-12-07T19:00:00Z",
+ "total": -4.3,
+ "trades": 29,
+ "wins": 11,
  "days": 3,
  "curve": [
   [
@@ -16,7 +16,7 @@
   ],
   [
    "2026-12-07",
-   -5.8
+   -4.3
   ]
  ],
  "per": {
@@ -32,9 +32,9 @@
   "B1": {
    "paused": false,
    "name": "Kaufen und bis Schluss halten",
-   "cum": -23.55,
+   "cum": -21.21,
    "closed": -13.21,
-   "today": -10.34,
+   "today": -8.0,
    "n": 3,
    "base": true
   },
@@ -50,9 +50,9 @@
   "S2": {
    "paused": false,
    "name": "ORB 15 Min Ausbruch",
-   "cum": -5.8,
+   "cum": -5.04,
    "closed": -6.96,
-   "today": 1.15,
+   "today": 1.92,
    "n": 3,
    "base": false
   },
@@ -95,18 +95,18 @@
   "S7": {
    "paused": false,
    "name": "Bollinger Mean Reversion",
-   "cum": -1.48,
+   "cum": -1.37,
    "closed": -1.48,
-   "today": null,
-   "n": 2,
+   "today": 0.11,
+   "n": 3,
    "base": false
   },
   "S8": {
    "paused": false,
    "name": "Gap & Go",
-   "cum": -10.45,
+   "cum": -9.81,
    "closed": -4.05,
-   "today": -6.4,
+   "today": -5.76,
    "n": 3,
    "base": false
   },
