@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "updatedAt": "2026-12-07T20:43:05Z",
+ "updatedAt": "2026-12-07T21:40:14Z",
  "trades": [
   {
    "s": "B0",
@@ -13,8 +13,8 @@
    "t1": 1796661000,
    "why": "Ziel",
    "gross": 11.408,
-   "fees": 2.699,
-   "pnl": 8.709,
+   "fees": 2.7,
+   "pnl": 8.708,
    "v": 1,
    "name": "Zufall (Kontrollgruppe)",
    "refl": {
@@ -31,22 +31,21 @@
    "d": "2026-12-07",
    "side": "Long",
    "in": 351.11,
-   "out": 348.529,
+   "out": 349.46,
    "t0": 1796654100,
-   "t1": 1796676184,
-   "why": "offen",
-   "gross": -4.302,
-   "fees": 2.288,
-   "pnl": -6.589,
-   "open": true,
+   "t1": 1796676900,
+   "why": "Schluss",
+   "gross": -2.75,
+   "fees": 2.29,
+   "pnl": -5.04,
    "v": 1,
    "name": "Kaufen und bis Schluss halten",
    "refl": {
     "mfe": 0.53,
     "mae": -2.89,
-    "mins": 368,
-    "text": "Noch offen seit 368 Min. (bisher bestes +0.5R, schlechtestes -2.9R).",
-    "lesson": ""
+    "mins": 380,
+    "text": "Bis Börsenschluss gehalten (380 Min.), bestes Zwischenergebnis +0.5R, schlechtestes -2.9R.",
+    "lesson": "Weder Stop noch Ziel – das Ziel war evtl. zu weit weg."
    }
   },
   {
@@ -54,23 +53,22 @@
    "m": "TSLA",
    "d": "2026-12-07",
    "side": "Short",
-   "in": 362.94,
-   "out": 368.19,
+   "in": 362.95,
+   "out": 368.08,
    "t0": 1796654700,
-   "t1": 1796676184,
-   "why": "offen",
-   "gross": -6.183,
-   "fees": 2.135,
-   "pnl": -8.319,
-   "open": true,
+   "t1": 1796676900,
+   "why": "Schluss",
+   "gross": -6.049,
+   "fees": 2.137,
+   "pnl": -8.186,
    "v": 3,
    "name": "Gap & Go",
    "refl": {
-    "mfe": 0.68,
+    "mfe": 0.69,
     "mae": -1.63,
-    "mins": 358,
-    "text": "Noch offen seit 358 Min. (bisher bestes +0.7R, schlechtestes -1.6R).",
-    "lesson": ""
+    "mins": 370,
+    "text": "Bis Börsenschluss gehalten (370 Min.), bestes Zwischenergebnis +0.7R, schlechtestes -1.6R.",
+    "lesson": "Weder Stop noch Ziel – das Ziel war evtl. zu weit weg."
    }
   },
   {
@@ -102,22 +100,21 @@
    "d": "2026-12-07",
    "side": "Long",
    "in": 47199.7,
-   "out": 47741.39,
+   "out": 47655.97,
    "t0": 1796655900,
-   "t1": 1796676000,
-   "why": "offen",
-   "gross": 4.707,
-   "fees": 1.237,
-   "pnl": 3.469,
-   "open": true,
+   "t1": 1796676900,
+   "why": "Schluss",
+   "gross": 3.964,
+   "fees": 1.236,
+   "pnl": 2.728,
    "v": 3,
    "name": "ORB 15 Min Ausbruch",
    "refl": {
     "mfe": 0.82,
     "mae": -0.37,
-    "mins": 335,
-    "text": "Noch offen seit 335 Min. (bisher bestes +0.8R, schlechtestes -0.4R).",
-    "lesson": ""
+    "mins": 350,
+    "text": "Bis Börsenschluss gehalten (350 Min.), bestes Zwischenergebnis +0.8R, schlechtestes -0.4R.",
+    "lesson": "Weder Stop noch Ziel – das Ziel war evtl. zu weit weg."
    }
   },
   {
@@ -195,22 +192,21 @@
    "d": "2026-12-07",
    "side": "Short",
    "in": 1456.74,
-   "out": 1459.34,
+   "out": 1455.96,
    "t0": 1796675400,
-   "t1": 1796676000,
-   "why": "offen",
-   "gross": -0.13,
-   "fees": 0.219,
-   "pnl": -0.348,
-   "open": true,
+   "t1": 1796676900,
+   "why": "Schluss",
+   "gross": 0.039,
+   "fees": 0.218,
+   "pnl": -0.179,
    "v": 2,
    "name": "Schluss-Momentum (Gao et al.)",
    "refl": {
-    "mfe": 0.09,
+    "mfe": 0.15,
     "mae": -0.14,
-    "mins": 10,
-    "text": "Noch offen seit 10 Min. (bisher bestes +0.1R, schlechtestes -0.1R).",
-    "lesson": ""
+    "mins": 25,
+    "text": "Bis Börsenschluss gehalten (25 Min.), bestes Zwischenergebnis +0.1R, schlechtestes -0.1R. Die Gebühren (0.22 CHF) waren grösser als die Kursbewegung (+0.04 CHF).",
+    "lesson": "Weder Stop noch Ziel – das Ziel war evtl. zu weit weg."
    }
   },
   {
