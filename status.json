@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-07T05:28+00:00",
+ "stand": "2026-12-07T07:13+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -816,7 +816,7 @@
     "instagram": "https://www.instagram.com/reel/DgmTgrctfYF/"
    },
    "youtube": {
-    "aufrufe": 350,
+    "aufrufe": 351,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -847,7 +847,7 @@
     "instagram": "https://www.instagram.com/reel/DgmzCMNyoer/"
    },
    "youtube": {
-    "aufrufe": 331,
+    "aufrufe": 332,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -878,7 +878,7 @@
     "instagram": "https://www.instagram.com/reel/DgnjjJWycDH/"
    },
    "youtube": {
-    "aufrufe": 177,
+    "aufrufe": 178,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -940,14 +940,14 @@
     "instagram": "https://www.instagram.com/reel/DgnVgujokdm/"
    },
    "youtube": {
-    "aufrufe": 932,
+    "aufrufe": 934,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 1441,
+    "aufrufe": 2335,
     "follower": 3
    },
    "format": "Liste kurz (021-Muster)",
@@ -1169,8 +1169,8 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 5280,
-  "facebook": 4230,
+  "youtube": 5285,
+  "facebook": 5124,
   "instagram": 3266
  },
  "follower": {
@@ -1216,7 +1216,7 @@
   {
    "format": "Liste kurz (021-Muster)",
    "videos": 6,
-   "schnitt": 812
+   "schnitt": 962
   },
   {
    "format": "Teilen-Challenge",
@@ -1363,8 +1363,8 @@
   },
   {
    "datum": "2026-12-07",
-   "youtube": 5280,
-   "facebook": 4230,
+   "youtube": 5285,
+   "facebook": 5124,
    "instagram": 3266
   }
  ]
