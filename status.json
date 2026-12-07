@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06T21:44+00:00",
+ "stand": "2026-12-07T05:28+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -167,7 +167,7 @@
     "instagram": "https://www.instagram.com/reel/DgSxDxxAQOB/"
    },
    "youtube": {
-    "aufrufe": 27,
+    "aufrufe": 28,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": 29.5,
@@ -444,7 +444,7 @@
     "instagram": "https://www.instagram.com/reel/DgZkEZ_tS76/"
    },
    "youtube": {
-    "aufrufe": 347,
+    "aufrufe": 348,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": 29.3,
@@ -599,7 +599,7 @@
     "instagram": "https://www.instagram.com/reel/DgfvAmNMr95/"
    },
    "youtube": {
-    "aufrufe": 329,
+    "aufrufe": 328,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": 35.9,
@@ -723,14 +723,14 @@
     "instagram": "https://www.instagram.com/reel/DgjuyB1A8jS/"
    },
    "youtube": {
-    "aufrufe": 70,
+    "aufrufe": 78,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 229,
+    "aufrufe": 230,
     "follower": 0
    },
    "format": "Liste (021-Muster)",
@@ -754,7 +754,7 @@
     "instagram": "https://www.instagram.com/reel/DgkOjzfQAtj/"
    },
    "youtube": {
-    "aufrufe": 146,
+    "aufrufe": 155,
     "likes": 1,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -816,7 +816,7 @@
     "instagram": "https://www.instagram.com/reel/DgmTgrctfYF/"
    },
    "youtube": {
-    "aufrufe": 249,
+    "aufrufe": 350,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -847,14 +847,14 @@
     "instagram": "https://www.instagram.com/reel/DgmzCMNyoer/"
    },
    "youtube": {
-    "aufrufe": 219,
-    "likes": 1,
+    "aufrufe": 331,
+    "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 162,
+    "aufrufe": 193,
     "follower": 1
    },
    "format": "Liste (021-Muster)",
@@ -878,7 +878,7 @@
     "instagram": "https://www.instagram.com/reel/DgnjjJWycDH/"
    },
    "youtube": {
-    "aufrufe": 116,
+    "aufrufe": 177,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -909,14 +909,14 @@
     "instagram": "https://www.instagram.com/reel/Dgmlsslga6v/"
    },
    "youtube": {
-    "aufrufe": 111,
+    "aufrufe": 156,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 216,
+    "aufrufe": 217,
     "follower": 0
    },
    "format": "Teilen-Challenge",
@@ -940,15 +940,15 @@
     "instagram": "https://www.instagram.com/reel/DgnVgujokdm/"
    },
    "youtube": {
-    "aufrufe": 584,
+    "aufrufe": 932,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 225,
-    "follower": 1
+    "aufrufe": 1441,
+    "follower": 3
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
@@ -1137,21 +1137,46 @@
    "id": "050_schick_es_weiter_ski",
    "zeit": "2026-12-07T19:00",
    "fertig": false
+  },
+  {
+   "id": "051_kurz_spleen_messie",
+   "zeit": "2026-12-08T07:00",
+   "fertig": false
+  },
+  {
+   "id": "052_schick_es_weiter_wichteln",
+   "zeit": "2026-12-08T10:00",
+   "fertig": false
+  },
+  {
+   "id": "053_7fehler_tag2_control",
+   "zeit": "2026-12-08T12:00",
+   "fertig": false
+  },
+  {
+   "id": "054_sketch_neu_hose",
+   "zeit": "2026-12-08T17:00",
+   "fertig": false
+  },
+  {
+   "id": "055_raetsel_serie_4_full",
+   "zeit": "2026-12-08T19:00",
+   "fertig": false
   }
  ],
  "todos": [
-  "Meta-Schlüssel erneuern bis 27.02.2027 (noch 83 Tage)",
+  "Meta-Schlüssel erneuern bis 27.02.2027 (noch 82 Tage)",
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 4595,
-  "facebook": 2981,
+  "youtube": 5280,
+  "facebook": 4230,
   "instagram": 3266
  },
  "follower": {
   "instagram": 1,
   "youtube": 1,
-  "facebook": 5
+  "facebook": 7
  },
  "follower_verlauf": [
   {
@@ -1168,13 +1193,19 @@
   },
   {
    "datum": "2026-12-06",
+   "instagram": "1",
+   "youtube": "1",
+   "facebook": "5"
+  },
+  {
+   "datum": "2026-12-07",
    "instagram": 1,
    "youtube": 1,
-   "facebook": 5
+   "facebook": 7
   }
  ],
  "kennzahlen": {
-  "likes": 16,
+  "likes": 15,
   "kommentare": 0,
   "gespeichert": 1,
   "geteilt": 0,
@@ -1185,17 +1216,17 @@
   {
    "format": "Liste kurz (021-Muster)",
    "videos": 6,
-   "schnitt": 533
+   "schnitt": 812
   },
   {
    "format": "Teilen-Challenge",
    "videos": 6,
-   "schnitt": 530
+   "schnitt": 548
   },
   {
    "format": "Liste (021-Muster)",
    "videos": 3,
-   "schnitt": 453
+   "schnitt": 504
   },
   {
    "format": "Büro-Liste (021-Muster)",
@@ -1326,8 +1357,14 @@
   },
   {
    "datum": "2026-12-06",
-   "youtube": 4595,
-   "facebook": 2981,
+   "youtube": 4296,
+   "facebook": 2996,
+   "instagram": 3266
+  },
+  {
+   "datum": "2026-12-07",
+   "youtube": 5280,
+   "facebook": 4230,
    "instagram": 3266
   }
  ]
