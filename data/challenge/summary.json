@@ -1,10 +1,10 @@
 {
  "start": "2026-12-03",
- "updatedAt": "2026-12-07T14:29:51Z",
- "total": 7.58,
- "trades": 22,
- "wins": 7,
- "days": 2,
+ "updatedAt": "2026-12-07T15:40:34Z",
+ "total": -2.19,
+ "trades": 28,
+ "wins": 10,
+ "days": 3,
  "curve": [
   [
    "2026-12-03",
@@ -13,52 +13,56 @@
   [
    "2026-12-04",
    7.58
+  ],
+  [
+   "2026-12-07",
+   -2.19
   ]
  ],
  "per": {
   "B0": {
    "paused": false,
    "name": "Zufall (Kontrollgruppe)",
-   "cum": -4.84,
+   "cum": 0.32,
    "closed": -4.84,
-   "today": null,
-   "n": 2,
+   "today": 5.16,
+   "n": 3,
    "base": true
   },
   "B1": {
    "paused": false,
    "name": "Kaufen und bis Schluss halten",
-   "cum": -13.21,
+   "cum": -20.88,
    "closed": -13.21,
-   "today": null,
-   "n": 2,
+   "today": -7.67,
+   "n": 3,
    "base": true
   },
   "S1": {
    "paused": false,
    "name": "ORB 5 Min (Zarattini & Aziz)",
-   "cum": 25.41,
+   "cum": 17.5,
    "closed": 25.41,
-   "today": null,
-   "n": 2,
+   "today": -7.91,
+   "n": 3,
    "base": false
   },
   "S2": {
    "paused": false,
    "name": "ORB 15 Min Ausbruch",
-   "cum": -6.96,
+   "cum": -1.21,
    "closed": -6.96,
-   "today": null,
-   "n": 2,
+   "today": 5.74,
+   "n": 3,
    "base": false
   },
   "S3": {
    "paused": false,
    "name": "VWAP-Trend (Zarattini & Aziz)",
-   "cum": -1.49,
+   "cum": -2.1,
    "closed": -1.49,
-   "today": null,
-   "n": 2,
+   "today": -0.62,
+   "n": 3,
    "base": false
   },
   "S4": {
@@ -82,10 +86,10 @@
   "S6": {
    "paused": false,
    "name": "RSI(2) Mean Reversion (Connors)",
-   "cum": -3.18,
+   "cum": -2.9,
    "closed": -3.18,
-   "today": null,
-   "n": 1,
+   "today": 0.28,
+   "n": 2,
    "base": false
   },
   "S7": {
@@ -100,10 +104,10 @@
   "S8": {
    "paused": false,
    "name": "Gap & Go",
-   "cum": -4.05,
+   "cum": -12.4,
    "closed": -4.05,
-   "today": null,
-   "n": 2,
+   "today": -8.35,
+   "n": 3,
    "base": false
   },
   "K1": {
@@ -118,10 +122,10 @@
   "K2": {
    "paused": false,
    "name": "Trend-Konsens 2 von 3",
-   "cum": -5.39,
+   "cum": -4.3,
    "closed": -5.39,
-   "today": null,
-   "n": 2,
+   "today": 1.09,
+   "n": 3,
    "base": false
   },
   "K3": {

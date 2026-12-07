@@ -1,5 +1,195 @@
 {
- "date": null,
- "updatedAt": "2026-12-07T14:29:51Z",
- "trades": []
+ "date": "2026-12-07",
+ "updatedAt": "2026-12-07T15:40:34Z",
+ "trades": [
+  {
+   "s": "B0",
+   "m": "AAPL",
+   "d": "2026-12-07",
+   "side": "Short",
+   "in": 350.635,
+   "out": 347.88,
+   "t0": 1796655600,
+   "t1": 1796658032,
+   "why": "offen",
+   "gross": 7.857,
+   "fees": 2.7,
+   "pnl": 5.157,
+   "open": true,
+   "v": 1,
+   "name": "Zufall (Kontrollgruppe)",
+   "refl": {
+    "mfe": 1.38,
+    "mae": -0.06,
+    "mins": 40,
+    "text": "Noch offen seit 40 Min. (bisher bestes +1.4R, schlechtestes -0.1R).",
+    "lesson": ""
+   }
+  },
+  {
+   "s": "B1",
+   "m": "AAPL",
+   "d": "2026-12-07",
+   "side": "Long",
+   "in": 351.11,
+   "out": 347.88,
+   "t0": 1796654100,
+   "t1": 1796658032,
+   "why": "offen",
+   "gross": -5.383,
+   "fees": 2.286,
+   "pnl": -7.67,
+   "open": true,
+   "v": 1,
+   "name": "Kaufen und bis Schluss halten",
+   "refl": {
+    "mfe": 0.53,
+    "mae": -1.62,
+    "mins": 65,
+    "text": "Noch offen seit 65 Min. (bisher bestes +0.5R, schlechtestes -1.6R).",
+    "lesson": ""
+   }
+  },
+  {
+   "s": "S8",
+   "m": "TSLA",
+   "d": "2026-12-07",
+   "side": "Short",
+   "in": 362.95,
+   "out": 368.22,
+   "t0": 1796654700,
+   "t1": 1796658032,
+   "why": "offen",
+   "gross": -6.214,
+   "fees": 2.135,
+   "pnl": -8.349,
+   "open": true,
+   "v": 3,
+   "name": "Gap & Go",
+   "refl": {
+    "mfe": 0.69,
+    "mae": -1.26,
+    "mins": 55,
+    "text": "Noch offen seit 55 Min. (bisher bestes +0.7R, schlechtestes -1.3R).",
+    "lesson": ""
+   }
+  },
+  {
+   "s": "S1",
+   "m": "BTC",
+   "d": "2026-12-07",
+   "side": "Short",
+   "in": 46213.66,
+   "out": 46440.18,
+   "t0": 1796654100,
+   "t1": 1796654100,
+   "why": "Stop",
+   "gross": -4.902,
+   "fees": 3.007,
+   "pnl": -7.909,
+   "v": 3,
+   "name": "ORB 5 Min (Zarattini & Aziz)",
+   "refl": {
+    "mfe": 0.02,
+    "mae": -0.27,
+    "mins": 0,
+    "text": "Ging fast sofort gegen uns (bestes Zwischenergebnis +0.0R) – Fehlsignal nach 0 Min.",
+    "lesson": "Einstieg war zu früh oder gegen den Markt; Filter (z. B. Trendrichtung) prüfen."
+   }
+  },
+  {
+   "s": "S2",
+   "m": "BTC",
+   "d": "2026-12-07",
+   "side": "Long",
+   "in": 47199.7,
+   "out": 48003.63,
+   "t0": 1796655900,
+   "t1": 1796658000,
+   "why": "offen",
+   "gross": 6.985,
+   "fees": 1.241,
+   "pnl": 5.744,
+   "open": true,
+   "v": 3,
+   "name": "ORB 15 Min Ausbruch",
+   "refl": {
+    "mfe": 0.67,
+    "mae": -0.37,
+    "mins": 35,
+    "text": "Noch offen seit 35 Min. (bisher bestes +0.7R, schlechtestes -0.4R).",
+    "lesson": ""
+   }
+  },
+  {
+   "s": "S6",
+   "m": "BTC",
+   "d": "2026-12-07",
+   "side": "Short",
+   "in": 47199.7,
+   "out": 47021.79,
+   "t0": 1796655900,
+   "t1": 1796657100,
+   "why": "Signal",
+   "gross": 1.369,
+   "fees": 1.088,
+   "pnl": 0.282,
+   "v": 2,
+   "name": "RSI(2) Mean Reversion (Connors)",
+   "refl": {
+    "mfe": 0.37,
+    "mae": -0.22,
+    "mins": 20,
+    "text": "Ausstieg durch Gegensignal nach 20 Min. (bestes +0.4R).",
+    "lesson": "Signal-Ausstieg hat den Gewinn gesichert."
+   }
+  },
+  {
+   "s": "K2",
+   "m": "BTC",
+   "d": "2026-12-07",
+   "side": "Long",
+   "in": 47014.54,
+   "out": 48003.63,
+   "t0": 1796657400,
+   "t1": 1796658000,
+   "why": "offen",
+   "gross": 1.269,
+   "fees": 0.183,
+   "pnl": 1.086,
+   "open": true,
+   "v": 3,
+   "name": "Trend-Konsens 2 von 3",
+   "refl": {
+    "mfe": 0.81,
+    "mae": -0.01,
+    "mins": 10,
+    "text": "Noch offen seit 10 Min. (bisher bestes +0.8R, schlechtestes -0.0R).",
+    "lesson": ""
+   }
+  },
+  {
+   "s": "S3",
+   "m": "ETH",
+   "d": "2026-12-07",
+   "side": "Short",
+   "in": 1445.79,
+   "out": 1453.79,
+   "t0": 1796654400,
+   "t1": 1796654400,
+   "why": "Signal",
+   "gross": -0.4,
+   "fees": 0.217,
+   "pnl": -0.617,
+   "v": 2,
+   "name": "VWAP-Trend (Zarattini & Aziz)",
+   "refl": {
+    "mfe": 0.01,
+    "mae": -0.35,
+    "mins": 0,
+    "text": "Ausstieg durch Gegensignal nach 0 Min. (bestes +0.0R).",
+    "lesson": "Signal-Ausstieg hat das Risiko begrenzt."
+   }
+  }
+ ]
 }
