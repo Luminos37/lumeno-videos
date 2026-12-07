@@ -1,7 +1,7 @@
 {
  "start": "2026-12-03",
- "updatedAt": "2026-12-07T16:42:41Z",
- "total": -8.19,
+ "updatedAt": "2026-12-07T17:04:08Z",
+ "total": -6.36,
  "trades": 28,
  "wins": 10,
  "days": 3,
@@ -16,7 +16,7 @@
   ],
   [
    "2026-12-07",
-   -8.19
+   -6.36
   ]
  ],
  "per": {
@@ -32,9 +32,9 @@
   "B1": {
    "paused": false,
    "name": "Kaufen und bis Schluss halten",
-   "cum": -24.5,
+   "cum": -23.13,
    "closed": -13.21,
-   "today": -11.29,
+   "today": -9.92,
    "n": 3,
    "base": true
   },
@@ -50,9 +50,9 @@
   "S2": {
    "paused": false,
    "name": "ORB 15 Min Ausbruch",
-   "cum": -6.75,
+   "cum": -5.96,
    "closed": -6.96,
-   "today": 0.2,
+   "today": 1.0,
    "n": 3,
    "base": false
   },
@@ -104,9 +104,9 @@
   "S8": {
    "paused": false,
    "name": "Gap & Go",
-   "cum": -12.04,
+   "cum": -11.12,
    "closed": -4.05,
-   "today": -7.99,
+   "today": -7.07,
    "n": 3,
    "base": false
   },
@@ -122,9 +122,9 @@
   "K2": {
    "paused": false,
    "name": "Trend-Konsens 2 von 3",
-   "cum": -5.12,
+   "cum": -5.0,
    "closed": -5.39,
-   "today": 0.27,
+   "today": 0.39,
    "n": 3,
    "base": false
   },
