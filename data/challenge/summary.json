@@ -1,9 +1,9 @@
 {
  "start": "2026-12-03",
- "updatedAt": "2026-12-07T21:59:57Z",
- "total": -5.94,
- "trades": 30,
- "wins": 11,
+ "updatedAt": "2026-12-07T22:18:29Z",
+ "total": -19.45,
+ "trades": 38,
+ "wins": 15,
  "days": 3,
  "curve": [
   [
@@ -16,53 +16,53 @@
   ],
   [
    "2026-12-07",
-   -5.93
+   -19.45
   ]
  ],
  "per": {
   "B0": {
    "paused": false,
    "name": "Zufall (Kontrollgruppe)",
-   "cum": 3.87,
-   "closed": -4.84,
+   "cum": 12.58,
+   "closed": 3.87,
    "today": 8.71,
-   "n": 3,
+   "n": 4,
    "base": true
   },
   "B1": {
    "paused": false,
    "name": "Kaufen und bis Schluss halten",
-   "cum": -18.25,
-   "closed": -13.21,
+   "cum": -23.29,
+   "closed": -18.25,
    "today": -5.04,
-   "n": 3,
+   "n": 4,
    "base": true
   },
   "S1": {
    "paused": false,
    "name": "ORB 5 Min (Zarattini & Aziz)",
-   "cum": 17.5,
-   "closed": 25.41,
+   "cum": 9.59,
+   "closed": 17.5,
    "today": -7.91,
-   "n": 3,
+   "n": 4,
    "base": false
   },
   "S2": {
    "paused": false,
    "name": "ORB 15 Min Ausbruch",
-   "cum": -4.23,
-   "closed": -6.96,
+   "cum": -1.5,
+   "closed": -4.23,
    "today": 2.73,
-   "n": 3,
+   "n": 4,
    "base": false
   },
   "S3": {
    "paused": false,
    "name": "VWAP-Trend (Zarattini & Aziz)",
-   "cum": -2.1,
-   "closed": -1.49,
+   "cum": -2.72,
+   "closed": -2.1,
    "today": -0.62,
-   "n": 3,
+   "n": 4,
    "base": false
   },
   "S4": {
@@ -77,37 +77,37 @@
   "S5": {
    "paused": false,
    "name": "Schluss-Momentum (Gao et al.)",
-   "cum": -6.53,
-   "closed": -6.35,
+   "cum": -6.71,
+   "closed": -6.53,
    "today": -0.18,
-   "n": 3,
+   "n": 4,
    "base": false
   },
   "S6": {
    "paused": false,
    "name": "RSI(2) Mean Reversion (Connors)",
-   "cum": -2.9,
-   "closed": -3.18,
+   "cum": -2.62,
+   "closed": -2.9,
    "today": 0.28,
-   "n": 2,
+   "n": 3,
    "base": false
   },
   "S7": {
    "paused": false,
    "name": "Bollinger Mean Reversion",
-   "cum": -1.22,
-   "closed": -1.48,
+   "cum": -0.96,
+   "closed": -1.22,
    "today": 0.26,
-   "n": 3,
+   "n": 4,
    "base": false
   },
   "S8": {
    "paused": false,
    "name": "Gap & Go",
-   "cum": -12.23,
-   "closed": -4.05,
+   "cum": -20.42,
+   "closed": -12.24,
    "today": -8.18,
-   "n": 3,
+   "n": 4,
    "base": false
   },
   "K1": {
@@ -122,10 +122,10 @@
   "K2": {
    "paused": false,
    "name": "Trend-Konsens 2 von 3",
-   "cum": -5.28,
-   "closed": -5.39,
+   "cum": -5.17,
+   "closed": -5.28,
    "today": 0.11,
-   "n": 3,
+   "n": 4,
    "base": false
   },
   "K3": {
@@ -149,43 +149,45 @@
  },
  "insights": {
   "B0": {
-   "n": 2,
-   "win": 50,
-   "cum": -4.84,
+   "n": 3,
+   "win": 67,
+   "cum": 3.87,
    "notes": [
-    "Noch zu wenig Trades für Schlüsse (mind. 3)."
+    "Bester Markt bisher: AAPL (+3.87 CHF), schwächster: AAPL (+3.87 CHF)."
    ]
   },
   "B1": {
-   "n": 2,
+   "n": 3,
    "win": 0,
-   "cum": -13.21,
-   "notes": [
-    "Noch zu wenig Trades für Schlüsse (mind. 3)."
-   ]
+   "cum": -18.25,
+   "notes": []
   },
   "S1": {
-   "n": 2,
-   "win": 50,
-   "cum": 25.41,
+   "n": 3,
+   "win": 33,
+   "cum": 17.5,
    "notes": [
-    "Noch zu wenig Trades für Schlüsse (mind. 3)."
+    "1 von 2 Verlusten waren vorher mind. +1R im Plus → Stop nachziehen testen.",
+    "1 von 2 Verlusten gingen sofort gegen uns → Einstiegsfilter fehlt.",
+    "Bester Markt bisher: ETH (+27.53 CHF), schwächster: BTC (-7.91 CHF)."
    ]
   },
   "S2": {
-   "n": 2,
-   "win": 0,
-   "cum": -6.96,
+   "n": 3,
+   "win": 33,
+   "cum": -4.23,
    "notes": [
-    "Noch zu wenig Trades für Schlüsse (mind. 3)."
+    "1 von 2 Verlusten waren vorher mind. +1R im Plus → Stop nachziehen testen.",
+    "Bester Markt bisher: BTC (+2.73 CHF), schwächster: AAPL (-6.20 CHF)."
    ]
   },
   "S3": {
-   "n": 2,
-   "win": 50,
-   "cum": -1.49,
+   "n": 3,
+   "win": 33,
+   "cum": -2.1,
    "notes": [
-    "Noch zu wenig Trades für Schlüsse (mind. 3)."
+    "1 von 2 Verlusten waren vorher mind. +1R im Plus → Stop nachziehen testen.",
+    "1 von 2 Verlusten gingen sofort gegen uns → Einstiegsfilter fehlt."
    ]
   },
   "S4": {
@@ -197,35 +199,37 @@
    ]
   },
   "S5": {
-   "n": 2,
+   "n": 3,
    "win": 0,
-   "cum": -6.35,
+   "cum": -6.53,
    "notes": [
-    "Noch zu wenig Trades für Schlüsse (mind. 3)."
+    "2 von 3 Verlusten gingen sofort gegen uns → Einstiegsfilter fehlt.",
+    "Bei 2 von 3 Trades waren die Gebühren grösser als die Bewegung."
    ]
   },
   "S6": {
-   "n": 1,
-   "win": 0,
-   "cum": -3.18,
+   "n": 2,
+   "win": 50,
+   "cum": -2.9,
    "notes": [
     "Noch zu wenig Trades für Schlüsse (mind. 3)."
    ]
   },
   "S7": {
-   "n": 2,
-   "win": 50,
-   "cum": -1.48,
+   "n": 3,
+   "win": 67,
+   "cum": -1.22,
    "notes": [
-    "Noch zu wenig Trades für Schlüsse (mind. 3)."
+    "Bester Markt bisher: ETH (+2.24 CHF), schwächster: SPY (-3.46 CHF)."
    ]
   },
   "S8": {
-   "n": 2,
-   "win": 50,
-   "cum": -4.05,
+   "n": 3,
+   "win": 33,
+   "cum": -12.24,
    "notes": [
-    "Noch zu wenig Trades für Schlüsse (mind. 3)."
+    "1 von 2 Verlusten waren vorher mind. +1R im Plus → Stop nachziehen testen.",
+    "Bester Markt bisher: ETH (+7.56 CHF), schwächster: BTC (-11.61 CHF)."
    ]
   },
   "K1": {
@@ -237,11 +241,11 @@
    ]
   },
   "K2": {
-   "n": 2,
-   "win": 50,
-   "cum": -5.39,
+   "n": 3,
+   "win": 67,
+   "cum": -5.28,
    "notes": [
-    "Noch zu wenig Trades für Schlüsse (mind. 3)."
+    "Bester Markt bisher: ETH (+1.15 CHF), schwächster: AAPL (-6.53 CHF)."
    ]
   },
   "K3": {
