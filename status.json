@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-07T07:13+00:00",
+ "stand": "2026-12-07T12:13+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -544,7 +544,7 @@
     "abos": 0
    },
    "facebook": {
-    "aufrufe": 154,
+    "aufrufe": 155,
     "follower": 0
    },
    "format": "Büro-Liste (021-Muster)",
@@ -816,7 +816,7 @@
     "instagram": "https://www.instagram.com/reel/DgmTgrctfYF/"
    },
    "youtube": {
-    "aufrufe": 351,
+    "aufrufe": 352,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -847,7 +847,7 @@
     "instagram": "https://www.instagram.com/reel/DgmzCMNyoer/"
    },
    "youtube": {
-    "aufrufe": 332,
+    "aufrufe": 334,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -859,8 +859,8 @@
    },
    "format": "Liste (021-Muster)",
    "instagram": {
-    "aufrufe": 105,
-    "reichweite": 80,
+    "aufrufe": 108,
+    "reichweite": 81,
     "likes": 1,
     "kommentare": 0,
     "gespeichert": 0,
@@ -878,7 +878,7 @@
     "instagram": "https://www.instagram.com/reel/DgnjjJWycDH/"
    },
    "youtube": {
-    "aufrufe": 178,
+    "aufrufe": 177,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -909,14 +909,14 @@
     "instagram": "https://www.instagram.com/reel/Dgmlsslga6v/"
    },
    "youtube": {
-    "aufrufe": 156,
+    "aufrufe": 160,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 217,
+    "aufrufe": 218,
     "follower": 0
    },
    "format": "Teilen-Challenge",
@@ -940,14 +940,14 @@
     "instagram": "https://www.instagram.com/reel/DgnVgujokdm/"
    },
    "youtube": {
-    "aufrufe": 934,
+    "aufrufe": 933,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 2335,
+    "aufrufe": 3935,
     "follower": 3
    },
    "format": "Liste kurz (021-Muster)",
@@ -959,6 +959,99 @@
     "gespeichert": 0,
     "geteilt": 0,
     "wiedergabe_s": 5.6
+   }
+  },
+  {
+   "id": "046_kurz_partnerlook_hometrainer",
+   "titel": "Diese 2 Wörter versteht in London keiner",
+   "datum": "2026-12-07",
+   "links": {
+    "youtube": "https://youtube.com/shorts/ahBZ_yNPSGo",
+    "facebook": "https://www.facebook.com/reel/2236256270259941",
+    "instagram": "https://www.instagram.com/reel/Dgo7GEWRwww/"
+   },
+   "youtube": {
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 88,
+    "follower": 0
+   },
+   "format": "Liste kurz (021-Muster)",
+   "instagram": {
+    "aufrufe": 116,
+    "reichweite": 106,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 7.1
+   }
+  },
+  {
+   "id": "047_schick_es_weiter_weihnachtsfeier",
+   "titel": "Kennst du jemanden, der an der Weihnachtsfeier so redet?",
+   "datum": "2026-12-07",
+   "links": {
+    "youtube": "https://youtube.com/shorts/kHP7kMaGRWc",
+    "facebook": "https://www.facebook.com/reel/1837840613926110",
+    "instagram": "https://www.instagram.com/reel/DgpN7iehVbx/"
+   },
+   "youtube": {
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": null,
+    "follower": null
+   },
+   "format": "Teilen-Challenge",
+   "instagram": {
+    "aufrufe": null,
+    "reichweite": null,
+    "likes": null,
+    "kommentare": null,
+    "gespeichert": null,
+    "geteilt": null,
+    "wiedergabe_s": null
+   }
+  },
+  {
+   "id": "048_7fehler_tag1_remind",
+   "titel": "Tag 1/7: Dieser Satz klingt sofort deutsch",
+   "datum": "2026-12-07",
+   "links": {
+    "youtube": "https://youtube.com/shorts/TINgBWLDtAQ",
+    "facebook": "https://www.facebook.com/reel/1707746187743058",
+    "instagram": "https://www.instagram.com/reel/DgpZYlfTogF/"
+   },
+   "youtube": {
+    "aufrufe": null,
+    "likes": null,
+    "kommentare": null,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": null,
+    "follower": null
+   },
+   "format": "Liste (021-Muster)",
+   "instagram": {
+    "aufrufe": null,
+    "reichweite": null,
+    "likes": null,
+    "kommentare": null,
+    "gespeichert": null,
+    "geteilt": null,
+    "wiedergabe_s": null
    }
   }
  ],
@@ -1116,17 +1209,17 @@
   {
    "id": "046_kurz_partnerlook_hometrainer",
    "zeit": "2026-12-07T07:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "047_schick_es_weiter_weihnachtsfeier",
    "zeit": "2026-12-07T10:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "048_7fehler_tag1_remind",
    "zeit": "2026-12-07T12:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "049_kurz_dressman_gully",
@@ -1169,9 +1262,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 5285,
-  "facebook": 5124,
-  "instagram": 3266
+  "youtube": 5290,
+  "facebook": 6814,
+  "instagram": 3385
  },
  "follower": {
   "instagram": 1,
@@ -1215,23 +1308,23 @@
  "formate": [
   {
    "format": "Liste kurz (021-Muster)",
-   "videos": 6,
-   "schnitt": 962
+   "videos": 7,
+   "schnitt": 1082
   },
   {
    "format": "Teilen-Challenge",
-   "videos": 6,
-   "schnitt": 548
+   "videos": 7,
+   "schnitt": 471
   },
   {
    "format": "Liste (021-Muster)",
-   "videos": 3,
-   "schnitt": 504
+   "videos": 4,
+   "schnitt": 380
   },
   {
    "format": "Büro-Liste (021-Muster)",
    "videos": 1,
-   "schnitt": 378
+   "schnitt": 379
   },
   {
    "format": "Quiz",
@@ -1363,9 +1456,9 @@
   },
   {
    "datum": "2026-12-07",
-   "youtube": 5285,
-   "facebook": 5124,
-   "instagram": 3266
+   "youtube": 5290,
+   "facebook": 6814,
+   "instagram": 3385
   }
  ]
 }
