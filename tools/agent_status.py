@@ -40,7 +40,7 @@ if o.text: e["text"] = o.text.strip()
 if o.next: e["naechste"] = [s.strip() for s in o.next if s.strip()]
 if o.pruefung is not None:
     e["pruefung"] = o.pruefung.strip(); e["geprueft"] = ts
-if not o.kein_lauf and (o.text or o.status) and o.pruefung is None:
+if not o.kein_lauf and (o.text or o.status):
     e["letzter"] = ts
 d["stand"] = ts
 json.dump(d, open(P, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
