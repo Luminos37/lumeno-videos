@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-07T20:44+00:00",
+ "stand": "2026-12-08T05:26+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -420,7 +420,7 @@
     "abos": 0
    },
    "facebook": {
-    "aufrufe": 150,
+    "aufrufe": 151,
     "follower": 0
    },
    "format": "Panne-Sketch",
@@ -816,7 +816,7 @@
     "instagram": "https://www.instagram.com/reel/DgmTgrctfYF/"
    },
    "youtube": {
-    "aufrufe": 352,
+    "aufrufe": 348,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": 0,
@@ -847,7 +847,7 @@
     "instagram": "https://www.instagram.com/reel/DgmzCMNyoer/"
    },
    "youtube": {
-    "aufrufe": 339,
+    "aufrufe": 336,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -878,7 +878,7 @@
     "instagram": "https://www.instagram.com/reel/DgnjjJWycDH/"
    },
    "youtube": {
-    "aufrufe": 180,
+    "aufrufe": 175,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -909,7 +909,7 @@
     "instagram": "https://www.instagram.com/reel/Dgmlsslga6v/"
    },
    "youtube": {
-    "aufrufe": 162,
+    "aufrufe": 161,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -940,14 +940,14 @@
     "instagram": "https://www.instagram.com/reel/DgnVgujokdm/"
    },
    "youtube": {
-    "aufrufe": 962,
+    "aufrufe": 972,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 5592,
+    "aufrufe": 5598,
     "follower": 3
    },
    "format": "Liste kurz (021-Muster)",
@@ -978,7 +978,7 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 150,
+    "aufrufe": 152,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
@@ -1014,13 +1014,13 @@
    },
    "format": "Teilen-Challenge",
    "instagram": {
-    "aufrufe": 15,
-    "reichweite": 13,
+    "aufrufe": 17,
+    "reichweite": 14,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 4.1
+    "wiedergabe_s": 3.9
    }
   },
   {
@@ -1033,7 +1033,7 @@
     "instagram": "https://www.instagram.com/reel/DgpZYlfTogF/"
    },
    "youtube": {
-    "aufrufe": 13,
+    "aufrufe": 14,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1045,13 +1045,13 @@
    },
    "format": "Liste (021-Muster)",
    "instagram": {
-    "aufrufe": 63,
-    "reichweite": 47,
+    "aufrufe": 98,
+    "reichweite": 76,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 7.5
+    "wiedergabe_s": 6.5
    }
   },
   {
@@ -1064,25 +1064,25 @@
     "instagram": "https://www.instagram.com/reel/Dgp-KN-MdlV/"
    },
    "youtube": {
-    "aufrufe": 29,
+    "aufrufe": 36,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 108,
+    "aufrufe": 201,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 42,
-    "reichweite": 35,
+    "aufrufe": 66,
+    "reichweite": 54,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 3.4
+    "wiedergabe_s": 3.8
    }
   },
   {
@@ -1090,28 +1090,30 @@
    "titel": "Teil 3: Kennst du jemanden, der beim Skifahren so redet?",
    "datum": "2026-12-07",
    "links": {
-    "youtube": "https://youtube.com/shorts/WdWygMM_27I"
+    "youtube": "https://youtube.com/shorts/WdWygMM_27I",
+    "facebook": "https://www.facebook.com/reel/1195315743185824",
+    "instagram": "https://www.instagram.com/reel/DgqUkCdhOJP/"
    },
    "youtube": {
-    "aufrufe": 8,
+    "aufrufe": 50,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": null,
-    "follower": null
+    "aufrufe": 207,
+    "follower": 0
    },
    "format": "Teilen-Challenge",
    "instagram": {
-    "aufrufe": null,
-    "reichweite": null,
-    "likes": null,
-    "kommentare": null,
-    "gespeichert": null,
-    "geteilt": null,
-    "wiedergabe_s": null
+    "aufrufe": 111,
+    "reichweite": 100,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 5.6
    }
   }
  ],
@@ -1315,16 +1317,41 @@
    "id": "055_raetsel_serie_4_full",
    "zeit": "2026-12-08T19:00",
    "fertig": false
+  },
+  {
+   "id": "056_kurz_pony_happyend",
+   "zeit": "2026-12-09T07:00",
+   "fertig": false
+  },
+  {
+   "id": "057_schick_es_weiter_weihnachtsmarkt",
+   "zeit": "2026-12-09T10:00",
+   "fertig": false
+  },
+  {
+   "id": "058_7fehler_tag3_tell",
+   "zeit": "2026-12-09T12:00",
+   "fertig": false
+  },
+  {
+   "id": "059_woertlich_bahnhof",
+   "zeit": "2026-12-09T17:00",
+   "fertig": false
+  },
+  {
+   "id": "060_raetsel_serie_5_broke",
+   "zeit": "2026-12-09T19:00",
+   "fertig": false
   }
  ],
  "todos": [
-  "Meta-Schlüssel erneuern bis 27.02.2027 (noch 82 Tage)",
+  "Meta-Schlüssel erneuern bis 27.02.2027 (noch 81 Tage)",
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 5384,
-  "facebook": 9058,
-  "instagram": 3505
+  "youtube": 5431,
+  "facebook": 9367,
+  "instagram": 3677
  },
  "follower": {
   "instagram": 1,
@@ -1352,6 +1379,12 @@
   },
   {
    "datum": "2026-12-07",
+   "instagram": "1",
+   "youtube": "1",
+   "facebook": "7"
+  },
+  {
+   "datum": "2026-12-08",
    "instagram": 1,
    "youtube": 1,
    "facebook": 7
@@ -1369,17 +1402,17 @@
   {
    "format": "Liste kurz (021-Muster)",
    "videos": 8,
-   "schnitt": 1188
-  },
-  {
-   "format": "Liste (021-Muster)",
-   "videos": 4,
-   "schnitt": 450
+   "schnitt": 1205
   },
   {
    "format": "Teilen-Challenge",
    "videos": 8,
-   "schnitt": 443
+   "schnitt": 487
+  },
+  {
+   "format": "Liste (021-Muster)",
+   "videos": 4,
+   "schnitt": 458
   },
   {
    "format": "Büro-Liste (021-Muster)",
@@ -1516,9 +1549,15 @@
   },
   {
    "datum": "2026-12-07",
-   "youtube": 5384,
-   "facebook": 9058,
-   "instagram": 3505
+   "youtube": 5409,
+   "facebook": 9319,
+   "instagram": 3632
+  },
+  {
+   "datum": "2026-12-08",
+   "youtube": 5431,
+   "facebook": 9367,
+   "instagram": 3677
   }
  ]
 }
