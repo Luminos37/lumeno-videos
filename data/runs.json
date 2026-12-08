@@ -8,5 +8,10 @@
   "time": "2026-12-05T16:46:43Z",
   "title": "Wochenbericht KW 49",
   "summary": "Challenge nach 2 Tagen +7.58 CHF, vorne ORB 5 Min (+25.41). Swing ohne Signal wegen fallender Märkte – gewollt. Daytrading-Konto noch ohne Trades."
+ },
+ {
+  "time": "2026-12-08T14:41:12Z",
+  "title": "Eröffnungslauf 08.12.: kein Handel",
+  "summary": "Aktien (AAPL/TSLA/SPY/QQQ): prices.json Stand 14:21 UTC, letzte 5-Min-Kerze von gestern Schluss – keine Opening-Range 15:30–15:40 verfügbar, daher kein ORB/Gap-Handel (Kurse für heute veraltet). Gestrige Gaps nicht beurteilbar. Krypto (frisch, 14:20 UTC): BTC 47'500 unter EMA20 (47'626), knapp unter EMA50 (47'524), 4-Std.-Spanne 47'238–48'141, kein neues Hoch/Tief → kein Momentum-Signal. ETH 1'445 unter EMA20/50 (1'448.6/1'447.7), mitten in 4-Std.-Spanne 1'438–1'466 → kein Signal. Labor: K3 (RSI(2) mit Trend) führt vor Gebühren (p 0.004, pAdj 0.056, Ø +0.19 CHF/Trade brutto), aber Gebühren ~1.9 CHF/Trade fressen alles (live 0/5). Erwarteter Gewinn liegt nicht deutlich über Gebühren → kein Trade. Konto 1'000 CHF, keine offenen Positionen."
  }
 ]
