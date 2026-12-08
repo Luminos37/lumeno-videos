@@ -1,7 +1,7 @@
 {
  "start": "2026-12-03",
- "updatedAt": "2026-12-08T18:22:56Z",
- "total": -48.79,
+ "updatedAt": "2026-12-08T18:36:26Z",
+ "total": -48.56,
  "trades": 40,
  "wins": 12,
  "days": 4,
@@ -20,25 +20,25 @@
   ],
   [
    "2026-12-08",
-   -48.79
+   -48.56
   ]
  ],
  "per": {
   "B0": {
    "paused": false,
    "name": "Zufall (Kontrollgruppe)",
-   "cum": 2.63,
+   "cum": 2.55,
    "closed": 3.87,
-   "today": -1.23,
+   "today": -1.32,
    "n": 4,
    "base": true
   },
   "B1": {
    "paused": false,
    "name": "Kaufen und bis Schluss halten",
-   "cum": -19.2,
+   "cum": -19.25,
    "closed": -18.25,
-   "today": -0.95,
+   "today": -1.01,
    "n": 4,
    "base": true
   },
@@ -99,9 +99,9 @@
   "S7": {
    "paused": false,
    "name": "Bollinger Mean Reversion",
-   "cum": -3.98,
+   "cum": -3.75,
    "closed": -1.22,
-   "today": -2.76,
+   "today": -2.54,
    "n": 4,
    "base": false
   },
