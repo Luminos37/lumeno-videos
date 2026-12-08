@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "updatedAt": "2026-12-08T19:49:42Z",
+ "updatedAt": "2026-12-08T20:49:44Z",
  "trades": [
   {
    "s": "B0",
@@ -8,21 +8,21 @@
    "d": "2026-12-08",
    "side": "Long",
    "in": 351.72,
-   "out": 352.8399,
+   "out": 353.11,
    "t0": 1796742000,
-   "t1": 1796759380,
+   "t1": 1796762982,
    "why": "offen",
-   "gross": 3.184,
+   "gross": 3.952,
    "fees": 2.713,
-   "pnl": 0.471,
+   "pnl": 1.239,
    "open": true,
    "v": 1,
    "name": "Zufall (Kontrollgruppe)",
    "refl": {
-    "mfe": 0.84,
+    "mfe": 1.18,
     "mae": -0.95,
-    "mins": 289,
-    "text": "Noch offen seit 289 Min. (bisher bestes +0.8R, schlechtestes -0.9R).",
+    "mins": 349,
+    "text": "Noch offen seit 349 Min. (bisher bestes +1.2R, schlechtestes -0.9R).",
     "lesson": ""
    }
   },
@@ -32,21 +32,21 @@
    "d": "2026-12-08",
    "side": "Long",
    "in": 351.48,
-   "out": 352.8399,
+   "out": 353.11,
    "t0": 1796740500,
-   "t1": 1796759380,
+   "t1": 1796762982,
    "why": "offen",
-   "gross": 2.53,
-   "fees": 2.366,
-   "pnl": 0.163,
+   "gross": 3.032,
+   "fees": 2.367,
+   "pnl": 0.665,
    "open": true,
    "v": 1,
    "name": "Kaufen und bis Schluss halten",
    "refl": {
-    "mfe": 1.06,
+    "mfe": 1.31,
     "mae": -0.82,
-    "mins": 314,
-    "text": "Noch offen seit 314 Min. (bisher bestes +1.1R, schlechtestes -0.8R).",
+    "mins": 374,
+    "text": "Noch offen seit 374 Min. (bisher bestes +1.3R, schlechtestes -0.8R).",
     "lesson": ""
    }
   },
@@ -232,6 +232,30 @@
     "mins": 145,
     "text": "Ausstieg durch Gegensignal nach 145 Min. (bestes +0.4R). Die Gebühren (0.90 CHF) waren grösser als die Kursbewegung (-0.88 CHF).",
     "lesson": "Signal-Ausstieg hat das Risiko begrenzt."
+   }
+  },
+  {
+   "s": "S5",
+   "m": "ETH",
+   "d": "2026-12-08",
+   "side": "Short",
+   "in": 1437.68,
+   "out": 1435.9,
+   "t0": 1796761800,
+   "t1": 1796762700,
+   "why": "offen",
+   "gross": 0.126,
+   "fees": 0.305,
+   "pnl": -0.179,
+   "open": true,
+   "v": 2,
+   "name": "Schluss-Momentum (Gao et al.)",
+   "refl": {
+    "mfe": 0.17,
+    "mae": -0.03,
+    "mins": 15,
+    "text": "Noch offen seit 15 Min. (bisher bestes +0.2R, schlechtestes -0.0R).",
+    "lesson": ""
    }
   },
   {
