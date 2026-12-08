@@ -486,6 +486,15 @@ body.on-stadt{overflow:hidden}body.on-stadt .tabs,body.on-stadt header{display:n
 .cb-r{display:grid;grid-template-columns:8px 16px auto auto 1fr;align-items:center;gap:6px;font-size:11.5px;color:#ddd;padding:2px 0;border-top:1px solid rgba(255,212,71,.12)}
 .cb-r i{width:7px;height:7px;border-radius:50%}.cb-r b{color:#f7e7a1;font-size:11.5px}.cb-r small{color:#8d8d93;font-size:10.5px}.cb-r em{font-style:normal;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#cfcfd6}
 body.city-in .city-board,#city-sheet.open~.city-board{display:none}
+
+/* Agentenstadt 3D */
+#city3d{position:absolute;inset:0;z-index:1;background:#05060f}
+#city3d .c3-stage{position:absolute;inset:0;touch-action:none}#city3d canvas{display:block;touch-action:none}
+#city3d .c3-load{position:absolute;inset:0;display:none;place-items:center;color:#f7e7a1;font:700 14px/1 system-ui,sans-serif;letter-spacing:.06em}
+#city3d.loading .c3-load{display:grid}#city3d.loading .c3-load span{padding:10px 16px;border-radius:999px;border:1px solid rgba(212,175,55,.6);background:rgba(5,6,15,.8);animation:agpulse 1.2s ease-in-out infinite}
+.c3-hint{position:absolute;left:50%;bottom:calc(env(safe-area-inset-bottom) + 14px);transform:translateX(-50%);width:max-content;max-width:92%;text-align:center;font:600 11.5px/1.35 system-ui,sans-serif;color:#cfcfd6;padding:7px 12px;border-radius:12px;background:rgba(5,6,15,.72);border:1px solid rgba(212,175,55,.35);pointer-events:none;animation:c3h 9s ease forwards}
+@keyframes c3h{0%,80%{opacity:1}100%{opacity:0}}
+body.c3-on #city{visibility:hidden}
 </style>
 </head>
 <body>
@@ -506,7 +515,7 @@ S.addEventListener('click',end);
 S.insertAdjacentHTML('beforeend','<div class="sp-big" id="sp-big">'+LOGO+'<div class="sp-shine"><i></i></div></div>');
 const big=document.getElementById('sp-big');
 /* erst prüfen, ob eine neue App-Version da ist: dann bleibt es schwarz, bis neu geladen ist (keine alte Animation) */
-const APP_VERSION="202612082209";
+const APP_VERSION="202612082241";
 new Promise(res=>{const t=setTimeout(()=>res(true),900);
  fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();clearTimeout(t);res(!(v&&v!==APP_VERSION&&!location.search.includes('v='+v)))}).catch(()=>{clearTimeout(t);res(true)})
 }).then(ok=>{if(ok&&!done)start()});
@@ -780,7 +789,7 @@ setTimeout(end,6000);
     <div class="vm" id="ag-stand" style="margin-top:14px"></div>
   </div>
   <div class="page" id="p-stadt" hidden>
-    <div class="city-wrap"><canvas id="city" role="img" aria-label="Agentenstadt"></canvas><div id="city-lb"></div>
+    <div class="city-wrap"><canvas id="city" role="img" aria-label="Agentenstadt"></canvas><div id="city3d" hidden><div class="c3-stage"></div><div class="c3-load"><span>Lade 3D-Halle …</span></div><div class="c3-hint">☝️ Ziehen = drehen · ✌️ 2 Finger = zoomen &amp; schieben · Hologramm oder Arbeiter antippen</div></div><div id="city-lb"></div>
       <a class="city-home" href="#seite-start" aria-label="Zurück zu Home">⌂</a>
       <div id="city-sheet"><button class="city-x" aria-label="Schliessen">✕</button><div id="city-info"></div></div>
     </div>
@@ -813,7 +822,7 @@ setTimeout(end,6000);
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612082209";
+const APP_VERSION="202612082241";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -1516,9 +1525,10 @@ function truck(){/* Transporter mit Kisten */
 function frame(now){requestAnimationFrame(frame);
  const pg=$('p-stadt');if(!pg||pg.hidden||document.hidden)return;
  const want=Math.round(cv.clientWidth*Math.min(2,window.devicePixelRatio||1)/W*100)/100,wantH=Math.max(400,Math.round(W*cv.clientHeight/Math.max(1,cv.clientWidth)));
- if(!BG||Math.abs(want-S)>.05||wantH!==H){S=want||1;H=wantH;OY=170+(H-400)*.45;RY=120+(H-400)*.42;cv.width=W*S;cv.height=H*S;makeScene();if(!cars.length)makeCars();if(MODE==='room')roomTags();else signs()}
+ if(!BG||Math.abs(want-S)>.05||wantH!==H){S=want||1;H=wantH;OY=170+(H-400)*.45;RY=120+(H-400)*.42;cv.width=W*S;cv.height=H*S;makeScene();if(!cars.length)makeCars();if(MODE==='room'||MODE==='room3d')roomTags();else signs()}
  if(now-last<40)return;last=now;T++;
  if(!people.length)build();
+ if(MODE==='room3d'){if(selA){const dc=document.querySelector('#city-info .city-dummy');if(dc)drawDummy(dc,selA,ALL.find(x=>x.id===ROOM).neon)}if(T%8===0){const e=$('city-doing');if(e&&selA)e.textContent=selA.worker?selA.auf:actText(selA)}return}
  if(MODE==='room'){ctx.setTransform(S,0,0,S,0,0);drawRoom();ctx.setTransform(S,0,0,S,0,0);if(ZT<1){ZT+=.1;ctx.fillStyle=`rgba(0,0,0,${Math.max(0,1-ZT)})`;ctx.fillRect(0,0,W,H)}
   if(selA){const dc=document.querySelector('#city-info .city-dummy');if(dc)drawDummy(dc,selA,ALL.find(x=>x.id===ROOM).neon)}
   if(T%8===0){const e=$('city-doing');if(e&&selA)e.textContent=selA.worker?selA.auf:actText(selA)}if(T%50===0)roomTags();return}
@@ -1540,7 +1550,7 @@ function frame(now){requestAnimationFrame(frame);
  if(selP){const a=selP.sx,b=selP.sy-18-(Math.sin(T*.2)*1.5);ctx.shadowColor='#ffd447';ctx.shadowBlur=8;ctx.fillStyle='#ffd447';ctx.beginPath();ctx.moveTo(a-3,b-3);ctx.lineTo(a+3,b-3);ctx.lineTo(a,b+1);ctx.fill();ctx.shadowBlur=0;
   const g=iso(selP.x,selP.y);ctx.strokeStyle='rgba(255,212,71,.8)';ctx.lineWidth=.7;ctx.beginPath();ctx.ellipse(g[0],g[1],5,2.4,0,0,7);ctx.stroke()}
  if(selP&&T%8===0){const e=$('city-doing');if(e)e.textContent=doing(selP)}
- if(MODE==='zoom'){ctx.setTransform(S,0,0,S,0,0);ctx.fillStyle=`rgba(0,0,0,${Math.min(1,ZT)})`;ctx.fillRect(0,0,W,H);if(ZT>=1){MODE='room';ZT=0;roomTags();roomInfo();sheet(true)}return}
+ if(MODE==='zoom'){ctx.setTransform(S,0,0,S,0,0);ctx.fillStyle=`rgba(0,0,0,${Math.min(1,ZT)})`;ctx.fillRect(0,0,W,H);if(ZT>=1){ZT=0;open3d()}return}
  if(T%25===0)signs()}
 requestAnimationFrame(frame);
 /* ===== Gebäude von innen: Büros mit den echten Agenten ===== */
@@ -1633,9 +1643,10 @@ function drawScreen(a,m,x,y,z,neon){const p=(u,v)=>iso2(x+.7*u,y,z+12*v);if(m!==
  ctx.strokeStyle=rgba(neon,.9);ctx.lineWidth=.5;for(let i=0;i<5;i++){const v=.25+i*.13,len=.2+((i*37+T*3)%50)/80,a1=p(.12,v),b1=p(Math.min(.88,.12+len),v);ctx.beginPath();ctx.moveTo(a1[0],a1[1]);ctx.lineTo(b1[0],b1[1]);ctx.stroke()}}
 const RZ=1.24,rzc=()=>{const c=iso2(4,3.2,40);return{cx:c[0],cy:c[1],tx:W/2,ty:H*.4}},rz=(x,y)=>{const k=rzc();return[k.tx+(x-k.cx)*RZ,k.ty+(y-k.cy)*RZ]},rzi=(x,y)=>{const k=rzc();return[(x-k.tx)/RZ+k.cx,(y-k.ty)/RZ+k.cy]};
 const PODIUM=[4.3,1.25],THEME={lumeno:'shop',clip:'hemp'},CREW={};
-const WPOS={office:[[1.7,2.9],[1.7,4.9],[5.7,4.7]],hemp:[[2.2,2.85],[4.6,4.25],[3.2,5.65]]};
-function crew(id){if(CREW[id])return CREW[id];const own=(OFF[id]||[]).filter(a=>a.desk!=='boss').length;
- const base=own>=2?[]:id==='kontrolle'?[BOTE,...WACHE]:(CHARS[id]||[]),th=THEME[id]||'office';
+const WPOS={office:[[1.7,2.9],[1.7,4.9],[5.7,4.7],[3.6,5.6],[6.6,5.8],[2.6,5.9]],hemp:[[2.2,2.85],[4.6,4.25],[3.2,5.65],[6,2.85],[1.6,4.25],[5.6,5.65]],shop:[[2.6,5.6],[6,5.9],[4.2,3.3],[1.2,5.9],[3.4,5.9],[5.2,3.3]]};
+const EXTRA={clip:[C('Rico','Erntehelfer','🌿',4,4,3,'Kennt jede Pflanze beim Namen','«Die ist reif!»','erntet'),C('Mara','Trocknerin','🪢',5,3,5,'Hängt alles schnurgerade auf','«Langsam trocknen ist besser.»','hängt Pflanzen auf'),C('Jonas','Staplerfahrer','🚜',3,5,3,'Fährt am liebsten rückwärts','«Achtung, Stapler!»','fährt Paletten')]};
+function crew(id){if(CREW[id])return CREW[id];
+ const base=[...(id==='kontrolle'?[BOTE,...WACHE]:(CHARS[id]||[])),...(EXTRA[id]||[])],th=THEME[id]||'office';
  return CREW[id]=base.map((c,i)=>({k:'w'+i,n:c.n,ic:c.ic,typ:c.r+' · Mitarbeiter',auf:th==='hemp'?'pflückt Hanf und füllt Körbe':(c.job||'arbeitet am Schreibtisch'),zeit:'arbeitet immer',w:[[0,1440]],worker:1,c,pos:WPOS[th][i],desk:th==='hemp'?'pick':'desk'}))}
 function roomList(){return[...(OFF[ROOM]||[]),...crew(ROOM)]}
 function carIso(x,y,len,col,glow,z){/* Sportwagen mit Bodykit, entlang x */
@@ -1732,9 +1743,9 @@ function drawRoom(){const d=ALL.find(x=>x.id===ROOM),neon=d.neon,list=roomList()
  O.sort((a,b)=>a.k-b.k).forEach(o=>o.f());
  holos(neon)}
 function roomTags(){const box=$('city-lb');if(!box)return;const L=OFF[ROOM]||[],cr=crew(ROOM),d=ALL.find(x=>x.id===ROOM),th=THEME[ROOM]||'office';
- const nm=th==='shop'?'Garage':th==='hemp'?'Hanflager':'Büro';
+ const nm=(th==='shop'?'Garage':th==='hemp'?'Hanflager':'Büro')+(MODE==='room3d'?' 3D':'');
  box.innerHTML=`<button class="city-exit">← Stadt</button><div class="city-rt" style="--n:${d.neon}">${esc(d.name)} · ${nm} · ${L.length+cr.length} arbeiten</div>`+
-  L.map((a,i)=>{const[hx,hy]=rz(...(a.hx!=null?[a.hx,a.hy]:holoPos(L.length,i)));return `<button class="city-holo${selA===a?' on':''}" data-k="${a.k}" style="left:${(hx/W*100).toFixed(1)}%;top:${(hy/H*100).toFixed(1)}%" aria-label="Bericht ${esc(a.n)}"></button>`}).join('')}
+  (MODE==='room3d'?[]:L).map((a,i)=>{const[hx,hy]=rz(...(a.hx!=null?[a.hx,a.hy]:holoPos(L.length,i)));return `<button class="city-holo${selA===a?' on':''}" data-k="${a.k}" style="left:${(hx/W*100).toFixed(1)}%;top:${(hy/H*100).toFixed(1)}%" aria-label="Bericht ${esc(a.n)}"></button>`}).join('')}
 function agentCard(a){const d=ALL.find(x=>x.id===ROOM),src=a.src?agent(a.src):null,s=a.src?status(a.src):null,r=running(a);
  const sub=(a.typ||'').startsWith('Unter'),dm=`<canvas class="city-dummy" width="180" height="230" aria-label="Agent ${esc(a.n)} dreht sich"></canvas>`;
  if(a.worker){const c=a.c;return `<div class="city-hd"><span>${a.ic}</span><div><b>${esc(a.n)}</b><small>${esc(a.typ)}</small></div><button class="city-back" data-room="1">Raum</button></div>
@@ -1748,8 +1759,20 @@ function roomInfo(){const el=$('city-info');if(!el)return;if(selA){el.innerHTML=
  const d=ALL.find(x=>x.id===ROOM),list=OFF[ROOM]||[];
  const cr=crew(ROOM);el.innerHTML=`<div class="city-hd"><span>🏢</span><div><b>${esc(d.name)}</b><small>Der Boss steht oben auf dem Podest. Tippe ein Hologramm für den Bericht.</small></div></div>
  <div class="city-res" style="margin-top:10px">${[...list,...cr].map(a=>`<button class="city-pc" data-k="${a.k}">${a.ic} ${esc(a.n)}</button>`).join('')}</div>`}
+let C3=null,C3mod=null;
+function roomData(id){const L=roomList(),lk=a=>(a._L=a._L||look(id+':'+a.k,L.indexOf(a)));return{id,neon:ALL.find(x=>x.id===id).neon,theme:THEME[id]||'office',
+ agents:(OFF[id]||[]).map(a=>({k:a.k,n:a.n,ic:a.ic,robot:!!a.robot,boss:a.desk==='boss',L:lk(a),status:a.src?status(a.src):null})),
+ workers:crew(id).map(a=>({k:a.k,n:a.n,ic:a.ic,robot:false,L:lk(a)}))}}
+function close3d(){if(C3){try{C3.dispose()}catch(_){}C3=null}const b=$('city3d');if(b){b.hidden=true;b.classList.remove('loading')}document.body.classList.remove('c3-on')}
+function fail3d(){close3d();if(ROOM){MODE='room';ZT=1;roomTags();roomInfo();sheet(true)}}
+function open3d(){const b=$('city3d');let gl=null;try{gl=document.createElement('canvas').getContext('webgl2')||document.createElement('canvas').getContext('webgl')}catch(_){}
+ if(!b||!gl){MODE='room';roomTags();roomInfo();sheet(true);return}
+ MODE='room3d';b.hidden=false;b.classList.add('loading');document.body.classList.add('c3-on');selA=null;roomTags();roomInfo();sheet(false);const id=ROOM;
+ (C3mod?Promise.resolve(C3mod):import('./lib/city3d.js?v='+(typeof APP_VERSION!=='undefined'?APP_VERSION:Date.now()))).then(m=>{C3mod=m;if(ROOM!==id||MODE!=='room3d')return;
+  try{C3=m.open(b.querySelector('.c3-stage'),roomData(id),{pick:k=>{selA=roomList().find(a=>a.k===k)||null;roomTags();roomInfo();sheet(true)}});b.classList.remove('loading')}catch(e){console.error(e);fail3d()}
+ }).catch(e=>{console.error(e);fail3d()})}
 function enterRoom(id){if(!OFF[id])return;document.body.classList.add('city-in');ROOM=id;selA=null;selP=null;sel=id;MODE='zoom';ZT=0;$('city-lb').innerHTML=''}
-function exitRoom(){document.body.classList.remove('city-in');MODE='city';ROOM=null;selA=null;signs();info()}
+function exitRoom(){close3d();document.body.classList.remove('city-in');MODE='city';ROOM=null;selA=null;signs();info()}
 
 /* --- Neon-Schilder (HTML, klickbar) --- */
 function val(id){const d=DATA;
@@ -1792,9 +1815,9 @@ function boardInfo(){const el=$('city-info');if(!el||!AGD)return;const L=[...(AG
  el.innerHTML=`<div class="city-hd"><span>📋</span><div><b>Letzte Berichte</b><small>Stand ${esc(AGD.stand||'–')}</small></div></div>`+L.map(a=>{const s=ST[a.status]?a.status:'neu';return `<div class="city-rep"><b>${esc(a.icon||'🤖')} ${esc(a.name)} <em style="--c:${ST[s][1]}">${ST[s][0]}</em></b><small>${a.letzter?'Letzter Lauf: '+esc(a.letzter):'Noch kein Lauf'}</small><div>${esc(a.text||'Noch kein Bericht.')}</div>${(a.naechste||[]).length?`<ul>${a.naechste.slice(0,3).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${a.pruefung?`<div class="city-pr">🛡️ ${esc(a.pruefung)}</div>`:''}</div>`}).join('')}
 function sheet(on){const el=$('city-sheet');if(el)el.classList.toggle('open',on!==false)}
 document.addEventListener('click',ev=>{let b=ev.target.closest('.city-exit');if(b){exitRoom();sheet(false);return}
- b=ev.target.closest('.city-x');if(b){sheet(false);if(MODE==='room')selA=null;else selP=null;return}
+ b=ev.target.closest('.city-x');if(b){sheet(false);if(MODE==='room'||MODE==='room3d'){selA=null;if(C3)C3.select(null)}else selP=null;return}
  b=ev.target.closest('.city-back[data-room]');if(b){selA=null;roomTags();roomInfo();return}
- b=ev.target.closest('.city-ag,.city-holo,#city-info .city-pc[data-k]');if(b&&MODE==='room'){selA=roomList().find(a=>a.k===b.dataset.k)||null;roomTags();roomInfo();sheet(true);return}
+ b=ev.target.closest('.city-ag,.city-holo,#city-info .city-pc[data-k]');if(b&&(MODE==='room'||MODE==='room3d')){selA=roomList().find(a=>a.k===b.dataset.k)||null;if(C3&&selA)C3.select(selA.k);roomTags();roomInfo();sheet(true);return}
  b=ev.target.closest('.city-board');if(b&&MODE==='city'){boardInfo();sheet(true);return}
  b=ev.target.closest('.city-lb');if(b){enterRoom(b.dataset.id);return}
  b=ev.target.closest('.city-back');if(b){sel=b.dataset.id;selP=null;signs();info();sheet(true);return}
