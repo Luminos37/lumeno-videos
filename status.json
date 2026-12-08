@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-08T06:57+00:00",
+ "stand": "2026-12-08T16:52+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -506,7 +506,7 @@
     "instagram": "https://www.instagram.com/reel/DgccCHZBytf/"
    },
    "youtube": {
-    "aufrufe": 310,
+    "aufrufe": 312,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": 75.7,
@@ -692,14 +692,14 @@
     "instagram": "https://www.instagram.com/reel/Dgib36GuMX2/"
    },
    "youtube": {
-    "aufrufe": 335,
+    "aufrufe": 334,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": 42.5,
     "abos": 0
    },
    "facebook": {
-    "aufrufe": 253,
+    "aufrufe": 255,
     "follower": 1
    },
    "format": "Teilen-Challenge",
@@ -940,14 +940,14 @@
     "instagram": "https://www.instagram.com/reel/DgnVgujokdm/"
    },
    "youtube": {
-    "aufrufe": 972,
+    "aufrufe": 1004,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 5598,
+    "aufrufe": 5607,
     "follower": 3
    },
    "format": "Liste kurz (021-Muster)",
@@ -1040,18 +1040,18 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 200,
+    "aufrufe": 202,
     "follower": 0
    },
    "format": "Liste (021-Muster)",
    "instagram": {
-    "aufrufe": 124,
-    "reichweite": 95,
+    "aufrufe": 125,
+    "reichweite": 96,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 7.8
+    "wiedergabe_s": 7.7
    }
   },
   {
@@ -1064,25 +1064,25 @@
     "instagram": "https://www.instagram.com/reel/Dgp-KN-MdlV/"
    },
    "youtube": {
-    "aufrufe": 36,
+    "aufrufe": 37,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 201,
+    "aufrufe": 205,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 73,
-    "reichweite": 61,
+    "aufrufe": 108,
+    "reichweite": 97,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 4.2
+    "wiedergabe_s": 4.4
    }
   },
   {
@@ -1095,14 +1095,14 @@
     "instagram": "https://www.instagram.com/reel/DgqUkCdhOJP/"
    },
    "youtube": {
-    "aufrufe": 51,
+    "aufrufe": 52,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 208,
+    "aufrufe": 213,
     "follower": 0
    },
    "format": "Teilen-Challenge",
@@ -1114,6 +1114,99 @@
     "gespeichert": 0,
     "geteilt": 0,
     "wiedergabe_s": 5.6
+   }
+  },
+  {
+   "id": "051_kurz_spleen_messie",
+   "titel": "2 Wörter – eins heisst auf Englisch «Milz»",
+   "datum": "2026-12-08",
+   "links": {
+    "youtube": "https://youtube.com/shorts/d_QqRrG7-4o",
+    "facebook": "https://www.facebook.com/reel/4614196458850441",
+    "instagram": "https://www.instagram.com/reel/DgreDSfhsE9/"
+   },
+   "youtube": {
+    "aufrufe": 9,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 219,
+    "follower": 0
+   },
+   "format": "Liste kurz (021-Muster)",
+   "instagram": {
+    "aufrufe": 16,
+    "reichweite": 16,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 3.2
+   }
+  },
+  {
+   "id": "052_schick_es_weiter_wichteln",
+   "titel": "Kennst du jemanden, der beim Wichteln so redet?",
+   "datum": "2026-12-08",
+   "links": {
+    "youtube": "https://youtube.com/shorts/1nB96p_OKds",
+    "facebook": "https://www.facebook.com/reel/1909093673609470",
+    "instagram": "https://www.instagram.com/reel/Dgrxo2chn9f/"
+   },
+   "youtube": {
+    "aufrufe": 1,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 0,
+    "follower": 0
+   },
+   "format": "Teilen-Challenge",
+   "instagram": {
+    "aufrufe": 48,
+    "reichweite": 39,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 9.1
+   }
+  },
+  {
+   "id": "053_7fehler_tag2_control",
+   "titel": "Tag 2/7: Dieses Wort klingt im Büro nach Polizei",
+   "datum": "2026-12-08",
+   "links": {
+    "youtube": "https://youtube.com/shorts/W4XyM-CqC4E",
+    "facebook": "https://www.facebook.com/reel/2064845230893579",
+    "instagram": "https://www.instagram.com/reel/Dgr-kfOCm7h/"
+   },
+   "youtube": {
+    "aufrufe": 16,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 235,
+    "follower": 0
+   },
+   "format": "Liste (021-Muster)",
+   "instagram": {
+    "aufrufe": 60,
+    "reichweite": 54,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 4.1
    }
   }
  ],
@@ -1296,17 +1389,17 @@
   {
    "id": "051_kurz_spleen_messie",
    "zeit": "2026-12-08T07:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "052_schick_es_weiter_wichteln",
    "zeit": "2026-12-08T10:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "053_7fehler_tag2_control",
    "zeit": "2026-12-08T12:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "054_sketch_neu_hose",
@@ -1349,9 +1442,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 5432,
-  "facebook": 9368,
-  "instagram": 3711
+  "youtube": 5493,
+  "facebook": 9844,
+  "instagram": 3871
  },
  "follower": {
   "instagram": 1,
@@ -1401,18 +1494,18 @@
  "formate": [
   {
    "format": "Liste kurz (021-Muster)",
-   "videos": 8,
-   "schnitt": 1206
+   "videos": 9,
+   "schnitt": 1108
   },
   {
    "format": "Teilen-Challenge",
-   "videos": 8,
-   "schnitt": 488
+   "videos": 9,
+   "schnitt": 440
   },
   {
    "format": "Liste (021-Muster)",
-   "videos": 4,
-   "schnitt": 464
+   "videos": 5,
+   "schnitt": 434
   },
   {
    "format": "Büro-Liste (021-Muster)",
@@ -1555,9 +1648,9 @@
   },
   {
    "datum": "2026-12-08",
-   "youtube": 5432,
-   "facebook": 9368,
-   "instagram": 3711
+   "youtube": 5493,
+   "facebook": 9844,
+   "instagram": 3871
   }
  ]
 }
