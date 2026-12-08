@@ -454,7 +454,7 @@ S.addEventListener('click',end);
 S.insertAdjacentHTML('beforeend','<div class="sp-big" id="sp-big">'+LOGO+'<div class="sp-shine"><i></i></div></div>');
 const big=document.getElementById('sp-big');
 /* erst prüfen, ob eine neue App-Version da ist: dann bleibt es schwarz, bis neu geladen ist (keine alte Animation) */
-const APP_VERSION="202612081303";
+const APP_VERSION="202612081307";
 new Promise(res=>{const t=setTimeout(()=>res(true),900);
  fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();clearTimeout(t);res(!(v&&v!==APP_VERSION&&!location.search.includes('v='+v)))}).catch(()=>{clearTimeout(t);res(true)})
 }).then(ok=>{if(ok&&!done)start()});
@@ -753,7 +753,7 @@ setTimeout(end,6000);
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612081303";
+const APP_VERSION="202612081307";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -777,8 +777,8 @@ const AG_SRC={lumeno:'die Repos Luminos37/lumeno-pipeline (Code, Statistik, expe
  drop:'dropship.json im Repo Luminos37/lumeno-videos und die Anleitung https://claude.ai/artifact/XUv8FkerPsaAtkfuR4Z35s',
  kontrolle:'agenten.json im Repo Luminos37/lumeno-videos und meine geplanten Aufgaben'};
 const AG_ST={ok:['OK','ok'],warnung:['Warnung','wa'],fehler:['Fehler','fe'],neu:['Neu','ne']};
-function agChat(e){const t=`Du bist der ${e.name} meiner App Thronn${e.bereich?' (Bereich '+e.bereich+')':''}. Deine Aufgabe: ${e.aufgabe||e.text} Deine Daten: ${AG_SRC[e.id]||'das Repo Luminos37/lumeno-videos'}. Lies zuerst den aktuellen Stand. Antworte auf Deutsch (Schweiz, ss statt ß), kurz und einfach, Rückfragen als Multiple-Choice. Meine Frage: `;
- return 'https://claude.ai/new?q='+encodeURIComponent(t)}
+function agPrompt(e){return `Du bist der ${e.name} meiner App Thronn${e.bereich?' (Bereich '+e.bereich+')':''}. Deine Aufgabe: ${e.aufgabe||e.text} Deine Daten: ${AG_SRC[e.id]||'das Repo Luminos37/lumeno-videos'}. Lies zuerst den aktuellen Stand. Antworte auf Deutsch (Schweiz, ss statt ß), kurz und einfach, Rückfragen als Multiple-Choice. Meine Frage: `}
+function agChat(e){return 'https://claude.ai/new?q='+encodeURIComponent(agPrompt(e))}
 function agCard(e,full){const st=AG_ST[e.status]||AG_ST.neu,nx=(e.naechste||[]).slice(0,3);
  return `<div class="ag-card ag-${st[1]}"><div class="ag-hd"><span class="ag-ic">${esc(e.icon||'🤖')}</span><div class="ag-nm"><b>${esc(e.name)}</b><small>${esc(e.zeit||'')}</small></div><span class="ag-st"><i></i>${st[0]}</span></div>
  ${full&&e.aufgabe?`<div class="ag-tx ag-auf">${esc(e.aufgabe)}</div>`:''}
@@ -786,7 +786,7 @@ function agCard(e,full){const st=AG_ST[e.status]||AG_ST.neu,nx=(e.naechste||[]).
  ${nx.length?`<ul class="ag-nx">${nx.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
  ${e.pruefung?`<div class="ag-pr">🛡️ ${esc(e.pruefung)}${e.geprueft?` <span>· ${esc(e.geprueft)}</span>`:''}</div>`:''}
  <div class="ag-ft"><span>${e.letzter?'Letzter Lauf: '+esc(e.letzter):'Noch kein Lauf'}</span>
- <span class="ag-bt"><a class="ag-chat" href="${agChat(e)}" target="_blank" rel="noopener">💬 Chatten</a>${full?'':'<a class="ag-all" href="#seite-agenten">Alle →</a>'}</span></div></div>`}
+ <span class="ag-bt"><a class="ag-chat" data-id="${esc(e.id)}" href="${agChat(e)}" target="_blank" rel="noopener">Chatten →</a>${full?'':'<a class="ag-all" href="#seite-agenten">Alle →</a>'}</span></div></div>`}
 function agRender(){const d=AG,L=d.agenten||[];
  document.querySelectorAll('.ag-slot').forEach(sl=>{const id=sl.dataset.ag,e=id==='kontrolle'?d.kontrolle:L.find(x=>x.id===id);sl.innerHTML=e?agCard(e,id==='kontrolle'):''});
  const el=$('ag-list');if(el)el.innerHTML=L.map(e=>agCard(e,true)).join('');
@@ -795,6 +795,9 @@ function agRender(){const d=AG,L=d.agenten||[];
  if(location.hash==='#seite-agenten')$('stand').textContent='Stand '+(d.stand||'–')+' · Agenten-Zentrale';
  if($('ag-stand'))$('ag-stand').textContent='Stand: '+(d.stand||'–')+' · Die Kontrolle prüft jeden Abend alle Agenten.';
  if($('st-ag'))$('st-ag').textContent=pb?`⚠️ ${pb} Agent${pb>1?'en':''} mit Problem`:`${L.length} Hauptagenten · ${ok} OK · Kontrolle ${d.kontrolle&&d.kontrolle.letzter?d.kontrolle.letzter.slice(0,5):'neu'}`}
+/* Auftrag zusätzlich kopieren: falls das Claude-Eingabefeld leer bleibt, einfach einfügen */
+document.addEventListener('click',ev=>{const a=ev.target.closest('.ag-chat');if(!a||!AG)return;const id=a.dataset.id,e=id==='kontrolle'?AG.kontrolle:(AG.agenten||[]).find(x=>x.id===id);if(!e)return;
+ try{navigator.clipboard&&navigator.clipboard.writeText(agPrompt(e)).then(()=>toast('Agenten-Auftrag kopiert – ist das Feld in Claude leer, einfach einfügen'),()=>{})}catch(_){}});
 window.agLoad=function(){if(AG){agRender();return}if(agBusy)return;agBusy=true;
  fetch('agenten.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{agBusy=false;if(!d)return;AG=d;agRender()}).catch(()=>{agBusy=false})};
 window.agLoad();
