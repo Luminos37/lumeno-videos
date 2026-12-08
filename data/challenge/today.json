@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "updatedAt": "2026-12-08T21:50:52Z",
+ "updatedAt": "2026-12-08T21:57:24Z",
  "trades": [
   {
    "s": "B0",
@@ -37,7 +37,7 @@
    "why": "Schluss",
    "gross": 4.743,
    "fees": 2.368,
-   "pnl": 2.376,
+   "pnl": 2.375,
    "v": 1,
    "name": "Kaufen und bis Schluss halten",
    "refl": {
