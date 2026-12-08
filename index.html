@@ -434,6 +434,17 @@ body.sp-on .brand svg{visibility:hidden}
 .ag-chat{color:#1a1405;background:linear-gradient(180deg,#f7e7a1,#d4af37 60%,#a8842a);border:1px solid #fff0b4}
 .ag-all{color:#f3e2a0;border:1px solid rgba(212,175,55,.4)}
 .st-ag b{grid-column:1;grid-row:1}.st-ag .st-go{grid-column:2;grid-row:1}.st-ag small{grid-column:1/-1;grid-row:2;display:block;margin-top:6px}
+.city-wrap{position:relative;max-width:520px;margin:0 auto;border-radius:22px;overflow:hidden;border:1px solid rgba(212,175,55,.45);box-shadow:0 18px 40px -22px rgba(212,175,55,.45);background:#4c9a3f}
+#city{display:block;width:100%;height:auto;aspect-ratio:2/3;image-rendering:pixelated;image-rendering:crisp-edges;cursor:pointer}
+#city-lb{position:absolute;inset:0;pointer-events:none}
+#city-lb .city-lb{all:unset;box-sizing:border-box;position:absolute;transform:translate(-50%,-50%);pointer-events:auto;display:flex;align-items:center;gap:5px;font:600 12px/1 system-ui,sans-serif;padding:5px 9px;border-radius:999px;background:rgba(14,14,16,.82);color:#f7e7a1;border:1px solid rgba(212,175,55,.55);white-space:nowrap;cursor:pointer}
+#city-lb .city-lb.on{background:#d4af37;color:#111}#city-lb .city-lb i{width:8px;height:8px;border-radius:50%;flex:none;box-shadow:0 0 0 2px rgba(0,0,0,.35)}
+#city-info{max-width:520px;margin:12px auto 0;padding:14px;border-radius:20px;background:linear-gradient(160deg,#1c1c1f,#0e0e10);border:1px solid rgba(212,175,55,.35);color:#eee}
+.city-hd{display:flex;align-items:center;gap:10px}.city-hd>span{font-size:26px}.city-hd div{flex:1;display:grid}.city-hd b{font-size:16px;color:#f7e7a1}.city-hd small{color:#a9a9b0;font-size:12px}
+.city-hd em{font-style:normal;font-size:12px;font-weight:700;padding:4px 9px;border-radius:999px;color:#111;background:var(--c)}
+.city-tx{margin-top:8px;font-size:14px;line-height:1.4;color:#ddd}#city-info ul{margin:8px 0 0;padding-left:18px;font-size:13px;color:#ccc}
+.city-ft{display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-size:12px;color:#a9a9b0}.city-ft a{color:#d4af37;font-weight:700;text-decoration:none}
+.city-lg{max-width:520px;margin:10px auto 0;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--mut)}
 </style>
 </head>
 <body>
@@ -454,7 +465,7 @@ S.addEventListener('click',end);
 S.insertAdjacentHTML('beforeend','<div class="sp-big" id="sp-big">'+LOGO+'<div class="sp-shine"><i></i></div></div>');
 const big=document.getElementById('sp-big');
 /* erst prüfen, ob eine neue App-Version da ist: dann bleibt es schwarz, bis neu geladen ist (keine alte Animation) */
-const APP_VERSION="202612081307";
+const APP_VERSION="202612081621";
 new Promise(res=>{const t=setTimeout(()=>res(true),900);
  fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();clearTimeout(t);res(!(v&&v!==APP_VERSION&&!location.search.includes('v='+v)))}).catch(()=>{clearTimeout(t);res(true)})
 }).then(ok=>{if(ok&&!done)start()});
@@ -550,6 +561,7 @@ setTimeout(end,6000);
     <a class="st-card st-mini" href="https://claude.ai/artifact/Gc88geqiXzZw8Pan64Ynmd"><b>Direkt mit Nova chatten</b><span class="st-go">Starten →</span></a>
     <div class="st-grp">🛡️ Agenten</div>
     <a class="st-card st-mini st-ag" href="#seite-agenten"><b>Agenten-Zentrale</b><small id="st-ag">5 Hauptagenten · Kontrolle jeden Abend</small><span class="st-go">Öffnen →</span></a>
+    <a class="st-card st-mini" href="#seite-stadt"><b>🏘️ Agentenstadt</b><small>Jeder Agent hat sein Dorf · live</small><span class="st-go">Öffnen →</span></a>
   </div>
   <div class="page" id="p-home">
     <div class="ag-slot" data-ag="lumeno"></div>
@@ -726,6 +738,12 @@ setTimeout(end,6000);
     <section><h2>Hauptagenten</h2><div id="ag-list"></div></section>
     <div class="vm" id="ag-stand" style="margin-top:14px"></div>
   </div>
+  <div class="page" id="p-stadt" hidden>
+    <div class="city-wrap"><canvas id="city" role="img" aria-label="Agentenstadt"></canvas><div id="city-lb"></div></div>
+    <div class="city-lg"><span>🔨 Männchen arbeiten = OK</span><span>🪵 Gerüst = Neu, im Aufbau</span><span>⚠️ Schild = Warnung</span><span>🔥 Feuer = Fehler</span><span>🟡 Goldener Bote = Kontrolle</span></div>
+    <div id="city-info"></div>
+    <div class="vm" id="city-stand" style="margin-top:12px;text-align:center"></div>
+  </div>
 </main>
 <div id="stk" role="dialog" aria-modal="true" aria-labelledby="stk-nm" hidden>
   <div class="stk-top"><div><div class="stk-tk" id="stk-tk"></div><div class="stk-nm" id="stk-nm"></div></div><button id="stk-x" aria-label="Schliessen">✕</button></div>
@@ -748,12 +766,13 @@ setTimeout(end,6000);
   <a href="#seite-nova" data-p="nova" data-g="nova"><span>🤖</span>Nova</a>
   <a href="#seite-clip" data-p="clip" data-g="clip"><span>🎬</span>Clipping</a>
   <a href="#seite-agenten" data-p="agenten" data-g="agenten"><span>🛡️</span>Agenten</a>
+  <a href="#seite-stadt" data-p="stadt" data-g="agenten"><span>🏘️</span>Stadt</a>
   <a href="#seite-drop" data-p="drop" data-g="drop"><span>📦</span>Dropshipping</a>
 </nav>
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612081307";
+const APP_VERSION="202612081621";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -761,8 +780,8 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const n=v=>v==null?'–':Number(v).toLocaleString('de-CH');
 const safe=u=>/^https:\/\//.test(u||'')?u:null;
 function toast(t){const e=$('toast');e.textContent=t;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(()=>e.style.display='none',2600)}
-const TITLES={start:'Startmenü',home:'Übersicht',videos:'Videos',plan:'To-dos & Plan',trading:'Trading (Spielgeld)',nova:'Nova – KI-Assistentin',clip:'Clipping',drop:'Dropshipping',agenten:'Agenten',steuer:'Steuerung'};
-const GRP={home:'lumeno',videos:'lumeno',plan:'lumeno',steuer:'lumeno',trading:'trading',nova:'nova',clip:'clip',drop:'drop',agenten:'agenten'};
+const TITLES={start:'Startmenü',home:'Übersicht',videos:'Videos',plan:'To-dos & Plan',trading:'Trading (Spielgeld)',nova:'Nova – KI-Assistentin',clip:'Clipping',drop:'Dropshipping',agenten:'Agenten',steuer:'Steuerung',stadt:'Agentenstadt'};
+const GRP={home:'lumeno',videos:'lumeno',plan:'lumeno',steuer:'lumeno',trading:'trading',nova:'nova',clip:'clip',drop:'drop',agenten:'agenten',stadt:'agenten'};
 function show(p){if(!TITLES[p])p='start';document.body.classList.toggle('on-start',p==='start');
   document.querySelectorAll('.tabs a').forEach(a=>a.hidden=!(a.dataset.g==='all'||a.dataset.g===GRP[p]));document.querySelectorAll('.page').forEach(e=>e.hidden=e.id!=='p-'+p);
   document.querySelectorAll('.tabs a').forEach(a=>a.setAttribute('aria-current',a.dataset.p===p?'page':'false'));
@@ -1219,6 +1238,159 @@ document.addEventListener('pointerdown',e=>{const t=e.target.closest('.st-card,.
  i.style.cssText=`width:${d}px;height:${d}px;left:${e.clientX-r.left}px;top:${e.clientY-r.top}px`;c.appendChild(i);setTimeout(()=>i.remove(),650);
  if(c.classList.contains('st-card')){c.classList.add('rx-on');setTimeout(()=>c.classList.remove('rx-on'),800)}
  try{navigator.vibrate&&navigator.vibrate(8)}catch(_){}},{passive:true});
+</script>
+<script>
+/* ===== Agentenstadt: Pixel-Dörfer pro Agent, Männchen zeigen den echten Status ===== */
+(function(){
+const cv=document.getElementById('city');if(!cv)return;
+const W=180,H=270,ctx=cv.getContext('2d');cv.width=W;cv.height=H;ctx.imageSmoothingEnabled=false;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let AGD=null,loadedAt=0,sel='kontrolle',T=0,last=0;
+const V=[
+ {id:'lumeno',name:'Lumeno',cx:44,cy:56,b:[14,40,78,80],shirt:'#c0392b',seite:'#seite-home',
+  spots:[[57,66],[69,64],[31,59]]},
+ {id:'trading',name:'Trading',cx:136,cy:56,b:[102,40,170,80],shirt:'#2e86de',seite:'#seite-trading',
+  spots:[[133,63],[149,63],[113,62]]},
+ {id:'nova',name:'Nova',cx:36,cy:144,b:[10,128,64,168],shirt:'#8e44ad',seite:'#seite-nova',
+  spots:[[45,158],[21,150],[52,140]]},
+ {id:'clip',name:'Clipping',cx:144,cy:144,b:[116,128,172,168],shirt:'#e67e22',seite:'#seite-clip',
+  spots:[[157,158],[135,142],[126,158]]},
+ {id:'drop',name:'Dropshipping',cx:90,cy:228,b:[44,214,150,258],shirt:'#7f5a32',seite:'#seite-drop',spots:[]}];
+const BURG={id:'kontrolle',name:'Kontrolle',cx:90,cy:136,seite:'#seite-agenten'};
+const ST={ok:['arbeitet','#3ecf6e'],neu:['im Aufbau','#9aa7b0'],warnung:['Warnung','#f5c542'],fehler:['Fehler','#ff5a4a']};
+function agent(id){if(!AGD)return null;return id==='kontrolle'?AGD.kontrolle:(AGD.agenten||[]).find(a=>a.id===id)}
+function status(id){const a=agent(id);return a&&ST[a.status]?a.status:'neu'}
+/* --- Zeichnen --- */
+function R(c,x,y,w,h,col){c.fillStyle=col;c.fillRect(x|0,y|0,w|0,h|0)}
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+function house(c,x,y,w,h,wall,roof){R(c,x,y,w,h,wall);R(c,x,y+h-1,w,1,'rgba(0,0,0,.25)');
+ for(let i=0;i<6;i++){const ww=w+2-2*i;if(ww<=2)break;R(c,x-1+i,y-1-i,ww,1,roof)}
+ R(c,x-1,y-1,w+2,1,'rgba(0,0,0,.2)');R(c,x+(w>>1)-1,y+h-5,3,5,'#4a2f1b');
+ R(c,x+2,y+3,2,2,'#ffe9a8');if(w>12)R(c,x+w-4,y+3,2,2,'#ffe9a8')}
+function tree(c,x,y){R(c,x,y,1,3,'#5b3a1e');R(c,x-2,y-5,5,5,'#2e6b2a');R(c,x-1,y-6,3,1,'#2e6b2a');R(c,x-1,y-4,2,2,'#4c9440')}
+function road(c,x1,y1,x2,y2){const n=Math.hypot(x2-x1,y2-y1)|0;for(let i=0;i<=n;i++){const x=x1+(x2-x1)*i/n,y=y1+(y2-y1)*i/n;R(c,x-2,y-2,5,5,'#a77f45')}
+ for(let i=0;i<=n;i++){const x=x1+(x2-x1)*i/n,y=y1+(y2-y1)*i/n;R(c,x-1,y-1,3,3,'#c9a063')}}
+function plaza(c,cx,cy,r){for(let y=-r;y<=r;y++)for(let x=-r;x<=r;x++){const d=x*x/(r*r*1.6)+y*y/(r*r*.7);if(d<=1)R(c,cx+x,cy+y,1,1,d>.8?'#a77f45':'#c9a063')}}
+const bg=document.createElement('canvas');bg.width=W;bg.height=H;
+(function(){const c=bg.getContext('2d');R(c,0,0,W,H,'#4c9a3f');
+ for(let i=0;i<900;i++)R(c,rnd()*W,rnd()*H,1,1,rnd()<.5?'#5aab4a':'#43893a');
+ for(let i=0;i<40;i++){const x=rnd()*W,y=rnd()*H;R(c,x,y,1,1,['#f7e37a','#ffffff','#f28fb5'][i%3])}
+ /* Teich */
+ for(let y=-7;y<=7;y++)for(let x=-12;x<=12;x++)if(x*x/144+y*y/49<=1)R(c,160+x,244+y,1,1,x*x/144+y*y/49>.75?'#2d6bb8':'#3f8be0');
+ V.forEach(v=>road(c,BURG.cx,BURG.cy+8,v.cx,v.cy));
+ V.forEach(v=>plaza(c,v.cx,v.cy+8,13));
+ const near=(x,y)=>V.some(v=>x>v.b[0]-4&&x<v.b[2]+4&&y>v.b[1]-10&&y<v.b[3]+4)||(x>68&&x<112&&y>112&&y<160)||(x>144&&y>232)||
+  V.some(v=>{const ax=BURG.cx,ay=BURG.cy+8,bx=v.cx,by=v.cy,l=(bx-ax)**2+(by-ay)**2,t=Math.max(0,Math.min(1,((x-ax)*(bx-ax)+(y-ay)*(by-ay))/l));return Math.hypot(x-ax-t*(bx-ax),y-ay-t*(by-ay))<7});
+ const T2=[];for(let i=0;i<400&&T2.length<34;i++){const x=4+rnd()*(W-8),y=10+rnd()*(H-14);if(!near(x,y)&&T2.every(p=>Math.hypot(p[0]-x,p[1]-y)>9))T2.push([x|0,y|0])}
+ T2.sort((a,b)=>a[1]-b[1]).forEach(p=>tree(c,p[0],p[1]));
+ /* Lumeno: Filmstudio, Stativ, Scheinwerfer */
+ house(c,20,42,24,16,'#efe0b8','#b03a2e');R(c,24,46,16,3,'#2b2b2b');R(c,25,47,3,1,'#f7e7a1');R(c,30,47,3,1,'#f7e7a1');R(c,35,47,3,1,'#f7e7a1');
+ R(c,55,58,5,3,'#222');R(c,60,59,2,1,'#555');R(c,56,61,1,4,'#333');R(c,58,61,1,4,'#333');R(c,55,64,1,1,'#333');R(c,59,64,1,1,'#333');
+ R(c,72,50,1,10,'#444');R(c,70,48,5,3,'#666');
+ /* Trading: Bürohaus + Kurstafel */
+ house(c,104,40,18,24,'#d5dde2','#34495e');R(c,107,49,2,2,'#ffe9a8');R(c,115,49,2,2,'#ffe9a8');
+ R(c,126,42,32,18,'#5d4630');R(c,127,43,30,16,'#101418');R(c,129,59,1,4,'#5d4630');R(c,155,59,1,4,'#5d4630');
+ /* Nova: Turm mit Antenne */
+ R(c,15,124,14,26,'#ddd5f0');R(c,15,149,14,1,'rgba(0,0,0,.25)');R(c,14,122,16,3,'#5b2c8a');R(c,21,112,1,10,'#888');R(c,20,144,3,6,'#4a2f1b');R(c,18,129,2,2,'#bfe3ff');R(c,24,129,2,2,'#bfe3ff');R(c,18,136,2,2,'#bfe3ff');R(c,24,136,2,2,'#bfe3ff');
+ R(c,42,151,9,3,'#6e4b2a');R(c,43,154,1,3,'#6e4b2a');R(c,49,154,1,3,'#6e4b2a');R(c,44,146,5,5,'#222');
+ /* Clipping: Schnittstudio + Pult */
+ house(c,124,126,22,16,'#f2e3c9','#d35400');R(c,128,131,14,2,'#222');for(let i=0;i<5;i++)R(c,129+i*3,131,1,2,'#f7e7a1');
+ R(c,152,151,12,3,'#6e4b2a');R(c,153,154,1,3,'#6e4b2a');R(c,162,154,1,3,'#6e4b2a');R(c,154,145,8,6,'#222');
+ /* Dropshipping: Lager + Kisten */
+ house(c,50,214,36,20,'#b98b5c','#6e4b2a');R(c,62,222,12,12,'#4a2f1b');for(let i=0;i<3;i++)R(c,62,224+i*4,12,1,'#3a2414');
+ R(c,90,228,4,4,'#c8a26a');R(c,95,228,4,4,'#c8a26a');R(c,92,224,4,4,'#d9b47a');[[90,228],[95,228],[92,224]].forEach(p=>R(c,p[0],p[1]+1,4,1,'#9c7846'));
+ /* Burg (Kontrolle) */
+ R(c,76,124,28,22,'#9aa0a6');for(let i=0;i<14;i++)R(c,76+i*2,122,1,2,'#9aa0a6');
+ R(c,73,120,7,27,'#858b91');R(c,100,120,7,27,'#858b91');for(let i=0;i<4;i++){R(c,73+i*2,118,1,2,'#858b91');R(c,100+i*2,118,1,2,'#858b91')}
+ R(c,86,114,8,12,'#7a8086');R(c,85,112,10,2,'#d4af37');R(c,87,136,6,10,'#3a2414');R(c,88,135,4,1,'#3a2414');
+ R(c,82,130,2,3,'#2b2f33');R(c,96,130,2,3,'#2b2f33');R(c,76,146,31,1,'rgba(0,0,0,.25)');R(c,89,104,1,9,'#555')})();
+/* --- Männchen --- */
+function person(x,y,shirt,f,mode,carry){x=Math.round(x);y=Math.round(y);
+ R(ctx,x-2,y,4,1,'rgba(0,0,0,.25)');
+ if(mode==='walk'&&f){R(ctx,x-2,y-3,1,3,'#2c3e50');R(ctx,x+1,y-3,1,3,'#2c3e50')}else{R(ctx,x-1,y-3,1,3,'#2c3e50');R(ctx,x,y-3,1,3,'#2c3e50')}
+ R(ctx,x-2,y-6,4,3,shirt);R(ctx,x-1,y-8,2,2,'#f1c27d');R(ctx,x-1,y-9,2,1,'#3b2a1a');
+ if(mode==='work'){R(ctx,x+2,y-(f?8:6),1,2,'#f1c27d')}
+ if(carry){R(ctx,x-2,y-12,4,3,'#c8a26a');R(ctx,x-2,y-11,4,1,'#9c7846')}}
+let people=[],truck=0,messenger=null,guards=[];
+function mk(v,i){return{v,x:v.cx-6+i*6,y:v.cy+8,tx:v.cx,ty:v.cy+8,wait:20+i*25,mode:'idle',carry:false,role:v.id==='drop'?'carrier':'worker',leg:i%2}}
+function build(){people=[];V.forEach(v=>{const s=status(v.id),n=s==='neu'?2:s==='fehler'?4:3;for(let i=0;i<n;i++)people.push(mk(v,i))});
+ messenger={x:BURG.cx,y:BURG.cy+12,k:0,phase:'out',wait:40};guards=[{x:80,d:1},{x:100,d:-1}]}
+function speed(v){const s=status(v.id);return s==='fehler'?.9:s==='warnung'?.25:s==='neu'?.35:.45}
+function pick(p){const v=p.v,s=status(v.id);
+ if(p.role==='carrier'){if(p.carry){p.tx=118+(Math.random()*4|0);p.ty=241}else{p.tx=67+(Math.random()*3|0);p.ty=237}return}
+ if(s!=='fehler'&&v.spots.length&&Math.random()<.65){const sp=v.spots[Math.random()*v.spots.length|0];p.tx=sp[0];p.ty=sp[1]}
+ else{p.tx=v.b[0]+Math.random()*(v.b[2]-v.b[0]);p.ty=v.cy+Math.random()*(v.b[3]-v.cy)}}
+function step(p){const v=p.v,s=status(v.id);
+ if(p.wait>0){p.wait--;p.mode=s==='fehler'?'walk':'work';if(p.wait===0)pick(p);return}
+ const dx=p.tx-p.x,dy=p.ty-p.y,d=Math.hypot(dx,dy),sp=speed(v);
+ if(d<sp+.2){p.x=p.tx;p.y=p.ty;
+  if(p.role==='carrier'&&s!=='fehler'){p.carry=!p.carry;if(!p.carry)truck=(truck+1)%9;p.wait=s==='neu'?50:25}
+  else p.wait=s==='fehler'?2:40+Math.random()*90|0;return}
+ p.x+=dx/d*sp;p.y+=dy/d*sp;p.mode='walk'}
+function fire(x,y,w){for(let i=0;i<w;i+=2){const h=2+((Math.sin(T*.5+i*1.7)+1)*2.2|0);R(ctx,x+i,y-h,2,h,'#ff7a1a');R(ctx,x+i,y-h,2,1,'#ffd23f');if((T+i)%5===0)R(ctx,x+i,y-h-1,1,1,'#ff3b1f')}
+ for(let k=0;k<3;k++){const yy=(T*.6+k*9)%26;R(ctx,x+w/2-1+Math.sin(T*.1+k)*3,y-6-yy,3,2,'rgba(70,70,70,'+(0.55-yy/50)+')')}}
+function scaffold(x,y,w,h){ctx.fillStyle='#8a5a2b';for(let i=0;i<=w;i+=5)ctx.fillRect(x+i,y,1,h);for(let j=0;j<=h;j+=5)ctx.fillRect(x,y+j,w+1,1)}
+function bang(x,y){const b=Math.sin(T*.25)>0?0:1;R(ctx,x-3,y-9+b,7,9,'#f5c542');R(ctx,x-2,y-8+b,5,7,'#fff3c4');R(ctx,x,y-7+b,1,3,'#7a5a00');R(ctx,x,y-3+b,1,1,'#7a5a00')}
+const MAIN={lumeno:[20,42,24],trading:[104,40,18],nova:[15,124,14],clip:[124,126,22],drop:[50,214,36],kontrolle:[76,124,28]};
+function overlays(id){const s=status(id),m=MAIN[id];if(!m)return;
+ if(s==='fehler')fire(m[0],m[1]-2,m[2]);
+ else if(s==='neu'&&id!=='kontrolle')scaffold(m[0]-2,m[1]-4,m[2]+3,14);
+ else if(s==='warnung')bang(m[0]+m[2]/2,m[1]-8);
+ else if(T%40<20)R(ctx,m[0]+m[2]-5,m[1]-10-(T%40)/4,2,2,'rgba(220,220,220,.6)')}
+function dynamic(){
+ const ok=id=>status(id)!=='fehler';
+ if(ok('lumeno')&&T%30<15)R(ctx,59,58,1,1,'#ff2a2a');
+ /* Kurstafel */
+ let y=51,vals=[];for(let i=0;i<28;i++){y+=Math.sin(i*1.3+T*.08)*1.5+Math.cos(i*.7-T*.05);y=Math.max(45,Math.min(57,y));vals.push(y)}
+ vals.forEach((yy,i)=>{if(i<(T>>1)%40)R(ctx,128+i,yy,1,1,i&&vals[i-1]<yy?'#ff5a4a':'#3ecf6e')});
+ /* Nova-Kugel */
+ const g=(Math.sin(T*.12)+1)/2;R(ctx,20,110,3,3,'#a8e0ff');ctx.globalAlpha=.25+g*.4;R(ctx,18,108,7,7,'#6fc3ff');ctx.globalAlpha=1;
+ if(ok('nova'))R(ctx,45,147,3,1,T%20<10?'#6fc3ff':'#2a6a9a');
+ /* Clipping-Bildschirm */
+ R(ctx,155,146,6,4,['#e67e22','#d4af37','#c0392b','#8e44ad'][(T>>3)%4]);
+ /* Lastwagen */
+ R(ctx,112,236,22,10,'#eceff1');R(ctx,134,239,7,7,'#2e86de');R(ctx,136,240,3,2,'#bfe3ff');R(ctx,115,246,4,3,'#222');R(ctx,135,246,4,3,'#222');
+ for(let i=0;i<truck;i++)R(ctx,113+(i%5)*4,232-(i/5|0)*3,3,3,'#c8a26a');
+ /* Fahne */
+ const f=(T>>3)%2;R(ctx,90,104,6,3,'#d4af37');R(ctx,96,105-f,2,2,'#d4af37');R(ctx,90,104,6,1,'#f7e7a1')}
+function stepMsg(){const m=messenger,v=V[m.k];if(m.wait>0){m.wait--;return}
+ const tx=m.phase==='out'?v.cx:BURG.cx,ty=m.phase==='out'?v.cy+6:BURG.cy+12,dx=tx-m.x,dy=ty-m.y,d=Math.hypot(dx,dy);
+ if(d<.6){if(m.phase==='out'){m.phase='back';m.wait=50}else{m.phase='out';m.k=(m.k+1)%V.length;m.wait=30}return}
+ m.x+=dx/d*.5;m.y+=dy/d*.5}
+function frame(now){requestAnimationFrame(frame);
+ const pg=$('p-stadt');if(!pg||pg.hidden||document.hidden)return;
+ if(now-last<55)return;last=now;T++;
+ ctx.drawImage(bg,0,0);dynamic();
+ if(!people.length)build();
+ people.forEach(step);stepMsg();guards.forEach(g=>{g.x+=g.d*.15;if(g.x<79||g.x>101)g.d*=-1});
+ const all=people.map(p=>({y:p.y,d:()=>person(p.x,p.y,p.v.shirt,((T>>2)+p.leg)%2,p.mode,p.carry)}));
+ all.push({y:messenger.y,d:()=>person(messenger.x,messenger.y,'#d4af37',(T>>2)%2,messenger.wait>0?'work':'walk',false)});
+ all.sort((a,b)=>a.y-b.y).forEach(o=>o.d());
+ guards.forEach(g=>person(g.x,123,'#5d6d7e',(T>>2)%2,'walk',false));
+ [...V.map(v=>v.id),'kontrolle'].forEach(overlays)}
+requestAnimationFrame(frame);
+/* --- Beschriftung + Info --- */
+function labels(){const box=$('city-lb');if(!box)return;
+ const L=[...V.map(v=>({id:v.id,name:v.name,x:v.cx,y:v.b[1]-12})),{id:'kontrolle',name:'Kontrolle',x:BURG.cx,y:160}];
+ box.innerHTML=L.map(l=>{const s=ST[status(l.id)];return `<button class="city-lb${sel===l.id?' on':''}" data-id="${l.id}" style="left:${(l.x/W*100).toFixed(1)}%;top:${(l.y/H*100).toFixed(1)}%"><i style="background:${s[1]}"></i>${esc(l.name)}</button>`}).join('');
+ const sum=[...V.map(v=>v.name+': '+ST[status(v.id)][0]),'Kontrolle: '+ST[status('kontrolle')][0]].join(', ');cv.setAttribute('aria-label','Agentenstadt. '+sum)}
+function info(){const el=$('city-info');if(!el)return;const a=agent(sel),v=V.find(x=>x.id===sel)||BURG,s=status(sel);
+ if(!a){el.innerHTML='<div class="vm">Daten werden geladen …</div>';return}
+ const nx=(a.naechste||[]).slice(0,3);
+ el.innerHTML=`<div class="city-hd"><span>${esc(a.icon||'🤖')}</span><div><b>${esc(a.name)}</b><small>${esc(a.zeit||'')}</small></div><em style="--c:${ST[s][1]}">${ST[s][0]}</em></div>
+ <div class="city-tx">${esc(a.text||a.aufgabe||'')}</div>
+ ${nx.length?`<ul>${nx.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
+ <div class="city-ft"><span>${a.letzter?'Letzter Lauf: '+esc(a.letzter):'Noch kein Lauf'}</span><a href="${v.seite}">Zum Dorf →</a></div>`}
+document.addEventListener('click',ev=>{const b=ev.target.closest('.city-lb');if(!b)return;sel=b.dataset.id;labels();info()});
+cv.addEventListener('click',ev=>{const r=cv.getBoundingClientRect(),x=(ev.clientX-r.left)/r.width*W,y=(ev.clientY-r.top)/r.height*H;
+ let best='kontrolle',bd=Math.hypot(x-BURG.cx,y-BURG.cy);V.forEach(v=>{const d=Math.hypot(x-v.cx,y-v.cy);if(d<bd){bd=d;best=v.id}});sel=best;labels();info()});
+function load(){if(Date.now()-loadedAt<300000&&AGD)return;loadedAt=Date.now();
+ fetch('agenten.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{if(!d)return;AGD=d;build();labels();info();
+  if($('city-stand'))$('city-stand').textContent='Stand: '+(d.stand||'–')+' · Status kommt aus der Agenten-Zentrale.';if(location.hash==='#seite-stadt'&&$('stand'))$('stand').textContent='Stand '+(d.stand||'–')+' · Agentenstadt'}).catch(()=>{})}
+window.addEventListener('hashchange',()=>{if(location.hash==='#seite-stadt')load()});
+labels();info();load();
+})();
 </script>
 </body>
 </html>
