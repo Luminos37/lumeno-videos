@@ -1,7 +1,7 @@
 {
  "start": "2026-12-03",
- "updatedAt": "2026-12-08T16:37:22Z",
- "total": 21.93,
+ "updatedAt": "2026-12-08T16:50:05Z",
+ "total": 18.22,
  "trades": 37,
  "wins": 16,
  "days": 4,
@@ -20,61 +20,61 @@
   ],
   [
    "2026-12-08",
-   21.94
+   18.23
   ]
  ],
  "per": {
   "B0": {
    "paused": false,
    "name": "Zufall (Kontrollgruppe)",
-   "cum": -2.22,
+   "cum": -0.01,
    "closed": 3.87,
-   "today": -6.09,
+   "today": -3.88,
    "n": 4,
    "base": true
   },
   "B1": {
    "paused": false,
    "name": "Kaufen und bis Schluss halten",
-   "cum": -22.38,
+   "cum": -20.93,
    "closed": -18.25,
-   "today": -4.13,
+   "today": -2.68,
    "n": 4,
    "base": true
   },
   "S1": {
    "paused": false,
    "name": "ORB 5 Min (Zarattini & Aziz)",
-   "cum": 36.77,
+   "cum": 35.25,
    "closed": 17.5,
-   "today": 19.27,
+   "today": 17.75,
    "n": 4,
    "base": false
   },
   "S2": {
    "paused": false,
    "name": "ORB 15 Min Ausbruch",
-   "cum": -0.82,
+   "cum": -1.61,
    "closed": -4.23,
-   "today": 3.41,
+   "today": 2.62,
    "n": 4,
    "base": false
   },
   "S3": {
    "paused": false,
    "name": "VWAP-Trend (Zarattini & Aziz)",
-   "cum": -0.42,
+   "cum": -0.52,
    "closed": -2.1,
-   "today": 1.68,
+   "today": 1.59,
    "n": 4,
    "base": false
   },
   "S4": {
    "paused": false,
    "name": "Noise-Area-Momentum (Zarattini, Aziz, Barbon)",
-   "cum": -6.47,
+   "cum": -6.75,
    "closed": -6.3,
-   "today": -0.17,
+   "today": -0.46,
    "n": 3,
    "base": false
   },
@@ -117,18 +117,18 @@
   "K1": {
    "paused": false,
    "name": "ORB 15 + VWAP + Tagesrichtung",
-   "cum": 25.82,
+   "cum": 25.03,
    "closed": 22.41,
-   "today": 3.41,
+   "today": 2.62,
    "n": 3,
    "base": false
   },
   "K2": {
    "paused": false,
    "name": "Trend-Konsens 2 von 3",
-   "cum": -4.87,
+   "cum": -5.02,
    "closed": -5.28,
-   "today": 0.41,
+   "today": 0.26,
    "n": 4,
    "base": false
   },
@@ -144,9 +144,9 @@
   "K4": {
    "paused": false,
    "name": "Noise-Area + Schluss-Momentum",
-   "cum": -3.32,
+   "cum": -3.41,
    "closed": -3.19,
-   "today": -0.13,
+   "today": -0.22,
    "n": 3,
    "base": false
   }
