@@ -27,6 +27,21 @@
    "naechste": []
   },
   {
+   "id": "lumeno-zahlen",
+   "name": "Lumeno-Zahlen (Unteragent)",
+   "icon": "📡",
+   "seite": "home",
+   "bereich": "Lumeno",
+   "zeit": "stündlich 07:17–23:17",
+   "aufgabe": "Holt jede Stunde die Zahlen von YouTube, Instagram und Facebook und liefert sie in die App (GitHub-Automatik, braucht kein Nutzungslimit).",
+   "status": "warnung",
+   "letzter": "",
+   "text": "Eingerichtet am 08.12. Wartet auf den Schlüssel LUMENO_VIDEOS_TOKEN – bis dahin kommen die Zahlen nur 1× pro Tag in die App.",
+   "naechste": [
+    "Oskar: Schlüssel LUMENO_VIDEOS_TOKEN anlegen (Anleitung im Chat)"
+   ]
+  },
+  {
    "id": "trading",
    "name": "Trading-Agent",
    "icon": "📈",

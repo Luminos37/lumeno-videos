@@ -470,7 +470,7 @@ S.addEventListener('click',end);
 S.insertAdjacentHTML('beforeend','<div class="sp-big" id="sp-big">'+LOGO+'<div class="sp-shine"><i></i></div></div>');
 const big=document.getElementById('sp-big');
 /* erst prüfen, ob eine neue App-Version da ist: dann bleibt es schwarz, bis neu geladen ist (keine alte Animation) */
-const APP_VERSION="202612081738";
+const APP_VERSION="202612081748";
 new Promise(res=>{const t=setTimeout(()=>res(true),900);
  fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();clearTimeout(t);res(!(v&&v!==APP_VERSION&&!location.search.includes('v='+v)))}).catch(()=>{clearTimeout(t);res(true)})
 }).then(ok=>{if(ok&&!done)start()});
@@ -777,7 +777,7 @@ setTimeout(end,6000);
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612081738";
+const APP_VERSION="202612081748";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -795,6 +795,7 @@ function show(p){if(!TITLES[p])p='start';document.body.classList.toggle('on-star
 /* ===== Agenten: Karte pro Bereich + Agenten-Zentrale ===== */
 let AG=null,agBusy=false;
 const AG_SRC={lumeno:'die Repos Luminos37/lumeno-pipeline (Code, Statistik, experiment/plan.md) und Luminos37/lumeno-videos (status.json)',
+ 'lumeno-zahlen':'den Workflow .github/workflows/stats.yml im Repo Luminos37/lumeno-pipeline und status.json/agenten.json im Repo Luminos37/lumeno-videos',
  trading:'das Repo Luminos37/lumeno-videos, Branch trading (data/, CLAUDE.md, scripts/journal.py)',
  nova:'nova.json im Repo Luminos37/lumeno-videos und die Architektur https://claude.ai/artifact/Wv7fGxjx3c8V2rSWxRabuB',
  clip:'clip.json im Repo Luminos37/lumeno-videos und die Anleitung https://claude.ai/artifact/Dg4ov6HkhV3tJD4QSEDzrm',
@@ -1294,6 +1295,7 @@ const CHARS={
   C('Nina','Packerin','🎁',4,4,5,'Packt jedes Paket schön ein','«Mit Liebe verpackt.»','trägt Kisten'),
   C('Sami','Fahrer','🚚',3,4,3,'Kennt jede Strasse','«Der Transporter ist bald voll.»','trägt Kisten')]};
 const HELP=C('Fritz','Helfer','🧯',4,5,3,'Kommt, wenn es brennt','«Wo ist der Löscher?»','löscht das Feuer');
+const KURIER=C('Kai','Daten-Kurier (Unteragent Lumeno-Zahlen)','📡',5,5,4,'Pünktlich wie eine Schweizer Uhr, rennt jede Stunde los','«Frische Zahlen, frisch geliefert!»','');
 const BOTE=C('Gold','Bote der Kontrolle','📜',5,3,5,'Treu, besucht jedes Viertel','«Alles geprüft!»','');
 const WACHE=[C('Ruedi','Wache','🛡️',4,2,4,'Streng, aber fair','«Halt, wer da?»','bewacht den Kontrollturm'),C('Hans','Wache','🛡️',3,2,4,'Schaut gern in die Ferne','«Alles ruhig.»','bewacht den Kontrollturm')];
 const SHIRT={lumeno:'#3a1d26',trading:'#1b2a40',nova:'#2a1d3d',clip:'#3a2a18',drop:'#1d3326'};
@@ -1375,23 +1377,27 @@ function person(x,y,shirt,neon,f,mode,carry){const q=iso(x,y);ctx.save();ctx.tra
  const hg=ctx.createRadialGradient(a-.6,b-12.6,.3,a,b-12,2);hg.addColorStop(0,'#f3c9a0');hg.addColorStop(1,'#b47c55');ctx.fillStyle=hg;ctx.beginPath();ctx.arc(a,b-12,1.9,0,7);ctx.fill();
  ctx.fillStyle='#16131c';ctx.beginPath();ctx.arc(a,b-12.6,1.95,Math.PI,0);ctx.fill();
  ctx.fillStyle=rgba(neon,.9);ctx.fillRect(a-1.2,b-12.4,2.4,.6);
- if(carry){ctx.fillStyle='#b88a52';ctx.fillRect(a-2.6,b-17.5,5.2,3.6);ctx.fillStyle='#8a6438';ctx.fillRect(a-2.6,b-15.8,5.2,.6);ctx.strokeStyle='#39ff88';ctx.lineWidth=.4;ctx.strokeRect(a-2.6,b-17.5,5.2,3.6)}ctx.restore()}
+ if(carry==='data'){ctx.shadowColor='#ff3b5c';ctx.shadowBlur=8;ctx.fillStyle='#ff3b5c';ctx.fillRect(a-1.8,b-16.5,3.6,3.6);ctx.fillStyle='#fff';ctx.fillRect(a-.6,b-15.3,1.2,1.2);ctx.shadowBlur=0}
+ else if(carry){ctx.fillStyle='#b88a52';ctx.fillRect(a-2.6,b-17.5,5.2,3.6);ctx.fillStyle='#8a6438';ctx.fillRect(a-2.6,b-15.8,5.2,.6);ctx.strokeStyle='#39ff88';ctx.lineWidth=.4;ctx.strokeRect(a-2.6,b-17.5,5.2,3.6)}ctx.restore()}
 let people=[],messenger=null,guards=[],cars=[],drones=[],flyers=[],truckN=0;
 function mk(d,i){return{d,c:(CHARS[d.id]||[])[i]||HELP,si:i,x:d.area[0]+.5+i*.8,y:d.area[1]+.5,tx:d.area[0]+.5,ty:d.area[1]+.5,wait:20+i*25,mode:'idle',carry:false,atSpot:false,role:d.id==='drop'?'carrier':'worker',leg:i%2}}
 const ROUTE={lumeno:[[5.5,10.5],[5.5,8.9],[4.4,8.9]],trading:[[10.5,10.5],[10.5,5.5],[13,5.5],[13,4.3]],nova:[[5.5,10.5],[2.5,10.5],[2.5,11.7]],clip:[[10.5,10.5],[13,10.5],[13,11.7]],drop:[[10.5,10.5],[10.5,8.8],[11.6,8.8]]};
 function build(){const keep=selP?selP.c.n:null;people=[];D.forEach(d=>{const s=status(d.id),n=s==='neu'?2:s==='fehler'?4:3;for(let i=0;i<n;i++)people.push(mk(d,i))});
  messenger={c:BOTE,x:8,y:9.6,k:0,path:[],pi:0,phase:'start',wait:30};
  guards=[{c:WACHE[0],x:6.6,y:9.6,a:0},{c:WACHE[1],x:9.6,y:6.6,a:Math.PI}];
+ const LU0=D[0];people.push({d:LU0,c:KURIER,si:9,x:1.4,y:8.6,tx:1.4,ty:8.6,wait:30,mode:'idle',carry:false,atSpot:false,role:'courier',leg:1});
  if(keep)selP=[...people,messenger,...guards].find(p=>p.c.n===keep)||null}
 function speed(p){const s=status(p.d.id),b=s==='fehler'?.075:s==='warnung'?.02:s==='neu'?.03:.04;return b*(.7+p.c.t*.1)}
 function pick(p){const d=p.d,s=status(d.id),A=d.area;p.atSpot=false;
+ if(p.role==='courier'){if(p.carry){p.tx=4.8;p.ty=9.3}else{p.tx=1.4;p.ty=8.6}return}
  if(p.role==='carrier'){if(p.carry){p.tx=11.9+Math.random()*.4;p.ty=9.35}else{p.tx=12.4+Math.random()*.6;p.ty=8.1}return}
  if(s!=='fehler'&&d.spots[p.si]&&Math.random()<.4+p.c.f*.1){const sp=d.spots[p.si];p.tx=sp[0];p.ty=sp[1];p.atSpot=true}
  else{p.tx=A[0]+Math.random()*(A[2]-A[0]);p.ty=A[1]+Math.random()*(A[3]-A[1])}}
-function step(p){const s=status(p.d.id);
+function step(p){const s=p.role==='courier'?status('lumeno-zahlen'):status(p.d.id);
+ if(p.role==='courier'&&s!=='ok'){p.mode='work';p.wait=0;p.x+=(1.4-p.x)*.1;p.y+=(8.6-p.y)*.1;return}
  if(p.wait>0){p.wait--;p.mode=s==='fehler'?'walk':'work';if(p.wait===0)pick(p);return}
  const dx=p.tx-p.x,dy=p.ty-p.y,dd=Math.hypot(dx,dy),sp=speed(p);
- if(dd<sp+.01){p.x=p.tx;p.y=p.ty;if(p.role==='carrier'&&s!=='fehler'){p.carry=!p.carry;if(!p.carry)truckN=(truckN+1)%7;p.wait=s==='neu'?50:25}else p.wait=s==='fehler'?2:40+Math.random()*90|0;return}
+ if(dd<sp+.01){p.x=p.tx;p.y=p.ty;if(p.role==='courier'){p.carry=!p.carry;p.wait=p.carry?40:70;return}if(p.role==='carrier'&&s!=='fehler'){p.carry=!p.carry;if(!p.carry)truckN=(truckN+1)%7;p.wait=s==='neu'?50:25}else p.wait=s==='fehler'?2:40+Math.random()*90|0;return}
  p.x+=dx/dd*sp;p.y+=dy/dd*sp;p.mode='walk'}
 function stepMsg(){const m=messenger;if(m.wait>0){m.wait--;return}
  if(!m.path.length||m.pi>=m.path.length){const d=D[m.k];
@@ -1403,6 +1409,8 @@ function stepMsg(){const m=messenger;if(m.wait>0){m.wait--;return}
 function doing(p){
  if(p===messenger){const d=D[m_k()];return p.phase==='visit'?'prüft das Viertel '+d.name:p.phase==='out'?'fährt nach '+d.name+', um zu prüfen':p.phase==='back'?'bringt den Prüfbericht von '+d.name+' zurück':'meldet im Kontrollturm, was er gesehen hat'}
  if(guards.includes(p))return 'patrouilliert um den Kontrollturm';
+ if(p.role==='courier'){const a=agent('lumeno-zahlen'),st=status('lumeno-zahlen'),nx=a&&(a.naechste||[])[0];if(st!=='ok')return 'wartet beim Lumeno-Turm – '+(a&&a.status==='warnung'?'der Schlüssel LUMENO_VIDEOS_TOKEN fehlt noch':'beim letzten Lauf gab es ein Problem');
+  return (p.carry?'bringt die Zahlen von '+(a.letzter||'').slice(-5)+' in die App':'holt neue Zahlen im Lumeno-Turm')+(nx?' · '+nx:'')}
  const s=status(p.d.id);
  if(s==='fehler')return p.c===HELP?'löscht das Feuer':'rennt vor dem Feuer weg – beim Agenten gibt es einen Fehler';
  if(p.role==='carrier')return p.wait>0?(p.carry?'hebt eine Kiste auf':'lädt die Kiste in den Transporter'):(p.carry?'trägt eine Kiste zum Transporter':'holt eine neue Kiste im Lager');
@@ -1410,7 +1418,7 @@ function doing(p){
  if(p.wait>0)return s==='warnung'?'schaut besorgt herum (Warnung)':'macht kurz Pause';
  return p.atSpot?'geht zur Arbeit':'läuft durchs Viertel'}
 function m_k(){return messenger?messenger.k:0}
-function mood(p){const s=status(p.d?p.d.id:'kontrolle');return s==='ok'?5:s==='neu'?4:s==='warnung'?2:1}
+function mood(p){const s=status(p.role==='courier'?'lumeno-zahlen':p.d?p.d.id:'kontrolle');return s==='ok'?5:s==='neu'?4:s==='warnung'?2:1}
 /* --- Autos mit Bodykit --- */
 const CARC=['#f2f4f7','#111318','#ffcc00','#6b717c','#d0142c','#0b5cff'],GLOW=['#00e5ff','#ff2bd6','#39ff88','#b45cff','#ff9a1f'];
 function makeCars(){cars=[];let i=0;
@@ -1483,7 +1491,7 @@ function frame(now){requestAnimationFrame(frame);
  const O=BLD.map(b=>({k:b.k,f:()=>ctx.drawImage(b.img,b.x,b.y,b.w,b.h)}));
  const ppl=[...people,...guards,messenger];
  ppl.forEach(p=>O.push({k:p.x+p.y+.6,f:()=>{const isM=p===messenger,isG=guards.includes(p),sc=isM?'#3d3410':isG?'#2a2e38':SHIRT[p.d.id],ne=isM||isG?'#ffd447':p.d.neon;
-  person(p.x,p.y,sc,ne,((T>>3)+(p.leg||0))%2,isM&&p.wait>0?'work':(p.mode||'walk'),p.carry);p.sx=iso(p.x,p.y)[0];p.sy=iso(p.x,p.y)[1]-11}}));
+  person(p.x,p.y,p.role==='courier'?'#2a2a2a':sc,ne,((T>>3)+(p.leg||0))%2,isM&&p.wait>0?'work':(p.mode||'walk'),p.role==='courier'?(p.carry?'data':false):p.carry);p.sx=iso(p.x,p.y)[0];p.sy=iso(p.x,p.y)[1]-11}}));
  cars.forEach(c=>{const x=c.ax==='x'?c.p:c.lane,y=c.ax==='x'?c.lane:c.p;O.push({k:x+y+.4,f:()=>drawCar(c)})});
  O.push({k:9.25+11.25+1.6,f:truck});
  O.sort((a,b)=>a.k-b.k).forEach(o=>o.f());
