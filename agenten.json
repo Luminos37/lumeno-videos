@@ -1,15 +1,16 @@
 {
- "stand": "08.12.2026 13:02",
+ "stand": "08.12.2026 21:48",
  "kontrolle": {
   "id": "kontrolle",
   "name": "Kontrolle",
   "icon": "🛡️",
   "zeit": "täglich 21:47",
-  "status": "neu",
-  "letzter": "",
-  "text": "Prüft jeden Abend alle Agenten: Ist jeder gelaufen, hat er Daten gespeichert, gibt es Fehler? Repariert, was geht, und meldet sich bei dir nur bei Problemen.",
+  "status": "warnung",
+  "letzter": "08.12.2026 21:48",
+  "text": "Lumeno ok, Nova/Clipping/Dropshipping starten morgen. Warnungen: Trading ohne Aktienhandel (Kurse veraltet um 15:40), Lumeno-Zahlen wartet auf Schlüssel.",
   "naechste": [
-   "Erster Kontroll-Lauf heute um 21:47"
+   "Schlüssel LUMENO_VIDEOS_TOKEN anlegen",
+   "Kurs-Update (prices.json) vor 15:40 prüfen lassen"
   ]
  },
  "agenten": [
@@ -22,9 +23,11 @@
    "zeit": "05:11 Analyse-Team · 05:41 Entscheid + Videos für heute",
    "aufgabe": "Holt die Zahlen, plant und rendert die Tagesvideos, lädt sie hoch und schickt dir eine Analyse mit einer Verbesserungsidee.",
    "status": "ok",
-   "letzter": "08.12.2026 06:26",
-   "text": "Lauf von heute Morgen erfolgreich beendet.",
-   "naechste": []
+   "letzter": "08.12.2026 21:48",
+   "text": "Analyse-Team (05:11, heute nochmals 18:03) und Lumeno-Agent (06:13–06:26) erfolgreich gelaufen, Videos geplant; Upload-Berichte laufen.",
+   "naechste": [],
+   "pruefung": "08.12.: Analyse-Team, Lumeno-Agent und Upload-Bericht SUCCEEDED, status.json von 17:52 – ok.",
+   "geprueft": "08.12.2026 21:48"
   },
   {
    "id": "lumeno-zahlen",
@@ -39,7 +42,9 @@
    "text": "Eingerichtet am 08.12. Wartet auf den Schlüssel LUMENO_VIDEOS_TOKEN – bis dahin kommen die Zahlen nur 1× pro Tag in die App.",
    "naechste": [
     "Oskar: Schlüssel LUMENO_VIDEOS_TOKEN anlegen (Anleitung im Chat)"
-   ]
+   ],
+   "pruefung": "08.12.: Noch keine Lieferung (letzter leer) – Schlüssel LUMENO_VIDEOS_TOKEN fehlt.",
+   "geprueft": "08.12.2026 21:48"
   },
   {
    "id": "trading",
@@ -49,10 +54,12 @@
    "bereich": "Trading",
    "zeit": "Mo–Fr 15:40 · Wochenbericht Sa 09:12",
    "aufgabe": "Handelt das Spielgeld-Konto nach den Regeln, schreibt Lektionen und jeden Samstag den Wochenbericht mit Regel-Anpassungen.",
-   "status": "neu",
-   "letzter": "",
-   "text": "Neu eingerichtet am 07.12., erster Lauf heute 15:40.",
-   "naechste": []
+   "status": "warnung",
+   "letzter": "08.12.2026 21:48",
+   "text": "Eröffnungslauf 15:40: kein Handel – Aktienkurse in prices.json waren von gestern (Stand 14:21 UTC, vor Börsenstart), Krypto ohne Signal.",
+   "naechste": [],
+   "pruefung": "08.12.: Lauf SUCCEEDED und Eintrag in runs.json vorhanden, prices.json aktuell (<1 Std.); aber Aktien wegen veralteter Kurse nicht handelbar – Kurs-Update vor 15:40 prüfen.",
+   "geprueft": "08.12.2026 21:48"
   },
   {
    "id": "nova",
@@ -65,7 +72,9 @@
    "status": "neu",
    "letzter": "",
    "text": "Neu, erster Lauf morgen 08:37.",
-   "naechste": []
+   "naechste": [],
+   "pruefung": "08.12.: Neu eingerichtet (nach 08:37), Trigger aktiv, erster Lauf 09.12. 08:37 – kein Fehler.",
+   "geprueft": "08.12.2026 21:48"
   },
   {
    "id": "clip",
@@ -78,7 +87,9 @@
    "status": "neu",
    "letzter": "",
    "text": "Neu, erster Lauf morgen 10:23.",
-   "naechste": []
+   "naechste": [],
+   "pruefung": "08.12.: Neu eingerichtet (nach 10:23), Trigger aktiv, erster Lauf 09.12. 10:23 – kein Fehler.",
+   "geprueft": "08.12.2026 21:48"
   },
   {
    "id": "drop",
@@ -91,7 +102,9 @@
    "status": "neu",
    "letzter": "",
    "text": "Neu, erster Lauf morgen 12:52.",
-   "naechste": []
+   "naechste": [],
+   "pruefung": "08.12.: Neu eingerichtet (nach 12:52), Trigger aktiv, erster Lauf 09.12. 12:52 – kein Fehler.",
+   "geprueft": "08.12.2026 21:48"
   }
  ]
 }
