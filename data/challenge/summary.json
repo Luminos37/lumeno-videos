@@ -1,8 +1,8 @@
 {
  "start": "2026-12-03",
- "updatedAt": "2026-12-08T15:26:09Z",
- "total": 9.29,
- "trades": 36,
+ "updatedAt": "2026-12-08T15:37:52Z",
+ "total": 10.58,
+ "trades": 37,
  "wins": 15,
  "days": 4,
  "curve": [
@@ -20,61 +20,61 @@
   ],
   [
    "2026-12-08",
-   9.29
+   10.58
   ]
  ],
  "per": {
   "B0": {
    "paused": false,
    "name": "Zufall (Kontrollgruppe)",
-   "cum": 4.69,
+   "cum": 0.52,
    "closed": 3.87,
-   "today": 0.82,
+   "today": -3.35,
    "n": 4,
    "base": true
   },
   "B1": {
    "paused": false,
    "name": "Kaufen und bis Schluss halten",
-   "cum": -17.86,
+   "cum": -20.58,
    "closed": -18.25,
-   "today": 0.39,
+   "today": -2.34,
    "n": 4,
    "base": true
   },
   "S1": {
    "paused": false,
    "name": "ORB 5 Min (Zarattini & Aziz)",
-   "cum": 31.31,
+   "cum": 32.39,
    "closed": 17.5,
-   "today": 13.81,
+   "today": 14.89,
    "n": 4,
    "base": false
   },
   "S2": {
    "paused": false,
    "name": "ORB 15 Min Ausbruch",
-   "cum": -3.64,
+   "cum": -3.08,
    "closed": -4.23,
-   "today": 0.59,
+   "today": 1.15,
    "n": 4,
    "base": false
   },
   "S3": {
    "paused": false,
    "name": "VWAP-Trend (Zarattini & Aziz)",
-   "cum": -0.71,
+   "cum": -0.83,
    "closed": -2.1,
-   "today": 1.4,
+   "today": 1.28,
    "n": 4,
    "base": false
   },
   "S4": {
    "paused": false,
    "name": "Noise-Area-Momentum (Zarattini, Aziz, Barbon)",
-   "cum": -7.33,
+   "cum": -7.69,
    "closed": -6.3,
-   "today": -1.03,
+   "today": -1.39,
    "n": 3,
    "base": false
   },
@@ -117,18 +117,18 @@
   "K1": {
    "paused": false,
    "name": "ORB 15 + VWAP + Tagesrichtung",
-   "cum": 23.0,
+   "cum": 23.56,
    "closed": 22.41,
-   "today": 0.59,
+   "today": 1.15,
    "n": 3,
    "base": false
   },
   "K2": {
    "paused": false,
    "name": "Trend-Konsens 2 von 3",
-   "cum": -5.4,
+   "cum": -5.29,
    "closed": -5.28,
-   "today": -0.12,
+   "today": -0.02,
    "n": 4,
    "base": false
   },
@@ -144,10 +144,10 @@
   "K4": {
    "paused": false,
    "name": "Noise-Area + Schluss-Momentum",
-   "cum": -3.19,
+   "cum": -3.72,
    "closed": -3.19,
-   "today": null,
-   "n": 2,
+   "today": -0.54,
+   "n": 3,
    "base": false
   }
  },
