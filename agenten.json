@@ -1,0 +1,82 @@
+{
+ "stand": "08.12.2026 13:02",
+ "kontrolle": {
+  "id": "kontrolle",
+  "name": "Kontrolle",
+  "icon": "🛡️",
+  "zeit": "täglich 21:47",
+  "status": "neu",
+  "letzter": "",
+  "text": "Prüft jeden Abend alle Agenten: Ist jeder gelaufen, hat er Daten gespeichert, gibt es Fehler? Repariert, was geht, und meldet sich bei dir nur bei Problemen.",
+  "naechste": [
+   "Erster Kontroll-Lauf heute um 21:47"
+  ]
+ },
+ "agenten": [
+  {
+   "id": "lumeno",
+   "name": "Lumeno-Agent",
+   "icon": "🎬",
+   "seite": "home",
+   "bereich": "Lumeno",
+   "zeit": "täglich 06:13",
+   "aufgabe": "Holt die Zahlen, plant und rendert die Tagesvideos, lädt sie hoch und schickt dir eine Analyse mit einer Verbesserungsidee.",
+   "status": "ok",
+   "letzter": "08.12.2026 06:26",
+   "text": "Lauf von heute Morgen erfolgreich beendet.",
+   "naechste": []
+  },
+  {
+   "id": "trading",
+   "name": "Trading-Agent",
+   "icon": "📈",
+   "seite": "trading",
+   "bereich": "Trading",
+   "zeit": "Mo–Fr 15:40 · Wochenbericht Sa 09:12",
+   "aufgabe": "Handelt das Spielgeld-Konto nach den Regeln, schreibt Lektionen und jeden Samstag den Wochenbericht mit Regel-Anpassungen.",
+   "status": "neu",
+   "letzter": "",
+   "text": "Neu eingerichtet am 07.12., erster Lauf heute 15:40.",
+   "naechste": []
+  },
+  {
+   "id": "nova",
+   "name": "Nova-Agent",
+   "icon": "🤖",
+   "seite": "nova",
+   "bereich": "Nova",
+   "zeit": "täglich 08:37",
+   "aufgabe": "Führt den Projektstand von Nova nach, bereitet den nächsten Bauschritt vor und sagt dir genau, was du am PC tun musst.",
+   "status": "neu",
+   "letzter": "",
+   "text": "Neu, erster Lauf morgen 08:37.",
+   "naechste": []
+  },
+  {
+   "id": "clip",
+   "name": "Clipping-Agent",
+   "icon": "✂️",
+   "seite": "clip",
+   "bereich": "Clipping",
+   "zeit": "täglich 10:23",
+   "aufgabe": "Begleitet die Einrichtung von ClipVault, sucht die besten Content-Rewards-Kampagnen und führt den Stand nach.",
+   "status": "neu",
+   "letzter": "",
+   "text": "Neu, erster Lauf morgen 10:23.",
+   "naechste": []
+  },
+  {
+   "id": "drop",
+   "name": "Dropshipping-Agent",
+   "icon": "📦",
+   "seite": "drop",
+   "bereich": "Dropshipping",
+   "zeit": "täglich 12:52",
+   "aufgabe": "Arbeitet die Phasen-Checklisten ab, prüft Produkte und Lieferanten und führt den Stand nach.",
+   "status": "neu",
+   "letzter": "",
+   "text": "Neu, erster Lauf morgen 12:52.",
+   "naechste": []
+  }
+ ]
+}

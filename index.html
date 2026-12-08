@@ -414,6 +414,26 @@ body.sp-on .brand svg{visibility:hidden}
 .stk-d div{display:grid;grid-template-columns:62px minmax(0,1fr) auto;gap:8px;align-items:center;padding:10px 0;border-bottom:1px solid #1f1f22;font-size:14px}
 .stk-d div:last-child{border-bottom:0}.stk-d small{display:block;color:var(--mut);font-size:12px}
 .stk-btn{width:100%;margin:8px 0 2px;min-height:44px;border-radius:12px;background:#111113;border:1px solid rgba(212,175,55,.55);color:var(--gold2);font-weight:700}
+
+/* ===== Agenten ===== */
+.ag-slot:empty{display:none}
+.ag-card{position:relative;margin:12px 0 14px;padding:14px 14px 12px;border-radius:18px;background:linear-gradient(160deg,#1b1a17,#101012);border:1px solid rgba(212,175,55,.3);box-shadow:0 10px 24px -14px rgba(0,0,0,.9),inset 0 1px 0 rgba(255,240,180,.06)}
+.ag-hd{display:flex;align-items:center;gap:10px}
+.ag-ic{display:grid;place-items:center;width:38px;height:38px;flex:none;border-radius:12px;font-size:20px;background:radial-gradient(circle at 35% 30%,#3a3122,#16140f);border:1px solid rgba(212,175,55,.45)}
+.ag-nm{flex:1;min-width:0}.ag-nm b{display:block;font-size:16px;color:#f3e2a0}.ag-nm small{display:block;font-size:12px;color:#8d8d93}
+.ag-st{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px;background:#1f1f22;border:1px solid #333}
+.ag-st i{width:8px;height:8px;border-radius:50%;background:#9aa0a6}
+.ag-ok .ag-st i{background:#6fcf97;box-shadow:0 0 8px #6fcf97}.ag-wa .ag-st i{background:#f2c94c;box-shadow:0 0 8px #f2c94c}.ag-fe .ag-st i{background:#eb5757;box-shadow:0 0 8px #eb5757}
+.ag-fe{border-color:rgba(235,87,87,.55)}.ag-wa{border-color:rgba(242,201,76,.5)}
+.ag-tx{margin-top:10px;font-size:14px;line-height:1.45;color:#d9d9de}.ag-auf{color:#a9a9b0;font-size:13px}
+.ag-nx{margin:8px 0 0;padding-left:18px;font-size:13px;color:#c9c9cf}.ag-nx li{margin:2px 0}
+.ag-pr{margin-top:8px;font-size:12.5px;color:#c9b77a;background:rgba(212,175,55,.08);border-radius:10px;padding:6px 9px}.ag-pr span{color:#8d8d93}
+.ag-ft{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:12px;font-size:12px;color:#8d8d93;flex-wrap:wrap}
+.ag-bt{display:flex;gap:8px}
+.ag-chat,.ag-all{display:inline-flex;align-items:center;padding:7px 12px;border-radius:99px;font-weight:700;font-size:13px;text-decoration:none}
+.ag-chat{color:#1a1405;background:linear-gradient(180deg,#f7e7a1,#d4af37 60%,#a8842a);border:1px solid #fff0b4}
+.ag-all{color:#f3e2a0;border:1px solid rgba(212,175,55,.4)}
+.st-ag b{grid-column:1;grid-row:1}.st-ag .st-go{grid-column:2;grid-row:1}.st-ag small{grid-column:1/-1;grid-row:2;display:block;margin-top:6px}
 </style>
 </head>
 <body>
@@ -434,7 +454,7 @@ S.addEventListener('click',end);
 S.insertAdjacentHTML('beforeend','<div class="sp-big" id="sp-big">'+LOGO+'<div class="sp-shine"><i></i></div></div>');
 const big=document.getElementById('sp-big');
 /* erst prüfen, ob eine neue App-Version da ist: dann bleibt es schwarz, bis neu geladen ist (keine alte Animation) */
-const APP_VERSION="202612062231";
+const APP_VERSION="202612081303";
 new Promise(res=>{const t=setTimeout(()=>res(true),900);
  fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();clearTimeout(t);res(!(v&&v!==APP_VERSION&&!location.search.includes('v='+v)))}).catch(()=>{clearTimeout(t);res(true)})
 }).then(ok=>{if(ok&&!done)start()});
@@ -528,8 +548,11 @@ setTimeout(end,6000);
 <g fill="url(#sng)"><circle cx="100" cy="11" r="3"/><circle cx="148" cy="60" r="2.2"/><circle cx="62" cy="88" r="2.4"/></g>
 <g stroke="url(#sng)" stroke-width="2" stroke-linecap="round"><path d="M30 28 h10 M35 23 v10"/><path d="M164 92 h8 M168 88 v8"/><path d="M158 24 h6 M161 21 v6"/></g></svg><b>Nova</b><small id="st-nv">Deine KI-Assistentin · Projektstand</small><span class="st-go">Öffnen →</span></a>
     <a class="st-card st-mini" href="https://claude.ai/artifact/Gc88geqiXzZw8Pan64Ynmd"><b>Direkt mit Nova chatten</b><span class="st-go">Starten →</span></a>
+    <div class="st-grp">🛡️ Agenten</div>
+    <a class="st-card st-mini st-ag" href="#seite-agenten"><b>Agenten-Zentrale</b><small id="st-ag">5 Hauptagenten · Kontrolle jeden Abend</small><span class="st-go">Öffnen →</span></a>
   </div>
   <div class="page" id="p-home">
+    <div class="ag-slot" data-ag="lumeno"></div>
     <div class="tot">
       <div><b id="t-ig">–</b><span>📷 Instagram</span></div>
       <div><b id="t-yt">–</b><span>▶️ YouTube</span></div>
@@ -590,6 +613,7 @@ setTimeout(end,6000);
     </section>
   </div>
   <div class="page" id="p-trading" hidden>
+    <div class="ag-slot" data-ag="trading"></div>
     <div class="vm" id="tsel-note" style="margin:2px 2px 0"></div>
     <div class="tot">
       <div><b id="tr-eq">–</b><span id="tr-eql">💰 Kontowert</span></div>
@@ -643,6 +667,7 @@ setTimeout(end,6000);
     <div class="vm" style="margin-top:14px">Nur Spielgeld, keine echten Orders, keine Anlageberatung.</div>
   </div>
   <div class="page" id="p-nova" hidden>
+    <div class="ag-slot" data-ag="nova"></div>
     <div class="tot">
       <div><b id="nv-ph">–</b><span>🧭 Phase</span></div>
       <div><b id="nv-ag">–</b><span>🤖 Agenten</span></div>
@@ -659,6 +684,7 @@ setTimeout(end,6000);
     <div class="vm" id="nv-stand" style="margin-top:14px"></div>
   </div>
   <div class="page" id="p-clip" hidden>
+    <div class="ag-slot" data-ag="clip"></div>
     <div class="tot">
       <div><b id="cl-cl">–</b><span>🎬 Clips</span></div>
       <div><b id="cl-vw">–</b><span>👀 Aufrufe</span></div>
@@ -675,6 +701,7 @@ setTimeout(end,6000);
     <div class="vm" id="cl-stand" style="margin-top:14px"></div>
   </div>
   <div class="page" id="p-drop" hidden>
+    <div class="ag-slot" data-ag="drop"></div>
     <div class="tot">
       <div><b id="ds-pr">–</b><span>📦 Produkte</span></div>
       <div><b id="ds-be">–</b><span>🛒 Bestellt</span></div>
@@ -688,6 +715,16 @@ setTimeout(end,6000);
       <a class="lnk" id="ds-calc" href="https://claude.ai/artifact/DZLhnzutkrVckojdqEZaZo">🧮 Produkt-Rechner (Marge)</a>
     </section>
     <div class="vm" id="ds-stand" style="margin-top:14px"></div>
+  </div>
+  <div class="page" id="p-agenten" hidden>
+    <div class="tot">
+      <div><b id="ag-n">–</b><span>🤖 Agenten</span></div>
+      <div><b id="ag-ok">–</b><span>✅ OK</span></div>
+      <div><b id="ag-pb">–</b><span>⚠️ Probleme</span></div>
+    </div>
+    <div class="ag-slot" data-ag="kontrolle"></div>
+    <section><h2>Hauptagenten</h2><div id="ag-list"></div></section>
+    <div class="vm" id="ag-stand" style="margin-top:14px"></div>
   </div>
 </main>
 <div id="stk" role="dialog" aria-modal="true" aria-labelledby="stk-nm" hidden>
@@ -710,12 +747,13 @@ setTimeout(end,6000);
   <a href="#seite-trading" data-p="trading" data-g="trading" data-ts="day"><span>⚡</span>Daytrading</a>
   <a href="#seite-nova" data-p="nova" data-g="nova"><span>🤖</span>Nova</a>
   <a href="#seite-clip" data-p="clip" data-g="clip"><span>🎬</span>Clipping</a>
+  <a href="#seite-agenten" data-p="agenten" data-g="agenten"><span>🛡️</span>Agenten</a>
   <a href="#seite-drop" data-p="drop" data-g="drop"><span>📦</span>Dropshipping</a>
 </nav>
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612062231";
+const APP_VERSION="202612081303";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -723,12 +761,43 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const n=v=>v==null?'–':Number(v).toLocaleString('de-CH');
 const safe=u=>/^https:\/\//.test(u||'')?u:null;
 function toast(t){const e=$('toast');e.textContent=t;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(()=>e.style.display='none',2600)}
-const TITLES={start:'Startmenü',home:'Übersicht',videos:'Videos',plan:'To-dos & Plan',trading:'Trading (Spielgeld)',nova:'Nova – KI-Assistentin',clip:'Clipping',drop:'Dropshipping',steuer:'Steuerung'};
-const GRP={home:'lumeno',videos:'lumeno',plan:'lumeno',steuer:'lumeno',trading:'trading',nova:'nova',clip:'clip',drop:'drop'};
+const TITLES={start:'Startmenü',home:'Übersicht',videos:'Videos',plan:'To-dos & Plan',trading:'Trading (Spielgeld)',nova:'Nova – KI-Assistentin',clip:'Clipping',drop:'Dropshipping',agenten:'Agenten',steuer:'Steuerung'};
+const GRP={home:'lumeno',videos:'lumeno',plan:'lumeno',steuer:'lumeno',trading:'trading',nova:'nova',clip:'clip',drop:'drop',agenten:'agenten'};
 function show(p){if(!TITLES[p])p='start';document.body.classList.toggle('on-start',p==='start');
   document.querySelectorAll('.tabs a').forEach(a=>a.hidden=!(a.dataset.g==='all'||a.dataset.g===GRP[p]));document.querySelectorAll('.page').forEach(e=>e.hidden=e.id!=='p-'+p);
   document.querySelectorAll('.tabs a').forEach(a=>a.setAttribute('aria-current',a.dataset.p===p?'page':'false'));
-  $('ptitle').textContent=TITLES[p];window.scrollTo(0,0);$('tmbtn').hidden=true;$('tmenu').hidden=true;if(p==='trading'){if(window.trLoad)window.trLoad()}else if(p==='nova'||p==='start'||p==='clip'||p==='drop'){if(window.nvLoad)window.nvLoad();if(window.clLoad)window.clLoad();if(window.dsLoad)window.dsLoad()}else if(window.lumRender)window.lumRender()}
+  if(window.agLoad)window.agLoad();$('ptitle').textContent=TITLES[p];window.scrollTo(0,0);$('tmbtn').hidden=true;$('tmenu').hidden=true;if(p==='trading'){if(window.trLoad)window.trLoad()}else if(p==='nova'||p==='start'||p==='clip'||p==='drop'){if(window.nvLoad)window.nvLoad();if(window.clLoad)window.clLoad();if(window.dsLoad)window.dsLoad()}else if(window.lumRender)window.lumRender()}
+
+/* ===== Agenten: Karte pro Bereich + Agenten-Zentrale ===== */
+let AG=null,agBusy=false;
+const AG_SRC={lumeno:'die Repos Luminos37/lumeno-pipeline (Code, Statistik, experiment/plan.md) und Luminos37/lumeno-videos (status.json)',
+ trading:'das Repo Luminos37/lumeno-videos, Branch trading (data/, CLAUDE.md, scripts/journal.py)',
+ nova:'nova.json im Repo Luminos37/lumeno-videos und die Architektur https://claude.ai/artifact/Wv7fGxjx3c8V2rSWxRabuB',
+ clip:'clip.json im Repo Luminos37/lumeno-videos und die Anleitung https://claude.ai/artifact/Dg4ov6HkhV3tJD4QSEDzrm',
+ drop:'dropship.json im Repo Luminos37/lumeno-videos und die Anleitung https://claude.ai/artifact/XUv8FkerPsaAtkfuR4Z35s',
+ kontrolle:'agenten.json im Repo Luminos37/lumeno-videos und meine geplanten Aufgaben'};
+const AG_ST={ok:['OK','ok'],warnung:['Warnung','wa'],fehler:['Fehler','fe'],neu:['Neu','ne']};
+function agChat(e){const t=`Du bist der ${e.name} meiner App Thronn${e.bereich?' (Bereich '+e.bereich+')':''}. Deine Aufgabe: ${e.aufgabe||e.text} Deine Daten: ${AG_SRC[e.id]||'das Repo Luminos37/lumeno-videos'}. Lies zuerst den aktuellen Stand. Antworte auf Deutsch (Schweiz, ss statt ß), kurz und einfach, Rückfragen als Multiple-Choice. Meine Frage: `;
+ return 'https://claude.ai/new?q='+encodeURIComponent(t)}
+function agCard(e,full){const st=AG_ST[e.status]||AG_ST.neu,nx=(e.naechste||[]).slice(0,3);
+ return `<div class="ag-card ag-${st[1]}"><div class="ag-hd"><span class="ag-ic">${esc(e.icon||'🤖')}</span><div class="ag-nm"><b>${esc(e.name)}</b><small>${esc(e.zeit||'')}</small></div><span class="ag-st"><i></i>${st[0]}</span></div>
+ ${full&&e.aufgabe?`<div class="ag-tx ag-auf">${esc(e.aufgabe)}</div>`:''}
+ <div class="ag-tx">${esc(e.text||'')}</div>
+ ${nx.length?`<ul class="ag-nx">${nx.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
+ ${e.pruefung?`<div class="ag-pr">🛡️ ${esc(e.pruefung)}${e.geprueft?` <span>· ${esc(e.geprueft)}</span>`:''}</div>`:''}
+ <div class="ag-ft"><span>${e.letzter?'Letzter Lauf: '+esc(e.letzter):'Noch kein Lauf'}</span>
+ <span class="ag-bt"><a class="ag-chat" href="${agChat(e)}" target="_blank" rel="noopener">💬 Chatten</a>${full?'':'<a class="ag-all" href="#seite-agenten">Alle →</a>'}</span></div></div>`}
+function agRender(){const d=AG,L=d.agenten||[];
+ document.querySelectorAll('.ag-slot').forEach(sl=>{const id=sl.dataset.ag,e=id==='kontrolle'?d.kontrolle:L.find(x=>x.id===id);sl.innerHTML=e?agCard(e,id==='kontrolle'):''});
+ const el=$('ag-list');if(el)el.innerHTML=L.map(e=>agCard(e,true)).join('');
+ const ok=L.filter(e=>e.status==='ok').length,pb=L.filter(e=>e.status==='warnung'||e.status==='fehler').length;
+ if($('ag-n'))$('ag-n').textContent=L.length;if($('ag-ok'))$('ag-ok').textContent=ok;if($('ag-pb'))$('ag-pb').textContent=pb;
+ if(location.hash==='#seite-agenten')$('stand').textContent='Stand '+(d.stand||'–')+' · Agenten-Zentrale';
+ if($('ag-stand'))$('ag-stand').textContent='Stand: '+(d.stand||'–')+' · Die Kontrolle prüft jeden Abend alle Agenten.';
+ if($('st-ag'))$('st-ag').textContent=pb?`⚠️ ${pb} Agent${pb>1?'en':''} mit Problem`:`${L.length} Hauptagenten · ${ok} OK · Kontrolle ${d.kontrolle&&d.kontrolle.letzter?d.kontrolle.letzter.slice(0,5):'neu'}`}
+window.agLoad=function(){if(AG){agRender();return}if(agBusy)return;agBusy=true;
+ fetch('agenten.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{agBusy=false;if(!d)return;AG=d;agRender()}).catch(()=>{agBusy=false})};
+window.agLoad();
 /* ===== Clipping ===== */
 let CL=null;
 window.clLoad=function(){if(CL){clRender();return}fetch('clip.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{if(!d){$('cl-stand').textContent='Clipping-Daten konnten nicht geladen werden.';return}CL=d;clRender()}).catch(()=>{$('cl-stand').textContent='Clipping-Daten konnten nicht geladen werden.'})};
