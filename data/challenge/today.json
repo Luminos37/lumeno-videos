@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "updatedAt": "2026-12-08T20:49:44Z",
+ "updatedAt": "2026-12-08T20:55:54Z",
  "trades": [
   {
    "s": "B0",
@@ -8,22 +8,21 @@
    "d": "2026-12-08",
    "side": "Long",
    "in": 351.72,
-   "out": 353.11,
+   "out": 354.04,
    "t0": 1796742000,
-   "t1": 1796762982,
-   "why": "offen",
-   "gross": 3.952,
-   "fees": 2.713,
-   "pnl": 1.239,
-   "open": true,
+   "t1": 1796763354,
+   "why": "Schluss",
+   "gross": 6.596,
+   "fees": 2.715,
+   "pnl": 3.881,
    "v": 1,
    "name": "Zufall (Kontrollgruppe)",
    "refl": {
-    "mfe": 1.18,
+    "mfe": 1.29,
     "mae": -0.95,
-    "mins": 349,
-    "text": "Noch offen seit 349 Min. (bisher bestes +1.2R, schlechtestes -0.9R).",
-    "lesson": ""
+    "mins": 355,
+    "text": "Bis Börsenschluss gehalten (355 Min.), bestes Zwischenergebnis +1.3R, schlechtestes -0.9R.",
+    "lesson": "Weder Stop noch Ziel – das Ziel war evtl. zu weit weg."
    }
   },
   {
@@ -32,22 +31,21 @@
    "d": "2026-12-08",
    "side": "Long",
    "in": 351.48,
-   "out": 353.11,
+   "out": 354.04,
    "t0": 1796740500,
-   "t1": 1796762982,
-   "why": "offen",
-   "gross": 3.032,
-   "fees": 2.367,
-   "pnl": 0.665,
-   "open": true,
+   "t1": 1796763354,
+   "why": "Schluss",
+   "gross": 4.762,
+   "fees": 2.368,
+   "pnl": 2.394,
    "v": 1,
    "name": "Kaufen und bis Schluss halten",
    "refl": {
-    "mfe": 1.31,
+    "mfe": 1.43,
     "mae": -0.82,
-    "mins": 374,
-    "text": "Noch offen seit 374 Min. (bisher bestes +1.3R, schlechtestes -0.8R).",
-    "lesson": ""
+    "mins": 380,
+    "text": "Bis Börsenschluss gehalten (380 Min.), bestes Zwischenergebnis +1.4R, schlechtestes -0.8R.",
+    "lesson": "Weder Stop noch Ziel – das Ziel war evtl. zu weit weg."
    }
   },
   {
@@ -240,21 +238,21 @@
    "d": "2026-12-08",
    "side": "Short",
    "in": 1437.68,
-   "out": 1435.9,
+   "out": 1435.45,
    "t0": 1796761800,
-   "t1": 1796762700,
+   "t1": 1796763000,
    "why": "offen",
-   "gross": 0.126,
+   "gross": 0.158,
    "fees": 0.305,
-   "pnl": -0.179,
+   "pnl": -0.147,
    "open": true,
    "v": 2,
    "name": "Schluss-Momentum (Gao et al.)",
    "refl": {
     "mfe": 0.17,
     "mae": -0.03,
-    "mins": 15,
-    "text": "Noch offen seit 15 Min. (bisher bestes +0.2R, schlechtestes -0.0R).",
+    "mins": 20,
+    "text": "Noch offen seit 20 Min. (bisher bestes +0.2R, schlechtestes -0.0R).",
     "lesson": ""
    }
   },
