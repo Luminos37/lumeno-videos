@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-08T05:26+00:00",
+ "stand": "2026-12-08T06:57+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1045,13 +1045,13 @@
    },
    "format": "Liste (021-Muster)",
    "instagram": {
-    "aufrufe": 98,
-    "reichweite": 76,
+    "aufrufe": 124,
+    "reichweite": 95,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 6.5
+    "wiedergabe_s": 7.8
    }
   },
   {
@@ -1076,13 +1076,13 @@
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 66,
-    "reichweite": 54,
+    "aufrufe": 73,
+    "reichweite": 61,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 3.8
+    "wiedergabe_s": 4.2
    }
   },
   {
@@ -1095,20 +1095,20 @@
     "instagram": "https://www.instagram.com/reel/DgqUkCdhOJP/"
    },
    "youtube": {
-    "aufrufe": 50,
+    "aufrufe": 51,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 207,
+    "aufrufe": 208,
     "follower": 0
    },
    "format": "Teilen-Challenge",
    "instagram": {
-    "aufrufe": 111,
-    "reichweite": 100,
+    "aufrufe": 112,
+    "reichweite": 101,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
@@ -1349,9 +1349,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 5431,
-  "facebook": 9367,
-  "instagram": 3677
+  "youtube": 5432,
+  "facebook": 9368,
+  "instagram": 3711
  },
  "follower": {
   "instagram": 1,
@@ -1395,24 +1395,24 @@
   "kommentare": 0,
   "gespeichert": 1,
   "geteilt": 0,
-  "ig_wiedergabe_s": 5.6,
+  "ig_wiedergabe_s": 5.7,
   "yt_bindung": 52.0
  },
  "formate": [
   {
    "format": "Liste kurz (021-Muster)",
    "videos": 8,
-   "schnitt": 1205
+   "schnitt": 1206
   },
   {
    "format": "Teilen-Challenge",
    "videos": 8,
-   "schnitt": 487
+   "schnitt": 488
   },
   {
    "format": "Liste (021-Muster)",
    "videos": 4,
-   "schnitt": 458
+   "schnitt": 464
   },
   {
    "format": "Büro-Liste (021-Muster)",
@@ -1555,9 +1555,9 @@
   },
   {
    "datum": "2026-12-08",
-   "youtube": 5431,
-   "facebook": 9367,
-   "instagram": 3677
+   "youtube": 5432,
+   "facebook": 9368,
+   "instagram": 3711
   }
  ]
 }
