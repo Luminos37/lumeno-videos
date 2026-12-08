@@ -1,10 +1,10 @@
 {
  "start": "2026-12-03",
- "updatedAt": "2026-12-08T14:21:21Z",
- "total": -5.94,
- "trades": 30,
- "wins": 11,
- "days": 3,
+ "updatedAt": "2026-12-08T15:26:09Z",
+ "total": 9.29,
+ "trades": 36,
+ "wins": 15,
+ "days": 4,
  "curve": [
   [
    "2026-12-03",
@@ -17,61 +17,65 @@
   [
    "2026-12-07",
    -5.94
+  ],
+  [
+   "2026-12-08",
+   9.29
   ]
  ],
  "per": {
   "B0": {
    "paused": false,
    "name": "Zufall (Kontrollgruppe)",
-   "cum": 3.87,
+   "cum": 4.69,
    "closed": 3.87,
-   "today": null,
-   "n": 3,
+   "today": 0.82,
+   "n": 4,
    "base": true
   },
   "B1": {
    "paused": false,
    "name": "Kaufen und bis Schluss halten",
-   "cum": -18.25,
+   "cum": -17.86,
    "closed": -18.25,
-   "today": null,
-   "n": 3,
+   "today": 0.39,
+   "n": 4,
    "base": true
   },
   "S1": {
    "paused": false,
    "name": "ORB 5 Min (Zarattini & Aziz)",
-   "cum": 17.5,
+   "cum": 31.31,
    "closed": 17.5,
-   "today": null,
-   "n": 3,
+   "today": 13.81,
+   "n": 4,
    "base": false
   },
   "S2": {
    "paused": false,
    "name": "ORB 15 Min Ausbruch",
-   "cum": -4.23,
+   "cum": -3.64,
    "closed": -4.23,
-   "today": null,
-   "n": 3,
+   "today": 0.59,
+   "n": 4,
    "base": false
   },
   "S3": {
    "paused": false,
    "name": "VWAP-Trend (Zarattini & Aziz)",
-   "cum": -2.1,
+   "cum": -0.71,
    "closed": -2.1,
-   "today": null,
-   "n": 3,
+   "today": 1.4,
+   "n": 4,
    "base": false
   },
   "S4": {
    "paused": false,
    "name": "Noise-Area-Momentum (Zarattini, Aziz, Barbon)",
-   "cum": -6.3,
+   "cum": -7.33,
    "closed": -6.3,
-   "today": null,
-   "n": 2,
+   "today": -1.03,
+   "n": 3,
    "base": false
   },
   "S5": {
@@ -113,19 +117,19 @@
   "K1": {
    "paused": false,
    "name": "ORB 15 + VWAP + Tagesrichtung",
-   "cum": 22.41,
+   "cum": 23.0,
    "closed": 22.41,
-   "today": null,
-   "n": 2,
+   "today": 0.59,
+   "n": 3,
    "base": false
   },
   "K2": {
    "paused": false,
    "name": "Trend-Konsens 2 von 3",
-   "cum": -5.28,
+   "cum": -5.4,
    "closed": -5.28,
-   "today": null,
-   "n": 3,
+   "today": -0.12,
+   "n": 4,
    "base": false
   },
   "K3": {
