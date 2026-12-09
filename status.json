@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-08T16:52+00:00",
+ "stand": "2026-12-09T04:47+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -664,7 +664,7 @@
     "aufrufe": 125,
     "likes": 1,
     "kommentare": 0,
-    "bindung_prozent": 73.6,
+    "bindung_prozent": 72.8,
     "abos": 0
    },
    "facebook": {
@@ -726,7 +726,7 @@
     "aufrufe": 78,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": 40.5,
+    "bindung_prozent": 39.5,
     "abos": 0
    },
    "facebook": {
@@ -757,7 +757,7 @@
     "aufrufe": 156,
     "likes": 1,
     "kommentare": 0,
-    "bindung_prozent": 56.1,
+    "bindung_prozent": 60.1,
     "abos": 0
    },
    "facebook": {
@@ -819,7 +819,7 @@
     "aufrufe": 348,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": 0,
+    "bindung_prozent": 69.5,
     "abos": 0
    },
    "facebook": {
@@ -850,8 +850,8 @@
     "aufrufe": 336,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": null,
-    "abos": null
+    "bindung_prozent": 57.4,
+    "abos": 0
    },
    "facebook": {
     "aufrufe": 193,
@@ -881,8 +881,8 @@
     "aufrufe": 175,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": null,
-    "abos": null
+    "bindung_prozent": 35.3,
+    "abos": 0
    },
    "facebook": {
     "aufrufe": 212,
@@ -912,8 +912,8 @@
     "aufrufe": 161,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": null,
-    "abos": null
+    "bindung_prozent": 48.8,
+    "abos": 0
    },
    "facebook": {
     "aufrufe": 218,
@@ -943,11 +943,11 @@
     "aufrufe": 1004,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": null,
-    "abos": null
+    "bindung_prozent": 73.6,
+    "abos": 0
    },
    "facebook": {
-    "aufrufe": 5607,
+    "aufrufe": 5610,
     "follower": 3
    },
    "format": "Liste kurz (021-Muster)",
@@ -1064,14 +1064,14 @@
     "instagram": "https://www.instagram.com/reel/Dgp-KN-MdlV/"
    },
    "youtube": {
-    "aufrufe": 37,
+    "aufrufe": 41,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 205,
+    "aufrufe": 208,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
@@ -1095,14 +1095,14 @@
     "instagram": "https://www.instagram.com/reel/DgqUkCdhOJP/"
    },
    "youtube": {
-    "aufrufe": 52,
+    "aufrufe": 51,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 213,
+    "aufrufe": 215,
     "follower": 0
    },
    "format": "Teilen-Challenge",
@@ -1126,25 +1126,25 @@
     "instagram": "https://www.instagram.com/reel/DgreDSfhsE9/"
    },
    "youtube": {
-    "aufrufe": 9,
+    "aufrufe": 11,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 219,
+    "aufrufe": 221,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 16,
-    "reichweite": 16,
+    "aufrufe": 38,
+    "reichweite": 37,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 3.2
+    "wiedergabe_s": 4.2
    }
   },
   {
@@ -1169,13 +1169,13 @@
    },
    "format": "Teilen-Challenge",
    "instagram": {
-    "aufrufe": 48,
-    "reichweite": 39,
+    "aufrufe": 118,
+    "reichweite": 104,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 9.1
+    "wiedergabe_s": 9.6
    }
   },
   {
@@ -1188,25 +1188,87 @@
     "instagram": "https://www.instagram.com/reel/Dgr-kfOCm7h/"
    },
    "youtube": {
-    "aufrufe": 16,
+    "aufrufe": 18,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 235,
+    "aufrufe": 259,
     "follower": 0
    },
    "format": "Liste (021-Muster)",
    "instagram": {
-    "aufrufe": 60,
-    "reichweite": 54,
+    "aufrufe": 62,
+    "reichweite": 56,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 4.1
+    "wiedergabe_s": 4.0
+   }
+  },
+  {
+   "id": "054_sketch_neu_hose",
+   "titel": "Dieses 1 Wort macht jede Engländerin sprachlos",
+   "datum": "2026-12-08",
+   "links": {
+    "youtube": "https://youtube.com/shorts/azjv6tTiyTA",
+    "facebook": "https://www.facebook.com/reel/1954882112164404",
+    "instagram": "https://www.instagram.com/reel/Dgse1I7Tx5X/"
+   },
+   "youtube": {
+    "aufrufe": 21,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 0,
+    "follower": 0
+   },
+   "format": "Sketch neu",
+   "instagram": {
+    "aufrufe": 136,
+    "reichweite": 124,
+    "likes": 1,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 6.0
+   }
+  },
+  {
+   "id": "055_raetsel_serie_4_full",
+   "titel": "Teil 4: 1 Satz, der nicht «betrunken» heisst",
+   "datum": "2026-12-08",
+   "links": {
+    "youtube": "https://youtube.com/shorts/azP0jEcelmQ",
+    "facebook": "https://www.facebook.com/reel/1090549530671556",
+    "instagram": "https://www.instagram.com/reel/DgsplXWJw6p/"
+   },
+   "youtube": {
+    "aufrufe": 178,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 212,
+    "follower": 0
+   },
+   "format": "Rätsel-Serie",
+   "instagram": {
+    "aufrufe": 120,
+    "reichweite": 105,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 5.7
    }
   }
  ],
@@ -1404,22 +1466,12 @@
   {
    "id": "054_sketch_neu_hose",
    "zeit": "2026-12-08T17:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "055_raetsel_serie_4_full",
    "zeit": "2026-12-08T19:00",
-   "fertig": false
-  },
-  {
-   "id": "056_kurz_pony_happyend",
-   "zeit": "2026-12-09T07:00",
-   "fertig": false
-  },
-  {
-   "id": "057_schick_es_weiter_weihnachtsmarkt",
-   "zeit": "2026-12-09T10:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "058_7fehler_tag3_tell",
@@ -1435,16 +1487,26 @@
    "id": "060_raetsel_serie_5_broke",
    "zeit": "2026-12-09T19:00",
    "fertig": false
+  },
+  {
+   "id": "061_kurz_pony_happyend",
+   "zeit": "2026-12-09T07:00",
+   "fertig": false
+  },
+  {
+   "id": "062_schick_es_weiter_weihnachtsmarkt",
+   "zeit": "2026-12-09T10:00",
+   "fertig": false
   }
  ],
  "todos": [
-  "Meta-Schlüssel erneuern bis 27.02.2027 (noch 81 Tage)",
+  "Meta-Schlüssel erneuern bis 27.02.2027 (noch 80 Tage)",
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 5493,
-  "facebook": 9844,
-  "instagram": 3871
+  "youtube": 5699,
+  "facebook": 10090,
+  "instagram": 4221
  },
  "follower": {
   "instagram": 1,
@@ -1478,34 +1540,45 @@
   },
   {
    "datum": "2026-12-08",
+   "instagram": "1",
+   "youtube": "1",
+   "facebook": "7"
+  },
+  {
+   "datum": "2026-12-09",
    "instagram": 1,
    "youtube": 1,
    "facebook": 7
   }
  ],
  "kennzahlen": {
-  "likes": 15,
+  "likes": 16,
   "kommentare": 0,
   "gespeichert": 1,
   "geteilt": 0,
   "ig_wiedergabe_s": 5.7,
-  "yt_bindung": 52.0
+  "yt_bindung": 53.0
  },
  "formate": [
   {
    "format": "Liste kurz (021-Muster)",
    "videos": 9,
-   "schnitt": 1108
+   "schnitt": 1112
+  },
+  {
+   "format": "Rätsel-Serie",
+   "videos": 1,
+   "schnitt": 510
   },
   {
    "format": "Teilen-Challenge",
    "videos": 9,
-   "schnitt": 440
+   "schnitt": 447
   },
   {
    "format": "Liste (021-Muster)",
    "videos": 5,
-   "schnitt": 434
+   "schnitt": 440
   },
   {
    "format": "Büro-Liste (021-Muster)",
@@ -1551,6 +1624,11 @@
    "format": "Stil B: Fakten-Liste, ohne Figuren",
    "videos": 2,
    "schnitt": 164
+  },
+  {
+   "format": "Sketch neu",
+   "videos": 1,
+   "schnitt": 157
   },
   {
    "format": "Kontrolle: Dialog + Fehler + Lösung",
@@ -1648,9 +1726,15 @@
   },
   {
    "datum": "2026-12-08",
-   "youtube": 5493,
-   "facebook": 9844,
-   "instagram": 3871
+   "youtube": 5578,
+   "facebook": 10087,
+   "instagram": 4169
+  },
+  {
+   "datum": "2026-12-09",
+   "youtube": 5699,
+   "facebook": 10090,
+   "instagram": 4221
   }
  ]
 }
