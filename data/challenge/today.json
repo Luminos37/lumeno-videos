@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "updatedAt": "2026-12-09T20:43:35Z",
+ "updatedAt": "2026-12-09T21:11:29Z",
  "trades": [
   {
    "s": "B0",
@@ -13,8 +13,8 @@
    "t1": 1796843100,
    "why": "Ziel",
    "gross": 9.293,
-   "fees": 2.704,
-   "pnl": 6.589,
+   "fees": 2.702,
+   "pnl": 6.59,
    "v": 1,
    "name": "Zufall (Kontrollgruppe)",
    "refl": {
@@ -31,22 +31,21 @@
    "d": "2026-12-09",
    "side": "Long",
    "in": 352.14,
-   "out": 350.5,
+   "out": 352.4,
    "t0": 1796826900,
-   "t1": 1796849013,
-   "why": "offen",
-   "gross": -3.333,
+   "t1": 1796849700,
+   "why": "Schluss",
+   "gross": 0.528,
    "fees": 2.423,
-   "pnl": -5.756,
-   "open": true,
+   "pnl": -1.895,
    "v": 1,
    "name": "Kaufen und bis Schluss halten",
    "refl": {
     "mfe": 0.63,
     "mae": -2.44,
-    "mins": 368,
-    "text": "Noch offen seit 368 Min. (bisher bestes +0.6R, schlechtestes -2.4R).",
-    "lesson": ""
+    "mins": 380,
+    "text": "Bis Börsenschluss gehalten (380 Min.), bestes Zwischenergebnis +0.6R, schlechtestes -2.4R. Die Gebühren (2.42 CHF) waren grösser als die Kursbewegung (+0.53 CHF).",
+    "lesson": "Weder Stop noch Ziel – das Ziel war evtl. zu weit weg."
    }
   },
   {
@@ -216,22 +215,21 @@
    "d": "2026-12-09",
    "side": "Long",
    "in": 1484.69,
-   "out": 1488.13,
+   "out": 1503.09,
    "t0": 1796848200,
-   "t1": 1796848800,
-   "why": "offen",
-   "gross": 0.319,
-   "fees": 0.413,
-   "pnl": -0.094,
-   "open": true,
+   "t1": 1796849700,
+   "why": "Schluss",
+   "gross": 1.704,
+   "fees": 0.415,
+   "pnl": 1.289,
    "v": 2,
    "name": "Schluss-Momentum (Gao et al.)",
    "refl": {
-    "mfe": 0.22,
+    "mfe": 1.1,
     "mae": -0.22,
-    "mins": 10,
-    "text": "Noch offen seit 10 Min. (bisher bestes +0.2R, schlechtestes -0.2R).",
-    "lesson": ""
+    "mins": 25,
+    "text": "Bis Börsenschluss gehalten (25 Min.), bestes Zwischenergebnis +1.1R, schlechtestes -0.2R.",
+    "lesson": "Weder Stop noch Ziel – das Ziel war evtl. zu weit weg."
    }
   },
   {
