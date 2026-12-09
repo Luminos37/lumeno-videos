@@ -558,7 +558,7 @@ S.addEventListener('click',end);
 S.insertAdjacentHTML('beforeend','<div class="sp-big" id="sp-big">'+LOGO+'<div class="sp-shine"><i></i></div></div>');
 const big=document.getElementById('sp-big');
 /* erst prüfen, ob eine neue App-Version da ist: dann bleibt es schwarz, bis neu geladen ist (keine alte Animation) */
-const APP_VERSION="202612091127";
+const APP_VERSION="202612091132";
 new Promise(res=>{const t=setTimeout(()=>res(true),900);
  fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();clearTimeout(t);res(!(v&&v!==APP_VERSION&&!location.search.includes('v='+v)))}).catch(()=>{clearTimeout(t);res(true)})
 }).then(ok=>{if(ok&&!done)start()});
@@ -873,7 +873,7 @@ setTimeout(end,6000);
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612091127";
+const APP_VERSION="202612091132";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -1831,14 +1831,33 @@ function roomTags(){const box=$('city-lb');if(!box)return;const L=OFF[ROOM]||[],
  const nm=(th==='shop'?'Garage':th==='hemp'?'Hanflager':'Büro')+(MODE==='room3d'?' 3D':'');
  box.innerHTML=`<button class="city-exit">← Stadt</button><div class="city-rt" style="--n:${d.neon}">${esc(d.name)} · ${nm} · ${L.length+cr.length} arbeiten</div>`+
   (MODE==='room3d'?[]:L).map((a,i)=>{const[hx,hy]=rz(...(a.hx!=null?[a.hx,a.hy]:holoPos(L.length,i)));return `<button class="city-holo${selA===a?' on':''}" data-k="${a.k}" style="left:${(hx/W*100).toFixed(1)}%;top:${(hy/H*100).toFixed(1)}%" aria-label="Bericht ${esc(a.n)}"></button>`}).join('')}
+/* Letzte Info für jeden Agenten (auch Automatiken, Unter-Agenten und Mitarbeiter) */
+const EXD={},EXB={},TRR='https://raw.githubusercontent.com/Luminos37/lumeno-videos/trading/data/';
+function exGet(k,u){if(EXD[k]!==undefined||EXB[k])return EXD[k];EXB[k]=1;fetch(u+(u.includes('?')?'&':'?')+'t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null).then(v=>{EXD[k]=v;EXB[k]=0;if(selA)roomInfo()});return undefined}
+const fdt=v=>{if(!v)return'';const m=/^(\d\d\.\d\d\.)\d{4} (\d\d:\d\d)/.exec(v);if(m)return m[1]+', '+m[2];const d=new Date(v);if(isNaN(d))return String(v);return d.toLocaleString('de-CH',{timeZone:'Europe/Zurich',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})};
+function lastVid(){const V=((DATA.status||{}).videos||[]).slice().sort((a,b)=>String(a.datum).localeCompare(String(b.datum)));return V[V.length-1]}
+function lastInfo(a){const k=a.k,src=a.src?agent(a.src):null,id=ROOM;
+ if(a.worker){const m=id==='kontrolle'?AGD&&AGD.kontrolle:agent(id);return m?{t:m.letzter,x:'Arbeitet für den '+(m.name||'Agenten')+'. Letzter Bericht: '+(m.text||'noch keiner')}:null}
+ if(k==='bericht'||k==='upload'){const v=lastVid();if(!v)return{x:'Noch keine Daten.'};const y=(v.youtube||{}).aufrufe,i=(v.instagram||{}).aufrufe,f=(v.facebook||{}).aufrufe;
+  let x=`Letztes Video: «${v.titel||v.id}» (${v.format||'–'}, ${v.datum||'–'}) · YT ${y??'–'} · IG ${i??'–'} · FB ${f??'–'} Aufrufe.`;
+  if(k==='upload'){const now=Date.now(),n=((DATA.status||{}).zeitplan||[]).filter(z=>z.zeit&&new Date(z.zeit).getTime()>now).sort((a,b)=>a.zeit.localeCompare(b.zeit))[0];if(n)x+=` Nächster Upload: ${n.id} um ${fdt(n.zeit)}.`}
+  return{t:(DATA.status||{}).stand,x}}
+ if(k==='woche'){const r=exGet('rep',TRR+'reports.json');if(r===undefined)return{x:'Lade …'};const w=(r||[])[r?r.length-1:0];return w?{t:w.time,x:`${w.week}: ${(w.text||'').replace(/\s+/g,' ').slice(0,260)}…`}:{x:'Noch kein Wochenbericht.'}}
+ if(k==='kurse'){const r=exGet('pr',TRR+'prices.json');if(r===undefined)return{x:'Lade …'};if(!r)return{x:'Keine Daten.'};const m=Object.keys(r.markets||{});return{t:r.updatedAt,x:`Kurse aktualisiert für ${m.length} Märkte (${m.join(', ')}). Börse: ${r.session==='open'?'offen':'geschlossen'}.${(r.errors||[]).length?' ⚠️ '+r.errors.length+' Fehler beim Abholen.':' Keine Fehler.'}`}}
+ if(k==='labor'){const r=exGet('lab',TRR+'lab/results.json');if(r===undefined)return{x:'Lade …'};if(!r)return{x:'Keine Daten.'};const S=r.strategies||[],top=(r.ranking||[]).slice(0,3).map(i=>S.find(s=>s.id===i)).filter(Boolean);
+  return{t:r.updatedAt,x:'Top 3 nach Gebühren: '+top.map(s=>`${s.name} (Treffer ${s.backtest?s.backtest.win:'–'} %, PF ${s.backtest?s.backtest.pf:'–'})`).join(' · ')+'.'}}
+ if((a.typ||'').startsWith('Unter')&&!a.tm&&src)return{t:src.letzter,x:'Team-Bericht (beim Chef): '+(src.text||'noch keiner')};
+ return null}
+function liBox(a){const li=lastInfo(a);return li?`<div class="city-rep"><b>📋 Letzte Info${li.t?' · '+esc(fdt(li.t)):''}</b><div>${esc(li.x)}</div></div>`:''}
 function agentCard(a){const d=ALL.find(x=>x.id===ROOM),src=a.src?agent(a.src):null,s=a.src?status(a.src):null,r=running(a);
  const sub=(a.typ||'').startsWith('Unter'),dm=`<canvas class="city-dummy" width="180" height="230" aria-label="Agent ${esc(a.n)} dreht sich"></canvas>`;
  if(a.worker){const c=a.c;return `<div class="city-hd"><span>${a.ic}</span><div><b>${esc(a.n)}</b><small>${esc(a.typ)}</small></div><button class="city-back" data-room="1">Raum</button></div>
-  <div class="city-dw">${dm}<div><div class="city-now">🟢 Jetzt: <b id="city-doing">${esc(a.auf)}</b></div><div class="city-trs">${bar('Fleiss',c.f)}${bar('Tempo',c.t)}${bar('Genauigkeit',c.g)}</div><div class="city-tx">🧠 ${esc(c.ch)}<br>💬 ${esc(c.sp)}</div></div></div>`}
+  <div class="city-dw">${dm}<div><div class="city-now">🟢 Jetzt: <b id="city-doing">${esc(a.auf)}</b></div><div class="city-trs">${bar('Fleiss',c.f)}${bar('Tempo',c.t)}${bar('Genauigkeit',c.g)}</div><div class="city-tx">🧠 ${esc(c.ch)}<br>💬 ${esc(c.sp)}</div></div></div>${liBox(a)}`}
  return `<div class="city-hd"><span>${a.ic}</span><div><b>${esc(a.n)}</b><small>${esc(a.typ)}</small></div>${s&&!sub?`<em style="--c:${ST[s][1]}">${s==='ok'?'OK':ST[s][0]}</em>`:''}<button class="city-back" data-room="1">Raum</button></div>
  <div class="city-dw">${dm}<div><div class="city-now">${r?'🟢':'🟡'} Jetzt: <b id="city-doing">${esc(actText(a))}</b></div>
  <div class="city-tx">🗓️ ${esc(a.zeit)}<br>🛠️ ${esc(a.auf)}</div></div></div>
  ${src&&!sub?`<div class="city-rep"><b>📋 Letzter Bericht${src.letzter?' · '+esc(src.letzter):''}</b><div>${esc(src.text||'Noch kein Bericht.')}</div>${(src.naechste||[]).length?`<ul>${src.naechste.slice(0,3).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${src.pruefung?`<div class="city-pr">🛡️ ${esc(src.pruefung)}</div>`:''}</div><div class="city-ft"><span>${src.letzter?'Letzter Lauf: '+esc(src.letzter):'Noch kein Lauf'}</span><a href="${d.seite}">Zum Bereich →</a></div>`:''}
+ ${(!src||sub)&&!a.tm?liBox(a):''}
  ${sub&&a.tm?(()=>{const t=((DATA.team||{}).agenten||{})[a.tm]||{},ts=ST[t.status]?t.status:'neu';return `<div class="city-rep"><b>📋 Letzter Einsatz${t.letzter?' · '+esc(t.letzter):''} <em style="--c:${ST[ts][1]}">${ts==='ok'?'OK':ST[ts][0]}</em></b><div>${esc(t.text||'Noch kein Einsatz.')}</div></div>`})():''}
  ${sub?`<div class="city-tx" style="color:#a9a9b0">${esc(a.tx||'👥 Teil des Analyse-Teams: Die 3 Unter-Agenten diskutieren am runden Tisch. Danach entscheidet der Lumeno-Chef. Der Bericht steht beim Lumeno-Chef.')}</div>`:''}`}
 function roomInfo(){const el=$('city-info');if(!el)return;if(selA){el.innerHTML=agentCard(selA);return}
