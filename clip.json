@@ -1,6 +1,6 @@
 {
   "stand": "09.12.2026",
-  "schritt": 2,
+  "schritt": 7,
   "einrichtung": [
     "E-Mail und Name festlegen",
     "YouTube-Kanal (zweiter Kanal)",
@@ -16,72 +16,138 @@
   },
   "ablauf": [
     [
-      "Morgens",
-      "Claude schickt den fertigen Clip zur Freigabe"
+      "10:23",
+      "Clipping-Agent: Scout, Clip-Finder, Analyse"
     ],
     [
-      "Bis 18:00",
-      "Du antwortest «OK» oder «Nein»"
+      "16:30",
+      "Clip wird geschnitten + Regel-Wächter, dann Mail an dich"
+    ],
+    [
+      "Bis 18:30",
+      "Du antwortest in der Mail «ok» oder «skip»"
     ],
     [
       "18:30",
-      "Upload auf YouTube, Instagram, Facebook"
+      "Upload auf YouTube Shorts, Link per Mail"
     ],
     [
       "Bis 19:00",
-      "Links bei Content Rewards einreichen (30-Min-Regel)"
+      "Bei Content Rewards einreichen (30-Min-Regel), «eingereicht» antworten"
+    ],
+    [
+      "Stündlich",
+      "Aufrufe + CHF werden nachgeführt"
     ]
   ],
   "entscheide": [
     [
-      "Kanalname",
-      "ClipVault (Ersatz: ClipVault.HQ)"
+      "Kanal",
+      "ClipVault Clips (@clipvaultch)"
     ],
     [
-      "Quelle",
-      "nur bezahlte Kampagnen (Content Rewards)"
+      "Kampagne",
+      "Marlon x Natural Diamonds ($2/1000, ab 10'000 Aufrufen)"
     ],
     [
-      "Kampagnen",
-      "Claude wählt immer automatisch: Satz × Restbudget + schnellster Erfolg"
-    ],
-    [
-      "Start",
-      "Lacy (Streamer), Ersatz: Samsung Galaxy"
-    ],
-    [
-      "Plattformen",
-      "YouTube Shorts, Instagram Reels, Facebook Reels"
+      "Plattform",
+      "YouTube Shorts (Kampagne erlaubt nur YouTube)"
     ],
     [
       "Menge",
-      "1 Clip pro Tag"
-    ],
-    [
-      "Uhrzeit",
-      "18:30"
+      "1 Clip pro Tag, 18:30"
     ],
     [
       "Freigabe",
-      "jeder Clip mit OK"
+      "jeder Clip per Mail mit «ok»"
     ],
     [
       "Stil",
-      "nach Kampagnen-Vorgabe"
+      "Hochformat, englische Untertitel, Hook oben"
     ],
     [
       "Repo",
-      "Luminos37/clip-pipeline (getrennt von Lumeno)"
+      "Luminos37/clipvault (privat)"
+    ],
+    [
+      "Instagram/FB",
+      "später"
     ]
   ],
   "naechste": [
-    "YouTube-Kanal «ClipVault» am Handy erstellen und mit Handynummer bestätigen, dann «YouTube fertig» schreiben",
-    "Instagram «ClipVault» (Business) + Facebook-Seite erstellen",
-    "Content Rewards: Konto, Konten verbinden, Auszahlung",
-    "Claude «Konten fertig» schreiben: Lacy-Kampagne beitreten, Pipeline bauen"
+    "Heute: Mail «Freigabe: How natural diamonds changed Botswana» mit «ok» beantworten",
+    "18:30: Link kommt per Mail – innert 30 Min. bei Content Rewards einreichen",
+    "Danach in der Mail «eingereicht» antworten"
   ],
   "links": {
     "anleitung": "https://claude.ai/artifact/Dg4ov6HkhV3tJD4QSEDzrm",
     "rewards": "https://contentrewards.com"
-  }
+  },
+  "clips": [],
+  "zahlen_hinweis": "CHF = geschätzt (ab 10'000 Aufrufen, $2/1000, max. $300 pro Clip), Auszahlung erst nach Prüfung",
+  "team": [
+    {
+      "id": "scout",
+      "name": "Kampagnen-Scout",
+      "icon": "🔭",
+      "art": "Claude",
+      "zeit": "10:23",
+      "status": "neu",
+      "text": "Startet morgen 10:23. Aktuell: Marlon ($2/1000, kaum Konkurrenz)."
+    },
+    {
+      "id": "finder",
+      "name": "Clip-Finder",
+      "icon": "🎞️",
+      "art": "Claude",
+      "zeit": "10:23",
+      "status": "ok",
+      "text": "7 erlaubte Diamanten-Stellen aus dem Transkript gesetzt."
+    },
+    {
+      "id": "analyse",
+      "name": "Analyse",
+      "icon": "📊",
+      "art": "Claude",
+      "zeit": "10:23",
+      "status": "neu",
+      "text": "Wartet auf die ersten 3 geposteten Clips."
+    },
+    {
+      "id": "schneider",
+      "name": "Clip-Schneider",
+      "icon": "🎬",
+      "art": "GitHub",
+      "zeit": "16:30",
+      "status": "ok",
+      "text": "Testlauf ok: Clip 1 (26 s) geschnitten, Freigabe-Mail verschickt."
+    },
+    {
+      "id": "regeln",
+      "name": "Regel-Wächter",
+      "icon": "🛡️",
+      "art": "GitHub",
+      "zeit": "16:30",
+      "status": "neu",
+      "text": "Prüft ab heute 16:30 jeden Clip vor der Mail."
+    },
+    {
+      "id": "poster",
+      "name": "Poster + Einreich-Wächter",
+      "icon": "🚀",
+      "art": "GitHub",
+      "zeit": "18:30",
+      "status": "neu",
+      "text": "Erster Upload heute 18:30 nach deinem «ok»."
+    },
+    {
+      "id": "zahlen",
+      "name": "Clipping-Zahlen",
+      "icon": "📡",
+      "art": "GitHub",
+      "zeit": "stündlich",
+      "status": "neu",
+      "text": "Startet mit dem ersten Clip. Stündlich in die App erst mit Schlüssel THRONN_TOKEN, sonst 1× täglich."
+    }
+  ]
 }

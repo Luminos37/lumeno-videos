@@ -558,7 +558,7 @@ S.addEventListener('click',end);
 S.insertAdjacentHTML('beforeend','<div class="sp-big" id="sp-big">'+LOGO+'<div class="sp-shine"><i></i></div></div>');
 const big=document.getElementById('sp-big');
 /* erst prüfen, ob eine neue App-Version da ist: dann bleibt es schwarz, bis neu geladen ist (keine alte Animation) */
-const APP_VERSION="202612091148";
+const APP_VERSION="202612091152";
 new Promise(res=>{const t=setTimeout(()=>res(true),900);
  fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();clearTimeout(t);res(!(v&&v!==APP_VERSION&&!location.search.includes('v='+v)))}).catch(()=>{clearTimeout(t);res(true)})
 }).then(ok=>{if(ok&&!done)start()});
@@ -797,13 +797,18 @@ setTimeout(end,6000);
       <div><b id="cl-vw">–</b><span>👀 Aufrufe</span></div>
       <div><b id="cl-chf">–</b><span>💰 CHF verdient</span></div>
     </div>
+    <div class="vm" id="cl-hint" style="margin:-4px 0 10px"></div>
+    <div class="ag-card tt-card" id="cl-team"></div>
+    <section><h2>Letzte Clips</h2><div id="cl-clips"></div></section>
+    <section><h2>Nächste Schritte</h2><ul id="cl-next"></ul></section>
     <a class="chat" id="cl-open" href="https://claude.ai/artifact/Dg4ov6HkhV3tJD4QSEDzrm">📄 Anleitung öffnen</a>
     <section><h2>Einrichtung</h2><div class="nv-bar"><i id="cl-bar"></i></div><div id="cl-steps"></div></section>
-    <section><h2>Nächste Schritte</h2><ul id="cl-next"></ul></section>
     <section><h2>Tagesablauf</h2><div id="cl-ablauf"></div></section>
     <section><h2>Entscheide</h2><div id="cl-ent"></div></section>
     <section><h2>Links</h2>
       <a class="lnk" id="cl-rw" href="https://contentrewards.com">💸 Content Rewards (Einreichen &amp; Auszahlung)</a>
+      <a class="lnk" href="https://github.com/Luminos37/clipvault/issues">✅ Freigaben (GitHub)</a>
+      <a class="lnk" href="https://www.youtube.com/@clipvaultch/shorts">▶️ ClipVault Clips auf YouTube</a>
     </section>
     <div class="vm" id="cl-stand" style="margin-top:14px"></div>
   </div>
@@ -873,7 +878,7 @@ setTimeout(end,6000);
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612091148";
+const APP_VERSION="202612091152";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -952,13 +957,19 @@ let CL=null;
 window.clLoad=function(){if(CL){clRender();return}fetch('clip.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{if(!d){$('cl-stand').textContent='Clipping-Daten konnten nicht geladen werden.';return}CL=d;clRender()}).catch(()=>{$('cl-stand').textContent='Clipping-Daten konnten nicht geladen werden.'})};
 function clRender(){const d=CL,st=d.schritt||1,E=d.einrichtung||[],z=d.zahlen||{},fertig=st>E.length;
   $('cl-cl').textContent=n(z.clips);$('cl-vw').textContent=n(z.aufrufe);$('cl-chf').textContent=z.chf==null?'–':Number(z.chf).toLocaleString('de-CH',{minimumFractionDigits:0,maximumFractionDigits:2});
+  $('cl-steps').closest('section').style.display=fertig?'none':'';$('cl-open').style.display=fertig?'none':'';
   $('cl-bar').style.width=Math.round(Math.min(1,(st-1)/Math.max(1,E.length))*100)+'%';
   $('cl-steps').innerHTML=E.map((t,i)=>{const k=i+1<st?'ok':i+1===st?'on':'wait';return `<div class="nv-ph ${k}"><b>${k==='ok'?'✓':i+1}</b><span>${esc(t)}${k==='on'?' · jetzt dran':''}</span></div>`}).join('');
   $('cl-next').innerHTML=(d.naechste||[]).map(t=>`<li>${esc(t)}</li>`).join('');
   const row=e=>`<div class="row"><span style="flex:none;width:6.2em">${esc(e[0])}</span><b style="text-align:right">${esc(e[1])}</b></div>`;
   $('cl-ablauf').innerHTML=(d.ablauf||[]).map(row).join('');$('cl-ent').innerHTML=(d.entscheide||[]).map(row).join('');
   const L=d.links||{};if(safe(L.anleitung))$('cl-open').href=L.anleitung;if(safe(L.rewards))$('cl-rw').href=L.rewards;
-  $('cl-stand').textContent='Stand: '+(d.stand||'–');if(!$('p-clip').hidden)$('stand').textContent='Stand '+(d.stand||'–')+' · Einrichtung Clipping';
+  const T=d.team||[];$('cl-team').hidden=!T.length;if(T.length)$('cl-team').innerHTML=`<div class="ag-hd"><span class="ag-ic">👥</span><div class="ag-nm"><b>Clipping-Team · ${T.length} Unter-Agenten</b><small>Ziel: Clips über 10'000 Aufrufe (dann zahlt die Kampagne)</small></div></div>
+  <div class="tt-l">${T.map(t=>{const st=AG_ST[t.status]||AG_ST.neu;return `<div class="tt-r ag-${st[1]}"><span class="tt-ic">${esc(t.icon||'🤖')}</span><div><b>${esc(t.name)}</b> <small>${esc(t.art||'')}${t.zeit?' · '+esc(t.zeit):''}</small><div class="tt-t">${esc(t.text||'Noch kein Einsatz.')}</div></div><span class="ag-st"><i></i>${st[0]}</span></div>`}).join('')}</div>
+  <div class="ag-ft"><span>Claude-Agenten 1× täglich, GitHub-Automatik ohne Nutzungslimit.</span><a href="#seite-stadt">Agentenstadt →</a></div>`;
+  const C=d.clips||[];$('cl-clips').innerHTML=C.length?C.slice(0,10).map(c=>`<div class="row"><span style="flex:1;min-width:0">${safe(c.url)?`<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.titel||c.clip)}</a>`:esc(c.titel||c.clip)}<small style="display:block;opacity:.65">${esc(c.datum||'')}${c.mvr?' · ✅ über 10\'000':' · noch '+n(Math.max(0,10000-(c.aufrufe||0)))+' bis 10\'000'}</small></span><b style="text-align:right">${n(c.aufrufe||0)} 👀${c.chf?'<small style="display:block">'+Number(c.chf).toFixed(2)+' CHF</small>':''}</b></div>`).join(''):'<div class="vm">Noch keine Clips gepostet. Der erste kommt nach deinem «ok» um 18:30.</div>';
+  $('cl-hint').textContent=d.zahlen_hinweis||'';
+  $('cl-stand').textContent='Stand: '+(d.stand||'–')+(d.zahlen_stand?' · Zahlen '+d.zahlen_stand:'');if(!$('p-clip').hidden)$('stand').textContent='Stand '+(d.stand||'–')+(fertig?' · Clipping':' · Einrichtung Clipping');
   $('st-cl').textContent=fertig?'Läuft · '+n(z.clips)+' Clips · '+n(z.chf)+' CHF':'Einrichtung · Schritt '+st+' von '+E.length}
 /* ===== Dropshipping ===== */
 let DS=null;
@@ -1660,7 +1671,14 @@ const OFF={
    ['verlust','Verlust-Analyst','🩺','Sucht Muster in den Verlust-Trades (Uhrzeit, Markt, Strategie, News) und schlägt Filter vor.',[4.7,4.7]],
    ['erfinder','Strategie-Erfinder','🧬','Baut pro Woche bis zu 2 neue Strategie-Varianten und testet sie gegen «Zufall» inkl. Gebühren.',[3.7,6.1]]].map(([k,n,ic,auf,pos])=>({k,n,ic,tm:k,typ:'Unter-Agent · Wochen-Team',days:[6],w:[[hm(9,12),hm(9,45)]],zeit:'Sa 09:12 (im Wochenbericht)',auf,pos,desk:'desk',tx:'👥 Teil des Wochen-Teams: arbeitet samstags für den Wochenbericht. Neue Strategien entscheidest du per Multiple-Choice.'}))],
  nova:[{k:'nova',n:'Nova-Agent',ic:'🤖',typ:'Claude-Agent',src:'nova',w:[[hm(8,37),hm(8,50)]],zeit:'täglich 08:37',auf:'Prüft den Stand von Nova und bereitet den nächsten Schritt so vor, dass du ihn ohne Nachdenken machen kannst.',pos:[4.2,2.8],desk:'boss'}],
- clip:[{k:'clip',n:'Clipping-Agent',ic:'✂️',typ:'Claude-Agent',src:'clip',w:[[hm(10,23),hm(10,35)]],zeit:'täglich 10:23',auf:'Sucht die besten Clipping-Kampagnen und bereitet den nächsten Einrichtungsschritt vor.',pos:[4.2,2.8],desk:'boss'}],
+ clip:[{k:'clip',n:'Clipping-Agent',ic:'✂️',typ:'Claude-Agent',src:'clip',w:[[hm(10,23),hm(10,45)]],zeit:'täglich 10:23',auf:'Leitet das Clipping-Team, trägt die Ergebnisse von Scout, Clip-Finder und Analyse ein und meldet sich nur, wenn du entscheiden musst.',pos:[4.2,1.8],desk:'boss'},
+  ...[['scout','Kampagnen-Scout','🔭','Sucht täglich bessere Content-Rewards-Kampagnen (Satz pro 1000, Restbudget, wenig Clipper) und vergleicht sie mit Marlon.',[1.2,2.8]],
+   ['finder','Clip-Finder','🎞️','Sucht im Transkript neue erlaubte Diamanten-Stellen, sobald weniger als 3 Clips übrig sind.',[3,2.8]],
+   ['analyse','Analyse','📊','Vergleicht Hook, Länge und Abschnitt mit den Aufrufen und schlägt Verbesserungen vor.',[2.1,4.2]]].map(([k,n,ic,auf,pos])=>({k,n,ic,typ:'Unter-Agent · Clipping-Team',src:'clip',w:[[hm(10,23),hm(10,45)]],zeit:'täglich 10:23 (im Clipping-Lauf)',auf,pos,desk:'round'})),
+  {k:'schneider',n:'Clip-Schneider',ic:'🎬',typ:'GitHub-Automatik',w:[[hm(16,30),hm(16,45)]],zeit:'täglich 16:30',auf:'Lädt das Marlon-Material, schneidet den Clip im Hochformat mit englischen Untertiteln und schickt dir die Freigabe-Mail.',pos:[7.1,2.6],desk:'desk',robot:1},
+  {k:'regeln',n:'Regel-Wächter',ic:'🛡️',typ:'GitHub-Automatik',w:[[hm(16,40),hm(16,45)]],zeit:'täglich 16:30 (vor der Mail)',auf:'Prüft #Marlon, 4–6 Hashtags, Länge und gesperrte Stellen. Bei Fehler wird der Clip gestoppt.',pos:[7.1,4],desk:'desk',robot:1},
+  {k:'poster',n:'Poster + Einreich-Wächter',ic:'🚀',typ:'GitHub-Automatik',w:[[hm(18,30),hm(18,50)]],zeit:'täglich 18:30',auf:'Lädt freigegebene Clips auf YouTube, schickt dir den Link und erinnert nach 15 Min., falls noch nicht eingereicht.',pos:[7.1,5.4],desk:'desk',robot:1},
+  {k:'czahlen',n:'Clipping-Zahlen',ic:'📡',typ:'GitHub-Automatik',w:hourly(7,23,17,3),zeit:'stündlich 07:17–23:17',auf:'Holt die Aufrufe jedes Clips und rechnet die geschätzten CHF aus.',pos:[5.4,5.6],desk:'desk',robot:1}],
  drop:[{k:'drop',n:'Dropshipping-Agent',ic:'📦',typ:'Claude-Agent',src:'drop',w:[[hm(12,52),hm(13,5)]],zeit:'täglich 12:52',auf:'Bereitet die nächsten Schritte für den Shop vor (DE/AT) und sucht Produktideen mit EU-Lager.',pos:[4.2,2.8],desk:'boss'}],
  kontrolle:[{k:'kontrolle',n:'Kontrolle',ic:'🛡️',typ:'Claude-Agent',src:'kontrolle',w:[[hm(21,47),hm(22,0)]],zeit:'täglich 21:47',auf:'Prüft jeden Abend, ob jeder Agent gelaufen ist, startet Ausgefallene einmal neu und meldet Probleme.',pos:[4.2,2.8],desk:'boss'}]};
 const WD=['So','Mo','Di','Mi','Do','Fr','Sa'];
@@ -1897,7 +1915,7 @@ function val(id){const d=DATA;
  if(id==='lumeno'){const s=(d.status||{}).summen;return s?nf((s.youtube||0)+(s.instagram||0)+(s.facebook||0))+' Aufrufe':'…'}
  if(id==='trading'){const a=d.account;if(!a)return'…';const ch=(a.equity-a.startCapital)/a.startCapital*100;return'CHF '+nf(Math.round(a.equity))+(Math.abs(ch)>=.05?` (${ch>0?'+':''}${ch.toFixed(1)} %)`:'')}
  if(id==='nova'){const n=d.nova;return n?'Phase '+n.phase+'/'+(n.phasen||[]).length:'…'}
- if(id==='clip'){const c=d.clip;return c?((c.zahlen||{}).clips?nf(c.zahlen.clips)+' Clips':'Schritt '+c.schritt+'/'+(c.einrichtung||[]).length):'…'}
+ if(id==='clip'){const c=d.clip;if(!c)return'…';const z=c.zahlen||{};return z.clips?nf(z.clips)+' Clips · '+nf(z.aufrufe||0)+' 👀':c.schritt>(c.einrichtung||[]).length?'Erster Clip heute':'Schritt '+c.schritt+'/'+(c.einrichtung||[]).length}
  if(id==='drop'){const c=d.drop;return c?((c.zahlen||{}).bestellungen?nf(c.zahlen.bestellungen)+' Bestellungen':c.phase?'Phase '+c.phase+'/'+(c.phasen||[]).length:'Vorbereitung'):'…'}
  if(id==='kontrolle'){const L=AGD?AGD.agenten||[]:[];return L.length?L.filter(a=>a.status==='ok').length+'/'+L.length+' Agenten OK':'…'}}
 function signs(){const box=$('city-lb');if(!box)return;

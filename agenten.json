@@ -1,5 +1,5 @@
 {
- "stand": "09.12.2026 10:24",
+ "stand": "09.12.2026 11:51",
  "kontrolle": {
   "id": "kontrolle",
   "name": "Kontrolle",
@@ -87,12 +87,12 @@
    "bereich": "Clipping",
    "zeit": "täglich 10:23",
    "aufgabe": "Begleitet die Einrichtung von ClipVault, sucht die besten Content-Rewards-Kampagnen und führt den Stand nach.",
-   "status": "warnung",
+   "status": "ok",
    "letzter": "09.12.2026 10:24",
-   "text": "Schritt 2 (YouTube-Kanal) seit mind. 06.12. offen. Beste Kampagne bleibt Lacy 30 Day (Pool 25'000 $, IG/TikTok/YT, Satz nicht angegeben); Markt-Median 1.50 $/1000 (YT/IG), FB 1.00 $. Nr. 2 Lacy X (5'000 $, nur X – passt nicht); Coworker 1000 $/1000 wirkt veraltet (Aug.). Samsung nicht gefunden.",
+   "text": "Pipeline läuft: ClipVault Clips mit Marlon-Kampagne, erster Clip wartet auf dein ok. Team: Scout, Clip-Finder, Analyse (10:23) + 4 GitHub-Automatiken.",
    "naechste": [
-    "YouTube-Kanal «ClipVault» erstellen, «YouTube fertig» schreiben",
-    "Instagram + Facebook-Seite erstellen"
+    "Mail «Freigabe» mit ok beantworten",
+    "18:30 Link bei Content Rewards einreichen"
    ],
    "pruefung": "08.12.: Neu eingerichtet (nach 10:23), Trigger aktiv, erster Lauf 09.12. 10:23 – kein Fehler.",
    "geprueft": "08.12.2026 21:48"
