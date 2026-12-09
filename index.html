@@ -496,6 +496,48 @@ body.city-in .city-board,#city-sheet.open~.city-board{display:none}
 @keyframes c3h{0%,80%{opacity:1}100%{opacity:0}}
 body.c3-on #city{visibility:hidden}
 #tr-team .tt-z{font-weight:600}#tr-team .tt-l{display:flex;flex-direction:column;gap:8px;margin:10px 0}#tr-team .tt-r{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid rgba(212,175,55,.18)}#tr-team .tt-r>div{flex:1;min-width:0;font-size:14px;line-height:1.35}#tr-team .tt-r small{opacity:.6;font-size:11px}#tr-team .tt-t{opacity:.85;font-size:13px}#tr-team .tt-ic{font-size:20px;line-height:1.2}#tr-team .ag-st{flex:none;font-size:11px}
+
+/* ===== Desktop-Version (PC, ab 1100 px) ===== */
+.tabs .tg{display:none}.tabs a.t-pc{display:none!important}
+@media(min-width:1100px){
+ .tabs a.t-pc{display:flex!important}
+ body{padding-left:248px}
+ .tabs{position:fixed!important;top:0;bottom:0!important;left:0!important;right:auto!important;width:232px;display:flex!important;flex-direction:column;align-items:stretch;gap:2px;padding:18px 12px 24px!important;border-radius:0!important;border:0!important;border-right:1px solid #2a2a2e!important;background:#0b0b0d!important;overflow-y:auto;box-shadow:none!important;backdrop-filter:none!important;z-index:1100}
+ .tabs a,.tabs a[hidden]{display:flex!important;flex:0 0 auto!important;flex-direction:row!important;justify-content:flex-start!important;gap:12px;min-height:42px!important;padding:0 12px;margin:0!important;font-size:14px!important;border-radius:12px}
+ .tabs a.t-home::after{display:none}.tabs a.t-mob{display:none!important}
+ .tabs a[aria-current=page]::before{left:0;top:10px;bottom:10px;width:3px;height:auto;margin:0}
+ .tabs a:hover{background:#17171a}
+ .tabs .tg{display:block;margin:16px 10px 4px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#6d6d73}
+ .tabs .tg-logo{margin:0 10px 14px;font-size:20px;letter-spacing:.3em;background:linear-gradient(90deg,#a8842a,#f3e2a0,#d4af37);-webkit-background-clip:text;background-clip:text;color:transparent}
+ body.on-start .tabs,body.on-stadt .tabs{display:flex!important}
+ #mbtn{display:none}
+ header{padding-left:32px!important;padding-right:32px!important}
+ main{padding:0 32px 40px!important;max-width:1480px}
+ .page:not(#p-stadt):not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px;align-items:start}
+ .page>*{grid-column:auto}
+ .page>.tot,.page>.ag-slot,.page>.st-city,.page>.rx-hero,.page>.st-hi,.page>.st-grp,.page>.dk,.page>h2,.page>.vm,#p-agenten>*{grid-column:1/-1}
+ #p-trading>section,#p-trading>.stk-h,#p-trading>.stk-g,#p-trading>.stk-d{grid-column:1/-1}
+ #ag-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}
+ #tr-team{grid-column:1/-1}#tr-team .tt-l{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+ /* Start = Dashboard */
+ #p-start.page:not(#p-stadt):not([hidden]){grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+ #p-start>.rx-hero,#p-start>.st-hi{display:none}
+ #p-start>.st-city{grid-column:1/3;grid-row:2/4;min-height:330px;margin:0}
+ #p-start>.st-grp{display:none}
+ #p-start>.st-two{display:contents}
+ #p-start .st-card{margin:0!important}
+ #p-start .st-wide,#p-start .st-big{grid-column:auto}
+ #p-start>.st-mini{align-self:stretch}
+ .dk{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:4px}
+ /* Agentenstadt gross, Menü bleibt sichtbar */
+ #p-stadt:not([hidden]){left:232px!important}
+}
+.dk{display:none}
+.dk a{display:block;padding:16px 18px;border-radius:18px;text-decoration:none;color:#f4f4f5;background:linear-gradient(160deg,#17171a,#0e0e10);border:1px solid rgba(212,175,55,.28);box-shadow:0 14px 30px -20px rgba(212,175,55,.5)}
+.dk a:hover{border-color:rgba(212,175,55,.7)}
+.dk small{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#a9a9b0}
+.dk b{display:block;margin-top:6px;font-size:26px;font-weight:800;letter-spacing:-.02em;background:linear-gradient(90deg,#f3e2a0,#d4af37);-webkit-background-clip:text;background-clip:text;color:transparent}
+.dk span{display:block;margin-top:2px;font-size:13px;color:#a9a9b0}
 </style>
 </head>
 <body>
@@ -516,7 +558,7 @@ S.addEventListener('click',end);
 S.insertAdjacentHTML('beforeend','<div class="sp-big" id="sp-big">'+LOGO+'<div class="sp-shine"><i></i></div></div>');
 const big=document.getElementById('sp-big');
 /* erst prüfen, ob eine neue App-Version da ist: dann bleibt es schwarz, bis neu geladen ist (keine alte Animation) */
-const APP_VERSION="202612090958";
+const APP_VERSION="202612091127";
 new Promise(res=>{const t=setTimeout(()=>res(true),900);
  fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();clearTimeout(t);res(!(v&&v!==APP_VERSION&&!location.search.includes('v='+v)))}).catch(()=>{clearTimeout(t);res(true)})
 }).then(ok=>{if(ok&&!done)start()});
@@ -553,6 +595,7 @@ setTimeout(end,6000);
 </header>
 <main>
   <div class="page" id="p-start" hidden>
+    <div class="dk" id="dk" aria-label="Dashboard"></div>
     <a class="st-city" href="#seite-stadt"><span class="st-city-t"><small>LIVE · 7 AGENTEN</small><b>AGENTENSTADT</b><em>Tippe auf ein Haus und schau den Agenten bei der Arbeit zu</em></span><span class="st-city-go">Betreten →</span></a>
     <div class="rx-hero" aria-hidden="true"><svg viewBox="0 0 240 110"><defs><linearGradient id="rxg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset=".45" stop-color="#d4af37"/><stop offset=".7" stop-color="#f7e7a1"/><stop offset="1" stop-color="#8a6a1c"/></linearGradient><radialGradient id="rxh" cx=".5" cy=".55" r=".5"><stop offset="0" stop-color="#d4af37" stop-opacity=".35"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient><linearGradient id="rxs" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="rxc"><path d="M78 78 L68 34 L95 56 L120 20 L145 56 L172 34 L162 78 Z"/><rect x="76" y="80" width="88" height="12" rx="4"/></clipPath></defs>
 <ellipse cx="120" cy="60" rx="115" ry="52" fill="url(#rxh)"/>
@@ -807,24 +850,30 @@ setTimeout(end,6000);
   <div class="vm" style="margin-top:12px">Kurs = 1'000 CHF Spielgeld + Gewinn/Verlust seit Start. Eine Kerze = ein Börsentag mit dem Trade dieser Strategie: Eröffnung = Schluss vom Vortag, Schluss = nach dem Trade, Docht = bestes und schlechtestes Zwischenergebnis während des Trades. Gold = Tag im Plus, Rot = Tag im Minus.</div>
 </div>
 <nav class="tabs" aria-label="Seiten">
+  <div class="tg tg-logo">THRONN</div>
   <a href="#seite-start" data-p="start" data-g="all" class="t-home"><span>🏠</span>Start</a>
+  <div class="tg">💰 Lumeno</div>
   <a href="#seite-home" data-p="home" data-g="lumeno"><span>📈</span>Übersicht</a>
   <a href="#seite-videos" data-p="videos" data-g="lumeno"><span>🎬</span>Videos</a>
   <a href="#seite-plan" data-p="plan" data-g="lumeno"><span>✅</span>Plan</a>
   <a href="#seite-steuer" data-p="steuer" data-g="lumeno"><span>🎛</span>Steuerung</a>
+  <div class="tg">📊 Trading</div>
   <a href="#seite-trading" data-p="trading" data-g="trading" data-ts="ch"><span>🎯</span>Challenge</a>
   <a href="#seite-trading" data-p="trading" data-g="trading" data-ts="swing"><span>🏆</span>Swing</a>
   <a href="#seite-trading" data-p="trading" data-g="trading" data-ts="day"><span>⚡</span>Daytrading</a>
+  <div class="tg">🚀 Projekte</div>
   <a href="#seite-nova" data-p="nova" data-g="nova"><span>🤖</span>Nova</a>
   <a href="#seite-clip" data-p="clip" data-g="clip"><span>🎬</span>Clipping</a>
+  <a href="#seite-drop" data-p="drop" data-g="drop" class="t-pc"><span>📦</span>Dropshipping</a>
+  <div class="tg">🛡️ Agenten</div>
   <a href="#seite-agenten" data-p="agenten" data-g="agenten"><span>🛡️</span>Agenten</a>
   <a href="#seite-stadt" data-p="stadt" data-g="agenten"><span>🏘️</span>Stadt</a>
-  <a href="#seite-drop" data-p="drop" data-g="drop"><span>📦</span>Dropshipping</a>
+  <a href="#seite-drop" data-p="drop" data-g="drop" class="t-mob"><span>📦</span>Dropshipping</a>
 </nav>
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612090958";
+const APP_VERSION="202612091127";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -870,6 +919,21 @@ function agRender(){const d=AG,L=d.agenten||[];
 /* Auftrag zusätzlich kopieren: falls das Claude-Eingabefeld leer bleibt, einfach einfügen */
 document.addEventListener('click',ev=>{const a=ev.target.closest('.ag-chat');if(!a||!AG)return;const id=a.dataset.id,e=id==='kontrolle'?AG.kontrolle:(AG.agenten||[]).find(x=>x.id===id);if(!e)return;
  try{navigator.clipboard&&navigator.clipboard.writeText(agPrompt(e)).then(()=>toast('Agenten-Auftrag kopiert – ist das Feld in Claude leer, einfach einfügen'),()=>{})}catch(_){}});
+/* ===== Desktop-Dashboard (Startseite am PC) ===== */
+(function(){const el=document.getElementById('dk');if(!el)return;let at=0;
+ const j=u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null),f=v=>v==null?'–':Number(v).toLocaleString('de-CH');
+ function load(){if(!matchMedia('(min-width:1100px)').matches||Date.now()-at<120000||document.getElementById('p-start').hidden)return;at=Date.now();
+  const R='https://raw.githubusercontent.com/Luminos37/lumeno-videos/trading/data/';
+  Promise.all([j('status.json?'+Date.now()),j(R+'account.json?t='+Date.now()),j('agenten.json?'+Date.now()),j(R+'team.json?t='+Date.now())]).then(([st,ac,ag,tm])=>{
+   const su=(st||{}).summen||{},views=(su.youtube||0)+(su.instagram||0)+(su.facebook||0);
+   const ch=ac?(ac.equity-ac.startCapital)/ac.startCapital*100:null;
+   const L=(ag||{}).agenten||[],ok=L.filter(a=>a.status==='ok').length,pb=L.filter(a=>a.status==='warnung'||a.status==='fehler').length;
+   const z=(tm||{}).ziel||{};
+   el.innerHTML=`<a href="#seite-home"><small>🎬 Lumeno</small><b>${f(views)}</b><span>Aufrufe gesamt (YT · IG · FB)</span></a>
+   <a href="#seite-trading"><small>📊 Trading</small><b>${ac?'CHF '+f(Math.round(ac.equity)):'–'}</b><span>${ch==null?'Spielgeld-Konto':(ch>=0?'+':'')+ch.toFixed(1)+' % seit Start · Spielgeld'}</span></a>
+   <a href="#seite-trading"><small>🎯 Ziel Trading-Team</small><b>${z.trades?z.trefferquote+' %':'–'}</b><span>${z.trades?z.trades+' Trades · Profit-Faktor '+(z.profitfaktor??'–'):'Treffer ≥ 75 % · ab 20 Trades'}</span></a>
+   <a href="#seite-agenten"><small>🛡️ Agenten</small><b>${L.length?ok+'/'+L.length+' OK':'–'}</b><span>${pb?'⚠️ '+pb+' mit Problem':'Kontrolle jeden Abend 21:47'}</span></a>`})}
+ window.addEventListener('hashchange',()=>setTimeout(load,0));window.addEventListener('resize',load);setTimeout(load,300)})();
 /* Trading-Team (Unteragenten, Stand aus data/team.json im Branch trading) */
 const TT=[['markt','🧭','Marktlage-Agent','Mo–Fr 15:40'],['news','📰','News-Filter','Mo–Fr 15:40'],['exit','🎚️','Exit-Optimierer','Mo–Fr 15:40'],['risiko','🧯','Risiko-Manager','Mo–Fr 15:40'],['kritiker','⚖️','Kritiker','Mo–Fr 15:40'],['overfit','🔬','Overfitting-Wächter','Sa 09:12'],['verlust','🩺','Verlust-Analyst','Sa 09:12'],['erfinder','🧬','Strategie-Erfinder','Sa 09:12']];
 let ttAt=0;window.ttLoad=function(){const el=document.getElementById('tr-team');if(!el||Date.now()-ttAt<120000)return;ttAt=Date.now();
