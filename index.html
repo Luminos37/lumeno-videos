@@ -488,7 +488,7 @@ body.on-stadt{overflow:hidden}body.on-stadt .tabs,body.on-stadt header{display:n
 body.city-in .city-board,#city-sheet.open~.city-board{display:none}
 
 /* Agentenstadt 3D */
-#city3d{position:absolute;inset:0;z-index:1;background:#05060f}
+#city3d,#city3dc{position:absolute;inset:0;z-index:1;background:#05060f}#city3dc .c3-stage{position:absolute;inset:0;touch-action:none}#city3dc canvas{display:block;touch-action:none}#city3dc .c3-load{position:absolute;inset:0;display:none;place-items:center;color:#f7e7a1;font:700 14px/1 system-ui,sans-serif}#city3dc.loading .c3-load{display:grid}#city-lb,#city-sheet{z-index:5}body.cc-on #city-lb .city-lb{transition:none}body.cc-on #city-lb .city-lb{background:rgba(16,17,20,.88)!important;border:1px solid rgba(255,255,255,.18)!important;box-shadow:0 6px 18px rgba(0,0,0,.45)!important;text-shadow:none!important;color:#f2f2f2!important}body.cc-on #city-lb .city-lb b,body.cc-on #city-lb .city-lb span{color:#f2f2f2!important;text-shadow:none!important}body.cc-on #city-lb .city-lb span{opacity:.75}
 #city3d .c3-stage{position:absolute;inset:0;touch-action:none}#city3d canvas{display:block;touch-action:none}
 #city3d .c3-load{position:absolute;inset:0;display:none;place-items:center;color:#f7e7a1;font:700 14px/1 system-ui,sans-serif;letter-spacing:.06em}
 #city3d.loading .c3-load{display:grid}#city3d.loading .c3-load span{padding:10px 16px;border-radius:999px;border:1px solid rgba(212,175,55,.6);background:rgba(5,6,15,.8);animation:agpulse 1.2s ease-in-out infinite}
@@ -558,7 +558,7 @@ S.addEventListener('click',end);
 S.insertAdjacentHTML('beforeend','<div class="sp-big" id="sp-big">'+LOGO+'<div class="sp-shine"><i></i></div></div>');
 const big=document.getElementById('sp-big');
 /* erst prüfen, ob eine neue App-Version da ist: dann bleibt es schwarz, bis neu geladen ist (keine alte Animation) */
-const APP_VERSION="202612091132";
+const APP_VERSION="202612091148";
 new Promise(res=>{const t=setTimeout(()=>res(true),900);
  fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();clearTimeout(t);res(!(v&&v!==APP_VERSION&&!location.search.includes('v='+v)))}).catch(()=>{clearTimeout(t);res(true)})
 }).then(ok=>{if(ok&&!done)start()});
@@ -834,7 +834,7 @@ setTimeout(end,6000);
     <div class="vm" id="ag-stand" style="margin-top:14px"></div>
   </div>
   <div class="page" id="p-stadt" hidden>
-    <div class="city-wrap"><canvas id="city" role="img" aria-label="Agentenstadt"></canvas><div id="city3d" hidden><div class="c3-stage"></div><div class="c3-load"><span>Lade 3D-Halle …</span></div><div class="c3-hint">☝️ Ziehen = drehen · ✌️ 2 Finger = zoomen &amp; schieben · Hologramm oder Arbeiter antippen</div></div><div id="city-lb"></div>
+    <div class="city-wrap"><canvas id="city" role="img" aria-label="Agentenstadt"></canvas><div id="city3dc" hidden><div class="c3-stage"></div><div class="c3-load"><span>Lade 3D-Stadt …</span></div></div><div id="city3d" hidden><div class="c3-stage"></div><div class="c3-load"><span>Lade 3D-Halle …</span></div><div class="c3-hint">☝️ Ziehen = drehen · ✌️ 2 Finger = zoomen &amp; schieben · Hologramm oder Arbeiter antippen</div></div><div id="city-lb"></div>
       <a class="city-home" href="#seite-start" aria-label="Zurück zu Home">⌂</a>
       <div id="city-sheet"><button class="city-x" aria-label="Schliessen">✕</button><div id="city-info"></div></div>
     </div>
@@ -873,7 +873,7 @@ setTimeout(end,6000);
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612091132";
+const APP_VERSION="202612091148";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -1612,6 +1612,7 @@ function frame(now){requestAnimationFrame(frame);
  cars.forEach(c=>{c.p+=c.sp*c.dir;if(c.p>17.5)c.p=-1.5;if(c.p<-1.5)c.p=17.5});
  flyers.forEach(f=>{f.x+=f.sp;if(f.x>21)f.x=-4;if(f.x<-4)f.x=21});
  drones.forEach((d,i)=>{d.t+=d.sp;if(d.t>=1)drones[i]=newDrone()});
+ if(CC){if(T%25===0){const e=$('city-doing');if(e&&selP)e.textContent=doing(selP)}return}
  let zf=1,zc=[W/2,H/2];if(MODE==='zoom'){const d=ALL.find(x=>x.id===ROOM),t=d.tower;zc=iso(t[0]+t[2]/2,t[1]+t[3]/2,t[4]*.4);ZT+=.08;zf=1+ZT*ZT*4}
  ctx.setTransform(S*zf,0,0,S*zf,S*(zc[0]-zc[0]*zf),S*(zc[1]-zc[1]*zf));ctx.drawImage(BG,0,0,W,H);
  const O=BLD.map(b=>({k:b.k,f:()=>ctx.drawImage(b.img,b.x,b.y,b.w,b.h)}));
@@ -1874,10 +1875,22 @@ function open3d(){const b=$('city3d');let gl=null;try{gl=document.createElement(
  if(!b||!gl){MODE='room';roomTags();roomInfo();sheet(true);return}
  MODE='room3d';b.hidden=false;b.classList.add('loading');document.body.classList.add('c3-on');selA=null;roomTags();roomInfo();sheet(false);const id=ROOM;
  (C3mod?Promise.resolve(C3mod):import('./lib/city3d.js?v='+(typeof APP_VERSION!=='undefined'?APP_VERSION:Date.now()))).then(m=>{C3mod=m;if(ROOM!==id||MODE!=='room3d')return;
-  try{C3=m.open(b.querySelector('.c3-stage'),roomData(id),{pick:k=>{selA=roomList().find(a=>a.k===k)||null;roomTags();roomInfo();sheet(true)}});b.classList.remove('loading')}catch(e){console.error(e);fail3d()}
+  try{C3=m.open(b.querySelector('.c3-stage'),roomData(id),{pick:k=>{selA=roomList().find(a=>a.k===k)||null;roomTags();roomInfo();sheet(true)}});b.classList.remove('loading');if(innerWidth>=1100){roomInfo();sheet(true)}}catch(e){console.error(e);fail3d()}
  }).catch(e=>{console.error(e);fail3d()})}
-function enterRoom(id){if(!OFF[id])return;document.body.classList.add('city-in');ROOM=id;selA=null;selP=null;sel=id;MODE='zoom';ZT=0;$('city-lb').innerHTML=''}
-function exitRoom(){close3d();document.body.classList.remove('city-in');MODE='city';ROOM=null;selA=null;signs();info()}
+function enterRoom(id){if(!OFF[id])return;const had=!!CC;closeCity();document.body.classList.add('city-in');ROOM=id;selA=null;selP=null;sel=id;MODE='zoom';ZT=had?.92:0;$('city-lb').innerHTML=''}
+function exitRoom(){close3d();document.body.classList.remove('city-in');MODE='city';ROOM=null;selA=null;signs();info();openCity()}
+/* --- Aussen: realistische 3D-Stadt (Fallback: 2D-Zeichnung) --- */
+let CC=null,LBL=null,ccBusy=false;
+function glOk(){try{const c=document.createElement('canvas');return!!(c.getContext('webgl2')||c.getContext('webgl'))}catch(_){return false}}
+function closeCity(){if(CC){try{CC.dispose()}catch(_){}CC=null}LBL=null;const b=$('city3dc');if(b){b.hidden=true;b.classList.remove('loading')}document.body.classList.remove('cc-on');cv.style.visibility=''}
+function openCity(){if(!AGD||CC||ccBusy||MODE!=='city'||location.hash!=='#seite-stadt'||!glOk())return;const b=$('city3dc');if(!b)return;
+ if(!people.length)build();ccBusy=true;b.hidden=false;b.classList.add('loading');
+ const P=[...people,messenger,...guards].filter(Boolean),data={districts:ALL.map(d=>({id:d.id,name:d.name,accent:d.neon,status:status(d.id)})),people:P.map((p,i)=>({d:p.d?p.d.id:'kontrolle',L:look('aussen:'+p.c.n,i)}))};
+ (C3mod?Promise.resolve(C3mod):import('./lib/city3d.js?v='+(typeof APP_VERSION!=='undefined'?APP_VERSION:Date.now()))).then(m=>{C3mod=m;ccBusy=false;if(MODE!=='city'||location.hash!=='#seite-stadt'||!m.openCity){b.hidden=true;b.classList.remove('loading');return}
+  try{CC=m.openCity(b.querySelector('.c3-stage'),data,{enter:id=>enterRoom(id),person:i=>{const p=P[i];if(!p)return;selP=p;sel=p.d?p.d.id:'kontrolle';signs();info();sheet(true)},empty:()=>{},labels:L=>{LBL=L;placeSigns()}});
+   b.classList.remove('loading');document.body.classList.add('cc-on');cv.style.visibility='hidden';signs()}catch(e){console.error(e);closeCity()}
+ }).catch(e=>{console.error(e);ccBusy=false;closeCity()})}
+function placeSigns(){if(!LBL)return;LBL.forEach(l=>{const e=document.querySelector('#city-lb .city-lb[data-id="'+l.id+'"]');if(!e)return;e.style.left=l.x.toFixed(1)+'%';e.style.top=l.y.toFixed(1)+'%';e.style.visibility=l.vis?'':'hidden'})}
 
 /* --- Neon-Schilder (HTML, klickbar) --- */
 function val(id){const d=DATA;
@@ -1890,7 +1903,7 @@ function val(id){const d=DATA;
 function signs(){const box=$('city-lb');if(!box)return;
  box.innerHTML=ALL.map(d=>{const[tx,ty,tw,td,th]=d.tower,p=iso(tx+tw/2,ty+td/2,th+(d.id==='kontrolle'?40:status(d.id)==='neu'?52:26)),s=ST[status(d.id)],fl=status(d.id)==='fehler'&&T%50<8?' fl':'';
   return `<button class="city-lb${sel===d.id&&!selP?' on':''}${fl}" data-id="${d.id}" style="--n:${d.neon};left:${(p[0]/W*100).toFixed(1)}%;top:${(p[1]/H*100).toFixed(1)}%"><b><i style="background:${s[1]}"></i>${esc(d.name)}</b><span>${esc(val(d.id))}</span></button>`}).join('');
- cv.setAttribute('aria-label','Agenten-Cyber-City. '+ALL.map(d=>d.name+': '+ST[status(d.id)][0]).join(', '))}
+ placeSigns();cv.setAttribute('aria-label','Agenten-Cyber-City. '+ALL.map(d=>d.name+': '+ST[status(d.id)][0]).join(', '))}
 /* --- Info --- */
 function bar(l,v){return `<div class="city-tr"><span>${l}</span><b>${'<i></i>'.repeat(v)}${'<i class="o"></i>'.repeat(5-v)}</b></div>`}
 function charCard(p){const c=p.c,d=p.d||K,a=agent(d.id),auf=a&&(a.naechste||[])[0];
@@ -1898,7 +1911,8 @@ function charCard(p){const c=p.c,d=p.d||K,a=agent(d.id),auf=a&&(a.naechste||[])[
  <div class="city-now">⏱️ Macht gerade: <b id="city-doing">${esc(doing(p))}</b></div>
  <div class="city-trs">${bar('Fleiss',c.f)}${bar('Tempo',c.t)}${bar('Genauigkeit',c.g)}${bar('Laune',mood(p))}</div>
  <div class="city-tx">🧠 ${esc(c.ch)}<br>💬 ${esc(c.sp)}</div>
- ${auf?`<div class="city-tx" style="color:#a9a9b0">📋 Auftrag vom Agenten: ${esc(auf)}</div>`:''}`}
+ ${auf?`<div class="city-tx" style="color:#a9a9b0">📋 Auftrag vom Agenten: ${esc(auf)}</div>`:''}
+ ${a&&a.text?`<div class="city-rep"><b>📋 Letzte Info · ${esc(a.name||d.name)}${a.letzter?' · '+esc(a.letzter):''}</b><div>${esc(a.text)}</div></div>`:''}`}
 function residents(id){const L=id==='kontrolle'?[messenger,...guards]:people.filter(p=>p.d.id===id);
  return L.length?`<div class="city-res">${L.map(p=>`<button class="city-pc" data-n="${esc(p.c.n)}">${p.c.ic} ${esc(p.c.n)}</button>`).join('')}</div>`:''}
 function info(){const el=$('city-info');if(!el)return;if(selP){el.innerHTML=charCard(selP);return}
@@ -1937,9 +1951,9 @@ cv.addEventListener('click',ev=>{const r=cv.getBoundingClientRect();let x=(ev.cl
  selP=null;let best='kontrolle',bd=1e9;ALL.forEach(d=>{const q=iso(d.cx+1,d.cy+1),dd=Math.hypot(x-q[0],y-q[1]);if(dd<bd){bd=dd;best=d.id}});sel=best;signs();info();sheet(true)});
 function load(){if(Date.now()-loadedAt<300000&&AGD)return;loadedAt=Date.now();const j=u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
  Promise.all([j('agenten.json?'+Date.now()),j('status.json?'+Date.now()),j('nova.json?'+Date.now()),j('clip.json?'+Date.now()),j('dropship.json?'+Date.now()),j('https://raw.githubusercontent.com/Luminos37/lumeno-videos/trading/data/account.json?t='+Date.now()),j('https://raw.githubusercontent.com/Luminos37/lumeno-videos/trading/data/team.json?t='+Date.now())]).then(r=>{
-  if(r[0])AGD=r[0];DATA={status:r[1],nova:r[2],clip:r[3],drop:r[4],account:r[5],team:r[6]};build();board();if(MODE==='room'){roomTags();roomInfo()}else{signs();info()}
+  if(r[0])AGD=r[0];DATA={status:r[1],nova:r[2],clip:r[3],drop:r[4],account:r[5],team:r[6]};if(!CC)build();board();if(MODE==='room'){roomTags();roomInfo()}else{signs();info()}if(CC)ALL.forEach(d=>CC.status(d.id,status(d.id)));else openCity();
   if(AGD){if($('city-stand'))$('city-stand').textContent='Stand: '+(AGD.stand||'–')+' · Status kommt aus der Agenten-Zentrale.';if(location.hash==='#seite-stadt'&&$('stand'))$('stand').textContent='Stand '+(AGD.stand||'–')+' · Agentenstadt'}})}
-const onS=()=>{const on=location.hash==='#seite-stadt';document.body.classList.toggle('on-stadt',on);if(on)load()};window.addEventListener('hashchange',onS);onS();
+const onS=()=>{const on=location.hash==='#seite-stadt';document.body.classList.toggle('on-stadt',on);if(on){load();setTimeout(openCity,50)}else{closeCity();if(ROOM)exitRoom(),closeCity()}};window.addEventListener('hashchange',onS);onS();
 build();signs();info();load();
 })();
 </script>
