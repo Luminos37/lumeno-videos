@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "updatedAt": "2026-12-09T19:43:36Z",
+ "updatedAt": "2026-12-09T20:43:35Z",
  "trades": [
   {
    "s": "B0",
@@ -13,8 +13,8 @@
    "t1": 1796843100,
    "why": "Ziel",
    "gross": 9.293,
-   "fees": 2.707,
-   "pnl": 6.586,
+   "fees": 2.704,
+   "pnl": 6.589,
    "v": 1,
    "name": "Zufall (Kontrollgruppe)",
    "refl": {
@@ -31,21 +31,21 @@
    "d": "2026-12-09",
    "side": "Long",
    "in": 352.14,
-   "out": 348.89,
+   "out": 350.5,
    "t0": 1796826900,
-   "t1": 1796845414,
+   "t1": 1796849013,
    "why": "offen",
-   "gross": -6.606,
-   "fees": 2.424,
-   "pnl": -9.029,
+   "gross": -3.333,
+   "fees": 2.423,
+   "pnl": -5.756,
    "open": true,
    "v": 1,
    "name": "Kaufen und bis Schluss halten",
    "refl": {
     "mfe": 0.63,
     "mae": -2.44,
-    "mins": 308,
-    "text": "Noch offen seit 308 Min. (bisher bestes +0.6R, schlechtestes -2.4R).",
+    "mins": 368,
+    "text": "Noch offen seit 368 Min. (bisher bestes +0.6R, schlechtestes -2.4R).",
     "lesson": ""
    }
   },
@@ -208,6 +208,30 @@
     "mins": 85,
     "text": "Ausstieg durch Gegensignal nach 85 Min. (bestes +1.0R).",
     "lesson": "Signal-Ausstieg hat das Risiko begrenzt."
+   }
+  },
+  {
+   "s": "S5",
+   "m": "ETH",
+   "d": "2026-12-09",
+   "side": "Long",
+   "in": 1484.69,
+   "out": 1488.13,
+   "t0": 1796848200,
+   "t1": 1796848800,
+   "why": "offen",
+   "gross": 0.319,
+   "fees": 0.413,
+   "pnl": -0.094,
+   "open": true,
+   "v": 2,
+   "name": "Schluss-Momentum (Gao et al.)",
+   "refl": {
+    "mfe": 0.22,
+    "mae": -0.22,
+    "mins": 10,
+    "text": "Noch offen seit 10 Min. (bisher bestes +0.2R, schlechtestes -0.2R).",
+    "lesson": ""
    }
   },
   {
