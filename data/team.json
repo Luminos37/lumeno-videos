@@ -1,0 +1,52 @@
+{
+ "agenten": {
+  "markt": {
+   "status": "neu",
+   "text": "Neu eingerichtet am 09.12.2026 – erster Einsatz im Lauf heute 15:40.",
+   "letzter": "09.12.2026 09:56"
+  },
+  "news": {
+   "status": "neu",
+   "text": "Neu eingerichtet am 09.12.2026 – erster Einsatz im Lauf heute 15:40.",
+   "letzter": "09.12.2026 09:56"
+  },
+  "kritiker": {
+   "status": "neu",
+   "text": "Neu eingerichtet am 09.12.2026 – erster Einsatz im Lauf heute 15:40.",
+   "letzter": "09.12.2026 09:56"
+  },
+  "risiko": {
+   "status": "neu",
+   "text": "Neu eingerichtet am 09.12.2026 – erster Einsatz im Lauf heute 15:40.",
+   "letzter": "09.12.2026 09:56"
+  },
+  "exit": {
+   "status": "neu",
+   "text": "Neu eingerichtet am 09.12.2026 – erster Einsatz im Lauf heute 15:40.",
+   "letzter": "09.12.2026 09:56"
+  },
+  "overfit": {
+   "status": "neu",
+   "text": "Neu eingerichtet am 09.12.2026 – erster Einsatz im Wochenbericht Sa 12.12..",
+   "letzter": "09.12.2026 09:56"
+  },
+  "verlust": {
+   "status": "neu",
+   "text": "Neu eingerichtet am 09.12.2026 – erster Einsatz im Wochenbericht Sa 12.12..",
+   "letzter": "09.12.2026 09:56"
+  },
+  "erfinder": {
+   "status": "neu",
+   "text": "Neu eingerichtet am 09.12.2026 – erster Einsatz im Wochenbericht Sa 12.12..",
+   "letzter": "09.12.2026 09:56"
+  }
+ },
+ "ziel": {
+  "trefferquote": null,
+  "profitfaktor": null,
+  "min_trades": 20,
+  "trades": 0,
+  "erreicht": false
+ },
+ "stand": "09.12.2026 09:56"
+}
