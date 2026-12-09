@@ -43,16 +43,16 @@
    ],
    "window": {
     "days": 40,
-    "pnl": 104.12,
-    "n": 24
+    "pnl": 92.42,
+    "n": 25
    },
    "sim": {
     "trades": 1000,
-    "avg": 4.385,
-    "win": 33.0,
-    "p20": 80.5,
-    "q05": -63.9,
-    "q95": 263.02
+    "avg": 4.153,
+    "win": 32.3,
+    "p20": 75.7,
+    "q05": -73.78,
+    "q95": 243.2
    }
   },
   "S2": {
@@ -86,16 +86,16 @@
    ],
    "window": {
     "days": 40,
-    "pnl": 67.83,
+    "pnl": 38.72,
     "n": 40
    },
    "sim": {
     "trades": 1000,
-    "avg": 1.718,
-    "win": 50.9,
-    "p20": 70.9,
-    "q05": -53.73,
-    "q95": 123.5
+    "avg": 0.902,
+    "win": 48.1,
+    "p20": 61.2,
+    "q05": -63.06,
+    "q95": 108.91
    }
   },
   "S3": {
@@ -129,16 +129,16 @@
    ],
    "window": {
     "days": 40,
-    "pnl": 7.38,
+    "pnl": 3.32,
     "n": 39
    },
    "sim": {
     "trades": 1000,
-    "avg": 0.22,
-    "win": 22.5,
-    "p20": 50.2,
-    "q05": -36.41,
-    "q95": 53.17
+    "avg": -0.098,
+    "win": 22.0,
+    "p20": 48.6,
+    "q05": -35.77,
+    "q95": 50.26
    }
   },
   "S4": {
@@ -160,16 +160,16 @@
    ],
    "window": {
     "days": 40,
-    "pnl": 24.5,
-    "n": 11
+    "pnl": 20.7,
+    "n": 12
    },
    "sim": {
     "trades": 1000,
-    "avg": 2.318,
-    "win": 46.5,
-    "p20": 83.0,
-    "q05": -25.52,
-    "q95": 124.15
+    "avg": 1.719,
+    "win": 40.4,
+    "p20": 73.4,
+    "q05": -32.38,
+    "q95": 109.3
    }
   },
   "S5": {
@@ -191,16 +191,16 @@
    ],
    "window": {
     "days": 40,
-    "pnl": -18.87,
+    "pnl": -17.1,
     "n": 34
    },
    "sim": {
     "trades": 1000,
-    "avg": -0.556,
-    "win": 6.4,
+    "avg": -0.477,
+    "win": 8.8,
     "p20": 0.0,
-    "q05": -14.82,
-    "q95": -7.67
+    "q05": -14.22,
+    "q95": -5.59
    }
   },
   "S6": {
@@ -222,16 +222,16 @@
    ],
    "window": {
     "days": 40,
-    "pnl": -0.86,
-    "n": 11
+    "pnl": 1.08,
+    "n": 12
    },
    "sim": {
     "trades": 1000,
-    "avg": -0.037,
-    "win": 36.5,
-    "p20": 45.0,
-    "q05": -19.44,
-    "q95": 16.2
+    "avg": 0.159,
+    "win": 41.0,
+    "p20": 55.5,
+    "q05": -15.43,
+    "q95": 20.46
    }
   },
   "S7": {
@@ -265,16 +265,16 @@
    ],
    "window": {
     "days": 40,
-    "pnl": -6.24,
+    "pnl": -6.96,
     "n": 31
    },
    "sim": {
     "trades": 1000,
-    "avg": -0.161,
-    "win": 46.7,
-    "p20": 32.2,
-    "q05": -16.3,
-    "q95": 8.83
+    "avg": -0.31,
+    "win": 42.9,
+    "p20": 24.1,
+    "q05": -16.6,
+    "q95": 6.64
    }
   },
   "S8": {
@@ -304,20 +304,32 @@
      },
      "reason": "Letzte 40 Börsentage: alte Regeln -5.29 CHF, neue +8.83 CHF. Was falsch lief: 4 von 9 Verlusten gingen sofort gegen uns; 1 lagen vorher mind. +1R im Plus; bei 2 Trades waren die Gebühren grösser als die Bewegung. In der Challenge bisher: 1 lagen vorher mind. +1R im Plus.",
      "asof": "2026-12-03"
+    },
+    {
+     "from": "2026-12-10",
+     "v": {
+      "r": 1.0,
+      "t": 1.0,
+      "ff": null,
+      "trend": false,
+      "marketsLabel": "TSLA"
+     },
+     "reason": "Letzte 40 Börsentage: alte Regeln +23.28 CHF, neue +29.27 CHF. Was falsch lief: 2 von 6 Verlusten gingen sofort gegen uns; 3 lagen vorher mind. +1R im Plus; bei 3 Trades waren die Gebühren grösser als die Bewegung. In der Challenge bisher: 1 lagen vorher mind. +1R im Plus.",
+     "asof": "2026-12-09"
     }
    ],
    "window": {
     "days": 40,
-    "pnl": 12.1,
-    "n": 13
+    "pnl": 29.27,
+    "n": 18
    },
    "sim": {
     "trades": 1000,
-    "avg": 0.927,
-    "win": 45.0,
-    "p20": 67.7,
-    "q05": -46.1,
-    "q95": 87.89
+    "avg": 1.311,
+    "win": 54.6,
+    "p20": 80.4,
+    "q05": -31.23,
+    "q95": 95.18
    }
   },
   "K1": {
@@ -359,20 +371,32 @@
      },
      "reason": "Letzte 40 Börsentage: alte Regeln +20.18 CHF, neue +41.84 CHF. Was falsch lief: 3 von 7 Verlusten gingen sofort gegen uns; 3 lagen vorher mind. +1R im Plus; bei 1 Trades waren die Gebühren grösser als die Bewegung. In der Challenge bisher: 1 Verluste ohne klares Muster.",
      "asof": "2026-12-04"
+    },
+    {
+     "from": "2026-12-10",
+     "v": {
+      "r": 1.0,
+      "t": 1.5,
+      "ff": 0.3,
+      "trend": false,
+      "marketsLabel": "SPY"
+     },
+     "reason": "Letzte 40 Börsentage: alte Regeln +16.93 CHF, neue +20.21 CHF. Was falsch lief: 7 von 17 Verlusten gingen sofort gegen uns; 4 lagen vorher mind. +1R im Plus; bei 6 Trades waren die Gebühren grösser als die Bewegung. In der Challenge bisher: 3 Verluste ohne klares Muster.",
+     "asof": "2026-12-09"
     }
    ],
    "window": {
     "days": 40,
-    "pnl": 30.3,
-    "n": 29
+    "pnl": 20.21,
+    "n": 11
    },
    "sim": {
     "trades": 1000,
-    "avg": 0.738,
-    "win": 45.2,
-    "p20": 62.8,
-    "q05": -65.38,
-    "q95": 112.83
+    "avg": 1.841,
+    "win": 35.5,
+    "p20": 76.4,
+    "q05": -39.88,
+    "q95": 123.95
    }
   },
   "K2": {
@@ -402,20 +426,32 @@
      },
      "reason": "Letzte 40 Börsentage: alte Regeln -8.26 CHF, neue -4.97 CHF. Was falsch lief: 17 von 26 Verlusten gingen sofort gegen uns; bei 8 Trades waren die Gebühren grösser als die Bewegung. In der Challenge bisher: 1 Verluste ohne klares Muster.",
      "asof": "2026-12-04"
+    },
+    {
+     "from": "2026-12-10",
+     "v": {
+      "r": 3.0,
+      "t": 1.0,
+      "ff": null,
+      "trend": true,
+      "marketsLabel": "ETH"
+     },
+     "reason": "Letzte 40 Börsentage: alte Regeln -6.00 CHF, neue -2.63 CHF. Was falsch lief: 16 von 24 Verlusten gingen sofort gegen uns; bei 7 Trades waren die Gebühren grösser als die Bewegung. In der Challenge bisher: 3 Verluste ohne klares Muster.",
+     "asof": "2026-12-09"
     }
    ],
    "window": {
     "days": 40,
-    "pnl": -1.98,
-    "n": 40
+    "pnl": -2.63,
+    "n": 28
    },
    "sim": {
     "trades": 1000,
-    "avg": -0.076,
-    "win": 39.5,
-    "p20": 41.5,
-    "q05": -13.88,
-    "q95": 12.58
+    "avg": -0.046,
+    "win": 40.4,
+    "p20": 37.9,
+    "q05": -15.35,
+    "q95": 13.37
    }
   },
   "K3": {
@@ -449,16 +485,16 @@
    ],
    "window": {
     "days": 40,
-    "pnl": -7.12,
-    "n": 11
+    "pnl": -9.49,
+    "n": 12
    },
    "sim": {
     "trades": 1000,
-    "avg": -0.667,
-    "win": 18.7,
+    "avg": -0.767,
+    "win": 17.2,
     "p20": 0.0,
-    "q05": -18.74,
-    "q95": -7.51
+    "q05": -22.5,
+    "q95": -9.46
    }
   },
   "K4": {
@@ -480,21 +516,21 @@
    ],
    "window": {
     "days": 40,
-    "pnl": -6.12,
-    "n": 10
+    "pnl": -7.6,
+    "n": 11
    },
    "sim": {
     "trades": 1000,
-    "avg": -0.516,
-    "win": 21.0,
-    "p20": 13.5,
-    "q05": -27.64,
-    "q95": 6.85
+    "avg": -0.641,
+    "win": 19.2,
+    "p20": 8.0,
+    "q05": -29.99,
+    "q95": 3.46
    }
   }
  },
- "updatedAt": "2026-12-08T22:10:58Z",
- "asof": "2026-12-08",
+ "updatedAt": "2026-12-09T22:27:04Z",
+ "asof": "2026-12-09",
  "window": 40,
  "mode": "laufend"
 }
