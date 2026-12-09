@@ -1,5 +1,5 @@
 {
- "stand": "08.12.2026 21:48",
+ "stand": "09.12.2026 08:38",
  "kontrolle": {
   "id": "kontrolle",
   "name": "Kontrolle",
@@ -69,10 +69,13 @@
    "bereich": "Nova",
    "zeit": "täglich 08:37",
    "aufgabe": "Führt den Projektstand von Nova nach, bereitet den nächsten Bauschritt vor und sagt dir genau, was du am PC tun musst.",
-   "status": "neu",
-   "letzter": "",
-   "text": "Neu, erster Lauf morgen 08:37.",
-   "naechste": [],
+   "status": "ok",
+   "letzter": "09.12.2026 08:38",
+   "text": "Erster Lauf: Stand geprüft (Phase 1, keine neuen Fortschritte). Installationsbefehle für den PC vorbereitet: winget install Python.Python.3.12 Git.Git Microsoft.VisualStudioCode.",
+   "naechste": [
+    "Entscheiden: Phase 1 mit Claude Code direkt am ProBook bauen",
+    "Am PC: Python 3.12, Git, VS Code per winget installieren, Systemcheck laufen lassen"
+   ],
    "pruefung": "08.12.: Neu eingerichtet (nach 08:37), Trigger aktiv, erster Lauf 09.12. 08:37 – kein Fehler.",
    "geprueft": "08.12.2026 21:48"
   },
