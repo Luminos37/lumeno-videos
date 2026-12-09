@@ -1,5 +1,5 @@
 {
-  "stand": "06.12.2026",
+  "stand": "09.12.2026",
   "schritt": 2,
   "einrichtung": [
     "E-Mail und Name festlegen",
@@ -76,8 +76,9 @@
   ],
   "naechste": [
     "YouTube-Kanal «ClipVault» am Handy erstellen und mit Handynummer bestätigen, dann «YouTube fertig» schreiben",
-    "Instagram «ClipVault» (Business), Facebook-Seite, Content Rewards und GitHub-Repos einrichten",
-    "Claude «Konten fertig» schreiben (neuer Chat): Lacy-Kampagne prüfen, Beitritts-Link, Pipeline bauen"
+    "Instagram «ClipVault» (Business) + Facebook-Seite erstellen",
+    "Content Rewards: Konto, Konten verbinden, Auszahlung",
+    "Claude «Konten fertig» schreiben: Lacy-Kampagne beitreten, Pipeline bauen"
   ],
   "links": {
     "anleitung": "https://claude.ai/artifact/Dg4ov6HkhV3tJD4QSEDzrm",
