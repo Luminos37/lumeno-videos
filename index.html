@@ -495,6 +495,7 @@ body.city-in .city-board,#city-sheet.open~.city-board{display:none}
 .c3-hint{position:absolute;left:50%;bottom:calc(env(safe-area-inset-bottom) + 14px);transform:translateX(-50%);width:max-content;max-width:92%;text-align:center;font:600 11.5px/1.35 system-ui,sans-serif;color:#cfcfd6;padding:7px 12px;border-radius:12px;background:rgba(5,6,15,.72);border:1px solid rgba(212,175,55,.35);pointer-events:none;animation:c3h 9s ease forwards}
 @keyframes c3h{0%,80%{opacity:1}100%{opacity:0}}
 body.c3-on #city{visibility:hidden}
+#tr-team .tt-z{font-weight:600}#tr-team .tt-l{display:flex;flex-direction:column;gap:8px;margin:10px 0}#tr-team .tt-r{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid rgba(212,175,55,.18)}#tr-team .tt-r>div{flex:1;min-width:0;font-size:14px;line-height:1.35}#tr-team .tt-r small{opacity:.6;font-size:11px}#tr-team .tt-t{opacity:.85;font-size:13px}#tr-team .tt-ic{font-size:20px;line-height:1.2}#tr-team .ag-st{flex:none;font-size:11px}
 </style>
 </head>
 <body>
@@ -515,7 +516,7 @@ S.addEventListener('click',end);
 S.insertAdjacentHTML('beforeend','<div class="sp-big" id="sp-big">'+LOGO+'<div class="sp-shine"><i></i></div></div>');
 const big=document.getElementById('sp-big');
 /* erst prüfen, ob eine neue App-Version da ist: dann bleibt es schwarz, bis neu geladen ist (keine alte Animation) */
-const APP_VERSION="202612082241";
+const APP_VERSION="202612090958";
 new Promise(res=>{const t=setTimeout(()=>res(true),900);
  fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();clearTimeout(t);res(!(v&&v!==APP_VERSION&&!location.search.includes('v='+v)))}).catch(()=>{clearTimeout(t);res(true)})
 }).then(ok=>{if(ok&&!done)start()});
@@ -676,6 +677,7 @@ setTimeout(end,6000);
   </div>
   <div class="page" id="p-trading" hidden>
     <div class="ag-slot" data-ag="trading"></div>
+    <div class="ag-card tt-card" id="tr-team"><div class="ag-hd"><span class="ag-ic">👥</span><div class="ag-nm"><b>Trading-Team</b><small>Ziel: Trefferquote ≥ 75 % UND Profit-Faktor &gt; 1,3</small></div></div><div class="ag-tx">Lade Team …</div></div>
     <div class="vm" id="tsel-note" style="margin:2px 2px 0"></div>
     <div class="tot">
       <div><b id="tr-eq">–</b><span id="tr-eql">💰 Kontowert</span></div>
@@ -822,7 +824,7 @@ setTimeout(end,6000);
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612082241";
+const APP_VERSION="202612090958";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -868,6 +870,16 @@ function agRender(){const d=AG,L=d.agenten||[];
 /* Auftrag zusätzlich kopieren: falls das Claude-Eingabefeld leer bleibt, einfach einfügen */
 document.addEventListener('click',ev=>{const a=ev.target.closest('.ag-chat');if(!a||!AG)return;const id=a.dataset.id,e=id==='kontrolle'?AG.kontrolle:(AG.agenten||[]).find(x=>x.id===id);if(!e)return;
  try{navigator.clipboard&&navigator.clipboard.writeText(agPrompt(e)).then(()=>toast('Agenten-Auftrag kopiert – ist das Feld in Claude leer, einfach einfügen'),()=>{})}catch(_){}});
+/* Trading-Team (Unteragenten, Stand aus data/team.json im Branch trading) */
+const TT=[['markt','🧭','Marktlage-Agent','Mo–Fr 15:40'],['news','📰','News-Filter','Mo–Fr 15:40'],['exit','🎚️','Exit-Optimierer','Mo–Fr 15:40'],['risiko','🧯','Risiko-Manager','Mo–Fr 15:40'],['kritiker','⚖️','Kritiker','Mo–Fr 15:40'],['overfit','🔬','Overfitting-Wächter','Sa 09:12'],['verlust','🩺','Verlust-Analyst','Sa 09:12'],['erfinder','🧬','Strategie-Erfinder','Sa 09:12']];
+let ttAt=0;window.ttLoad=function(){const el=document.getElementById('tr-team');if(!el||Date.now()-ttAt<120000)return;ttAt=Date.now();
+ fetch('https://raw.githubusercontent.com/Luminos37/lumeno-videos/trading/data/team.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null).then(d=>{d=d||{agenten:{}};const z=d.ziel||{},A=d.agenten||{};
+  const zt=z.trades?`${z.trades} Trades · Treffer ${z.trefferquote??'–'} % · Profit-Faktor ${z.profitfaktor??'–'}${z.trades<(z.min_trades||20)?' · ab '+(z.min_trades||20)+' Trades aussagekräftig':z.erreicht?' · ✅ Ziel erreicht':' · Ziel noch nicht erreicht'}`:'Noch keine geschlossenen Trades – das Ziel wird ab 20 Trades gemessen.';
+  el.innerHTML=`<div class="ag-hd"><span class="ag-ic">👥</span><div class="ag-nm"><b>Trading-Team · ${TT.length} Unter-Agenten</b><small>Ziel: Trefferquote ≥ 75 % UND Profit-Faktor &gt; 1,3 nach Gebühren</small></div></div>
+  <div class="ag-tx tt-z">🎯 ${esc(zt)}</div>
+  <div class="tt-l">${TT.map(([id,ic,n,z])=>{const t=A[id]||{},st=AG_ST[t.status]||AG_ST.neu;return `<div class="tt-r ag-${st[1]}"><span class="tt-ic">${ic}</span><div><b>${esc(n)}</b> <small>${esc(z)}${t.letzter?' · '+esc(t.letzter):''}</small><div class="tt-t">${esc(t.text||'Noch kein Einsatz.')}</div></div><span class="ag-st"><i></i>${st[0]}</span></div>`}).join('')}</div>
+  <div class="ag-ft"><span>Ein Trade geht nur raus, wenn Exit, Risiko und Kritiker zustimmen.</span><a href="#seite-stadt">Agentenstadt →</a></div>`})};
+const ttHash=()=>{if(location.hash==='#seite-trading')ttLoad()};window.addEventListener('hashchange',ttHash);setTimeout(ttHash,0);
 window.agLoad=function(){if(AG){agRender();return}if(agBusy)return;agBusy=true;
  fetch('agenten.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{agBusy=false;if(!d)return;AG=d;agRender()}).catch(()=>{agBusy=false})};
 window.agLoad();
@@ -1572,8 +1584,16 @@ const OFF={
  trading:[
   {k:'trader',n:'Trading-Agent',ic:'🎯',typ:'Claude-Agent',src:'trading',days:WK,w:[[hm(15,40),hm(15,52)]],zeit:'Mo–Fr 15:40',auf:'Eröffnungslauf: prüft die Kurse, die Opening-Range und die Labor-Strategien und handelt nur bei klarem Signal (nur Spielgeld).',pos:[3.2,1.8],desk:'boss'},
   {k:'woche',n:'Wochenbericht',ic:'📰',typ:'Claude-Agent',days:[6],w:[[hm(9,12),hm(9,30)]],zeit:'Sa 09:12',auf:'Wertet die Woche aus, vergleicht Backtest und Live-Test und passt die Regeln vorsichtig an.',pos:[6.2,2],desk:'desk'},
-  {k:'kurse',n:'Kurs-Automatik',ic:'📈',typ:'GitHub-Automatik',days:WK,w:every15(14,22),zeit:'Mo–Fr alle 15 Min.',auf:'Holt die Kurse, prüft Stops und Ziele und schliesst um 21:50 alle Positionen.',pos:[2.6,4.5],desk:'desk',robot:1},
-  {k:'labor',n:'Strategie-Labor',ic:'🧪',typ:'GitHub-Automatik',days:WK,w:[[hm(22,20),hm(22,30)]],zeit:'Mo–Fr 22:20',auf:'Testet 14 Strategien im Backtest und vergleicht sie mit dem Live-Test.',pos:[5.9,4.5],desk:'desk',robot:1}],
+  {k:'kurse',n:'Kurs-Automatik',ic:'📈',typ:'GitHub-Automatik',days:WK,w:every15(14,22),zeit:'Mo–Fr alle 15 Min.',auf:'Holt die Kurse, prüft Stops und Ziele und schliesst um 21:50 alle Positionen.',pos:[7.1,3.6],desk:'desk',robot:1},
+  {k:'labor',n:'Strategie-Labor',ic:'🧪',typ:'GitHub-Automatik',days:WK,w:[[hm(22,20),hm(22,30)]],zeit:'Mo–Fr 22:20',auf:'Testet 14 Strategien im Backtest und vergleicht sie mit dem Live-Test.',pos:[7.1,5.4],desk:'desk',robot:1},
+  ...[['markt','Marktlage-Agent','🧭','Erkennt pro Markt, ob Trend, seitwärts oder stark schwankend, und schaltet nur die passenden Labor-Strategien frei.',[1.2,2.8]],
+   ['news','News-Filter','📰','Sperrt Märkte vor Zinsentscheiden, Inflationszahlen, Quartalszahlen und grossen Krypto-News.',[3,2.8]],
+   ['exit','Exit-Optimierer','🎚️','Setzt Stop und Ziel so, dass Trefferquote ≥ 75 % UND Profit-Faktor > 1,3 nach Gebühren erreichbar sind.',[3.3,3.95]],
+   ['risiko','Risiko-Manager','🧯','Tagesverlust-Limit −2 %, Pause nach 2 Verlusten in Folge, kein Klumpenrisiko (z. B. BTC + ETH gleich).',[2.1,4.65]],
+   ['kritiker','Kritiker','⚖️','Sucht die 3 stärksten Gründe gegen jeden Trade und darf ein Veto einlegen.',[.9,3.95]]].map(([k,n,ic,auf,pos])=>({k,n,ic,tm:k,typ:'Unter-Agent · Trading-Team',days:WK,w:[[hm(15,40),hm(16,10)]],zeit:'Mo–Fr 15:40 (im Trading-Lauf)',auf,pos,desk:'round',tx:'👥 Teil des Trading-Teams: Die 5 Unter-Agenten prüfen jeden Kandidaten am runden Tisch. Ein Trade geht nur raus, wenn Exit, Risiko und Kritiker zustimmen.'})),
+  ...[['overfit','Overfitting-Wächter','🔬','Prüft jede Strategie auf neuen Daten (Walk-Forward) und Live gegen Backtest. Überoptimierte Strategien verlieren Gewicht.',[4.7,3]],
+   ['verlust','Verlust-Analyst','🩺','Sucht Muster in den Verlust-Trades (Uhrzeit, Markt, Strategie, News) und schlägt Filter vor.',[4.7,4.7]],
+   ['erfinder','Strategie-Erfinder','🧬','Baut pro Woche bis zu 2 neue Strategie-Varianten und testet sie gegen «Zufall» inkl. Gebühren.',[3.7,6.1]]].map(([k,n,ic,auf,pos])=>({k,n,ic,tm:k,typ:'Unter-Agent · Wochen-Team',days:[6],w:[[hm(9,12),hm(9,45)]],zeit:'Sa 09:12 (im Wochenbericht)',auf,pos,desk:'desk',tx:'👥 Teil des Wochen-Teams: arbeitet samstags für den Wochenbericht. Neue Strategien entscheidest du per Multiple-Choice.'}))],
  nova:[{k:'nova',n:'Nova-Agent',ic:'🤖',typ:'Claude-Agent',src:'nova',w:[[hm(8,37),hm(8,50)]],zeit:'täglich 08:37',auf:'Prüft den Stand von Nova und bereitet den nächsten Schritt so vor, dass du ihn ohne Nachdenken machen kannst.',pos:[4.2,2.8],desk:'boss'}],
  clip:[{k:'clip',n:'Clipping-Agent',ic:'✂️',typ:'Claude-Agent',src:'clip',w:[[hm(10,23),hm(10,35)]],zeit:'täglich 10:23',auf:'Sucht die besten Clipping-Kampagnen und bereitet den nächsten Einrichtungsschritt vor.',pos:[4.2,2.8],desk:'boss'}],
  drop:[{k:'drop',n:'Dropshipping-Agent',ic:'📦',typ:'Claude-Agent',src:'drop',w:[[hm(12,52),hm(13,5)]],zeit:'täglich 12:52',auf:'Bereitet die nächsten Schritte für den Shop vor (DE/AT) und sucht Produktideen mit EU-Lager.',pos:[4.2,2.8],desk:'boss'}],
@@ -1647,7 +1667,8 @@ const WPOS={office:[[1.7,2.9],[1.7,4.9],[5.7,4.7],[3.6,5.6],[6.6,5.8],[2.6,5.9]]
 const EXTRA={clip:[C('Rico','Erntehelfer','🌿',4,4,3,'Kennt jede Pflanze beim Namen','«Die ist reif!»','erntet'),C('Mara','Trocknerin','🪢',5,3,5,'Hängt alles schnurgerade auf','«Langsam trocknen ist besser.»','hängt Pflanzen auf'),C('Jonas','Staplerfahrer','🚜',3,5,3,'Fährt am liebsten rückwärts','«Achtung, Stapler!»','fährt Paletten')]};
 function crew(id){if(CREW[id])return CREW[id];
  const base=[...(id==='kontrolle'?[BOTE,...WACHE]:(CHARS[id]||[])),...(EXTRA[id]||[])],th=THEME[id]||'office';
- return CREW[id]=base.map((c,i)=>({k:'w'+i,n:c.n,ic:c.ic,typ:c.r+' · Mitarbeiter',auf:th==='hemp'?'pflückt Hanf und füllt Körbe':(c.job||'arbeitet am Schreibtisch'),zeit:'arbeitet immer',w:[[0,1440]],worker:1,c,pos:WPOS[th][i],desk:th==='hemp'?'pick':'desk'}))}
+ const CP={trading:[[5.7,6.1],[1.4,6],[6,1.2]]}[id];
+ return CREW[id]=base.map((c,i)=>({k:'w'+i,n:c.n,ic:c.ic,typ:c.r+' · Mitarbeiter',auf:th==='hemp'?'pflückt Hanf und füllt Körbe':(c.job||'arbeitet am Schreibtisch'),zeit:'arbeitet immer',w:[[0,1440]],worker:1,c,pos:(CP&&CP[i])||WPOS[th][i],desk:th==='hemp'?'pick':'desk'}))}
 function roomList(){return[...(OFF[ROOM]||[]),...crew(ROOM)]}
 function carIso(x,y,len,col,glow,z){/* Sportwagen mit Bodykit, entlang x */
  const P=(a,b,cz)=>iso2(a,b,cz);
@@ -1754,7 +1775,8 @@ function agentCard(a){const d=ALL.find(x=>x.id===ROOM),src=a.src?agent(a.src):nu
  <div class="city-dw">${dm}<div><div class="city-now">${r?'🟢':'🟡'} Jetzt: <b id="city-doing">${esc(actText(a))}</b></div>
  <div class="city-tx">🗓️ ${esc(a.zeit)}<br>🛠️ ${esc(a.auf)}</div></div></div>
  ${src&&!sub?`<div class="city-rep"><b>📋 Letzter Bericht${src.letzter?' · '+esc(src.letzter):''}</b><div>${esc(src.text||'Noch kein Bericht.')}</div>${(src.naechste||[]).length?`<ul>${src.naechste.slice(0,3).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${src.pruefung?`<div class="city-pr">🛡️ ${esc(src.pruefung)}</div>`:''}</div><div class="city-ft"><span>${src.letzter?'Letzter Lauf: '+esc(src.letzter):'Noch kein Lauf'}</span><a href="${d.seite}">Zum Bereich →</a></div>`:''}
- ${sub?`<div class="city-tx" style="color:#a9a9b0">👥 Teil des Analyse-Teams: Die 3 Unter-Agenten diskutieren am runden Tisch. Danach entscheidet der Lumeno-Chef. Der Bericht steht beim Lumeno-Chef.</div>`:''}`}
+ ${sub&&a.tm?(()=>{const t=((DATA.team||{}).agenten||{})[a.tm]||{},ts=ST[t.status]?t.status:'neu';return `<div class="city-rep"><b>📋 Letzter Einsatz${t.letzter?' · '+esc(t.letzter):''} <em style="--c:${ST[ts][1]}">${ts==='ok'?'OK':ST[ts][0]}</em></b><div>${esc(t.text||'Noch kein Einsatz.')}</div></div>`})():''}
+ ${sub?`<div class="city-tx" style="color:#a9a9b0">${esc(a.tx||'👥 Teil des Analyse-Teams: Die 3 Unter-Agenten diskutieren am runden Tisch. Danach entscheidet der Lumeno-Chef. Der Bericht steht beim Lumeno-Chef.')}</div>`:''}`}
 function roomInfo(){const el=$('city-info');if(!el)return;if(selA){el.innerHTML=agentCard(selA);return}
  const d=ALL.find(x=>x.id===ROOM),list=OFF[ROOM]||[];
  const cr=crew(ROOM);el.innerHTML=`<div class="city-hd"><span>🏢</span><div><b>${esc(d.name)}</b><small>Der Boss steht oben auf dem Podest. Tippe ein Hologramm für den Bericht.</small></div></div>
@@ -1831,8 +1853,8 @@ cv.addEventListener('click',ev=>{const r=cv.getBoundingClientRect();let x=(ev.cl
  if(hit){enterRoom(hit.id);return}
  selP=null;let best='kontrolle',bd=1e9;ALL.forEach(d=>{const q=iso(d.cx+1,d.cy+1),dd=Math.hypot(x-q[0],y-q[1]);if(dd<bd){bd=dd;best=d.id}});sel=best;signs();info();sheet(true)});
 function load(){if(Date.now()-loadedAt<300000&&AGD)return;loadedAt=Date.now();const j=u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
- Promise.all([j('agenten.json?'+Date.now()),j('status.json?'+Date.now()),j('nova.json?'+Date.now()),j('clip.json?'+Date.now()),j('dropship.json?'+Date.now()),j('https://raw.githubusercontent.com/Luminos37/lumeno-videos/trading/data/account.json?t='+Date.now())]).then(r=>{
-  if(r[0])AGD=r[0];DATA={status:r[1],nova:r[2],clip:r[3],drop:r[4],account:r[5]};build();board();if(MODE==='room'){roomTags();roomInfo()}else{signs();info()}
+ Promise.all([j('agenten.json?'+Date.now()),j('status.json?'+Date.now()),j('nova.json?'+Date.now()),j('clip.json?'+Date.now()),j('dropship.json?'+Date.now()),j('https://raw.githubusercontent.com/Luminos37/lumeno-videos/trading/data/account.json?t='+Date.now()),j('https://raw.githubusercontent.com/Luminos37/lumeno-videos/trading/data/team.json?t='+Date.now())]).then(r=>{
+  if(r[0])AGD=r[0];DATA={status:r[1],nova:r[2],clip:r[3],drop:r[4],account:r[5],team:r[6]};build();board();if(MODE==='room'){roomTags();roomInfo()}else{signs();info()}
   if(AGD){if($('city-stand'))$('city-stand').textContent='Stand: '+(AGD.stand||'–')+' · Status kommt aus der Agenten-Zentrale.';if(location.hash==='#seite-stadt'&&$('stand'))$('stand').textContent='Stand '+(AGD.stand||'–')+' · Agentenstadt'}})}
 const onS=()=>{const on=location.hash==='#seite-stadt';document.body.classList.toggle('on-stadt',on);if(on)load()};window.addEventListener('hashchange',onS);onS();
 build();signs();info();load();
