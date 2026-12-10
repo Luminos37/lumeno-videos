@@ -1,7 +1,7 @@
 {
  "start": "2026-12-03",
- "updatedAt": "2026-12-10T21:15:51Z",
- "total": -68.94,
+ "updatedAt": "2026-12-10T22:27:54Z",
+ "total": -68.93,
  "trades": 59,
  "wins": 21,
  "days": 6,
@@ -28,14 +28,14 @@
   ],
   [
    "2026-12-10",
-   -68.94
+   -68.93
   ]
  ],
  "per": {
   "B0": {
    "paused": false,
    "name": "Zufall (Kontrollgruppe)",
-   "cum": 4.72,
+   "cum": 4.73,
    "closed": 14.31,
    "today": -9.59,
    "n": 6,
@@ -44,7 +44,7 @@
   "B1": {
    "paused": false,
    "name": "Kaufen und bis Schluss halten",
-   "cum": -32.12,
+   "cum": -32.11,
    "closed": -17.77,
    "today": -14.35,
    "n": 6,

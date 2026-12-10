@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "updatedAt": "2026-12-10T21:15:51Z",
+ "updatedAt": "2026-12-10T22:27:54Z",
  "trades": [
   {
    "s": "B0",
@@ -13,8 +13,8 @@
    "t1": 1796916000,
    "why": "Stop",
    "gross": -6.861,
-   "fees": 2.729,
-   "pnl": -9.59,
+   "fees": 2.725,
+   "pnl": -9.586,
    "v": 1,
    "name": "Zufall (Kontrollgruppe)",
    "refl": {
@@ -36,8 +36,8 @@
    "t1": 1796936100,
    "why": "Schluss",
    "gross": -12.139,
-   "fees": 2.21,
-   "pnl": -14.35,
+   "fees": 2.206,
+   "pnl": -14.346,
    "v": 1,
    "name": "Kaufen und bis Schluss halten",
    "refl": {
@@ -59,8 +59,8 @@
    "t1": 1796936100,
    "why": "Schluss",
    "gross": 14.286,
-   "fees": 2.51,
-   "pnl": 11.776,
+   "fees": 2.506,
+   "pnl": 11.78,
    "v": 5,
    "name": "ORB 15 + VWAP + Tagesrichtung",
    "refl": {
