@@ -1,5 +1,78 @@
 {
- "date": null,
- "updatedAt": "2026-12-09T22:40:59Z",
- "trades": []
+ "date": "2026-12-10",
+ "updatedAt": "2026-12-10T14:52:51Z",
+ "trades": [
+  {
+   "s": "B1",
+   "m": "AAPL",
+   "d": "2026-12-10",
+   "side": "Long",
+   "in": 350.1623,
+   "out": 351.22,
+   "t0": 1796913300,
+   "t1": 1796914370,
+   "why": "offen",
+   "gross": 1.464,
+   "fees": 2.209,
+   "pnl": -0.745,
+   "open": true,
+   "v": 1,
+   "name": "Kaufen und bis Schluss halten",
+   "refl": {
+    "mfe": 0.67,
+    "mae": -0.06,
+    "mins": 17,
+    "text": "Noch offen seit 17 Min. (bisher bestes +0.7R, schlechtestes -0.1R).",
+    "lesson": ""
+   }
+  },
+  {
+   "s": "S1",
+   "m": "ETH",
+   "d": "2026-12-10",
+   "side": "Short",
+   "in": 1469.88,
+   "out": 1471.19,
+   "t0": 1796913300,
+   "t1": 1796914200,
+   "why": "offen",
+   "gross": -0.891,
+   "fees": 3.001,
+   "pnl": -3.893,
+   "open": true,
+   "v": 4,
+   "name": "ORB 5 Min (Zarattini & Aziz)",
+   "refl": {
+    "mfe": 0.15,
+    "mae": -0.16,
+    "mins": 15,
+    "text": "Noch offen seit 15 Min. (bisher bestes +0.1R, schlechtestes -0.2R).",
+    "lesson": ""
+   }
+  },
+  {
+   "s": "S3",
+   "m": "ETH",
+   "d": "2026-12-10",
+   "side": "Short",
+   "in": 1470.12,
+   "out": 1471.19,
+   "t0": 1796913600,
+   "t1": 1796914200,
+   "why": "offen",
+   "gross": -0.192,
+   "fees": 0.79,
+   "pnl": -0.982,
+   "open": true,
+   "v": 3,
+   "name": "VWAP-Trend (Zarattini & Aziz)",
+   "refl": {
+    "mfe": 0.15,
+    "mae": -0.15,
+    "mins": 10,
+    "text": "Noch offen seit 10 Min. (bisher bestes +0.1R, schlechtestes -0.1R).",
+    "lesson": ""
+   }
+  }
+ ]
 }
