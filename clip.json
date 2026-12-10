@@ -1,153 +1,185 @@
 {
-  "stand": "10.12.2026",
-  "schritt": 7,
-  "einrichtung": [
-    "E-Mail und Name festlegen",
-    "YouTube-Kanal (zweiter Kanal)",
-    "Instagram (Business) + Facebook-Seite",
-    "Content Rewards: Konto, Konten verbinden, Auszahlung",
-    "Zugänge für die Pipeline (GitHub, YouTube, Meta)",
-    "Erster Test-Clip: freigeben, posten, einreichen"
+ "stand": "10.12.2026 20:07",
+ "schritt": 7,
+ "einrichtung": [
+  "E-Mail und Name festlegen",
+  "YouTube-Kanal (zweiter Kanal)",
+  "Instagram (Business) + Facebook-Seite",
+  "Content Rewards: Konto, Konten verbinden, Auszahlung",
+  "Zugänge für die Pipeline (GitHub, YouTube, Meta)",
+  "Erster Test-Clip: freigeben, posten, einreichen"
+ ],
+ "zahlen": {
+  "clips": 3,
+  "aufrufe": 0,
+  "chf": 0
+ },
+ "ablauf": [
+  [
+   "10:23",
+   "Clipping-Agent: Scout, Clip-Finder, Analyse"
   ],
-  "zahlen": {
-    "clips": 0,
-    "aufrufe": 0,
-    "chf": 0
-  },
-  "ablauf": [
-    [
-      "10:23",
-      "Clipping-Agent: Scout, Clip-Finder, Analyse"
-    ],
-    [
-      "16:30",
-      "Clip wird geschnitten + Regel-Wächter, dann Mail an dich"
-    ],
-    [
-      "Bis 18:30",
-      "Du antwortest in der Mail «ok» oder «skip»"
-    ],
-    [
-      "18:30",
-      "Upload auf YouTube Shorts, Link per Mail"
-    ],
-    [
-      "Bis 19:00",
-      "Bei Content Rewards einreichen (30-Min-Regel), «eingereicht» antworten"
-    ],
-    [
-      "Stündlich",
-      "Aufrufe + CHF werden nachgeführt"
-    ]
+  [
+   "16:30",
+   "Clip wird geschnitten + Regel-Wächter, dann Mail an dich"
   ],
-  "entscheide": [
-    [
-      "Kanal",
-      "ClipVault Clips (@clipvaultch)"
-    ],
-    [
-      "Kampagne",
-      "Marlon x Natural Diamonds ($2/1000, ab 10'000 Aufrufen)"
-    ],
-    [
-      "Plattform",
-      "YouTube Shorts (Kampagne erlaubt nur YouTube)"
-    ],
-    [
-      "Menge",
-      "1 Clip pro Tag, 18:30"
-    ],
-    [
-      "Freigabe",
-      "jeder Clip per Mail mit «ok»"
-    ],
-    [
-      "Stil",
-      "Hochformat, englische Untertitel, Hook oben"
-    ],
-    [
-      "Repo",
-      "Luminos37/clipvault (privat)"
-    ],
-    [
-      "Instagram/FB",
-      "später"
-    ]
+  [
+   "Bis 18:30",
+   "Du antwortest in der Mail «ok» oder «skip»"
   ],
-  "naechste": [
-    "Heute: Mail «Freigabe: How natural diamonds changed Botswana» mit «ok» beantworten",
-    "18:30: Link kommt per Mail – innert 30 Min. bei Content Rewards einreichen",
-    "Danach in der Mail «eingereicht» antworten"
+  [
+   "18:30",
+   "Upload auf YouTube Shorts, Link per Mail"
   ],
-  "links": {
-    "anleitung": "https://claude.ai/artifact/Dg4ov6HkhV3tJD4QSEDzrm",
-    "rewards": "https://contentrewards.com"
-  },
-  "clips": [],
-  "zahlen_hinweis": "CHF = geschätzt (ab 10'000 Aufrufen, $2/1000, max. $300 pro Clip), Auszahlung erst nach Prüfung",
-  "team": [
-    {
-      "id": "scout",
-      "name": "Kampagnen-Scout",
-      "icon": "🔭",
-      "art": "Claude",
-      "zeit": "10:23",
-      "status": "neu",
-      "text": "Startet morgen 10:23. Aktuell: Marlon ($2/1000, kaum Konkurrenz)."
-    },
-    {
-      "id": "finder",
-      "name": "Clip-Finder",
-      "icon": "🎞️",
-      "art": "Claude",
-      "zeit": "10:23",
-      "status": "ok",
-      "text": "7 erlaubte Diamanten-Stellen aus dem Transkript gesetzt."
-    },
-    {
-      "id": "analyse",
-      "name": "Analyse",
-      "icon": "📊",
-      "art": "Claude",
-      "zeit": "10:23",
-      "status": "neu",
-      "text": "Wartet auf die ersten 3 geposteten Clips."
-    },
-    {
-      "id": "schneider",
-      "name": "Clip-Schneider",
-      "icon": "🎬",
-      "art": "GitHub",
-      "zeit": "16:30",
-      "status": "ok",
-      "text": "Testlauf ok: Clip 1 (26 s) geschnitten, Freigabe-Mail verschickt."
-    },
-    {
-      "id": "regeln",
-      "name": "Regel-Wächter",
-      "icon": "🛡️",
-      "art": "GitHub",
-      "zeit": "16:30",
-      "status": "neu",
-      "text": "Prüft ab heute 16:30 jeden Clip vor der Mail."
-    },
-    {
-      "id": "poster",
-      "name": "Poster + Einreich-Wächter",
-      "icon": "🚀",
-      "art": "GitHub",
-      "zeit": "18:30",
-      "status": "neu",
-      "text": "Erster Upload heute 18:30 nach deinem «ok»."
-    },
-    {
-      "id": "zahlen",
-      "name": "Clipping-Zahlen",
-      "icon": "📡",
-      "art": "GitHub",
-      "zeit": "stündlich",
-      "status": "neu",
-      "text": "Startet mit dem ersten Clip. Stündlich in die App erst mit Schlüssel THRONN_TOKEN, sonst 1× täglich."
-    }
+  [
+   "Bis 19:00",
+   "Bei Content Rewards einreichen (30-Min-Regel), «eingereicht» antworten"
+  ],
+  [
+   "Stündlich",
+   "Aufrufe + CHF werden nachgeführt"
   ]
+ ],
+ "entscheide": [
+  [
+   "Kanal",
+   "ClipVault Clips (@clipvaultch)"
+  ],
+  [
+   "Kampagnen",
+   "Marlon x Natural Diamonds, Overwatch Season 6, Kim Constable (Fan-Kanal)"
+  ],
+  [
+   "Plattform",
+   "YouTube Shorts (Kampagne erlaubt nur YouTube)"
+  ],
+  [
+   "Menge",
+   "1 Clip pro Tag, 18:30"
+  ],
+  [
+   "Freigabe",
+   "jeder Clip per Mail mit «ok»"
+  ],
+  [
+   "Stil",
+   "Hochformat, englische Untertitel, Hook oben"
+  ],
+  [
+   "Repo",
+   "Luminos37/clipvault (privat)"
+  ],
+  [
+   "Instagram/FB",
+   "später"
+  ]
+ ],
+ "naechste": [
+  "Clips 1–3 sind gepostet und bei Content Rewards eingereicht (10.12.)",
+  "Overwatch-Pipeline einrichten (Trailer schneiden)",
+  "Kim Constable: eigenen Fan-Kanal erstellen",
+  "GitHub-Limit: Runner auf dem Laptop oder Oracle Cloud"
+ ],
+ "links": {
+  "anleitung": "https://claude.ai/artifact/Dg4ov6HkhV3tJD4QSEDzrm",
+  "rewards": "https://contentrewards.com"
+ },
+ "clips": [
+  {
+   "video": "OTtut8ju9Iw",
+   "url": "https://youtube.com/shorts/OTtut8ju9Iw",
+   "titel": "Diamonds, education and wildlife in Botswana | Marlon",
+   "clip": "vlog-3920",
+   "datum": "10.12.2026",
+   "issue": 4,
+   "aufrufe": 0,
+   "chf": 0
+  },
+  {
+   "video": "iqdlCU7YC4Y",
+   "url": "https://youtube.com/shorts/iqdlCU7YC4Y",
+   "titel": "Free education in Botswana thanks to diamonds | Marlon",
+   "clip": "vlog-1758",
+   "datum": "10.12.2026",
+   "issue": 3,
+   "aufrufe": 0,
+   "chf": 0
+  },
+  {
+   "video": "Nlx890GFBQg",
+   "url": "https://youtube.com/shorts/Nlx890GFBQg",
+   "titel": "How natural diamonds changed Botswana | Marlon",
+   "clip": "vlog-0124",
+   "datum": "10.12.2026",
+   "issue": 2,
+   "aufrufe": 0,
+   "chf": 0
+  }
+ ],
+ "zahlen_hinweis": "CHF = geschätzt (ab 10'000 Aufrufen, $2/1000, max. $300 pro Clip), Auszahlung erst nach Prüfung",
+ "team": [
+  {
+   "id": "scout",
+   "name": "Kampagnen-Scout",
+   "icon": "🔭",
+   "art": "Claude",
+   "zeit": "10:23",
+   "status": "ok",
+   "text": "Neu beigetreten: Overwatch Season 6 (bis $2/1000) und Kim Constable ($2/1000, eigener Fan-Kanal nötig)."
+  },
+  {
+   "id": "finder",
+   "name": "Clip-Finder",
+   "icon": "🎞️",
+   "art": "Claude",
+   "zeit": "10:23",
+   "status": "ok",
+   "text": "7 erlaubte Diamanten-Stellen aus dem Transkript gesetzt."
+  },
+  {
+   "id": "analyse",
+   "name": "Analyse",
+   "icon": "📊",
+   "art": "Claude",
+   "zeit": "10:23",
+   "status": "neu",
+   "text": "3 Clips online – Auswertung startet beim nächsten Lauf."
+  },
+  {
+   "id": "schneider",
+   "name": "Clip-Schneider",
+   "icon": "🎬",
+   "art": "GitHub",
+   "zeit": "16:30",
+   "status": "ok",
+   "text": "3 Clips geschnitten und freigegeben."
+  },
+  {
+   "id": "regeln",
+   "name": "Regel-Wächter",
+   "icon": "🛡️",
+   "art": "GitHub",
+   "zeit": "16:30",
+   "status": "neu",
+   "text": "Prüft ab heute 16:30 jeden Clip vor der Mail."
+  },
+  {
+   "id": "poster",
+   "name": "Poster + Einreich-Wächter",
+   "icon": "🚀",
+   "art": "GitHub",
+   "zeit": "18:30",
+   "status": "ok",
+   "text": "10.12.: 3 Clips auf YouTube gepostet (manuell gestartet)."
+  },
+  {
+   "id": "zahlen",
+   "name": "Clipping-Zahlen",
+   "icon": "📡",
+   "art": "GitHub",
+   "zeit": "stündlich",
+   "status": "neu",
+   "text": "Startet mit dem ersten Clip. Stündlich in die App erst mit Schlüssel THRONN_TOKEN, sonst 1× täglich."
+  }
+ ]
 }

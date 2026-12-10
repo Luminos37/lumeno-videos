@@ -1,5 +1,5 @@
 {
- "stand": "10.12.2026 19:02",
+ "stand": "10.12.2026 20:05",
  "kontrolle": {
   "id": "kontrolle",
   "name": "Kontrolle",
@@ -87,9 +87,9 @@
    "bereich": "Clipping",
    "zeit": "täglich 10:23",
    "aufgabe": "Begleitet die Einrichtung von ClipVault, sucht die besten Content-Rewards-Kampagnen und führt den Stand nach.",
-   "status": "fehler",
-   "letzter": "09.12.2026 10:24",
-   "text": "Pipeline läuft: ClipVault Clips mit Marlon-Kampagne, erster Clip wartet auf dein ok. Team: Scout, Clip-Finder, Analyse (10:23) + 4 GitHub-Automatiken.",
+   "status": "ok",
+   "letzter": "10.12.2026 20:05",
+   "text": "3 Clips gepostet und eingereicht (10.12.). Neu: Overwatch + Kim Constable beigetreten.",
    "naechste": [
     "Mail «Freigabe» mit ok beantworten",
     "18:30 Link bei Content Rewards einreichen"
