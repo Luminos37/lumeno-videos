@@ -1,9 +1,9 @@
 {
  "start": "2026-12-03",
- "updatedAt": "2026-12-10T16:41:13Z",
- "total": -83.57,
- "trades": 57,
- "wins": 18,
+ "updatedAt": "2026-12-10T18:12:40Z",
+ "total": -79.86,
+ "trades": 58,
+ "wins": 19,
  "days": 6,
  "curve": [
   [
@@ -28,7 +28,7 @@
   ],
   [
    "2026-12-10",
-   -83.57
+   -79.86
   ]
  ],
  "per": {
@@ -37,34 +37,34 @@
    "name": "Zufall (Kontrollgruppe)",
    "cum": 4.73,
    "closed": 14.31,
-   "today": -9.58,
+   "today": -9.59,
    "n": 6,
    "base": true
   },
   "B1": {
    "paused": false,
    "name": "Kaufen und bis Schluss halten",
-   "cum": -26.96,
+   "cum": -29.72,
    "closed": -17.77,
-   "today": -9.2,
+   "today": -11.95,
    "n": 6,
    "base": true
   },
   "S1": {
    "paused": false,
    "name": "ORB 5 Min (Zarattini & Aziz)",
-   "cum": -5.69,
+   "cum": -6.43,
    "closed": -3.92,
-   "today": -1.77,
+   "today": -2.51,
    "n": 6,
    "base": false
   },
   "S2": {
    "paused": false,
    "name": "ORB 15 Min Ausbruch",
-   "cum": -25.08,
+   "cum": -25.03,
    "closed": -27.39,
-   "today": 2.31,
+   "today": 2.36,
    "n": 6,
    "base": false
   },
@@ -107,10 +107,10 @@
   "S7": {
    "paused": false,
    "name": "Bollinger Mean Reversion",
-   "cum": -4.79,
+   "cum": -4.57,
    "closed": -4.79,
-   "today": null,
-   "n": 5,
+   "today": 0.22,
+   "n": 6,
    "base": false
   },
   "S8": {
@@ -125,9 +125,9 @@
   "K1": {
    "paused": false,
    "name": "ORB 15 + VWAP + Tagesrichtung",
-   "cum": 3.15,
+   "cum": 7.32,
    "closed": -0.75,
-   "today": 3.9,
+   "today": 8.07,
    "n": 5,
    "base": false
   },
