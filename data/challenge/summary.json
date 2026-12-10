@@ -1,7 +1,7 @@
 {
  "start": "2026-12-03",
- "updatedAt": "2026-12-10T18:12:40Z",
- "total": -79.86,
+ "updatedAt": "2026-12-10T18:28:17Z",
+ "total": -79.03,
  "trades": 58,
  "wins": 19,
  "days": 6,
@@ -28,7 +28,7 @@
   ],
   [
    "2026-12-10",
-   -79.86
+   -79.03
   ]
  ],
  "per": {
@@ -44,27 +44,27 @@
   "B1": {
    "paused": false,
    "name": "Kaufen und bis Schluss halten",
-   "cum": -29.72,
+   "cum": -30.93,
    "closed": -17.77,
-   "today": -11.95,
+   "today": -13.17,
    "n": 6,
    "base": true
   },
   "S1": {
    "paused": false,
    "name": "ORB 5 Min (Zarattini & Aziz)",
-   "cum": -6.43,
+   "cum": -5.15,
    "closed": -3.92,
-   "today": -2.51,
+   "today": -1.24,
    "n": 6,
    "base": false
   },
   "S2": {
    "paused": false,
    "name": "ORB 15 Min Ausbruch",
-   "cum": -25.03,
+   "cum": -26.56,
    "closed": -27.39,
-   "today": 2.36,
+   "today": 0.83,
    "n": 6,
    "base": false
   },
@@ -125,9 +125,9 @@
   "K1": {
    "paused": false,
    "name": "ORB 15 + VWAP + Tagesrichtung",
-   "cum": 7.32,
+   "cum": 8.41,
    "closed": -0.75,
-   "today": 8.07,
+   "today": 9.17,
    "n": 5,
    "base": false
   },
