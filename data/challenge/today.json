@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "updatedAt": "2026-12-10T20:02:24Z",
+ "updatedAt": "2026-12-10T21:06:19Z",
  "trades": [
   {
    "s": "B0",
@@ -13,8 +13,8 @@
    "t1": 1796916000,
    "why": "Stop",
    "gross": -6.861,
-   "fees": 2.728,
-   "pnl": -9.589,
+   "fees": 2.729,
+   "pnl": -9.59,
    "v": 1,
    "name": "Zufall (Kontrollgruppe)",
    "refl": {
@@ -31,22 +31,21 @@
    "d": "2026-12-10",
    "side": "Long",
    "in": 350.1623,
-   "out": 342.95,
+   "out": 341.39,
    "t0": 1796913300,
-   "t1": 1796932942,
-   "why": "offen",
-   "gross": -9.98,
+   "t1": 1796936100,
+   "why": "Schluss",
+   "gross": -12.139,
    "fees": 2.211,
-   "pnl": -12.191,
-   "open": true,
+   "pnl": -14.35,
    "v": 1,
    "name": "Kaufen und bis Schluss halten",
    "refl": {
     "mfe": 0.67,
-    "mae": -3.33,
-    "mins": 327,
-    "text": "Noch offen seit 327 Min. (bisher bestes +0.7R, schlechtestes -3.3R).",
-    "lesson": ""
+    "mae": -3.84,
+    "mins": 380,
+    "text": "Bis Börsenschluss gehalten (380 Min.), bestes Zwischenergebnis +0.7R, schlechtestes -3.8R.",
+    "lesson": "Weder Stop noch Ziel – das Ziel war evtl. zu weit weg."
    }
   },
   {
@@ -55,22 +54,21 @@
    "d": "2026-12-10",
    "side": "Short",
    "in": 716.4554,
-   "out": 705.79,
+   "out": 703.43,
    "t0": 1796916000,
-   "t1": 1796932942,
-   "why": "offen",
-   "gross": 11.689,
-   "fees": 2.51,
-   "pnl": 9.178,
-   "open": true,
+   "t1": 1796936100,
+   "why": "Schluss",
+   "gross": 14.275,
+   "fees": 2.511,
+   "pnl": 11.764,
    "v": 5,
    "name": "ORB 15 + VWAP + Tagesrichtung",
    "refl": {
-    "mfe": 2.84,
+    "mfe": 3.35,
     "mae": -0.13,
-    "mins": 282,
-    "text": "Noch offen seit 282 Min. (bisher bestes +2.8R, schlechtestes -0.1R).",
-    "lesson": ""
+    "mins": 335,
+    "text": "Bis Börsenschluss gehalten (335 Min.), bestes Zwischenergebnis +3.4R, schlechtestes -0.1R.",
+    "lesson": "Ziel knapp verpasst – evtl. näheres Ziel testen."
    }
   },
   {
@@ -79,22 +77,21 @@
    "d": "2026-12-10",
    "side": "Short",
    "in": 47855.95,
-   "out": 47436.3,
+   "out": 47304.84,
    "t0": 1796914800,
-   "t1": 1796932500,
-   "why": "offen",
-   "gross": 5.157,
-   "fees": 1.756,
-   "pnl": 3.4,
-   "open": true,
+   "t1": 1796936100,
+   "why": "Schluss",
+   "gross": 6.772,
+   "fees": 1.754,
+   "pnl": 5.018,
    "v": 3,
    "name": "ORB 15 Min Ausbruch",
    "refl": {
     "mfe": 0.8,
     "mae": -0.18,
-    "mins": 295,
-    "text": "Noch offen seit 295 Min. (bisher bestes +0.8R, schlechtestes -0.2R).",
-    "lesson": ""
+    "mins": 355,
+    "text": "Bis Börsenschluss gehalten (355 Min.), bestes Zwischenergebnis +0.8R, schlechtestes -0.2R.",
+    "lesson": "Weder Stop noch Ziel – das Ziel war evtl. zu weit weg."
    }
   },
   {
@@ -103,22 +100,21 @@
    "d": "2026-12-10",
    "side": "Short",
    "in": 1469.88,
-   "out": 1472.22,
+   "out": 1462.68,
    "t0": 1796913300,
-   "t1": 1796932800,
-   "why": "offen",
-   "gross": -1.592,
-   "fees": 3.002,
-   "pnl": -4.594,
-   "open": true,
+   "t1": 1796936100,
+   "why": "Schluss",
+   "gross": 4.898,
+   "fees": 2.993,
+   "pnl": 1.906,
    "v": 4,
    "name": "ORB 5 Min (Zarattini & Aziz)",
    "refl": {
     "mfe": 0.88,
     "mae": -0.3,
-    "mins": 325,
-    "text": "Noch offen seit 325 Min. (bisher bestes +0.9R, schlechtestes -0.3R).",
-    "lesson": ""
+    "mins": 380,
+    "text": "Bis Börsenschluss gehalten (380 Min.), bestes Zwischenergebnis +0.9R, schlechtestes -0.3R.",
+    "lesson": "Weder Stop noch Ziel – das Ziel war evtl. zu weit weg."
    }
   },
   {
@@ -142,6 +138,29 @@
     "mins": 30,
     "text": "Ausstieg durch Gegensignal nach 30 Min. (bestes +0.9R).",
     "lesson": "Signal-Ausstieg hat den Gewinn gesichert."
+   }
+  },
+  {
+   "s": "S5",
+   "m": "ETH",
+   "d": "2026-12-10",
+   "side": "Short",
+   "in": 1469.64,
+   "out": 1462.68,
+   "t0": 1796934600,
+   "t1": 1796936100,
+   "why": "Schluss",
+   "gross": 0.415,
+   "fees": 0.263,
+   "pnl": 0.153,
+   "v": 2,
+   "name": "Schluss-Momentum (Gao et al.)",
+   "refl": {
+    "mfe": 0.35,
+    "mae": -0.14,
+    "mins": 25,
+    "text": "Bis Börsenschluss gehalten (25 Min.), bestes Zwischenergebnis +0.3R, schlechtestes -0.1R.",
+    "lesson": "Weder Stop noch Ziel – das Ziel war evtl. zu weit weg."
    }
   },
   {
