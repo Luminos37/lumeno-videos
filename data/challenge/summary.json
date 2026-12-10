@@ -1,9 +1,9 @@
 {
  "start": "2026-12-03",
- "updatedAt": "2026-12-10T14:56:15Z",
- "total": -94.26,
- "trades": 54,
- "wins": 15,
+ "updatedAt": "2026-12-10T16:34:32Z",
+ "total": -84.91,
+ "trades": 57,
+ "wins": 18,
  "days": 6,
  "curve": [
   [
@@ -28,52 +28,52 @@
   ],
   [
    "2026-12-10",
-   -94.26
+   -84.91
   ]
  ],
  "per": {
   "B0": {
    "paused": false,
    "name": "Zufall (Kontrollgruppe)",
-   "cum": 14.31,
+   "cum": 4.73,
    "closed": 14.31,
-   "today": null,
-   "n": 5,
+   "today": -9.59,
+   "n": 6,
    "base": true
   },
   "B1": {
    "paused": false,
    "name": "Kaufen und bis Schluss halten",
-   "cum": -18.11,
+   "cum": -25.89,
    "closed": -17.77,
-   "today": -0.35,
+   "today": -8.12,
    "n": 6,
    "base": true
   },
   "S1": {
    "paused": false,
    "name": "ORB 5 Min (Zarattini & Aziz)",
-   "cum": -8.8,
+   "cum": -5.13,
    "closed": -3.92,
-   "today": -4.89,
+   "today": -1.22,
    "n": 6,
    "base": false
   },
   "S2": {
    "paused": false,
    "name": "ORB 15 Min Ausbruch",
-   "cum": -27.39,
+   "cum": -25.56,
    "closed": -27.39,
-   "today": null,
-   "n": 5,
+   "today": 1.83,
+   "n": 6,
    "base": false
   },
   "S3": {
    "paused": false,
    "name": "VWAP-Trend (Zarattini & Aziz)",
-   "cum": 1.55,
+   "cum": 3.51,
    "closed": 2.79,
-   "today": -1.24,
+   "today": 0.71,
    "n": 6,
    "base": false
   },
@@ -125,19 +125,19 @@
   "K1": {
    "paused": false,
    "name": "ORB 15 + VWAP + Tagesrichtung",
-   "cum": -0.75,
+   "cum": 1.73,
    "closed": -0.75,
-   "today": null,
-   "n": 4,
+   "today": 2.48,
+   "n": 5,
    "base": false
   },
   "K2": {
    "paused": false,
    "name": "Trend-Konsens 2 von 3",
-   "cum": -8.99,
+   "cum": -9.58,
    "closed": -8.99,
-   "today": null,
-   "n": 5,
+   "today": -0.59,
+   "n": 6,
    "base": false
   },
   "K3": {
