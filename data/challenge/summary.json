@@ -1,7 +1,7 @@
 {
  "start": "2026-12-03",
- "updatedAt": "2026-12-10T21:06:19Z",
- "total": -68.95,
+ "updatedAt": "2026-12-10T21:15:51Z",
+ "total": -68.94,
  "trades": 59,
  "wins": 21,
  "days": 6,
@@ -28,7 +28,7 @@
   ],
   [
    "2026-12-10",
-   -68.95
+   -68.94
   ]
  ],
  "per": {
@@ -125,9 +125,9 @@
   "K1": {
    "paused": false,
    "name": "ORB 15 + VWAP + Tagesrichtung",
-   "cum": 11.01,
+   "cum": 11.02,
    "closed": -0.75,
-   "today": 11.76,
+   "today": 11.78,
    "n": 5,
    "base": false
   },

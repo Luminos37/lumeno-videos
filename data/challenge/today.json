@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "updatedAt": "2026-12-10T21:06:19Z",
+ "updatedAt": "2026-12-10T21:15:51Z",
  "trades": [
   {
    "s": "B0",
@@ -36,7 +36,7 @@
    "t1": 1796936100,
    "why": "Schluss",
    "gross": -12.139,
-   "fees": 2.211,
+   "fees": 2.21,
    "pnl": -14.35,
    "v": 1,
    "name": "Kaufen und bis Schluss halten",
@@ -54,13 +54,13 @@
    "d": "2026-12-10",
    "side": "Short",
    "in": 716.4554,
-   "out": 703.43,
+   "out": 703.42,
    "t0": 1796916000,
    "t1": 1796936100,
    "why": "Schluss",
-   "gross": 14.275,
-   "fees": 2.511,
-   "pnl": 11.764,
+   "gross": 14.286,
+   "fees": 2.51,
+   "pnl": 11.776,
    "v": 5,
    "name": "ORB 15 + VWAP + Tagesrichtung",
    "refl": {
