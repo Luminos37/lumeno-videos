@@ -1,9 +1,9 @@
 {
  "start": "2026-12-03",
- "updatedAt": "2026-12-10T22:29:30Z",
- "total": -49.73,
- "trades": 66,
- "wins": 27,
+ "updatedAt": "2026-12-10T22:50:42Z",
+ "total": -68.93,
+ "trades": 59,
+ "wins": 21,
  "days": 6,
  "curve": [
   [
@@ -28,53 +28,53 @@
   ],
   [
    "2026-12-10",
-   -49.73
+   -68.93
   ]
  ],
  "per": {
   "B0": {
    "paused": false,
    "name": "Zufall (Kontrollgruppe)",
-   "cum": -4.86,
+   "cum": 4.73,
    "closed": 4.73,
-   "today": -9.59,
-   "n": 7,
+   "today": null,
+   "n": 6,
    "base": true
   },
   "B1": {
    "paused": false,
    "name": "Kaufen und bis Schluss halten",
-   "cum": -46.46,
+   "cum": -32.11,
    "closed": -32.11,
-   "today": -14.35,
-   "n": 7,
+   "today": null,
+   "n": 6,
    "base": true
   },
   "S1": {
    "paused": false,
    "name": "ORB 5 Min (Zarattini & Aziz)",
-   "cum": -0.1,
+   "cum": -2.01,
    "closed": -2.01,
-   "today": 1.91,
-   "n": 7,
+   "today": null,
+   "n": 6,
    "base": false
   },
   "S2": {
    "paused": false,
    "name": "ORB 15 Min Ausbruch",
-   "cum": -17.36,
+   "cum": -22.38,
    "closed": -22.38,
-   "today": 5.02,
-   "n": 7,
+   "today": null,
+   "n": 6,
    "base": false
   },
   "S3": {
    "paused": false,
    "name": "VWAP-Trend (Zarattini & Aziz)",
-   "cum": 4.22,
+   "cum": 3.51,
    "closed": 3.51,
-   "today": 0.71,
-   "n": 7,
+   "today": null,
+   "n": 6,
    "base": false
   },
   "S4": {
@@ -89,10 +89,10 @@
   "S5": {
    "paused": false,
    "name": "Schluss-Momentum (Gao et al.)",
-   "cum": -4.94,
+   "cum": -5.1,
    "closed": -5.1,
-   "today": 0.15,
-   "n": 7,
+   "today": null,
+   "n": 6,
    "base": false
   },
   "S6": {
@@ -107,10 +107,10 @@
   "S7": {
    "paused": false,
    "name": "Bollinger Mean Reversion",
-   "cum": -4.36,
+   "cum": -4.57,
    "closed": -4.57,
-   "today": 0.22,
-   "n": 7,
+   "today": null,
+   "n": 6,
    "base": false
   },
   "S8": {
@@ -125,19 +125,19 @@
   "K1": {
    "paused": false,
    "name": "ORB 15 + VWAP + Tagesrichtung",
-   "cum": 22.8,
+   "cum": 11.02,
    "closed": 11.02,
-   "today": 11.78,
-   "n": 6,
+   "today": null,
+   "n": 5,
    "base": false
   },
   "K2": {
    "paused": false,
    "name": "Trend-Konsens 2 von 3",
-   "cum": -10.17,
+   "cum": -9.58,
    "closed": -9.58,
-   "today": -0.59,
-   "n": 7,
+   "today": null,
+   "n": 6,
    "base": false
   },
   "K3": {
