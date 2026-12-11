@@ -1,29 +1,29 @@
 {
  "agenten": {
   "markt": {
-   "status": "neu",
-   "text": "Neu eingerichtet am 09.12.2026 – erster Einsatz im Lauf heute 15:40.",
-   "letzter": "09.12.2026 09:56"
+   "status": "warnung",
+   "text": "Kein Lauf – Kurse veraltet (prices.json von 10.12. 22:50 UTC), Agent nicht gestartet.",
+   "letzter": "11.12.2026 15:43"
   },
   "news": {
-   "status": "neu",
-   "text": "Neu eingerichtet am 09.12.2026 – erster Einsatz im Lauf heute 15:40.",
-   "letzter": "09.12.2026 09:56"
+   "status": "warnung",
+   "text": "Kein Lauf – Kurse veraltet (prices.json von 10.12. 22:50 UTC), Agent nicht gestartet.",
+   "letzter": "11.12.2026 15:43"
   },
   "kritiker": {
-   "status": "neu",
-   "text": "Neu eingerichtet am 09.12.2026 – erster Einsatz im Lauf heute 15:40.",
-   "letzter": "09.12.2026 09:56"
+   "status": "warnung",
+   "text": "Kein Lauf – Kurse veraltet (prices.json von 10.12. 22:50 UTC), Agent nicht gestartet.",
+   "letzter": "11.12.2026 15:43"
   },
   "risiko": {
-   "status": "neu",
-   "text": "Neu eingerichtet am 09.12.2026 – erster Einsatz im Lauf heute 15:40.",
-   "letzter": "09.12.2026 09:56"
+   "status": "warnung",
+   "text": "Kein Lauf – Kurse veraltet (prices.json von 10.12. 22:50 UTC), Agent nicht gestartet.",
+   "letzter": "11.12.2026 15:43"
   },
   "exit": {
-   "status": "neu",
-   "text": "Neu eingerichtet am 09.12.2026 – erster Einsatz im Lauf heute 15:40.",
-   "letzter": "09.12.2026 09:56"
+   "status": "warnung",
+   "text": "Kein Lauf – Kurse veraltet (prices.json von 10.12. 22:50 UTC), Agent nicht gestartet.",
+   "letzter": "11.12.2026 15:43"
   },
   "overfit": {
    "status": "neu",
@@ -48,5 +48,5 @@
   "trades": 0,
   "erreicht": false
  },
- "stand": "09.12.2026 09:56"
+ "stand": "11.12.2026 15:43"
 }
