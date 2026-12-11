@@ -1,5 +1,5 @@
 {
- "stand": "11.12.2026 10:24",
+ "stand": "11.12.2026 12:52",
  "kontrolle": {
   "id": "kontrolle",
   "name": "Kontrolle",
@@ -104,10 +104,13 @@
    "bereich": "Dropshipping",
    "zeit": "täglich 12:52",
    "aufgabe": "Arbeitet die Phasen-Checklisten ab, prüft Produkte und Lieferanten und führt den Stand nach.",
-   "status": "fehler",
-   "letzter": "",
-   "text": "Neu, erster Lauf morgen 12:52.",
-   "naechste": [],
+   "status": "warnung",
+   "letzter": "11.12.2026 12:52",
+   "text": "Phase 0 seit 07.12. offen (Treuhänder). Namensprüfung: «Wohnglut» ohne Treffer bei Wohndeko-Shops, «Nordraum» frei, aber viele ähnliche «Nord»-Marken (House Nordic, Nordal, By Nord) – Wohnglut ist eindeutiger.",
+   "naechste": [
+    "Treuhänder anschreiben (E-Mail-Entwurf bereit)",
+    "Shopname entscheiden, dann Domain und Social-Handles prüfen"
+   ],
    "pruefung": "Lauf 10.12. abgebrochen: Nutzungslimit erreicht",
    "geprueft": "10.12.2026 19:02"
   }
