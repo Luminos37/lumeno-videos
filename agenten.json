@@ -1,5 +1,5 @@
 {
- "stand": "11.12.2026 08:38",
+ "stand": "11.12.2026 10:24",
  "kontrolle": {
   "id": "kontrolle",
   "name": "Kontrolle",
@@ -87,12 +87,11 @@
    "bereich": "Clipping",
    "zeit": "täglich 10:23",
    "aufgabe": "Begleitet die Einrichtung von ClipVault, sucht die besten Content-Rewards-Kampagnen und führt den Stand nach.",
-   "status": "ok",
-   "letzter": "10.12.2026 20:05",
-   "text": "3 Clips gepostet und eingereicht (10.12.). Neu: Overwatch + Kim Constable beigetreten.",
+   "status": "fehler",
+   "letzter": "11.12.2026 10:24",
+   "text": "Lauf 11.12.: kein Zugriff auf Repo Luminos37/clipvault (nicht für diese Aufgabe freigegeben). Zahlen unverändert (3 Clips, 67 Aufrufe).",
    "naechste": [
-    "Mail «Freigabe» mit ok beantworten",
-    "18:30 Link bei Content Rewards einreichen"
+    "Repo clipvault in neuer Aufgabe freigeben"
    ],
    "pruefung": "Lauf 10.12. abgebrochen: Nutzungslimit erreicht",
    "geprueft": "10.12.2026 19:02"
