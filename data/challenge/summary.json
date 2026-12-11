@@ -1,7 +1,7 @@
 {
  "start": "2026-12-03",
- "updatedAt": "2026-12-11T20:45:52Z",
- "total": -135.62,
+ "updatedAt": "2026-12-11T20:47:44Z",
+ "total": -135.54,
  "trades": 68,
  "wins": 21,
  "days": 7,
@@ -32,7 +32,7 @@
   ],
   [
    "2026-12-11",
-   -135.62
+   -135.54
   ]
  ],
  "per": {
@@ -48,9 +48,9 @@
   "B1": {
    "paused": false,
    "name": "Kaufen und bis Schluss halten",
-   "cum": -37.06,
+   "cum": -37.27,
    "closed": -32.11,
-   "today": -4.95,
+   "today": -5.16,
    "n": 7,
    "base": true
   },
@@ -93,9 +93,9 @@
   "S5": {
    "paused": false,
    "name": "Schluss-Momentum (Gao et al.)",
-   "cum": -5.62,
+   "cum": -5.54,
    "closed": -5.1,
-   "today": -0.53,
+   "today": -0.44,
    "n": 7,
    "base": false
   },
