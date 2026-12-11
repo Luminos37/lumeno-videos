@@ -1,10 +1,10 @@
 {
  "start": "2026-12-03",
- "updatedAt": "2026-12-10T22:50:42Z",
- "total": -68.93,
- "trades": 59,
- "wins": 21,
- "days": 6,
+ "updatedAt": "2026-12-11T14:44:47Z",
+ "total": -64.63,
+ "trades": 61,
+ "wins": 22,
+ "days": 7,
  "curve": [
   [
    "2026-12-03",
@@ -29,6 +29,10 @@
   [
    "2026-12-10",
    -68.93
+  ],
+  [
+   "2026-12-11",
+   -64.63
   ]
  ],
  "per": {
@@ -44,19 +48,19 @@
   "B1": {
    "paused": false,
    "name": "Kaufen und bis Schluss halten",
-   "cum": -32.11,
+   "cum": -35.6,
    "closed": -32.11,
-   "today": null,
-   "n": 6,
+   "today": -3.49,
+   "n": 7,
    "base": true
   },
   "S1": {
    "paused": false,
    "name": "ORB 5 Min (Zarattini & Aziz)",
-   "cum": -2.01,
+   "cum": 3.05,
    "closed": -2.01,
-   "today": null,
-   "n": 6,
+   "today": 5.06,
+   "n": 7,
    "base": false
   },
   "S2": {
@@ -71,10 +75,10 @@
   "S3": {
    "paused": false,
    "name": "VWAP-Trend (Zarattini & Aziz)",
-   "cum": 3.51,
+   "cum": 2.75,
    "closed": 3.51,
-   "today": null,
-   "n": 6,
+   "today": -0.75,
+   "n": 7,
    "base": false
   },
   "S4": {
