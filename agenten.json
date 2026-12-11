@@ -1,5 +1,5 @@
 {
- "stand": "10.12.2026 20:05",
+ "stand": "11.12.2026 08:38",
  "kontrolle": {
   "id": "kontrolle",
   "name": "Kontrolle",
@@ -69,12 +69,12 @@
    "bereich": "Nova",
    "zeit": "täglich 08:37",
    "aufgabe": "Führt den Projektstand von Nova nach, bereitet den nächsten Bauschritt vor und sagt dir genau, was du am PC tun musst.",
-   "status": "fehler",
-   "letzter": "09.12.2026 08:38",
-   "text": "Erster Lauf: Stand geprüft (Phase 1, keine neuen Fortschritte). Installationsbefehle für den PC vorbereitet: winget install Python.Python.3.12 Git.Git Microsoft.VisualStudioCode.",
+   "status": "ok",
+   "letzter": "11.12.2026 08:38",
+   "text": "Stand geprüft: Phase 1, keine neuen Fortschritte. Nächste Schritte geordnet, Installationsbefehl für den ProBook bereit.",
    "naechste": [
     "Entscheiden: Phase 1 mit Claude Code direkt am ProBook bauen",
-    "Am PC: Python 3.12, Git, VS Code per winget installieren, Systemcheck laufen lassen"
+    "Am PC: winget install Python.Python.3.12 Git.Git Microsoft.VisualStudioCode"
    ],
    "pruefung": "Lauf 10.12. abgebrochen: Nutzungslimit erreicht",
    "geprueft": "10.12.2026 19:02"
