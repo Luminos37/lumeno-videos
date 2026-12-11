@@ -558,7 +558,7 @@ S.addEventListener('click',end);
 S.insertAdjacentHTML('beforeend','<div class="sp-big" id="sp-big">'+LOGO+'<div class="sp-shine"><i></i></div></div>');
 const big=document.getElementById('sp-big');
 /* erst prüfen, ob eine neue App-Version da ist: dann bleibt es schwarz, bis neu geladen ist (keine alte Animation) */
-const APP_VERSION="202612091152";
+const APP_VERSION="202612110710";
 new Promise(res=>{const t=setTimeout(()=>res(true),900);
  fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();clearTimeout(t);res(!(v&&v!==APP_VERSION&&!location.search.includes('v='+v)))}).catch(()=>{clearTimeout(t);res(true)})
 }).then(ok=>{if(ok&&!done)start()});
@@ -799,7 +799,17 @@ setTimeout(end,6000);
     </div>
     <div class="vm" id="cl-hint" style="margin:-4px 0 10px"></div>
     <div class="ag-card tt-card" id="cl-team"></div>
-    <section><h2>Letzte Clips</h2><div id="cl-clips"></div></section>
+    <section><h2>Aufrufe – Verlauf wie ein Aktienkurs</h2>
+      <div class="seg" id="clmode" role="group" aria-label="Diagrammart"><button data-c="kum" aria-pressed="true">📈 Gesamt (Kurs)</button><button data-c="tag" aria-pressed="false">📊 Pro Tag</button></div>
+      <div id="cl-chart" role="img" aria-label="Liniendiagramm: Clip-Aufrufe über die Zeit"></div>
+      <div class="vm" id="cl-chnote"></div>
+    </section>
+    <section><h2>Reaktionen</h2><div class="kg" id="cl-kz"></div></section>
+    <section><h2>Kampagnen im Vergleich</h2><div id="cl-kamp"></div><div class="vm">Ø Aufrufe pro Clip. Wenige Clips pro Kampagne = noch unsicher.</div></section>
+    <section><h2>Beste Clips</h2><div id="cl-top3"></div></section>
+    <section><h2>Alle Clips</h2>
+      <div class="seg" id="clsort" role="group" aria-label="Sortieren"><button data-s="neu" aria-pressed="true">Neueste</button><button data-s="top" aria-pressed="false">Meiste Aufrufe</button></div>
+      <div id="cl-clips"></div></section>
     <section><h2>Nächste Schritte</h2><ul id="cl-next"></ul></section>
     <a class="chat" id="cl-open" href="https://claude.ai/artifact/Dg4ov6HkhV3tJD4QSEDzrm">📄 Anleitung öffnen</a>
     <section><h2>Einrichtung</h2><div class="nv-bar"><i id="cl-bar"></i></div><div id="cl-steps"></div></section>
@@ -878,7 +888,7 @@ setTimeout(end,6000);
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612091152";
+const APP_VERSION="202612110710";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -967,10 +977,45 @@ function clRender(){const d=CL,st=d.schritt||1,E=d.einrichtung||[],z=d.zahlen||{
   const T=d.team||[];$('cl-team').hidden=!T.length;if(T.length)$('cl-team').innerHTML=`<div class="ag-hd"><span class="ag-ic">👥</span><div class="ag-nm"><b>Clipping-Team · ${T.length} Unter-Agenten</b><small>Ziel: Clips über 10'000 Aufrufe (dann zahlt die Kampagne)</small></div></div>
   <div class="tt-l">${T.map(t=>{const st=AG_ST[t.status]||AG_ST.neu;return `<div class="tt-r ag-${st[1]}"><span class="tt-ic">${esc(t.icon||'🤖')}</span><div><b>${esc(t.name)}</b> <small>${esc(t.art||'')}${t.zeit?' · '+esc(t.zeit):''}</small><div class="tt-t">${esc(t.text||'Noch kein Einsatz.')}</div></div><span class="ag-st"><i></i>${st[0]}</span></div>`}).join('')}</div>
   <div class="ag-ft"><span>Claude-Agenten 1× täglich, GitHub-Automatik ohne Nutzungslimit.</span><a href="#seite-stadt">Agentenstadt →</a></div>`;
-  const C=d.clips||[];$('cl-clips').innerHTML=C.length?C.slice(0,10).map(c=>`<div class="row"><span style="flex:1;min-width:0">${safe(c.url)?`<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.titel||c.clip)}</a>`:esc(c.titel||c.clip)}<small style="display:block;opacity:.65">${esc(c.datum||'')}${c.mvr?' · ✅ über 10\'000':' · noch '+n(Math.max(0,10000-(c.aufrufe||0)))+' bis 10\'000'}</small></span><b style="text-align:right">${n(c.aufrufe||0)} 👀${c.chf?'<small style="display:block">'+Number(c.chf).toFixed(2)+' CHF</small>':''}</b></div>`).join(''):'<div class="vm">Noch keine Clips gepostet. Der erste kommt nach deinem «ok» um 18:30.</div>';
+  clZahlen(d);
   $('cl-hint').textContent=d.zahlen_hinweis||'';
   $('cl-stand').textContent='Stand: '+(d.stand||'–')+(d.zahlen_stand?' · Zahlen '+d.zahlen_stand:'');if(!$('p-clip').hidden)$('stand').textContent='Stand '+(d.stand||'–')+(fertig?' · Clipping':' · Einrichtung Clipping');
   $('st-cl').textContent=fertig?'Läuft · '+n(z.clips)+' Clips · '+n(z.chf)+' CHF':'Einrichtung · Schritt '+st+' von '+E.length}
+let CLSORT='neu',CLMODE='kum';
+function clDate(x){const m=String(x||'').match(/(\d+)\.(\d+)\.(\d{4})/);return m?m[3]+'-'+m[2].padStart(2,'0')+'-'+m[1].padStart(2,'0'):String(x||'')}
+function clCard(c){const r=c.aufrufe||0,z=x=>x===0?' class="zero"':'';
+  return `<div class="v"><div class="vt">${esc(c.titel||c.clip)}</div>
+    <div class="vm">${esc(c.clip||'')} · ${esc(c.datum||'')}${c.kampagne?' · '+esc(c.kampagne):''}</div>
+    <div class="nums"><div><b${z(r)}>${n(r)}</b><span>▶️ Aufrufe</span></div><div><b${z(c.likes||0)}>${n(c.likes||0)}</b><span>❤️ Likes</span></div><div><b>${c.chf?Number(c.chf).toFixed(2):'0'}</b><span>💰 CHF</span></div></div>
+    <div class="nv-bar" style="margin:2px 0 4px"><i style="width:${Math.max(1,Math.min(100,r/100))}%"></i></div>
+    <div class="chips">${c.mvr?'<span>✅ über 10\'000 – zahlt</span>':`<span>🎯 noch ${n(Math.max(0,10000-r))} bis 10'000</span>`}${c.issue?`<span>#${esc(c.issue)}</span>`:''}</div>
+    <div class="pl">${safe(c.url)?`<a href="${esc(c.url)}" target="_blank" rel="noopener">YouTube</a>`:''}</div></div>`}
+function clZahlen(d){const C=[...(d.clips||[])];
+  if(!C.length){['cl-clips','cl-top3','cl-kamp','cl-kz','cl-chart'].forEach(k=>$(k).innerHTML='');$('cl-clips').innerHTML='<div class="vm">Noch keine Clips gepostet. Der erste kommt nach deinem «ok» um 18:30.</div>';return}
+  C.sort(CLSORT==='top'?(a,b)=>(b.aufrufe||0)-(a.aufrufe||0):(a,b)=>clDate(b.datum).localeCompare(clDate(a.datum))||(b.issue||0)-(a.issue||0));
+  $('cl-clips').innerHTML=C.map(clCard).join('');
+  $('cl-top3').innerHTML=[...C].sort((a,b)=>(b.aufrufe||0)-(a.aufrufe||0)).slice(0,3).map((c,k)=>`<div class="row"><span>${k+1}. ${esc(c.titel||c.clip)}</span><b>${n(c.aufrufe||0)}</b></div>`).join('');
+  const K={};C.forEach(c=>{const k=c.kampagne||'andere';(K[k]=K[k]||{n:0,a:0}).n++;K[k].a+=c.aufrufe||0});
+  const KA=Object.entries(K).map(([k,v])=>({k,n:v.n,s:Math.round(v.a/v.n)})).sort((a,b)=>b.s-a.s),kx=Math.max(1,...KA.map(r=>r.s));
+  $('cl-kamp').innerHTML=KA.map(r=>`<div class="cr"><div class="cl">${esc(r.k)} <small>· ${r.n} Clip${r.n>1?'s':''}</small></div><div class="br"><div class="bf" style="width:${Math.max(1.5,r.s/kx*100)}%;background:var(--c-yt)"></div><em>${n(r.s)}</em></div></div>`).join('');
+  const sum=C.reduce((a,c)=>a+(c.aufrufe||0),0),lk=C.reduce((a,c)=>a+(c.likes||0),0),best=Math.max(0,...C.map(c=>c.aufrufe||0));
+  const KZ=[['❤️','Likes',lk],['👀','Ø pro Clip',Math.round(sum/C.length)],['🏆','Bester Clip',best],['✅','über 10\'000',C.filter(c=>c.mvr).length],['🎯','bis 10\'000',Math.max(0,10000-best)],['💵','USD geschätzt',C.reduce((a,c)=>a+(c.usd||0),0)]];
+  $('cl-kz').innerHTML=KZ.map(([i,l,v])=>`<div class="${v===0?'nul':''}"><span>${i}</span><b>${n(v)}</b><em>${l}</em></div>`).join('');
+  // Verlauf
+  let V=(d.verlauf||[]).filter(p=>p.aufrufe!=null).map(p=>({t:p.zeit,v:p.aufrufe}));
+  if(CLMODE==='tag'){const D={};V.forEach(p=>D[p.t.slice(0,10)]=p.v);const ks=Object.keys(D).sort();V=ks.map((k,i)=>({t:k,v:Math.max(0,D[k]-(i?D[ks[i-1]]:0))}))}
+  if(V.length<2&&CLMODE==='kum'){$('cl-chart').innerHTML='<div class="vm">Ab dem nächsten Zahlen-Lauf gibt es eine Linie – jede Stunde kommt ein Punkt dazu.</div>';$('cl-chnote').textContent='';return}
+  const W=340,H=190,L=36,R=12,T=12,B=26,mx=Math.max(10,...V.map(p=>p.v)),step=Math.pow(10,Math.floor(Math.log10(mx))),top=Math.ceil(mx/step)*step;
+  const x=i=>L+(W-L-R)*(V.length===1?0.5:i/(V.length-1)),y=v=>T+(H-T-B)*(1-v/top),lab=t=>t.slice(8,10)+'.'+t.slice(5,7)+'.'+(CLMODE==='kum'&&t.length>10?' '+t.slice(11,13)+'h':'');
+  let g='';for(let k=0;k<=4;k++){const v=top*k/4;g+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" class="gl"/><text x="${L-6}" y="${y(v)+4}" text-anchor="end" class="ax">${n(Math.round(v))}</text>`}
+  const ev=Math.max(1,Math.ceil(V.length/4));V.forEach((p,i)=>{if(i%ev===0||i===V.length-1)g+=`<text x="${x(i)}" y="${H-6}" text-anchor="${i===0?'start':i===V.length-1?'end':'middle'}" class="ax">${lab(p.t)}</text>`});
+  const pts=V.map((p,i)=>[x(i),y(p.v)]);
+  if(CLMODE==='kum'&&pts.length>1)g+=`<polygon fill="var(--c-yt)" fill-opacity=".12" points="${pts[0][0]},${H-B} ${pts.map(q=>q.join(',')).join(' ')} ${pts[pts.length-1][0]},${H-B}"/>`;
+  g+=`<polyline fill="none" stroke="var(--c-yt)" stroke-width="2.5" stroke-linejoin="round" points="${pts.map(q=>q.join(',')).join(' ')}"/>`;pts.forEach(q=>g+=`<circle cx="${q[0]}" cy="${q[1]}" r="3.5" fill="var(--c-yt)"/>`);
+  $('cl-chart').innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg>`;
+  const a=V[V.length-1].v;$('cl-chnote').textContent=CLMODE==='kum'?`YouTube Shorts · ${n(a)} Aufrufe insgesamt · ${V.length} Messpunkte`:'Zuwachs pro Tag (YouTube Shorts)'}
+document.querySelectorAll('#clsort button').forEach(b=>b.addEventListener('click',()=>{CLSORT=b.dataset.s;document.querySelectorAll('#clsort button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(CL)clZahlen(CL)}));
+document.querySelectorAll('#clmode button').forEach(b=>b.addEventListener('click',()=>{CLMODE=b.dataset.c;document.querySelectorAll('#clmode button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(CL)clZahlen(CL)}));
 /* ===== Dropshipping ===== */
 let DS=null;
 window.dsLoad=function(){if(DS){dsRender();return}fetch('dropship.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{if(!d){$('ds-stand').textContent='Dropshipping-Daten konnten nicht geladen werden.';return}DS=d;dsRender()}).catch(()=>{$('ds-stand').textContent='Dropshipping-Daten konnten nicht geladen werden.'})};
@@ -1071,8 +1116,8 @@ function render(d){DATA=d;
 document.querySelectorAll('#chmode button').forEach(b=>b.addEventListener('click',()=>{window.CHMODE=b.dataset.c;
   document.querySelectorAll('#chmode button').forEach(x=>x.setAttribute('aria-pressed',x===b));
   $('chtitle').textContent=b.dataset.c==='kum'?'Aufrufe – Verlauf wie ein Aktienkurs':'Neue Aufrufe pro Tag';if(DATA)render(DATA)}));
-document.querySelectorAll('.seg:not(#chmode):not(#lmode):not(#tsel) button').forEach(b=>b.addEventListener('click',()=>{SORT=b.dataset.sort;
-  document.querySelectorAll('.seg:not(#chmode):not(#lmode):not(#tsel) button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(DATA)videos()}));
+document.querySelectorAll('.seg:not(#chmode):not(#lmode):not(#tsel):not(#clsort):not(#clmode) button').forEach(b=>b.addEventListener('click',()=>{SORT=b.dataset.sort;
+  document.querySelectorAll('.seg:not(#chmode):not(#lmode):not(#tsel):not(#clsort):not(#clmode) button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(DATA)videos()}));
 function load(manual){return fetch('status.json?'+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{render(d);if(manual)toast('Zahlen neu geladen')})
  .catch(e=>{$('stand').innerHTML='<span class="err">Daten konnten nicht geladen werden.</span>'})}
 
