@@ -1,6 +1,6 @@
 {
  "start": "2026-12-03",
- "updatedAt": "2026-12-11T16:34:17Z",
+ "updatedAt": "2026-12-11T17:58:29Z",
  "total": -135.1,
  "trades": 67,
  "wins": 21,
@@ -48,9 +48,9 @@
   "B1": {
    "paused": false,
    "name": "Kaufen und bis Schluss halten",
-   "cum": -35.29,
+   "cum": -34.71,
    "closed": -32.11,
-   "today": -3.18,
+   "today": -2.6,
    "n": 7,
    "base": true
   },
