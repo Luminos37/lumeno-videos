@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "updatedAt": "2026-12-11T19:18:19Z",
+ "updatedAt": "2026-12-11T19:19:46Z",
  "trades": [
   {
    "s": "B0",
@@ -31,21 +31,21 @@
    "d": "2026-12-11",
    "side": "Long",
    "in": 341.8585,
-   "out": 341.015,
+   "out": 340.93,
    "t0": 1796999700,
-   "t1": 1797016695,
+   "t1": 1797016784,
    "why": "offen",
-   "gross": -1.116,
+   "gross": -1.228,
    "fees": 2.177,
-   "pnl": -3.293,
+   "pnl": -3.405,
    "open": true,
    "v": 1,
    "name": "Kaufen und bis Schluss halten",
    "refl": {
     "mfe": 0.2,
     "mae": -1.44,
-    "mins": 283,
-    "text": "Noch offen seit 283 Min. (bisher bestes +0.2R, schlechtestes -1.4R).",
+    "mins": 284,
+    "text": "Noch offen seit 284 Min. (bisher bestes +0.2R, schlechtestes -1.4R).",
     "lesson": ""
    }
   },
