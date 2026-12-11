@@ -1,16 +1,15 @@
 {
- "stand": "11.12.2026 12:52",
+ "stand": "11.12.2026 21:52",
  "kontrolle": {
   "id": "kontrolle",
   "name": "Kontrolle",
   "icon": "🛡️",
   "zeit": "täglich 21:47",
-  "status": "fehler",
-  "letzter": "10.12.2026 19:02",
-  "text": "Seit 09.12. abends sind alle Claude-Agenten wegen Nutzungslimit ausgefallen (Analyse-Team, Lumeno-Agent, Trading, Nova, Clipping, Dropshipping, Upload-Bericht). GitHub-Automatiken laufen weiter.",
+  "status": "warnung",
+  "letzter": "11.12.2026 21:52",
+  "text": "Trading hat heute wegen alter Kurse nicht gehandelt (Kurs-Automatik lief erst ab 15:44). Clipping-Workflows nicht prüfbar (kein Zugriff auf clipvault). Nova, Drop, Zahlen ok; Lumeno pausiert.",
   "naechste": [
-   "Warten, bis das Nutzungslimit zurückgesetzt ist, oder Agenten reduzieren",
-   "Clip 1 freigeben (Issue #2, mit ok antworten)"
+   "Zugriff auf clipvault für die Kontrolle freigeben"
   ]
  },
  "agenten": [
@@ -22,12 +21,12 @@
    "bereich": "Lumeno",
    "zeit": "05:11 Analyse-Team · 05:41 Entscheid + Videos für heute",
    "aufgabe": "Holt die Zahlen, plant und rendert die Tagesvideos, lädt sie hoch und schickt dir eine Analyse mit einer Verbesserungsidee.",
-   "status": "fehler",
+   "status": "ok",
    "letzter": "08.12.2026 21:48",
    "text": "Analyse-Team (05:11, heute nochmals 18:03) und Lumeno-Agent (06:13–06:26) erfolgreich gelaufen, Videos geplant; Upload-Berichte laufen.",
    "naechste": [],
-   "pruefung": "Lauf 10.12. abgebrochen: Nutzungslimit erreicht",
-   "geprueft": "10.12.2026 19:02"
+   "pruefung": "pausiert bis neue Video-KI",
+   "geprueft": "11.12.2026 21:52"
   },
   {
    "id": "lumeno-zahlen",
@@ -37,14 +36,14 @@
    "bereich": "Lumeno",
    "zeit": "stündlich 07:17–23:17",
    "aufgabe": "Holt jede Stunde die Zahlen von YouTube, Instagram und Facebook und liefert sie in die App (GitHub-Automatik, braucht kein Nutzungslimit).",
-   "status": "warnung",
+   "status": "ok",
    "letzter": "",
    "text": "Eingerichtet am 08.12. Wartet auf den Schlüssel LUMENO_VIDEOS_TOKEN – bis dahin kommen die Zahlen nur 1× pro Tag in die App.",
    "naechste": [
     "Oskar: Schlüssel LUMENO_VIDEOS_TOKEN anlegen (Anleitung im Chat)"
    ],
-   "pruefung": "08.12.: Noch keine Lieferung (letzter leer) – Schlüssel LUMENO_VIDEOS_TOKEN fehlt.",
-   "geprueft": "08.12.2026 21:48"
+   "pruefung": "Statistik holen lief zuletzt 20:45 erfolgreich (stündlich ok); Link-Check 06:18 ok.",
+   "geprueft": "11.12.2026 21:52"
   },
   {
    "id": "trading",
@@ -54,12 +53,12 @@
    "bereich": "Trading",
    "zeit": "Mo–Fr 15:40 mit 5er-Team · Wochenbericht Sa 09:12 mit 3er-Team",
    "aufgabe": "Handelt das Spielgeld-Konto mit dem Trading-Team (Marktlage, News, Exit, Risiko, Kritiker) und macht samstags mit dem Wochen-Team (Overfitting, Verlust-Analyse, Strategie-Erfinder) den Wochenbericht. Ziel: Trefferquote ≥ 75 % UND Profit-Faktor > 1,3.",
-   "status": "fehler",
-   "letzter": "08.12.2026 21:48",
-   "text": "Eröffnungslauf 15:40: kein Handel – Aktienkurse in prices.json waren von gestern (Stand 14:21 UTC, vor Börsenstart), Krypto ohne Signal.",
+   "status": "warnung",
+   "letzter": "11.12.2026 21:52",
+   "text": "Lauf 15:40 gelaufen, aber kein Handel: prices.json war 16 Std. alt, weil die Kurs-Automatik erst ab 15:44 lief. Konto 1000 CHF, keine offenen Positionen.",
    "naechste": [],
-   "pruefung": "Lauf 10.12. abgebrochen: Nutzungslimit erreicht",
-   "geprueft": "10.12.2026 19:02"
+   "pruefung": "Lauf eingetragen, Kurse jetzt frisch (20:47), seit 15:44 laufen Kurse & Stops wieder. Handel heute verpasst, nächster Lauf Mo 15:40.",
+   "geprueft": "11.12.2026 21:52"
   },
   {
    "id": "nova",
@@ -76,8 +75,8 @@
     "Entscheiden: Phase 1 mit Claude Code direkt am ProBook bauen",
     "Am PC: winget install Python.Python.3.12 Git.Git Microsoft.VisualStudioCode"
    ],
-   "pruefung": "Lauf 10.12. abgebrochen: Nutzungslimit erreicht",
-   "geprueft": "10.12.2026 19:02"
+   "pruefung": "Lauftag: Trigger erfolgreich, Stand 11.12. aktuell.",
+   "geprueft": "11.12.2026 21:52"
   },
   {
    "id": "clip",
@@ -87,14 +86,14 @@
    "bereich": "Clipping",
    "zeit": "täglich 10:23",
    "aufgabe": "Begleitet die Einrichtung von ClipVault, sucht die besten Content-Rewards-Kampagnen und führt den Stand nach.",
-   "status": "fehler",
+   "status": "warnung",
    "letzter": "11.12.2026 10:24",
    "text": "Lauf 11.12.: kein Zugriff auf Repo Luminos37/clipvault (nicht für diese Aufgabe freigegeben). Zahlen unverändert (3 Clips, 67 Aufrufe).",
    "naechste": [
     "Repo clipvault in neuer Aufgabe freigeben"
    ],
-   "pruefung": "Lauf 10.12. abgebrochen: Nutzungslimit erreicht",
-   "geprueft": "10.12.2026 19:02"
+   "pruefung": "Clipping-Agent lief (SUCCEEDED), aber Repo clipvault ist für die Kontrolle nicht freigegeben: Workflows 1 und 3 nicht prüfbar.",
+   "geprueft": "11.12.2026 21:52"
   },
   {
    "id": "drop",
@@ -104,15 +103,15 @@
    "bereich": "Dropshipping",
    "zeit": "täglich 12:52",
    "aufgabe": "Arbeitet die Phasen-Checklisten ab, prüft Produkte und Lieferanten und führt den Stand nach.",
-   "status": "warnung",
+   "status": "ok",
    "letzter": "11.12.2026 12:52",
    "text": "Phase 0 seit 07.12. offen (Treuhänder). Namensprüfung: «Wohnglut» ohne Treffer bei Wohndeko-Shops, «Nordraum» frei, aber viele ähnliche «Nord»-Marken (House Nordic, Nordal, By Nord) – Wohnglut ist eindeutiger.",
    "naechste": [
     "Treuhänder anschreiben (E-Mail-Entwurf bereit)",
     "Shopname entscheiden, dann Domain und Social-Handles prüfen"
    ],
-   "pruefung": "Lauf 10.12. abgebrochen: Nutzungslimit erreicht",
-   "geprueft": "10.12.2026 19:02"
+   "pruefung": "Lauftag: Trigger erfolgreich, Stand 11.12. aktuell.",
+   "geprueft": "11.12.2026 21:52"
   }
  ]
 }
