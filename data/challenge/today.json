@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "updatedAt": "2026-12-11T21:59:24Z",
+ "updatedAt": "2026-12-11T22:08:04Z",
  "trades": [
   {
    "s": "B0",
@@ -13,7 +13,7 @@
    "t1": 1797001800,
    "why": "Stop",
    "gross": -7.389,
-   "fees": 2.722,
+   "fees": 2.721,
    "pnl": -10.11,
    "v": 1,
    "name": "Zufall (Kontrollgruppe)",
@@ -37,7 +37,7 @@
    "why": "Schluss",
    "gross": -4.509,
    "fees": 2.175,
-   "pnl": -6.684,
+   "pnl": -6.683,
    "v": 1,
    "name": "Kaufen und bis Schluss halten",
    "refl": {
