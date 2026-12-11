@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "updatedAt": "2026-12-11T20:47:44Z",
+ "updatedAt": "2026-12-11T21:59:24Z",
  "trades": [
   {
    "s": "B0",
@@ -31,22 +31,21 @@
    "d": "2026-12-11",
    "side": "Long",
    "in": 341.8585,
-   "out": 339.6,
+   "out": 338.45,
    "t0": 1796999700,
-   "t1": 1797022063,
-   "why": "offen",
-   "gross": -2.987,
-   "fees": 2.176,
-   "pnl": -5.164,
-   "open": true,
+   "t1": 1797022500,
+   "why": "Schluss",
+   "gross": -4.509,
+   "fees": 2.175,
+   "pnl": -6.684,
    "v": 1,
    "name": "Kaufen und bis Schluss halten",
    "refl": {
     "mfe": 0.2,
-    "mae": -1.44,
-    "mins": 372,
-    "text": "Noch offen seit 372 Min. (bisher bestes +0.2R, schlechtestes -1.4R).",
-    "lesson": ""
+    "mae": -1.45,
+    "mins": 380,
+    "text": "Bis Börsenschluss gehalten (380 Min.), bestes Zwischenergebnis +0.2R, schlechtestes -1.4R.",
+    "lesson": "Weder Stop noch Ziel – das Ziel war evtl. zu weit weg."
    }
   },
   {
@@ -216,22 +215,21 @@
    "d": "2026-12-11",
    "side": "Short",
    "in": 1436.53,
-   "out": 1437.42,
+   "out": 1435.64,
    "t0": 1797021000,
-   "t1": 1797021900,
-   "why": "offen",
-   "gross": -0.076,
+   "t1": 1797022500,
+   "why": "Schluss",
+   "gross": 0.076,
    "fees": 0.368,
-   "pnl": -0.444,
-   "open": true,
+   "pnl": -0.292,
    "v": 2,
    "name": "Schluss-Momentum (Gao et al.)",
    "refl": {
-    "mfe": 0.02,
+    "mfe": 0.07,
     "mae": -0.2,
-    "mins": 15,
-    "text": "Noch offen seit 15 Min. (bisher bestes +0.0R, schlechtestes -0.2R).",
-    "lesson": ""
+    "mins": 25,
+    "text": "Bis Börsenschluss gehalten (25 Min.), bestes Zwischenergebnis +0.1R, schlechtestes -0.2R. Die Gebühren (0.37 CHF) waren grösser als die Kursbewegung (+0.08 CHF).",
+    "lesson": "Weder Stop noch Ziel – das Ziel war evtl. zu weit weg."
    }
   },
   {
