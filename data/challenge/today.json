@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "updatedAt": "2026-12-11T17:58:29Z",
+ "updatedAt": "2026-12-11T18:00:31Z",
  "trades": [
   {
    "s": "B0",
@@ -13,7 +13,7 @@
    "t1": 1797001800,
    "why": "Stop",
    "gross": -7.389,
-   "fees": 2.721,
+   "fees": 2.722,
    "pnl": -10.11,
    "v": 1,
    "name": "Zufall (Kontrollgruppe)",
@@ -31,21 +31,21 @@
    "d": "2026-12-11",
    "side": "Long",
    "in": 341.8585,
-   "out": 341.54,
+   "out": 341.465,
    "t0": 1796999700,
-   "t1": 1797011908,
+   "t1": 1797012030,
    "why": "offen",
-   "gross": -0.421,
+   "gross": -0.52,
    "fees": 2.177,
-   "pnl": -2.598,
+   "pnl": -2.698,
    "open": true,
    "v": 1,
    "name": "Kaufen und bis Schluss halten",
    "refl": {
     "mfe": 0.2,
     "mae": -1.44,
-    "mins": 203,
-    "text": "Noch offen seit 203 Min. (bisher bestes +0.2R, schlechtestes -1.4R).",
+    "mins": 205,
+    "text": "Noch offen seit 205 Min. (bisher bestes +0.2R, schlechtestes -1.4R).",
     "lesson": ""
    }
   },
