@@ -495,7 +495,7 @@ body.city-in .city-board,#city-sheet.open~.city-board{display:none}
 .c3-hint{position:absolute;left:50%;bottom:calc(env(safe-area-inset-bottom) + 14px);transform:translateX(-50%);width:max-content;max-width:92%;text-align:center;font:600 11.5px/1.35 system-ui,sans-serif;color:#cfcfd6;padding:7px 12px;border-radius:12px;background:rgba(5,6,15,.72);border:1px solid rgba(212,175,55,.35);pointer-events:none;animation:c3h 9s ease forwards}
 @keyframes c3h{0%,80%{opacity:1}100%{opacity:0}}
 body.c3-on #city{visibility:hidden}
-#tr-team .tt-z{font-weight:600}#tr-team .tt-l{display:flex;flex-direction:column;gap:8px;margin:10px 0}#tr-team .tt-r{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid rgba(212,175,55,.18)}#tr-team .tt-r>div{flex:1;min-width:0;font-size:14px;line-height:1.35}#tr-team .tt-r small{opacity:.6;font-size:11px}#tr-team .tt-t{opacity:.85;font-size:13px}#tr-team .tt-ic{font-size:20px;line-height:1.2}#tr-team .ag-st{flex:none;font-size:11px}
+#to-trades .tr-rank{display:flex;flex-direction:column;gap:8px;margin-top:10px}#to-trades .tt-r{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid rgba(212,175,55,.18)}#to-trades .tt-r>div{flex:1;font-size:14px}#to-trades small{opacity:.6;font-size:11px}#to-trades .tt-t{opacity:.85;font-size:13px}#tr-team .tt-r b{font-size:14px}#tr-team .tt-z{font-weight:600}#tr-team .tt-l{display:flex;flex-direction:column;gap:8px;margin:10px 0}#tr-team .tt-r{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid rgba(212,175,55,.18)}#tr-team .tt-r>div{flex:1;min-width:0;font-size:14px;line-height:1.35}#tr-team .tt-r small{opacity:.6;font-size:11px}#tr-team .tt-t{opacity:.85;font-size:13px}#tr-team .tt-ic{font-size:20px;line-height:1.2}#tr-team .ag-st{flex:none;font-size:11px}
 
 /* ===== Desktop-Version (PC, ab 1100 px) ===== */
 .tabs .tg{display:none}.tabs a.t-pc{display:none!important}
@@ -558,7 +558,7 @@ S.addEventListener('click',end);
 S.insertAdjacentHTML('beforeend','<div class="sp-big" id="sp-big">'+LOGO+'<div class="sp-shine"><i></i></div></div>');
 const big=document.getElementById('sp-big');
 /* erst prüfen, ob eine neue App-Version da ist: dann bleibt es schwarz, bis neu geladen ist (keine alte Animation) */
-const APP_VERSION="202612110710";
+const APP_VERSION="202612121921";
 new Promise(res=>{const t=setTimeout(()=>res(true),900);
  fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();clearTimeout(t);res(!(v&&v!==APP_VERSION&&!location.search.includes('v='+v)))}).catch(()=>{clearTimeout(t);res(true)})
 }).then(ok=>{if(ok&&!done)start()});
@@ -587,11 +587,7 @@ setTimeout(end,6000);
   <div class="sub" id="stand">Lade Daten …</div>
   <button id="tmbtn" hidden aria-haspopup="true" aria-expanded="false" aria-controls="tmenu"><span id="tmlabel">🏆 Swing-Strategie</span> ▾</button>
   <div id="tmenu" role="menu" hidden>
-    <div class="mh">Strategie wählen</div>
-    <button role="menuitemradio" data-g="swing" aria-checked="true"><span class="ti">🏆</span><span><b>Swing (optimiert)</b><small>Automatisch, hält Trends über Wochen</small></span></button>
-    <button role="menuitemradio" data-g="ch" aria-checked="false"><span class="ti">🎯</span><span><b>Tages-Challenge</b><small>Jede Strategie 1 Trade pro Tag, seit 03.12.</small></span></button>
-    <button role="menuitemradio" data-g="day" aria-checked="false"><span class="ti">⚡</span><span><b>Daytrading</b><small>Claude-Konto + Strategie-Labor</small></span></button>
-  </div>
+    </div>
 </header>
 <main>
   <div class="page" id="p-start" hidden>
@@ -625,7 +621,7 @@ setTimeout(end,6000);
 <path d="M100 36v30" stroke="url(#stg)"/><rect x="95" y="40" width="10" height="20" rx="2" fill="url(#stg)"/>
 <path d="M122 22v30" stroke="url(#stg)"/><rect x="117" y="26" width="10" height="18" rx="2" fill="url(#stg)"/></g>
 <path d="M24 74 L56 62 L78 66 L100 46 L134 20" fill="none" stroke="url(#stg)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M124 18 L136 18 L136 30" fill="none" stroke="url(#stg)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Trading</b><small>Spielgeld-Strategien &amp; Challenge</small><span class="st-go">Öffnen →</span></a>
+<path d="M124 18 L136 18 L136 30" fill="none" stroke="url(#stg)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Trading</b><small>Trading-Organisation &amp; Bot</small><span class="st-go">Öffnen →</span></a>
       <a class="st-card st-wide" href="#seite-clip"><svg class="st-pic" viewBox="0 0 250 100" aria-hidden="true"><defs><linearGradient id="scg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7e7a1"/><stop offset=".5" stop-color="#d4af37"/><stop offset="1" stop-color="#a8842a"/></linearGradient><radialGradient id="sch" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#d4af37" stop-opacity=".35"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient></defs><ellipse cx="125" cy="50" rx="115" ry="44" fill="url(#sch)"/>
 <g fill="#0f0f11" stroke="url(#scg)" stroke-width="2"><rect x="30" y="22" width="120" height="56" rx="6"/></g>
 <g fill="url(#scg)"><rect x="36" y="27" width="8" height="6" rx="1.5"/><rect x="52" y="27" width="8" height="6" rx="1.5"/><rect x="68" y="27" width="8" height="6" rx="1.5"/><rect x="84" y="27" width="8" height="6" rx="1.5"/><rect x="100" y="27" width="8" height="6" rx="1.5"/><rect x="116" y="27" width="8" height="6" rx="1.5"/><rect x="132" y="27" width="8" height="6" rx="1.5"/>
@@ -719,59 +715,19 @@ setTimeout(end,6000);
     </section>
   </div>
   <div class="page" id="p-trading" hidden>
-    <div class="ag-slot" data-ag="trading"></div>
-    <div class="ag-card tt-card" id="tr-team"><div class="ag-hd"><span class="ag-ic">👥</span><div class="ag-nm"><b>Trading-Team</b><small>Ziel: Trefferquote ≥ 75 % UND Profit-Faktor &gt; 1,3</small></div></div><div class="ag-tx">Lade Team …</div></div>
-    <div class="vm" id="tsel-note" style="margin:2px 2px 0"></div>
-    <div class="tot">
-      <div><b id="tr-eq">–</b><span id="tr-eql">💰 Kontowert</span></div>
-      <div><b id="tr-chg">–</b><span id="tr-chgl">📈 seit Start</span></div>
-      <div><b id="tr-win">–</b><span id="tr-winl">🎯 Treffer</span></div>
-    </div>
-    <section data-g="ch"><h2>🎯 Tages-Challenge</h2>
-      <div class="tr-find" id="ch-find">Lade …</div>
-      <div class="vm" id="ch-note"></div>
-      <div id="ch-chart" role="img" aria-label="Gewinn oder Verlust seit Start, kumuliert pro Tag"></div>
+    <div class="ag-card tt-card" id="tr-team"><div class="ag-hd"><span class="ag-ic">🏛️</span><div class="ag-nm"><b>Trading-Organisation</b><small>Chef + 7 Abteilungen · Bot auf dem ProBook</small></div></div><div class="tt-l" id="to-list"></div></div>
+    <section><h2>🔒 Bot-Daten (nur lokal)</h2>
+      <div class="tr-find" id="to-msg">Lade …</div>
+      <div class="tot" id="to-tot" hidden>
+        <div><b id="to-konto">–</b><span>💰 Konto (CHF)</span></div>
+        <div><b id="to-dd">–</b><span>📉 vom Hoch</span></div>
+        <div><b id="to-tr">–</b><span>🎯 Trades · Treffer</span></div>
+      </div>
+      <div id="to-trades"></div>
+      <div class="seg" id="to-btns" style="margin-top:10px"></div>
+      <div class="vm" style="margin-top:8px">Die Daten werden direkt aus dem Bot-Ordner auf diesem Gerät gelesen (nur status.json und journal.csv). Nichts davon wird hochgeladen.</div>
     </section>
-    <section data-g="ch"><h2>📊 Stand pro Strategie seit Start</h2><div class="tr-rank" id="ch-rank"></div></section>
-    <section data-g="ch"><h2>🔧 Laufende Verbesserung</h2>
-      <div class="tr-find" id="op-find">Lade …</div><div class="vm" id="op-note"></div><div class="tr-rank" id="op-list" style="margin-top:8px"></div>
-    </section>
-    <section data-g="ch"><h2>📝 Trades & Reflexion</h2><div id="ch-trades"></div></section>
-    <section data-g="swing"><h2>📝 Zusammenfassung</h2>
-      <div class="tr-d" id="sum-txt" style="color:var(--ink);font-size:14.5px;gap:10px"></div>
-    </section>
-    <section data-g="swing"><h2>🏆 Optimierte Strategie (Swing)</h2>
-      <div class="tr-find" id="sw-find">Lade …</div>
-      <div class="kg" id="sw-kg"></div>
-      <div id="sw-chart" role="img" aria-label="Test 2023 bis heute: Kontowert der optimierten Strategie"></div>
-      <div class="vm" id="sw-cnote"></div>
-      <div id="sw-pos"></div>
-      <details class="tr-r" style="margin-top:10px"><summary><span class="tr-n">?</span><span class="tr-nm">Warum ins Plus? Regeln & Test</span><span></span></summary><div class="tr-d" id="sw-why"></div></details>
-    </section>
-    <section data-g="swing"><h2>🎲 4-Monats-Simulation (100 Durchläufe)</h2>
-      <div class="tr-find" id="mc-find">Lade …</div>
-      <div class="kg" id="mc-kg"></div>
-      <div id="mc-hist" role="img" aria-label="Verteilung der Ergebnisse der 100 Durchläufe"></div>
-      <div class="vm" id="mc-note"></div>
-      <details class="tr-r" style="margin-top:10px"><summary><span class="tr-n">📋</span><span class="tr-nm">Alle 100 Durchläufe<small>Start, Ende, Ergebnis, Trades, Vergleich kaufen & halten</small></span><span></span></summary><div class="tr-d" id="mc-list"></div></details>
-    </section>
-    <section data-g="day"><h2>Strategie-Labor (Daytrading)</h2>
-      <div class="tr-find" id="tr-find">Lade Auswertung …</div>
-      <div class="vm" id="tr-note"></div>
-      <div class="seg" id="lmode" role="group" aria-label="Gebühren"><button data-l="net" aria-pressed="true">💸 Mit Gebühren</button><button data-l="gross" aria-pressed="false">🔬 Vor Gebühren</button></div>
-      <div class="tr-rank" id="tr-rank"></div>
-      <details class="tr-r" style="margin-top:10px"><summary><span class="tr-n">?</span><span class="tr-nm">So liest du das</span><span></span></summary><div class="tr-d">
-        <span>Jede Strategie bekommt 1'000 CHF Spielgeld, riskiert 10 CHF pro Trade (max. 400 CHF pro Position) und handelt BTC, ETH, Apple, Tesla und SPY während der US-Börsenzeit. Test auf ca. 60 Börsentagen, danach läuft alles live mit festen Regeln weiter (seit 02.12.2026).</span>
-        <span><b>Score</b> (0–100, eigene Kennzahl): 40 Punkte Stärke des Vorteils (t-Wert), 25 Märkte im Plus, 20 Wochen im Plus, 15 kleiner Rückgang. Wer verliert, bekommt max. 30.</span>
-        <span><b>PF</b> = Profit-Faktor: Gewinne ÷ Verluste, über 1 verdient. <b>p</b> = Wahrscheinlichkeit, dass es nur Zufall ist; weil 14 Strategien getestet werden, gilt erst p × 14 unter 0.05 als gesichert ✓.</span>
-        <span><b>Zufall</b> und <b>Kaufen & halten</b> sind die Messlatte – eine echte Strategie muss beide klar schlagen.</span></div></details>
-    </section>
-    <section data-g="day"><h2>Daytrading-Konto (Claude) – Verlauf</h2><div id="tr-chart" role="img" aria-label="Kontowert über die Zeit"></div><div class="vm" id="tr-cnote"></div></section>
-    <section data-g="day"><h2>Offene Positionen</h2><div id="tr-pos"></div></section>
-    <section data-g="day"><h2>Trade-Tagebuch</h2><div id="tr-trades"></div></section>
-    <section><h2>Kurse</h2><div id="tr-px"></div><div class="vm" id="tr-pxn"></div></section>
-    <section data-g="day"><h2>Läufe & Wochenberichte</h2><div id="tr-runs"></div></section>
-    <div class="vm" style="margin-top:14px">Nur Spielgeld, keine echten Orders, keine Anlageberatung.</div>
+    <div class="vm" style="margin-top:14px">Keine Anlageberatung. Online werden aus Datenschutz-Gründen keine Trading-Daten angezeigt.</div>
   </div>
   <div class="page" id="p-nova" hidden>
     <div class="ag-slot" data-ag="nova"></div>
@@ -873,9 +829,7 @@ setTimeout(end,6000);
   <a href="#seite-plan" data-p="plan" data-g="lumeno"><span>✅</span>Plan</a>
   <a href="#seite-steuer" data-p="steuer" data-g="lumeno"><span>🎛</span>Steuerung</a>
   <div class="tg">📊 Trading</div>
-  <a href="#seite-trading" data-p="trading" data-g="trading" data-ts="ch"><span>🎯</span>Challenge</a>
-  <a href="#seite-trading" data-p="trading" data-g="trading" data-ts="swing"><span>🏆</span>Swing</a>
-  <a href="#seite-trading" data-p="trading" data-g="trading" data-ts="day"><span>⚡</span>Daytrading</a>
+  <a href="#seite-trading" data-p="trading" data-g="trading"><span>🏛️</span>Organisation</a>
   <div class="tg">🚀 Projekte</div>
   <a href="#seite-nova" data-p="nova" data-g="nova"><span>🤖</span>Nova</a>
   <a href="#seite-clip" data-p="clip" data-g="clip"><span>🎬</span>Clipping</a>
@@ -888,7 +842,7 @@ setTimeout(end,6000);
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612110710";
+const APP_VERSION="202612121921";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -896,7 +850,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const n=v=>v==null?'–':Number(v).toLocaleString('de-CH');
 const safe=u=>/^https:\/\//.test(u||'')?u:null;
 function toast(t){const e=$('toast');e.textContent=t;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(()=>e.style.display='none',2600)}
-const TITLES={start:'Startmenü',home:'Übersicht',videos:'Videos',plan:'To-dos & Plan',trading:'Trading (Spielgeld)',nova:'Nova – KI-Assistentin',clip:'Clipping',drop:'Dropshipping',agenten:'Agenten',steuer:'Steuerung',stadt:'Agentenstadt'};
+const TITLES={start:'Startmenü',home:'Übersicht',videos:'Videos',plan:'To-dos & Plan',trading:'Trading-Organisation',nova:'Nova – KI-Assistentin',clip:'Clipping',drop:'Dropshipping',agenten:'Agenten',steuer:'Steuerung',stadt:'Agentenstadt'};
 const GRP={home:'lumeno',videos:'lumeno',plan:'lumeno',steuer:'lumeno',trading:'trading',nova:'nova',clip:'clip',drop:'drop',agenten:'agenten',stadt:'agenten'};
 function show(p){if(!TITLES[p])p='start';document.body.classList.toggle('on-start',p==='start');
   document.querySelectorAll('.tabs a').forEach(a=>a.hidden=!(a.dataset.g==='all'||a.dataset.g===GRP[p]));document.querySelectorAll('.page').forEach(e=>e.hidden=e.id!=='p-'+p);
@@ -907,7 +861,7 @@ function show(p){if(!TITLES[p])p='start';document.body.classList.toggle('on-star
 let AG=null,agBusy=false;
 const AG_SRC={lumeno:'die Repos Luminos37/lumeno-pipeline (Code, Statistik, experiment/plan.md) und Luminos37/lumeno-videos (status.json)',
  'lumeno-zahlen':'den Workflow .github/workflows/stats.yml im Repo Luminos37/lumeno-pipeline und status.json/agenten.json im Repo Luminos37/lumeno-videos',
- trading:'das Repo Luminos37/lumeno-videos, Branch trading (data/, CLAUDE.md, scripts/journal.py)',
+ trading:'den Skill trading-organisation (Bot-Daten liegen nur auf meinem ProBook, nichts davon ins Repo)',
  nova:'nova.json im Repo Luminos37/lumeno-videos und die Architektur https://claude.ai/artifact/Wv7fGxjx3c8V2rSWxRabuB',
  clip:'clip.json im Repo Luminos37/lumeno-videos und die Anleitung https://claude.ai/artifact/Dg4ov6HkhV3tJD4QSEDzrm',
  drop:'dropship.json im Repo Luminos37/lumeno-videos und die Anleitung https://claude.ai/artifact/XUv8FkerPsaAtkfuR4Z35s',
@@ -938,27 +892,13 @@ document.addEventListener('click',ev=>{const a=ev.target.closest('.ag-chat');if(
 (function(){const el=document.getElementById('dk');if(!el)return;let at=0;
  const j=u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null),f=v=>v==null?'–':Number(v).toLocaleString('de-CH');
  function load(){if(!matchMedia('(min-width:1100px)').matches||Date.now()-at<120000||document.getElementById('p-start').hidden)return;at=Date.now();
-  const R='https://raw.githubusercontent.com/Luminos37/lumeno-videos/trading/data/';
-  Promise.all([j('status.json?'+Date.now()),j(R+'account.json?t='+Date.now()),j('agenten.json?'+Date.now()),j(R+'team.json?t='+Date.now())]).then(([st,ac,ag,tm])=>{
+  Promise.all([j('status.json?'+Date.now()),j('agenten.json?'+Date.now())]).then(([st,ag])=>{
    const su=(st||{}).summen||{},views=(su.youtube||0)+(su.instagram||0)+(su.facebook||0);
-   const ch=ac?(ac.equity-ac.startCapital)/ac.startCapital*100:null;
    const L=(ag||{}).agenten||[],ok=L.filter(a=>a.status==='ok').length,pb=L.filter(a=>a.status==='warnung'||a.status==='fehler').length;
-   const z=(tm||{}).ziel||{};
    el.innerHTML=`<a href="#seite-home"><small>🎬 Lumeno</small><b>${f(views)}</b><span>Aufrufe gesamt (YT · IG · FB)</span></a>
-   <a href="#seite-trading"><small>📊 Trading</small><b>${ac?'CHF '+f(Math.round(ac.equity)):'–'}</b><span>${ch==null?'Spielgeld-Konto':(ch>=0?'+':'')+ch.toFixed(1)+' % seit Start · Spielgeld'}</span></a>
-   <a href="#seite-trading"><small>🎯 Ziel Trading-Team</small><b>${z.trades?z.trefferquote+' %':'–'}</b><span>${z.trades?z.trades+' Trades · Profit-Faktor '+(z.profitfaktor??'–'):'Treffer ≥ 75 % · ab 20 Trades'}</span></a>
+   <a href="#seite-trading"><small>🏛️ Trading</small><b>Organisation</b><span>Chef + 7 Abteilungen · Daten nur auf dem ProBook</span></a>
    <a href="#seite-agenten"><small>🛡️ Agenten</small><b>${L.length?ok+'/'+L.length+' OK':'–'}</b><span>${pb?'⚠️ '+pb+' mit Problem':'Kontrolle jeden Abend 21:47'}</span></a>`})}
  window.addEventListener('hashchange',()=>setTimeout(load,0));window.addEventListener('resize',load);setTimeout(load,300)})();
-/* Trading-Team (Unteragenten, Stand aus data/team.json im Branch trading) */
-const TT=[['markt','🧭','Marktlage-Agent','Mo–Fr 15:40'],['news','📰','News-Filter','Mo–Fr 15:40'],['exit','🎚️','Exit-Optimierer','Mo–Fr 15:40'],['risiko','🧯','Risiko-Manager','Mo–Fr 15:40'],['kritiker','⚖️','Kritiker','Mo–Fr 15:40'],['overfit','🔬','Overfitting-Wächter','Sa 09:12'],['verlust','🩺','Verlust-Analyst','Sa 09:12'],['erfinder','🧬','Strategie-Erfinder','Sa 09:12']];
-let ttAt=0;window.ttLoad=function(){const el=document.getElementById('tr-team');if(!el||Date.now()-ttAt<120000)return;ttAt=Date.now();
- fetch('https://raw.githubusercontent.com/Luminos37/lumeno-videos/trading/data/team.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null).then(d=>{d=d||{agenten:{}};const z=d.ziel||{},A=d.agenten||{};
-  const zt=z.trades?`${z.trades} Trades · Treffer ${z.trefferquote??'–'} % · Profit-Faktor ${z.profitfaktor??'–'}${z.trades<(z.min_trades||20)?' · ab '+(z.min_trades||20)+' Trades aussagekräftig':z.erreicht?' · ✅ Ziel erreicht':' · Ziel noch nicht erreicht'}`:'Noch keine geschlossenen Trades – das Ziel wird ab 20 Trades gemessen.';
-  el.innerHTML=`<div class="ag-hd"><span class="ag-ic">👥</span><div class="ag-nm"><b>Trading-Team · ${TT.length} Unter-Agenten</b><small>Ziel: Trefferquote ≥ 75 % UND Profit-Faktor &gt; 1,3 nach Gebühren</small></div></div>
-  <div class="ag-tx tt-z">🎯 ${esc(zt)}</div>
-  <div class="tt-l">${TT.map(([id,ic,n,z])=>{const t=A[id]||{},st=AG_ST[t.status]||AG_ST.neu;return `<div class="tt-r ag-${st[1]}"><span class="tt-ic">${ic}</span><div><b>${esc(n)}</b> <small>${esc(z)}${t.letzter?' · '+esc(t.letzter):''}</small><div class="tt-t">${esc(t.text||'Noch kein Einsatz.')}</div></div><span class="ag-st"><i></i>${st[0]}</span></div>`}).join('')}</div>
-  <div class="ag-ft"><span>Ein Trade geht nur raus, wenn Exit, Risiko und Kritiker zustimmen.</span><a href="#seite-stadt">Agentenstadt →</a></div>`})};
-const ttHash=()=>{if(location.hash==='#seite-trading')ttLoad()};window.addEventListener('hashchange',ttHash);setTimeout(ttHash,0);
 window.agLoad=function(){if(AG){agRender();return}if(agBusy)return;agBusy=true;
  fetch('agenten.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{agBusy=false;if(!d)return;AG=d;agRender()}).catch(()=>{agBusy=false})};
 window.agLoad();
@@ -1121,227 +1061,37 @@ document.querySelectorAll('.seg:not(#chmode):not(#lmode):not(#tsel):not(#clsort)
 function load(manual){return fetch('status.json?'+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{render(d);if(manual)toast('Zahlen neu geladen')})
  .catch(e=>{$('stand').innerHTML='<span class="err">Daten konnten nicht geladen werden.</span>'})}
 
-/* ===== Trading (Spielgeld) ===== */
-const TR='https://raw.githubusercontent.com/Luminos37/lumeno-videos/trading/data/';
-let TD=null,TMODE='net',TLAST=0;
-const chf=v=>v==null||isNaN(v)?'–':Number(v).toLocaleString('de-CH',{minimumFractionDigits:2,maximumFractionDigits:2});
-const pm=v=>(Number(v)>=0?'+':'')+chf(v);
-const cl=v=>Number(v)>=0?'pos':'neg';
-const tm=v=>{const d=new Date(typeof v==='number'?v*1000:v);return isNaN(d)?'':d.toLocaleString('de-CH',{timeZone:'Europe/Zurich',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})};
-function trRender(){const D=TD;if(!D)return;try{swRender()}catch(e){console.error(e)}try{mcRender()}catch(e){console.error(e)}try{sumRender()}catch(e){console.error(e)}try{chRender()}catch(e){console.error(e)}try{stkRender()}catch(e){console.error(e)}try{opRender()}catch(e){console.error(e)}setTimeout(tselApply,0);
-  const a=D.account||{},T=D.trades||[],eq=Number(a.equity??1000),d=eq-1000;
-  $('tr-eq').textContent=Math.round(eq).toLocaleString('de-CH');$('tr-chg').textContent=pm(d);
-  $('tr-win').textContent=T.length?Math.round(T.filter(t=>t.pnl>0).length/T.length*100)+' %':'–';
-  $('stand').textContent='Stand '+tm(a.updatedAt)+' · Spielgeld-Konto';
-  const L=D.lab;
-  if(L){const key=TMODE==='net'?'backtest':'beforeFees',ord=TMODE==='net'?L.ranking:L.rankingBeforeFees,by=Object.fromEntries(L.strategies.map(x=>[x.id,x]));
-    const real=ord.map(i=>by[i]).filter(x=>x&&!x.id.startsWith('B')),best=real[0],b0=by.B0,b1=by.B1;
-    const plus=real.some(x=>x[key].net>0);
-    $('tr-find').textContent=TMODE==='net'?(plus?`${best.name} liegt vorne: ${pm(best[key].net)} CHF.`:`Mit deinen Gebühren verliert jede Strategie – am wenigsten ${best.name} (${pm(best[key].net)} CHF).`)
-      :`Vor Gebühren vorne: ${best.name} – Score ${best[key].score??'–'}, ${pm(best[key].net)} CHF, PF ${best[key].pf}.`;
-    const nTr=L.strategies.reduce((s,x)=>s+(x.backtest.n||0),0);
-    $('tr-note').textContent=`${nTr.toLocaleString('de-CH')} Spielgeld-Trades bis ${(L.period?.SPY?.[1]||'').split('-').reverse().join('.')} · Messlatte Zufall ${pm(b0?.[key].net)} · Kaufen & halten ${pm(b1?.[key].net)} CHF · Auswertung ${tm(L.updatedAt)}`;
-    const TO=(D.labToday||{}).strategies||{};
-    $('tr-rank').innerHTML=ord.map((id,i)=>{const x=by[id];if(!x)return'';const b=x[key],lv=x.live||{},td=TO[id];
-      const tag=x.type==='Neu (Kombi)'?'<span class="tr-tag neu">neu</span>':x.type==='Basis'?'<span class="tr-tag mess">Messlatte</span>':`<span class="tr-tag">${esc(x.type)}</span>`;
-      const sc=b.score==null?0:Math.max(0,Math.min(100,b.score));
-      return `<details class="tr-r"><summary><span class="tr-n">${i+1}</span><span class="tr-nm">${esc(x.name)}${tag}<small>Score ${b.score??'–'} · ${b.n||0} Trades · ${b.n?esc(b.win)+' % Treffer · PF '+esc(b.pf):''}</small><span class="tr-bar"><i style="width:${sc}%"></i></span></span>
-        <span class="tr-v ${cl(b.net)}">${pm(b.net)}<small>${td?'heute '+pm(td.pnl):lv.n?'live '+pm(lv.net):''}</small></span></summary>
-        <div class="tr-d"><span>${esc(x.desc)}</span>
-        <span>p-Wert ${esc(b.p)}${b.sig?' ✓ gesichert':''} · Märkte im Plus ${esc(b.marketsPos)} % · Wochen im Plus ${esc(b.weeksPos)} % · max. Rückgang ${chf(b.maxDD)} CHF · Sharpe ${esc(b.sharpe)}</span>
-        <span>Ø Gewinn ${chf(b.avgWin)} · Ø Verlust ${chf(b.avgLoss)} · Gebühren total ${chf(x.backtest.fees)} CHF · Gebühren-Grenze: max. ${chf(Math.max(0,x.beforeFees?.exp||0))} CHF pro Trade, damit es sich lohnt</span>
-        <span>Pro Markt: ${esc(Object.entries(b.byMarket||{}).map(([m,v])=>m+' '+(v>=0?'+':'')+Number(v).toFixed(2)).join(' · '))}</span>
-        <span>Live seit 02.12.: ${lv.n?lv.n+' Trades, '+pm(lv.net)+' CHF':'noch keine abgeschlossenen Tage'}${td?' · heute: '+td.n+' Trades, '+pm(td.pnl)+' CHF':''}</span></div></details>`}).join('');
-  }else $('tr-find').textContent='Die erste Auswertung läuft noch.';
-  const E=(D.equity||[]).map(e=>[new Date(e.t).getTime(),Number(e.equity)]).filter(e=>e[0]).sort((a,b)=>a[0]-b[0]);
-  if(E.length<2){$('tr-chart').innerHTML='<div class="vm">Die Kurve erscheint, sobald die Börse offen ist.</div>'}
-  else{const W=340,H=170,Lp=40,R=10,Tp=10,B=22,vs=E.map(e=>e[1]).concat(1000),lo=Math.min(...vs),hi=Math.max(...vs),pad=(hi-lo||10)*.15,y0=lo-pad,y1=hi+pad,t0=E[0][0],t1=E[E.length-1][0]||t0+1;
-    const x=t=>Lp+(W-Lp-R)*(t-t0)/(t1-t0||1),y=v=>Tp+(H-Tp-B)*(1-(v-y0)/(y1-y0));
-    let g='';[y0+(y1-y0)*.2,y0+(y1-y0)*.5,y0+(y1-y0)*.8].forEach(v=>g+=`<line x1="${Lp}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" class="gl"/><text x="${Lp-5}" y="${y(v)+3}" text-anchor="end" class="ax">${Math.round(v)}</text>`);
-    g+=`<line x1="${Lp}" x2="${W-R}" y1="${y(1000)}" y2="${y(1000)}" stroke="var(--acc)" stroke-dasharray="4 3"/>`;
-    const pts=E.map(e=>x(e[0]).toFixed(1)+','+y(e[1]).toFixed(1)).join(' ');
-    g+=`<polygon fill="var(--teal)" fill-opacity=".12" points="${x(t0)},${H-B} ${pts} ${x(t1)},${H-B}"/><polyline fill="none" stroke="var(--teal)" stroke-width="2.5" points="${pts}"/>`;
-    g+=`<text x="${Lp}" y="${H-5}" class="ax">${tm(t0/1000)}</text><text x="${W-R}" y="${H-5}" text-anchor="end" class="ax">${tm(t1/1000)}</text>`;
-    $('tr-chart').innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg>`}
-  $('tr-cnote').textContent='Gestrichelt: Start 1\'000 CHF. Claude handelt um 15:40, die Automatik prüft alle 15 Min. Stops und schliesst um 21:50 alles.';
-  const P=D.positions||[];
-  $('tr-pos').innerHTML=P.length?P.map(p=>`<div class="tr-t"><b>${esc(p.symbol)} · ${esc(p.side)}</b> <span class="vm">${esc(p.strategy)}</span><div class="vm">Einstieg ${esc(p.entry)} · Stop ${esc(p.stop)} · Ziel ${esc(p.target)} · Einsatz ${chf(p.sizeChf)} CHF · ${tm(p.entryTime)}</div><div class="vm">${esc(p.reason)}</div></div>`).join(''):'<div class="vm">Keine offenen Positionen.</div>';
-  const TT=[...T].sort((a,b)=>String(b.exitTime).localeCompare(String(a.exitTime))).slice(0,25);
-  $('tr-trades').innerHTML=TT.length?TT.map(t=>`<div class="tr-t"><div class="row" style="border:0;padding:0"><b>${esc(t.symbol)} · ${esc(t.side)} · ${esc(t.strategy)}</b><b class="${cl(t.pnl)}">${pm(t.pnl)}</b></div><div class="vm">${tm(t.entryTime)} → ${tm(t.exitTime)} · ${esc(t.entry)} → ${esc(t.exit)} · Gebühren ${chf(t.fees)}</div><div class="vm">Grund: ${esc(t.reason)}</div><div class="vm">Ausstieg: ${esc(t.exitReason)}</div>${t.lesson?`<div style="margin-top:4px">💡 ${esc(t.lesson)}</div>`:''}</div>`).join(''):'<div class="vm">Noch keine abgeschlossenen Trades im Hauptkonto.</div>';
-  const X=D.prices||{},mk=X.markets||{};
-  $('tr-px').innerHTML=['BTC','ETH','AAPL','TSLA','SPY'].filter(k=>mk[k]).map(k=>{const m=mk[k],c=m.candles||[],ld=c.length?new Date(c[c.length-1][0]*1000).toDateString():'',td=c.filter(q=>new Date(q[0]*1000).toDateString()===ld),o=td.length?td[0][1]:m.price,ch=o?(m.price-o)/o*100:0;
-    return `<div class="row"><span><b>${k}</b></span><span>${Number(m.price).toLocaleString('de-CH',{maximumFractionDigits:2})} USD <b class="${cl(ch)}">${(ch>=0?'+':'')+ch.toFixed(2)} %</b></span></div>`}).join('');
-  $('tr-pxn').textContent=X.updatedAt?'Stand '+tm(X.updatedAt)+' · USD/CHF '+(X.fx?.USDCHF??'–')+' · Quellen: Coinbase, Yahoo Finance':'';
-  const RU=[...(D.runs||[])].sort((a,b)=>String(b.time).localeCompare(String(a.time))).slice(0,8),RE=[...(D.reports||[])].sort((a,b)=>String(b.week).localeCompare(String(a.week)));
-  $('tr-runs').innerHTML=RE.map(r=>`<details class="tr-r"><summary><span class="tr-n">📋</span><span class="tr-nm">Wochenbericht ${esc(r.week)}</span><span class="tr-v ${cl(r.pnl)}">${pm(r.pnl)}</span></summary><div class="tr-d" style="white-space:pre-wrap">${esc(r.text)}</div></details>`).join('')+
-    RU.map(r=>`<details class="tr-r"><summary><span class="tr-n">🕒</span><span class="tr-nm">${esc(r.title)}<small>${tm(r.time)}</small></span><span></span></summary><div class="tr-d" style="white-space:pre-wrap">${esc(r.summary)}</div></details>`).join('')||'<div class="vm">Noch keine Läufe.</div>';
-}
-
-function swRender(){const S=TD&&TD.swing;if(!S||!S.bt){$('sw-find').textContent='Wird eingerichtet …';return}
-  const B=S.bt,a=S.account||{equity:1000},te=B.test,tr=B.train;
-  $('sw-find').textContent=`Getestet 2023–heute: aus 1'000 CHF wurden ${te.end.toLocaleString('de-CH')} CHF (${pm((te.end/te.start-1)*100).replace(/\.\d\d$/,'')} %).`;
-  $('sw-kg').innerHTML=[['💰','Konto live',Math.round(a.equity).toLocaleString('de-CH')],['📈','seit Start',pm(a.equity-1000)],['🔁','Trades live',String((S.trades||[]).length)],
-    ['🧪','Test-Rückgang max.',te.maxDD+' %'],['🎯','Treffer Test',te.win+' %'],['💸','Gebühren Test',te.fees+' CHF']].map(([i,l,v])=>`<div><span>${i}</span><b>${esc(v)}</b><em>${l}</em></div>`).join('');
-  const C=(B.testCurve||[]).map(x=>[new Date(x[0]).getTime(),Number(x[1])]);
-  if(C.length>1){const W=340,H=150,Lp=40,R=10,Tp=10,Bm=20,vs=C.map(c=>c[1]).concat(1000),lo=Math.min(...vs),hi=Math.max(...vs),t0=C[0][0],t1=C[C.length-1][0];
-    const x=t=>Lp+(W-Lp-R)*(t-t0)/(t1-t0||1),y=v=>Tp+(H-Tp-Bm)*(1-(v-lo)/((hi-lo)||1));
-    let g='';[lo,(lo+hi)/2,hi].forEach(v=>g+=`<line x1="${Lp}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" class="gl"/><text x="${Lp-5}" y="${y(v)+3}" text-anchor="end" class="ax">${Math.round(v)}</text>`);
-    const pts=C.map(c=>x(c[0]).toFixed(1)+','+y(c[1]).toFixed(1)).join(' ');
-    g+=`<line x1="${Lp}" x2="${W-R}" y1="${y(1000)}" y2="${y(1000)}" stroke="var(--acc)" stroke-dasharray="4 3"/><polygon fill="var(--teal)" fill-opacity=".12" points="${x(t0)},${H-Bm} ${pts} ${x(t1)},${H-Bm}"/><polyline fill="none" stroke="var(--teal)" stroke-width="2.5" points="${pts}"/>`;
-    g+=`<text x="${Lp}" y="${H-4}" class="ax">${new Date(t0).getFullYear()}</text><text x="${W-R}" y="${H-4}" text-anchor="end" class="ax">${new Date(t1).getFullYear()}</text>`;
-    $('sw-chart').innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg>`}
-  $('sw-cnote').textContent=`Kurve: Test mit Daten, die bei der Auswahl nicht benutzt wurden. Zum Vergleich: einfach kaufen & halten (gleich verteilt) hätte in derselben Zeit ${te.buyHold.toLocaleString('de-CH')} CHF ergeben – die Strategie verdient weniger, verkauft aber bei Abwärtstrends.`;
-  const P=S.positions||[],Q=S.pending||[],T=[...(S.trades||[])].reverse();
-  $('sw-pos').innerHTML=(Q.length?Q.map(o=>`<div class="tr-t"><b>⏳ ${esc(o.action)} ${esc(o.symbol)}</b> – morgen zur Eröffnung<div class="vm">${esc(o.reason)}</div></div>`).join(''):'')+
-    (P.length?P.map(p=>`<div class="tr-t"><b>${esc(p.symbol)} · Long</b> <span class="vm">seit ${tm(p.entryTime)}</span><div class="vm">Einstieg ${esc(p.entry)} · Einsatz ${chf(p.sizeChf)} CHF</div><div class="vm">${esc(p.reason)}</div></div>`).join(''):'<div class="tr-t vm">Gerade keine Position – die Strategie wartet auf einen Ausbruch (das ist normal, oft wochenlang).</div>')+
-    T.slice(0,10).map(t=>`<div class="tr-t"><div class="row" style="border:0;padding:0"><b>${esc(t.symbol)}</b><b class="${cl(t.pnl)}">${pm(t.pnl)}</b></div><div class="vm">${tm(t.entryTime)} → ${tm(t.exitTime)} · ${esc(t.exitReason)}</div></div>`).join('');
-  const sig=(S.signals||{}).markets||{};
-  $('sw-why').innerHTML=`<span><b>Warum Daytrading ins Minus geht:</b> ${esc(B.why)}</span><span>${esc(B.intraday)}</span><span><b>Regeln:</b> ${esc(B.rules)}</span><span><b>Wie gefunden:</b> ${esc(B.search)}</span>
-    <span><b>Training ${esc(tr.period)}:</b> 1'000 → ${tr.end.toLocaleString('de-CH')} CHF, ${tr.trades} Trades, max. Rückgang ${tr.maxDD} % (kaufen & halten: ${tr.buyHold.toLocaleString('de-CH')})</span>
-    <span><b>Test ${esc(te.period)}:</b> 1'000 → ${te.end.toLocaleString('de-CH')} CHF, ${te.trades} Trades, max. Rückgang ${te.maxDD} % (kaufen & halten: ${te.buyHold.toLocaleString('de-CH')})</span>
-    <span>Vergangene Ergebnisse sind keine Garantie. Das Live-Konto zeigt, ob es auch ab jetzt funktioniert.</span>`+
-    (Object.keys(sig).length?`<span><b>Heutige Lage:</b> ${Object.entries(sig).map(([k,v])=>typeof v==='object'?`${esc(k)} ${v.close} (Kauf über ${v.hoch55}, Verkauf unter ${v.tief10})`:esc(k)+': '+esc(v)).join(' · ')}</span>`:'');
-}
-
-function mcRender(){const M=TD&&TD.swing&&TD.swing.mc;if(!M){$('mc-find').textContent='Noch keine Simulation.';return}
-  const S=M.summary,R=M.runs,f=v=>(v>=0?'+':'')+Math.round(v).toLocaleString('de-CH');
-  $('mc-find').textContent=`Mit 1'000 CHF über 4 Monate: im Schnitt ${f(S.mean)} CHF, typisch (Median) ${f(S.median)} CHF – ${S.posShare} von 100 Durchläufen im Plus.`;
-  $('mc-kg').innerHTML=[['📊','Durchschnitt',f(S.mean)+' CHF'],['⚖️','Median',f(S.median)+' CHF'],['✅','im Plus',S.posShare+' / 100'],
-    ['🚀','bester',f(S.best)+' CHF'],['🧯','schlechtester',f(S.worst)+' CHF'],['🔁','Ø Trades',String(S.avgTrades)]].map(([i,l,v])=>`<div><span>${i}</span><b>${esc(v)}</b><em>${l}</em></div>`).join('');
-  const bins=[[-1e9,-100,'< −100'],[-100,-50,'−100…−50'],[-50,0,'−50…0'],[0,50,'0…+50'],[50,100,'+50…+100'],[100,200,'+100…+200'],[200,500,'+200…+500'],[500,1e9,'> +500']];
-  const cnt=bins.map(b=>R.filter(r=>r.pnl>=b[0]&&r.pnl<b[1]).length),mx=Math.max(1,...cnt);
-  $('mc-hist').innerHTML=bins.map((b,i)=>`<div class="cr"><div class="cl">${b[2]} CHF</div><div class="br"><div class="bf" style="width:${Math.max(1.5,cnt[i]/mx*100)}%;background:${b[1]<=0?'#ff8a80':'var(--gold)'}"></div><em>${cnt[i]} Durchläufe</em></div></div>`).join('');
-  $('mc-note').textContent=`So gerechnet: 100 zufällige Startdaten zwischen 2016 und Aug. 2026. Jeder Durchlauf startet mit 1'000 CHF ohne Position, die Strategie sieht nur die Kurse bis zum jeweiligen Tag und handelt nach ihren festen Regeln; nach 4 Monaten wird alles verkauft. Gebühren eingerechnet. Vergleich kaufen & halten (gleich verteilt): Ø ${f(S.bhMean)} CHF, ${S.bhPos}/100 im Plus, schlechtester ${f(S.bhWorst)} CHF; die Strategie war in ${S.beatBH} von 100 Fällen besser. Achtung: Die Regeln wurden mit Daten 2015–2022 gewählt. In den ${S.oosN} Durchläufen ab 2023 (echter Test) war der Schnitt ${f(S.oosMean)} CHF, davor ${f(S.isMean)} CHF. Der Durchschnitt wird von wenigen grossen Krypto-Trends hochgezogen – der Median ist realistischer.`;
-  $('mc-list').innerHTML=R.map(r=>`<div class="row"><span>${r.start.split('-').reverse().join('.')} → ${r.end.split('-').reverse().join('.')}${r.oos?' · Test':''}</span><span><b class="${cl(r.pnl)}">${f(r.pnl)}</b> <small class="vm">(${r.trades} Tr. · halten ${f(r.bh)})</small></span></div>`).join('');
-}
-
-function sumRender(){const W=TD&&TD.swing;if(!W||!W.bt)return;const B=W.bt,M=(W.mc||{}).summary,f=v=>(v>=0?'+':'')+Math.round(v).toLocaleString('de-CH');
-  const L=[
-   ['💡 Idee','Die Strategie folgt Trends: Wenn ein Kurs stark steigt, steigt er oft noch eine Weile weiter. Sie steigt erst ein, wenn ein Aufwärtstrend klar ist, und aus, sobald er bricht.'],
-   ['🟢 Kaufen','Tagesschluss über dem Hoch der letzten 55 Tage (Ausbruch) und über dem 200-Tage-Durchschnitt (langfristiger Aufwärtstrend).'],
-   ['🔴 Verkaufen','Tagesschluss unter dem Tief der letzten 10 Tage – Gewinne laufen lassen, Verluste früh begrenzen.'],
-   ['📏 Regeln','Max. 2 Positionen, je die Hälfte des Kontos, nur kaufen. Märkte: SPY, QQQ, Apple, Tesla, BTC, ETH. Läuft automatisch ohne Claude.'],
-   ['💸 Warum Plus statt Minus','Beim Daytrading sind die Bewegungen pro Trade kleiner als die Gebühren (ca. 1.80 CHF pro Trade). Bei Trends über rund einen Monat sind die Bewegungen viel grösser und es gibt nur wenige Trades.'],
-   ['🧪 Test',`Regeln gewählt mit 2015–2022, geprüft 2023–heute: aus 1'000 wurden ${B.test.end.toLocaleString('de-CH')} CHF (${B.test.trades} Trades, max. Rückgang ${B.test.maxDD} %). Kaufen & halten: ${B.test.buyHold.toLocaleString('de-CH')} CHF.`]];
-  if(M)L.push(['🎲 4-Monats-Simulation',`100 zufällige Zeiträume 2016–2026: im Schnitt ${f(M.mean)} CHF, Median ${f(M.median)} CHF, ${M.posShare}/100 im Plus, schlechtester ${f(M.worst)} CHF (kaufen & halten: Ø ${f(M.bhMean)}, schlechtester ${f(M.bhWorst)}). Ab 2023 (echter Test) Ø ${f(M.oosMean)} CHF.`]);
-  L.push(['⚠️ Ehrlich','Der Durchschnitt wird von wenigen grossen Krypto-Trends hochgezogen – realistisch eher der tiefere Wert. Etwa jeder dritte 4-Monats-Zeitraum endet im Minus. Oft wartet die Strategie wochenlang ohne Position. Vergangene Ergebnisse sind keine Garantie – das Live-Konto zeigt, ob es weiter funktioniert.']);
-  $('sum-txt').innerHTML=L.map(([h,t])=>`<span><b>${h}</b><br>${esc(t)}</span>`).join('');
-}
-
-
-function chSpark(pts){/* pts: [[datum, kumuliert]] ab Start, beginnt bei 0 */
-  const W=300,H=46,L=4,R=4,T=6,B=12,all=[['',0],...pts],vs=all.map(p=>p[1]),lo=Math.min(...vs),hi=Math.max(...vs),rg=(hi-lo)||1;
-  const x=i=>L+(W-L-R)*(all.length===1?1:i/(all.length-1)),y=v=>T+(H-T-B)*(1-(v-lo)/rg),last=vs[vs.length-1],col=last>=0?'var(--gold)':'#ff8a80';
-  const pl=all.map((p,i)=>x(i).toFixed(1)+','+y(p[1]).toFixed(1)).join(' ');
-  return `<svg class="ch-sp" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><line x1="${L}" x2="${W-R}" y1="${y(0)}" y2="${y(0)}" stroke="#3a3a3f" stroke-dasharray="3 3"/><polyline fill="none" stroke="${col}" stroke-width="2" points="${pl}" vector-effect="non-scaling-stroke"/>${all.map((p,i)=>i?`<circle cx="${x(i)}" cy="${y(p[1])}" r="2.6" fill="${col}"/>`:'').join('')}<text x="${L}" y="${H-1}">Start</text><text x="${W-R}" y="${H-1}" text-anchor="end">${pts.length?pts[pts.length-1][0].slice(8,10)+'.'+pts[pts.length-1][0].slice(5,7)+'.':''}</text></svg>`}
-function chCurves(C){const all=[...(C.trades||[]),...((C.today||{}).trades||[])],by={};
-  for(const t of all){(by[t.s]??={})[t.d]=((by[t.s]||{})[t.d]||0)+t.pnl}
-  const out={};for(const [sid,d] of Object.entries(by)){let r=0;out[sid]=Object.keys(d).sort().map(k=>[k,Math.round((r+=d[k])*100)/100])}return out}
-
-function opRender(){const O=TD&&TD.ch&&TD.ch.params;if(!O||!O.strategies){$('op-find').textContent='Noch keine Auswertung.';return}
-  const f=v=>(v>=0?'+':'')+Number(v).toLocaleString('de-CH',{minimumFractionDigits:2,maximumFractionDigits:2}),dd=x=>x?x.split('-').reverse().join('.'):'';
-  const E=Object.entries(O.strategies),chg=E.reduce((n,[,o])=>n+Math.max(0,(o.history||[]).length-1),0);
-  $('op-find').textContent=`Alle ${E.length} Strategien handeln. Jeden Abend wird jede Strategie neu analysiert und bei Bedarf angepasst.`;
-  $('op-note').textContent=`Letzte Analyse: ${tm(O.updatedAt)} mit den letzten ${O.window} Börsentagen. Pro Strategie werden 192 Varianten verglichen (Märkte, Stop, Ziel, Gebühren-Filter, Trendfilter). Gewechselt wird nur, wenn die neue Variante mind. 3 CHF besser ist – und immer erst ab dem nächsten Börsentag. Achtung: Die Fenster-Ergebnisse sind die Werte, mit denen die Variante ausgesucht wurde – die echte Challenge zeigt, ob es auch danach funktioniert.`;
-  const desc=v=>`Märkte ${esc(v.marketsLabel)} · Stop ${v.r}× · Ziel ${v.t}× · Gebühren-Filter ${v.ff?'an':'aus'} · Trendfilter ${v.trend?'an':'aus'}`;
-  $('op-list').innerHTML=E.map(([id,o])=>{const h=o.history||[],cur=h[h.length-1],w=o.window||{},sm=o.sim||{};
-    return `<details class="tr-r"><summary><span class="tr-n">✅</span><span class="tr-nm">${esc(o.name)}<small>${cur?desc(cur.v):'Grundregeln'}${cur?' · gilt ab '+dd(cur.from):''}</small></span><span class="tr-v ${cl(w.pnl||0)}">${f(w.pnl||0)}<small>letzte ${w.days||'–'} Tage</small></span></summary>
-      <div class="tr-d"><span>🎲 1'000 simulierte Trades: Ø ${f(sm.avg||0)} CHF pro Trade, ${sm.win??'–'} % Gewinner · nach 20 Trades in ${sm.p20??'–'} % der Fälle im Plus (Bereich ${f(sm.q05||0)} bis ${f(sm.q95||0)} CHF).</span>
-      ${h.slice().reverse().map(x=>`<span>🔧 <b>Ab ${dd(x.from)}:</b> ${desc(x.v)}<br>${esc(x.reason)}</span>`).join('')}</div></details>`}).join('');
-}
-
-/* ===== Aktien-Ansicht ===== */
-let STK=null,STKR=0;
-function stkData(sid){const C=TD.ch,all=[...(C.trades||[]),...((C.today||{}).trades||[])].filter(t=>t.s===sid).sort((a,b)=>a.d.localeCompare(b.d)||a.t0-b.t0);
-  const start=(C.summary||{}).start||'2026-12-03',dates=[...new Set([...(C.summary?.curve||[]).map(c=>c[0]),...all.map(t=>t.d)])].filter(d=>d>=start).sort();
-  let px=1000;return dates.map(d=>{const ts=all.filter(t=>t.d===d),o=px,pnl=ts.reduce((a,t)=>a+t.pnl,0),c=o+pnl;
-    const hi=Math.max(o,c,...ts.map(t=>o+Math.max(0,(t.refl?.mfe||0)*10))),lo=Math.min(o,c,...ts.map(t=>o+Math.min(0,(t.refl?.mae||0)*10)));
-    px=c;return {d,o,h:hi,l:lo,c,pnl,t:ts[0]||null,open:ts.some(t=>t.open)}})}
-function stkOpen(sid){STK=sid;$('stk').hidden=false;document.body.style.overflow='hidden';stkRender();$('stk-x').focus()}
-function stkClose(){$('stk').hidden=true;document.body.style.overflow='';STK=null}
-function stkRender(){if(!STK||!TD||!TD.ch)return;const sid=STK,p=(TD.ch.summary?.per||{})[sid]||{},D=stkData(sid),f=v=>(v>=0?'+':'')+Number(v).toLocaleString('de-CH',{minimumFractionDigits:2,maximumFractionDigits:2}),n2=v=>Number(v).toLocaleString('de-CH',{minimumFractionDigits:2,maximumFractionDigits:2});
-  $('stk-tk').textContent=`${sid} · Strategie-Aktie`;$('stk-nm').textContent=p.name||sid;
-  const last=D[D.length-1],cur=last?last.c:1000,day=last?last.pnl:0;
-  $('stk-px').innerHTML=`${n2(cur)}<small>CHF</small>`;
-  $('stk-ch').innerHTML=`<span class="${cl(day)}">${f(day)} (${f(day/((last?last.o:1000))*100).replace(/,(\d\d)$/,'.$1')} %) heute${last&&last.open?' · live':''}</span> · <span class="${cl(cur-1000)}">${f(cur-1000)} seit Start</span>`;
-  document.querySelectorAll('.stk-rg button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.r===STKR)));
-  const V=STKR?D.slice(-STKR):D;
-  if(V.length){const W=340,H=210,L=46,R=8,T=12,B=24,lo=Math.min(...V.map(x=>x.l),1000),hi=Math.max(...V.map(x=>x.h),1000),pad=(hi-lo||10)*.1,y0=lo-pad,y1=hi+pad;
-    const n=V.length,cw=(W-L-R)/Math.max(n,4),x=i=>L+cw*(i+.5)+(n<4?(W-L-R-cw*n)/2:0),y=v=>T+(H-T-B)*(1-(v-y0)/(y1-y0));
-    let g='';[y0+(y1-y0)*.15,y0+(y1-y0)*.5,y0+(y1-y0)*.85].forEach(v=>g+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" class="gl"/><text x="${L-5}" y="${y(v)+3}" text-anchor="end" class="ax">${Math.round(v)}</text>`);
-    g+=`<line x1="${L}" x2="${W-R}" y1="${y(1000)}" y2="${y(1000)}" stroke="#5a5a60" stroke-dasharray="4 3"/>`;
-    V.forEach((k,i)=>{const up=k.c>=k.o,col=up?'#d4af37':'#ff8a80',bw=Math.max(3,Math.min(18,cw*.6)),top=y(Math.max(k.o,k.c)),bot=y(Math.min(k.o,k.c));
-      g+=`<line x1="${x(i)}" x2="${x(i)}" y1="${y(k.h)}" y2="${y(k.l)}" stroke="${col}" stroke-width="1.4"/><rect x="${x(i)-bw/2}" y="${top}" width="${bw}" height="${Math.max(1.5,bot-top)}" rx="1.5" fill="${up?col:'#0f0f11'}" stroke="${col}" stroke-width="1.4"${k.open?' stroke-dasharray="2 2"':''}/>`});
-    const step=Math.ceil(n/6);V.forEach((k,i)=>{if(i%step===0||i===n-1)g+=`<text x="${x(i)}" y="${H-6}" text-anchor="middle" class="ax">${k.d.slice(8,10)}.${k.d.slice(5,7)}.</text>`});
-    $('stk-chart').innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg>`}else $('stk-chart').innerHTML='<div class="vm" style="padding:30px;text-align:center">Noch keine Tage.</div>';
-  const closes=D.map(k=>k.c),ath=Math.max(1000,...closes),atl=Math.min(1000,...closes),pnls=D.map(k=>k.pnl),tr=D.filter(k=>k.t);
-  let pk=1000,dd=0;closes.forEach(c=>{pk=Math.max(pk,c);dd=Math.max(dd,pk-c)});
-  const fees=tr.reduce((a,k)=>a+k.t.fees,0),wins=tr.filter(k=>k.pnl>0).length;
-  const rows=[['Eröffnung',last?n2(last.o):'–'],['Schluss',n2(cur)],['Tageshoch',last?n2(last.h):'–'],['Tagestief',last?n2(last.l):'–'],
-    ['Allzeithoch',n2(ath)],['Allzeittief',n2(atl)],['Max. Rückgang',n2(dd)+' CHF'],['Ø pro Tag',D.length?f(pnls.reduce((a,b)=>a+b,0)/D.length):'–'],
-    ['Handelstage',String(D.length)],['Tage im Plus',D.length?D.filter(k=>k.pnl>0).length+' / '+D.length:'–'],['Treffer',tr.length?Math.round(wins/tr.length*100)+' %':'–'],['Gebühren',n2(fees)+' CHF'],
-    ['Bester Tag',D.length?f(Math.max(...pnls)):'–'],['Schlechtester Tag',D.length?f(Math.min(...pnls)):'–']];
-  $('stk-g').innerHTML=rows.map(r=>`<div><span>${r[0]}</span><b>${esc(r[1])}</b></div>`).join('');
-  $('stk-d').innerHTML=D.slice().reverse().map(k=>`<div><span>${k.d.slice(8,10)}.${k.d.slice(5,7)}.</span><span>${k.t?esc(k.t.m)+' '+esc(k.t.side)+(k.open?' · offen':'')+`<small>${esc(k.t.refl?.text||'')}</small>`:'<small>kein Trade</small>'}</span><b class="${cl(k.pnl)}">${f(k.pnl)}<small style="text-align:right">${n2(k.c)}</small></b></div>`).join('')||'<div><span></span><span class="vm">Noch keine Tage.</span><span></span></div>';
-}
-$('stk-x').addEventListener('click',stkClose);
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('stk').hidden)stkClose()});
-document.querySelectorAll('.stk-rg button').forEach(b=>b.addEventListener('click',()=>{STKR=+b.dataset.r;stkRender()}));
-document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-stk]');if(b){e.preventDefault();stkOpen(b.dataset.stk)}});
-function chRender(){const C=TD&&TD.ch,S=C&&C.summary;if(!S){$('ch-find').textContent='Die Challenge startet beim nächsten 15-Min-Lauf.';return}
-  const f=v=>(v>=0?'+':'')+Number(v).toLocaleString('de-CH',{minimumFractionDigits:2,maximumFractionDigits:2});
-  $('ch-find').textContent=`Seit Start (${S.start.split('-').reverse().join('.')}): ${f(S.total)} CHF mit ${S.trades} Trades an ${S.days} Börsentag${S.days===1?'':'en'}.`;
-  $('ch-note').textContent='Jede der 12 Strategien macht pro Börsentag genau einen Trade (ihr erstes Signal), Position bis 1\'000 CHF, Risiko 10 CHF, Gebühren eingerechnet. Die Zahl oben ist immer die Summe seit Start – heute zählt live mit (offene Trades zum aktuellen Kurs). Zufall und Kaufen & halten laufen als Messlatte mit, zählen aber nicht zur Summe.';
-  const cv=S.curve||[];
-  if(cv.length){const W=340,H=150,Lp=44,R=10,Tp=10,B=20,vs=cv.map(c=>c[1]).concat(0),lo=Math.min(...vs),hi=Math.max(...vs),pad=(hi-lo||10)*.15,y0=lo-pad,y1=hi+pad;
-    const x=i=>Lp+(W-Lp-R)*(cv.length===1?0.5:i/(cv.length-1)),y=v=>Tp+(H-Tp-B)*(1-(v-y0)/(y1-y0));
-    let g=`<line x1="${Lp}" x2="${W-R}" y1="${y(0)}" y2="${y(0)}" stroke="#8d8d93" stroke-dasharray="4 3"/><text x="${Lp-5}" y="${y(0)+3}" text-anchor="end" class="ax">0</text>`;
-    [y0,y1].forEach(v=>g+=`<text x="${Lp-5}" y="${y(v)+3}" text-anchor="end" class="ax">${Math.round(v)}</text>`);
-    const pts=cv.map((c,i)=>x(i).toFixed(1)+','+y(c[1]).toFixed(1)).join(' ');
-    g+=`<polyline fill="none" stroke="var(--gold)" stroke-width="2.5" points="${pts}"/>`+cv.map((c,i)=>`<circle cx="${x(i)}" cy="${y(c[1])}" r="3.5" fill="var(--gold)"/>`).join('');
-    cv.forEach((c,i)=>{if(cv.length<=8||i===0||i===cv.length-1)g+=`<text x="${x(i)}" y="${H-4}" text-anchor="middle" class="ax">${c[0].slice(8,10)}.${c[0].slice(5,7)}.</text>`});
-    $('ch-chart').innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg>`}
-  const P=Object.entries(S.per||{}).sort((a,b)=>(a[1].base-b[1].base)||(b[1].cum-a[1].cum)),I=S.insights||{},CV=chCurves(C);
-  $('ch-rank').innerHTML=P.map(([id,p],i)=>`<details class="tr-r"><summary><span class="tr-n">${p.base?'–':i+1}</span><span class="tr-nm">${esc(p.name)}${p.base?'<span class="tr-tag mess">Messlatte</span>':''}${p.paused?'<span class="tr-tag">ab 04.12. pausiert</span>':''}<small>${p.n} Trade${p.n===1?'':'s'}${I[id]?' · '+I[id].win+' % Treffer':''}</small></span><span class="tr-v ${cl(p.cum)}">${f(p.cum)}<small>seit Start${p.today!=null?' · heute '+f(p.today):''}</small></span>${chSpark(CV[id]||[])}</summary><button class="stk-btn" data-stk="${id}">📈 Aktien-Ansicht: alle Tage</button>
-    <div class="tr-d">${(I[id]?.notes||['Noch keine abgeschlossenen Trades.']).map(n=>`<span>💡 ${esc(n)}</span>`).join('')}</div></details>`).join('');
-  const all=[...(C.trades||[]),...((C.today||{}).trades||[])].sort((a,b)=>b.t0-a.t0).slice(0,40);
-  $('ch-trades').innerHTML=all.length?all.map(t=>`<div class="tr-t"><div class="row" style="border:0;padding:0"><b>${esc(t.name)}</b><b class="${cl(t.pnl)}">${f(t.pnl)}${t.open?' · offen':''}</b></div>
-    <div class="vm">${tm(t.t0)} → ${t.open?'jetzt':tm(t.t1)} · ${esc(t.m)} ${esc(t.side)} · ${esc(t.in)} → ${esc(t.out)} · Gebühren ${chf(t.fees)}</div>
-    <div style="margin-top:4px">${esc(t.refl?.text||'')}</div>${t.refl?.lesson?`<div class="vm" style="margin-top:2px">💡 ${esc(t.refl.lesson)}</div>`:''}</div>`).join(''):'<div class="vm">Heute noch keine Signale.</div>';
-}
-window.trLoad=function(force){if(!force&&Date.now()-TLAST<60000&&TD){trRender();return}TLAST=Date.now();
-  const F=['account','positions','trades','equity','runs','reports','prices','lab/results','lab/today','swing/backtest','swing/account','swing/positions','swing/trades','swing/pending','swing/signals','swing/montecarlo','challenge/summary','challenge/trades','challenge/today','challenge/params'];
-  Promise.all(F.map(f=>fetch(TR+f+'.json?t='+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null))).then(r=>{
-    TD={account:r[0],positions:r[1]||[],trades:r[2]||[],equity:r[3]||[],runs:r[4]||[],reports:r[5]||[],prices:r[6],lab:r[7],labToday:r[8],swing:{bt:r[9],account:r[10],positions:r[11]||[],trades:r[12]||[],pending:r[13]||[],signals:r[14],mc:r[15]},ch:{summary:r[16],trades:r[17]||[],today:r[18],params:r[19]}};
-    if(!r[0]){$('tr-find').textContent='Trading-Daten konnten nicht geladen werden.';return}trRender()})};
-
-let TSEL='ch';try{TSEL=localStorage.getItem('tsel2')||'ch'}catch(e){}if(!['swing','day','ch'].includes(TSEL))TSEL='ch';
-const TNOTE={ch:'Jeden Börsentag macht jede Strategie einen Trade. Oben steht der Gewinn oder Verlust seit dem Start – alles zusammengezählt.',swing:'Automatisch, ohne Claude: hält Trends über Wochen. Im Test 2023–heute im Plus.',day:'Claude handelt 1× pro Börsentag um 15:40, die Automatik prüft Stops. Darunter das Labor mit 14 Strategien.'};
-function tmClose(){$('tmenu').hidden=true;$('tmbtn').setAttribute('aria-expanded','false')}
-function tselApply(){document.querySelectorAll('.tabs a[data-ts]').forEach(a=>a.setAttribute('aria-current',(a.dataset.ts===TSEL&&!$('p-trading').hidden)?'page':'false'));document.querySelectorAll('#p-trading section[data-g]').forEach(e=>e.hidden=e.dataset.g!==TSEL);
-  document.querySelectorAll('#tmenu button').forEach(b=>b.setAttribute('aria-checked',b.dataset.g===TSEL));
-  $('tmlabel').textContent={swing:'🏆 Swing-Strategie',day:'⚡ Daytrading',ch:'🎯 Tages-Challenge'}[TSEL];
-  $('tsel-note').textContent=TNOTE[TSEL];
-  const D=TD;if(!D)return;
-  if(TSEL==='ch'){const S=(D.ch||{}).summary;const tot=S?S.total:0;
-    $('tr-eq').textContent=S?String(S.trades):'0';$('tr-eql').textContent='🔁 Trades';
-    $('tr-chg').textContent=pm(tot);$('tr-chgl').textContent='📈 seit Start (CHF)';
-    $('tr-win').textContent=S&&S.trades?Math.round(S.wins/S.trades*100)+' %':'–';$('tr-winl').textContent='🎯 Treffer';return}
-  $('tr-chgl').textContent='📈 seit Start';$('tr-winl').textContent='🎯 Treffer';
-  const acc=TSEL==='swing'?((D.swing||{}).account||{equity:1000}):(D.account||{equity:1000}),T=TSEL==='swing'?((D.swing||{}).trades||[]):(D.trades||[]),eq=Number(acc.equity??1000);
-  $('tr-eq').textContent=Math.round(eq).toLocaleString('de-CH');$('tr-chg').textContent=pm(eq-1000);
-  $('tr-win').textContent=T.length?Math.round(T.filter(x=>x.pnl>0).length/T.length*100)+' %':'–';
-  $('tr-eql').textContent=TSEL==='swing'?'💰 Swing-Konto':'💰 Daytrading-Konto'}
-$('tmbtn').addEventListener('click',e=>{e.stopPropagation();const o=$('tmenu').hidden;$('tmenu').hidden=!o;$('tmbtn').setAttribute('aria-expanded',String(o));if(o)$('tmenu').querySelector('[aria-checked=true]').focus()});
-document.querySelectorAll('#tmenu button').forEach(b=>b.addEventListener('click',()=>{TSEL=b.dataset.g;try{localStorage.setItem('tsel2',TSEL)}catch(e){}tmClose();tselApply();window.scrollTo(0,0)}));
-document.addEventListener('click',e=>{if(!$('tmenu').hidden&&!$('tmenu').contains(e.target))tmClose()});
-document.querySelectorAll('.tabs a[data-ts]').forEach(a=>a.addEventListener('click',()=>{TSEL=a.dataset.ts;try{localStorage.setItem('tsel2',TSEL)}catch(e){}if(!$('p-trading').hidden){tselApply();window.scrollTo(0,0)}else setTimeout(tselApply,0)}));
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('tmenu').hidden){tmClose();$('tmbtn').focus()}});
-tselApply();
-document.querySelectorAll('#lmode button').forEach(b=>b.addEventListener('click',()=>{TMODE=b.dataset.l;
-  document.querySelectorAll('#lmode button').forEach(x=>x.setAttribute('aria-pressed',x===b));trRender()}));
-setInterval(()=>{if(!document.hidden&&!$('p-trading').hidden)window.trLoad(true)},120000);
-if(location.hash==='#seite-trading')window.trLoad();
+/* ===== Trading-Organisation (Daten nur lokal auf dem ProBook) ===== */
+{const ORG=[['chef','🏛️','Chef'],['legal','⚖️','Legalität'],['waechter','🛡️','Wächter'],['markt','🧭','Markt & News'],['strategie','🧪','Strategie & Backtest'],['risiko','🧯','Risiko & Kritiker'],['buch','📒','Buchhaltung & Bericht'],['pruefer','🔍','Unabhängiger Prüfer']];
+ const tl=document.getElementById('to-list');if(tl)tl.innerHTML=ORG.map(([k,ic,n])=>`<div class="tt-r"><span class="tt-ic">${ic}</span><div><b>${esc(n)}</b></div></div>`).join('');
+ const DBN='thronn-lokal',ok=typeof window.showDirectoryPicker==='function'&&window.isSecureContext;
+ const idb=(mode,fn)=>new Promise(res=>{try{const r=indexedDB.open(DBN,1);r.onupgradeneeded=()=>r.result.createObjectStore('h');r.onsuccess=()=>{try{const t=r.result.transaction('h',mode),q=fn(t.objectStore('h'));t.oncomplete=()=>res(q&&q.result);t.onerror=()=>res(null)}catch(e){res(null)}};r.onerror=()=>res(null)}catch(e){res(null)}});
+ const msg=t=>{$('to-msg').textContent=t};
+ const btns=h=>{$('to-btns').innerHTML=h};
+ function csv(t){const L=t.replace(/\r/g,'').split('\n').filter(Boolean);if(!L.length)return[];const H=L[0].split(',');return L.slice(1).map(l=>{const v=l.split(',');const o={};H.forEach((h,i)=>o[h]=v[i]);return o})}
+ async function txt(dir,name){try{const f=await (await dir.getFileHandle(name)).getFile();return await f.text()}catch(e){return null}}
+ async function read(dir){const st=await txt(dir,'status.json'),jc=await txt(dir,'journal.csv');
+  if(st==null&&jc==null){msg('Im gewählten Ordner fehlen status.json und journal.csv. Wähle den Bot-Ordner (dort, wo bot.py liegt).');$('to-tot').hidden=true;return}
+  let S={};try{S=JSON.parse(st||'{}')}catch(e){}
+  const T=csv(jc||'').filter(r=>r.ausstieg),w=T.filter(r=>Number(r.ergebnis_chf)>0).length,pnl=T.reduce((a,r)=>a+(Number(r.ergebnis_chf)||0),0);
+  const k=S.paper_konto!=null?Number(S.paper_konto):null,hi=S.hoechststand!=null?Number(S.hoechststand):null;
+  $('to-tot').hidden=false;$('to-konto').textContent=k==null?'–':k.toLocaleString('de-CH',{maximumFractionDigits:2});
+  $('to-dd').textContent=k!=null&&hi?((k-hi)/hi*100).toFixed(1)+' %':'–';
+  $('to-tr').textContent=T.length?T.length+' · '+Math.round(w/T.length*100)+' %':'0';
+  msg((S.gestoppt?'🛑 Notbremse aktiv – Bot gestoppt. ':'🟢 Bot nicht gestoppt. ')+(T.length?`Ergebnis aller Trades: ${pnl>=0?'+':''}${pnl.toFixed(2)} CHF.`:'Noch keine abgeschlossenen Trades.'));
+  const R=T.slice(-5).reverse();$('to-trades').innerHTML=R.length?'<div class="tr-rank">'+R.map(r=>`<div class="tt-r"><span class="tt-ic">${Number(r.ergebnis_chf)>0?'✅':'❌'}</span><div><b>${esc(r.symbol)} · ${esc(r.richtung)}</b> <small>${esc((r.zeit||'').slice(0,16))} · ${esc(r.modus)}</small><div class="tt-t">${esc(r.ergebnis_chf)} CHF · ${esc(r.strategie)}</div></div></div>`).join('')+'</div>':''}
+ async function pick(){try{const d=await window.showDirectoryPicker({id:'thronn-bot',mode:'read'});await idb('readwrite',o=>o.put(d,'bot'));btns(change);read(d)}catch(e){}}
+ const change='<button id="to-pick" aria-pressed="false">📁 Anderen Ordner wählen</button>';
+ document.addEventListener('click',async e=>{const b=e.target.closest('#to-pick,#to-grant');if(!b)return;
+  if(b.id==='to-pick')return pick();const d=await idb('readonly',o=>o.get('bot'));if(d&&await d.requestPermission({mode:'read'})==='granted'){btns(change);read(d)}});
+ let busy=false;window.trLoad=async function(){if(busy)return;busy=true;try{$('stand').textContent='Bot-Daten nur auf dem ProBook';
+  if(!ok){msg('🔒 Die Bot-Daten gibt es nur in der Thronn-Desktopversion auf dem ProBook (Edge oder Chrome). Hier werden keine Trading-Daten angezeigt.');btns('');return}
+  const d=await idb('readonly',o=>o.get('bot'));
+  if(!d){msg('Noch kein Bot-Ordner verbunden. Wähle einmal den Ordner, in dem der Bot liegt.');btns('<button id="to-pick" aria-pressed="true">📁 Bot-Ordner verbinden</button>');return}
+  const p=await d.queryPermission({mode:'read'});
+  if(p==='granted'){btns(change);await read(d)}else{msg('Bot-Ordner «'+d.name+'» ist verbunden. Zum Lesen einmal Zugriff erlauben.');btns('<button id="to-grant" aria-pressed="true">🔓 Zugriff erlauben</button>'+change)}
+ }finally{busy=false}};
+ if(location.hash==='#seite-trading')window.trLoad()}
 
 /* ===== Emojis durch Gold-Linien-Icons ersetzen ===== */
 const IP={
@@ -1703,18 +1453,8 @@ const OFF={
   {k:'bericht',n:'Upload-Bericht',ic:'📋',typ:'Claude-Agent',w:win([hm(9,4),hm(12,4),hm(14,4),hm(19,4),hm(21,4)],12),zeit:'09:04 · 12:04 · 14:04 · 19:04 · 21:04',auf:'Prüft 2 Stunden nach jedem Video, ob es überall online ist und wie es startet, und meldet sich bei dir.',pos:[4.7,4.5],desk:'desk'},
   {k:'upload',n:'Upload-Automatik',ic:'⚙️',typ:'GitHub-Automatik',w:win([hm(7,0),hm(10,0),hm(12,0),hm(17,0),hm(19,0)],6),zeit:'07 · 10 · 12 · 17 · 19 Uhr',auf:'Lädt die Videos zur geplanten Zeit auf YouTube, Instagram und Facebook hoch.',pos:[7.1,5.2],desk:'desk',robot:1}],
  trading:[
-  {k:'trader',n:'Trading-Agent',ic:'🎯',typ:'Claude-Agent',src:'trading',days:WK,w:[[hm(15,40),hm(15,52)]],zeit:'Mo–Fr 15:40',auf:'Eröffnungslauf: prüft die Kurse, die Opening-Range und die Labor-Strategien und handelt nur bei klarem Signal (nur Spielgeld).',pos:[3.2,1.8],desk:'boss'},
-  {k:'woche',n:'Wochenbericht',ic:'📰',typ:'Claude-Agent',days:[6],w:[[hm(9,12),hm(9,30)]],zeit:'Sa 09:12',auf:'Wertet die Woche aus, vergleicht Backtest und Live-Test und passt die Regeln vorsichtig an.',pos:[6.2,2],desk:'desk'},
-  {k:'kurse',n:'Kurs-Automatik',ic:'📈',typ:'GitHub-Automatik',days:WK,w:every15(14,22),zeit:'Mo–Fr alle 15 Min.',auf:'Holt die Kurse, prüft Stops und Ziele und schliesst um 21:50 alle Positionen.',pos:[7.1,3.6],desk:'desk',robot:1},
-  {k:'labor',n:'Strategie-Labor',ic:'🧪',typ:'GitHub-Automatik',days:WK,w:[[hm(22,20),hm(22,30)]],zeit:'Mo–Fr 22:20',auf:'Testet 14 Strategien im Backtest und vergleicht sie mit dem Live-Test.',pos:[7.1,5.4],desk:'desk',robot:1},
-  ...[['markt','Marktlage-Agent','🧭','Erkennt pro Markt, ob Trend, seitwärts oder stark schwankend, und schaltet nur die passenden Labor-Strategien frei.',[1.2,2.8]],
-   ['news','News-Filter','📰','Sperrt Märkte vor Zinsentscheiden, Inflationszahlen, Quartalszahlen und grossen Krypto-News.',[3,2.8]],
-   ['exit','Exit-Optimierer','🎚️','Setzt Stop und Ziel so, dass Trefferquote ≥ 75 % UND Profit-Faktor > 1,3 nach Gebühren erreichbar sind.',[3.3,3.95]],
-   ['risiko','Risiko-Manager','🧯','Tagesverlust-Limit −2 %, Pause nach 2 Verlusten in Folge, kein Klumpenrisiko (z. B. BTC + ETH gleich).',[2.1,4.65]],
-   ['kritiker','Kritiker','⚖️','Sucht die 3 stärksten Gründe gegen jeden Trade und darf ein Veto einlegen.',[.9,3.95]]].map(([k,n,ic,auf,pos])=>({k,n,ic,tm:k,typ:'Unter-Agent · Trading-Team',days:WK,w:[[hm(15,40),hm(16,10)]],zeit:'Mo–Fr 15:40 (im Trading-Lauf)',auf,pos,desk:'round',tx:'👥 Teil des Trading-Teams: Die 5 Unter-Agenten prüfen jeden Kandidaten am runden Tisch. Ein Trade geht nur raus, wenn Exit, Risiko und Kritiker zustimmen.'})),
-  ...[['overfit','Overfitting-Wächter','🔬','Prüft jede Strategie auf neuen Daten (Walk-Forward) und Live gegen Backtest. Überoptimierte Strategien verlieren Gewicht.',[4.7,3]],
-   ['verlust','Verlust-Analyst','🩺','Sucht Muster in den Verlust-Trades (Uhrzeit, Markt, Strategie, News) und schlägt Filter vor.',[4.7,4.7]],
-   ['erfinder','Strategie-Erfinder','🧬','Baut pro Woche bis zu 2 neue Strategie-Varianten und testet sie gegen «Zufall» inkl. Gebühren.',[3.7,6.1]]].map(([k,n,ic,auf,pos])=>({k,n,ic,tm:k,typ:'Unter-Agent · Wochen-Team',days:[6],w:[[hm(9,12),hm(9,45)]],zeit:'Sa 09:12 (im Wochenbericht)',auf,pos,desk:'desk',tx:'👥 Teil des Wochen-Teams: arbeitet samstags für den Wochenbericht. Neue Strategien entscheidest du per Multiple-Choice.'}))],
+  {k:'chef',n:'Chef',ic:'🏛️',typ:'Abteilung · Trading-Organisation',w:[],fix:'Daten nur auf dem ProBook',zeit:'Trading-Organisation',auf:'Leitet die Trading-Organisation.',pos:[3.2,1.8],desk:'boss'},
+  ...[['legal','Legalität','⚖️',[1.2,2.8]],['waechter','Wächter','🛡️',[3,2.8]],['markt','Markt & News','🧭',[3.3,3.95]],['strategie','Strategie & Backtest','🧪',[2.1,4.65]],['risiko','Risiko & Kritiker','🧯',[.9,3.95]],['buch','Buchhaltung & Bericht','📒',[4.7,3]],['pruefer','Unabhängiger Prüfer','🔍',[6.2,2]]].map(([k,n,ic,pos])=>({k,n,ic,typ:'Abteilung · Trading-Organisation',w:[],fix:'Daten nur auf dem ProBook',zeit:'Trading-Organisation',auf:n,pos,desk:'desk'}))],
  nova:[{k:'nova',n:'Nova-Agent',ic:'🤖',typ:'Claude-Agent',src:'nova',w:[[hm(8,37),hm(8,50)]],zeit:'täglich 08:37',auf:'Prüft den Stand von Nova und bereitet den nächsten Schritt so vor, dass du ihn ohne Nachdenken machen kannst.',pos:[4.2,2.8],desk:'boss'}],
  clip:[{k:'clip',n:'Clipping-Agent',ic:'✂️',typ:'Claude-Agent',src:'clip',w:[[hm(10,23),hm(10,45)]],zeit:'täglich 10:23',auf:'Leitet das Clipping-Team, trägt die Ergebnisse von Scout, Clip-Finder und Analyse ein und meldet sich nur, wenn du entscheiden musst.',pos:[4.2,1.8],desk:'boss'},
   ...[['scout','Kampagnen-Scout','🔭','Sucht täglich bessere Content-Rewards-Kampagnen (Satz pro 1000, Restbudget, wenig Clipper) und vergleicht sie mit Marlon.',[1.2,2.8]],
@@ -1734,7 +1474,7 @@ function running(a){const n=zNow();return okDay(a,n.dow)&&a.w.some(([s,e])=>n.mi
 function nextRun(a){const n=zNow();for(let o=0;o<8;o++){const d=(n.dow+o)%7;if(!okDay(a,d))continue;const st=a.w.map(w=>w[0]).sort((x,y)=>x-y).find(s=>o>0||s>n.min);
  if(st!=null){const t=String(st/60|0).padStart(2,'0')+':'+String(st%60).padStart(2,'0');return(o===0?'heute ':o===1?'morgen ':WD[d]+' ')+t}}return'–'}
 function act(a){return'work'}
-function actText(a){if(a.worker)return a.auf;const r=running(a);return (a.robot?'rechnet':'arbeitet')+(r?' – Lauf läuft gerade':' · nächster Lauf '+nextRun(a))}
+function actText(a){if(a.worker)return a.auf;if(a.fix)return a.fix;const r=running(a);return (a.robot?'rechnet':'arbeitet')+(r?' – Lauf läuft gerade':' · nächster Lauf '+nextRun(a))}
 function astat(a){const s=a.src?status(a.src):null;return s}
 /* Zeichnen */
 function poly2(P,f){ctx.beginPath();P.forEach((q,i)=>i?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1]));ctx.closePath();ctx.fillStyle=f;ctx.fill()}
@@ -1896,7 +1636,7 @@ function roomTags(){const box=$('city-lb');if(!box)return;const L=OFF[ROOM]||[],
  box.innerHTML=`<button class="city-exit">← Stadt</button><div class="city-rt" style="--n:${d.neon}">${esc(d.name)} · ${nm} · ${L.length+cr.length} arbeiten</div>`+
   (MODE==='room3d'?[]:L).map((a,i)=>{const[hx,hy]=rz(...(a.hx!=null?[a.hx,a.hy]:holoPos(L.length,i)));return `<button class="city-holo${selA===a?' on':''}" data-k="${a.k}" style="left:${(hx/W*100).toFixed(1)}%;top:${(hy/H*100).toFixed(1)}%" aria-label="Bericht ${esc(a.n)}"></button>`}).join('')}
 /* Letzte Info für jeden Agenten (auch Automatiken, Unter-Agenten und Mitarbeiter) */
-const EXD={},EXB={},TRR='https://raw.githubusercontent.com/Luminos37/lumeno-videos/trading/data/';
+const EXD={},EXB={};
 function exGet(k,u){if(EXD[k]!==undefined||EXB[k])return EXD[k];EXB[k]=1;fetch(u+(u.includes('?')?'&':'?')+'t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null).then(v=>{EXD[k]=v;EXB[k]=0;if(selA)roomInfo()});return undefined}
 const fdt=v=>{if(!v)return'';const m=/^(\d\d\.\d\d\.)\d{4} (\d\d:\d\d)/.exec(v);if(m)return m[1]+', '+m[2];const d=new Date(v);if(isNaN(d))return String(v);return d.toLocaleString('de-CH',{timeZone:'Europe/Zurich',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})};
 function lastVid(){const V=((DATA.status||{}).videos||[]).slice().sort((a,b)=>String(a.datum).localeCompare(String(b.datum)));return V[V.length-1]}
@@ -1906,10 +1646,9 @@ function lastInfo(a){const k=a.k,src=a.src?agent(a.src):null,id=ROOM;
   let x=`Letztes Video: «${v.titel||v.id}» (${v.format||'–'}, ${v.datum||'–'}) · YT ${y??'–'} · IG ${i??'–'} · FB ${f??'–'} Aufrufe.`;
   if(k==='upload'){const now=Date.now(),n=((DATA.status||{}).zeitplan||[]).filter(z=>z.zeit&&new Date(z.zeit).getTime()>now).sort((a,b)=>a.zeit.localeCompare(b.zeit))[0];if(n)x+=` Nächster Upload: ${n.id} um ${fdt(n.zeit)}.`}
   return{t:(DATA.status||{}).stand,x}}
- if(k==='woche'){const r=exGet('rep',TRR+'reports.json');if(r===undefined)return{x:'Lade …'};const w=(r||[])[r?r.length-1:0];return w?{t:w.time,x:`${w.week}: ${(w.text||'').replace(/\s+/g,' ').slice(0,260)}…`}:{x:'Noch kein Wochenbericht.'}}
- if(k==='kurse'){const r=exGet('pr',TRR+'prices.json');if(r===undefined)return{x:'Lade …'};if(!r)return{x:'Keine Daten.'};const m=Object.keys(r.markets||{});return{t:r.updatedAt,x:`Kurse aktualisiert für ${m.length} Märkte (${m.join(', ')}). Börse: ${r.session==='open'?'offen':'geschlossen'}.${(r.errors||[]).length?' ⚠️ '+r.errors.length+' Fehler beim Abholen.':' Keine Fehler.'}`}}
- if(k==='labor'){const r=exGet('lab',TRR+'lab/results.json');if(r===undefined)return{x:'Lade …'};if(!r)return{x:'Keine Daten.'};const S=r.strategies||[],top=(r.ranking||[]).slice(0,3).map(i=>S.find(s=>s.id===i)).filter(Boolean);
-  return{t:r.updatedAt,x:'Top 3 nach Gebühren: '+top.map(s=>`${s.name} (Treffer ${s.backtest?s.backtest.win:'–'} %, PF ${s.backtest?s.backtest.pf:'–'})`).join(' · ')+'.'}}
+
+
+
  if((a.typ||'').startsWith('Unter')&&!a.tm&&src)return{t:src.letzter,x:'Team-Bericht (beim Chef): '+(src.text||'noch keiner')};
  return null}
 function liBox(a){const li=lastInfo(a);return li?`<div class="city-rep"><b>📋 Letzte Info${li.t?' · '+esc(fdt(li.t)):''}</b><div>${esc(li.x)}</div></div>`:''}
@@ -1958,7 +1697,7 @@ function placeSigns(){if(!LBL)return;LBL.forEach(l=>{const e=document.querySelec
 /* --- Neon-Schilder (HTML, klickbar) --- */
 function val(id){const d=DATA;
  if(id==='lumeno'){const s=(d.status||{}).summen;return s?nf((s.youtube||0)+(s.instagram||0)+(s.facebook||0))+' Aufrufe':'…'}
- if(id==='trading'){const a=d.account;if(!a)return'…';const ch=(a.equity-a.startCapital)/a.startCapital*100;return'CHF '+nf(Math.round(a.equity))+(Math.abs(ch)>=.05?` (${ch>0?'+':''}${ch.toFixed(1)} %)`:'')}
+ if(id==='trading')return'Organisation';
  if(id==='nova'){const n=d.nova;return n?'Phase '+n.phase+'/'+(n.phasen||[]).length:'…'}
  if(id==='clip'){const c=d.clip;if(!c)return'…';const z=c.zahlen||{};return z.clips?nf(z.clips)+' Clips · '+nf(z.aufrufe||0)+' 👀':c.schritt>(c.einrichtung||[]).length?'Erster Clip heute':'Schritt '+c.schritt+'/'+(c.einrichtung||[]).length}
  if(id==='drop'){const c=d.drop;return c?((c.zahlen||{}).bestellungen?nf(c.zahlen.bestellungen)+' Bestellungen':c.phase?'Phase '+c.phase+'/'+(c.phasen||[]).length:'Vorbereitung'):'…'}
@@ -2013,8 +1752,8 @@ cv.addEventListener('click',ev=>{const r=cv.getBoundingClientRect();let x=(ev.cl
  if(hit){enterRoom(hit.id);return}
  selP=null;let best='kontrolle',bd=1e9;ALL.forEach(d=>{const q=iso(d.cx+1,d.cy+1),dd=Math.hypot(x-q[0],y-q[1]);if(dd<bd){bd=dd;best=d.id}});sel=best;signs();info();sheet(true)});
 function load(){if(Date.now()-loadedAt<300000&&AGD)return;loadedAt=Date.now();const j=u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
- Promise.all([j('agenten.json?'+Date.now()),j('status.json?'+Date.now()),j('nova.json?'+Date.now()),j('clip.json?'+Date.now()),j('dropship.json?'+Date.now()),j('https://raw.githubusercontent.com/Luminos37/lumeno-videos/trading/data/account.json?t='+Date.now()),j('https://raw.githubusercontent.com/Luminos37/lumeno-videos/trading/data/team.json?t='+Date.now())]).then(r=>{
-  if(r[0])AGD=r[0];DATA={status:r[1],nova:r[2],clip:r[3],drop:r[4],account:r[5],team:r[6]};if(!CC)build();board();if(MODE==='room'){roomTags();roomInfo()}else{signs();info()}if(CC)ALL.forEach(d=>CC.status(d.id,status(d.id)));else openCity();
+ Promise.all([j('agenten.json?'+Date.now()),j('status.json?'+Date.now()),j('nova.json?'+Date.now()),j('clip.json?'+Date.now()),j('dropship.json?'+Date.now())]).then(r=>{
+  if(r[0])AGD=r[0];DATA={status:r[1],nova:r[2],clip:r[3],drop:r[4]};if(!CC)build();board();if(MODE==='room'){roomTags();roomInfo()}else{signs();info()}if(CC)ALL.forEach(d=>CC.status(d.id,status(d.id)));else openCity();
   if(AGD){if($('city-stand'))$('city-stand').textContent='Stand: '+(AGD.stand||'–')+' · Status kommt aus der Agenten-Zentrale.';if(location.hash==='#seite-stadt'&&$('stand'))$('stand').textContent='Stand '+(AGD.stand||'–')+' · Agentenstadt'}})}
 const onS=()=>{const on=location.hash==='#seite-stadt';document.body.classList.toggle('on-stadt',on);if(on){load();setTimeout(openCity,50)}else{closeCity();if(ROOM)exitRoom(),closeCity()}};window.addEventListener('hashchange',onS);onS();
 build();signs();info();load();
