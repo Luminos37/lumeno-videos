@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-13T18:18+00:00",
+ "stand": "2026-12-13T19:40+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1479,13 +1479,13 @@
    },
    "format": "Teilen-Challenge",
    "instagram": {
-    "aufrufe": 57,
-    "reichweite": 55,
+    "aufrufe": 59,
+    "reichweite": 57,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 3.8
+    "wiedergabe_s": 3.7
    }
   },
   {
@@ -1510,13 +1510,13 @@
    },
    "format": "Liste (021-Muster)",
    "instagram": {
-    "aufrufe": 54,
-    "reichweite": 50,
+    "aufrufe": 63,
+    "reichweite": 58,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 4.7
+    "wiedergabe_s": 5.0
    }
   },
   {
@@ -1536,18 +1536,49 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 151,
+    "aufrufe": 152,
     "follower": 1
    },
    "format": "Schweizerdeutsch → Englisch",
    "instagram": {
-    "aufrufe": 14,
-    "reichweite": 13,
+    "aufrufe": 15,
+    "reichweite": 14,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 1.9
+    "wiedergabe_s": 2.3
+   }
+  },
+  {
+   "id": "067_raetsel_serie_6_beat",
+   "titel": "Teil 6: Du hast B geschrieben – stimmt's?",
+   "datum": "2026-12-13",
+   "links": {
+    "youtube": "https://youtube.com/shorts/CajLrzHqo9I",
+    "facebook": "https://www.facebook.com/reel/1724557602720665",
+    "instagram": "https://www.instagram.com/reel/Dg5moZPvnXg/"
+   },
+   "youtube": {
+    "aufrufe": null,
+    "likes": null,
+    "kommentare": null,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 2,
+    "follower": 0
+   },
+   "format": "Rätsel-Serie",
+   "instagram": {
+    "aufrufe": 3,
+    "reichweite": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": null
    }
   },
   {
@@ -1567,18 +1598,18 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 11,
+    "aufrufe": 63,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 10,
-    "reichweite": 3,
+    "aufrufe": 14,
+    "reichweite": 14,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 5.6
+    "wiedergabe_s": 3.4
    }
   }
  ],
@@ -1831,7 +1862,7 @@
   {
    "id": "067_raetsel_serie_6_beat",
    "zeit": "2026-12-13T19:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "068_kurz_finken_bettflasche",
@@ -1845,8 +1876,8 @@
  ],
  "summen": {
   "youtube": 0,
-  "facebook": 12135,
-  "instagram": 5209
+  "facebook": 12190,
+  "instagram": 5228
  },
  "follower": {
   "instagram": 1,
@@ -1927,17 +1958,12 @@
   {
    "format": "Liste kurz (021-Muster)",
    "videos": 12,
-   "schnitt": 751
+   "schnitt": 756
   },
   {
    "format": "Wörtlich übersetzt vs. echt",
    "videos": 1,
    "schnitt": 379
-  },
-  {
-   "format": "Rätsel-Serie",
-   "videos": 2,
-   "schnitt": 350
   },
   {
    "format": "Teilen-Challenge",
@@ -1952,12 +1978,17 @@
   {
    "format": "Liste (021-Muster)",
    "videos": 7,
-   "schnitt": 264
+   "schnitt": 266
   },
   {
    "format": "Vergleich (nur Stärken)",
    "videos": 1,
    "schnitt": 258
+  },
+  {
+   "format": "Rätsel-Serie",
+   "videos": 3,
+   "schnitt": 235
   },
   {
    "format": "Panne-Sketch",
@@ -1967,7 +1998,7 @@
   {
    "format": "Schweizerdeutsch → Englisch",
    "videos": 1,
-   "schnitt": 165
+   "schnitt": 167
   },
   {
    "format": "Sag nicht / sag lieber + Dialog",
@@ -2136,8 +2167,8 @@
   {
    "datum": "2026-12-13",
    "youtube": 0,
-   "facebook": 12135,
-   "instagram": 5209
+   "facebook": 12190,
+   "instagram": 5228
   }
  ]
 }
