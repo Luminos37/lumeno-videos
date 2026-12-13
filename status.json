@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-13T21:22+00:00",
+ "stand": "2026-12-13T23:22+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1479,13 +1479,13 @@
    },
    "format": "Teilen-Challenge",
    "instagram": {
-    "aufrufe": 62,
-    "reichweite": 58,
+    "aufrufe": 65,
+    "reichweite": 62,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 3.7
+    "wiedergabe_s": 4.1
    }
   },
   {
@@ -1511,12 +1511,12 @@
    "format": "Liste (021-Muster)",
    "instagram": {
     "aufrufe": 129,
-    "reichweite": 119,
+    "reichweite": 121,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 5.3
+    "wiedergabe_s": 5.4
    }
   },
   {
@@ -1536,13 +1536,13 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 153,
+    "aufrufe": 169,
     "follower": 1
    },
    "format": "Schweizerdeutsch → Englisch",
    "instagram": {
-    "aufrufe": 20,
-    "reichweite": 20,
+    "aufrufe": 26,
+    "reichweite": 26,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
@@ -1572,12 +1572,12 @@
    },
    "format": "Rätsel-Serie",
    "instagram": {
-    "aufrufe": 80,
-    "reichweite": 68,
+    "aufrufe": 121,
+    "reichweite": 111,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
-    "geteilt": 0,
+    "geteilt": 1,
     "wiedergabe_s": 3.5
    }
   },
@@ -1598,18 +1598,18 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 160,
+    "aufrufe": 213,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 26,
-    "reichweite": 24,
+    "aufrufe": 39,
+    "reichweite": 33,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 3.1
+    "wiedergabe_s": 3.0
    }
   }
  ],
@@ -1876,13 +1876,13 @@
  ],
  "summen": {
   "youtube": 0,
-  "facebook": 12523,
-  "instagram": 5391
+  "facebook": 12592,
+  "instagram": 5454
  },
  "follower": {
   "instagram": 1,
   "youtube": 1,
-  "facebook": 10
+  "facebook": 11
  },
  "follower_verlauf": [
   {
@@ -1943,14 +1943,14 @@
    "datum": "2026-12-13",
    "instagram": 1,
    "youtube": 1,
-   "facebook": 10
+   "facebook": 11
   }
  ],
  "kennzahlen": {
   "likes": 18,
   "kommentare": 1,
   "gespeichert": 1,
-  "geteilt": 0,
+  "geteilt": 1,
   "ig_wiedergabe_s": 5.6,
   "yt_bindung": 56.5
  },
@@ -1958,7 +1958,7 @@
   {
    "format": "Liste kurz (021-Muster)",
    "videos": 12,
-   "schnitt": 765
+   "schnitt": 771
   },
   {
    "format": "Wörtlich übersetzt vs. echt",
@@ -1968,12 +1968,12 @@
   {
    "format": "Rätsel-Serie",
    "videos": 3,
-   "schnitt": 339
+   "schnitt": 353
   },
   {
    "format": "Teilen-Challenge",
    "videos": 11,
-   "schnitt": 284
+   "schnitt": 285
   },
   {
    "format": "Büro-Liste (021-Muster)",
@@ -1998,7 +1998,7 @@
   {
    "format": "Schweizerdeutsch → Englisch",
    "videos": 1,
-   "schnitt": 173
+   "schnitt": 195
   },
   {
    "format": "Sag nicht / sag lieber + Dialog",
@@ -2167,8 +2167,8 @@
   {
    "datum": "2026-12-13",
    "youtube": 0,
-   "facebook": 12523,
-   "instagram": 5391
+   "facebook": 12592,
+   "instagram": 5454
   }
  ]
 }
