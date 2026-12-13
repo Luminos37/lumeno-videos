@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-11T04:53+00:00",
+ "stand": "2026-12-13T04:57+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -43,7 +43,7 @@
     "instagram": "https://www.instagram.com/reel/DgSj_IsTWBn/"
    },
    "youtube": {
-    "aufrufe": 174,
+    "aufrufe": 176,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": 48.4,
@@ -478,7 +478,7 @@
     "aufrufe": 308,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": 101.2,
+    "bindung_prozent": 98.6,
     "abos": 0
    },
    "facebook": {
@@ -568,7 +568,7 @@
     "instagram": "https://www.instagram.com/reel/DgfBoRpyfCe/"
    },
    "youtube": {
-    "aufrufe": 118,
+    "aufrufe": 119,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": 64.6,
@@ -633,11 +633,11 @@
     "aufrufe": 42,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": 58.2,
+    "bindung_prozent": 56.6,
     "abos": 0
    },
    "facebook": {
-    "aufrufe": 226,
+    "aufrufe": 227,
     "follower": 0
    },
    "format": "Vergleich (nur Stärken)",
@@ -785,7 +785,7 @@
     "instagram": "https://www.instagram.com/reel/Dgk-wurtV01/"
    },
    "youtube": {
-    "aufrufe": 98,
+    "aufrufe": 99,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": 59.6,
@@ -816,7 +816,7 @@
     "instagram": "https://www.instagram.com/reel/DgmTgrctfYF/"
    },
    "youtube": {
-    "aufrufe": 347,
+    "aufrufe": 348,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": 69.5,
@@ -847,10 +847,10 @@
     "instagram": "https://www.instagram.com/reel/DgmzCMNyoer/"
    },
    "youtube": {
-    "aufrufe": 339,
+    "aufrufe": 340,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": 57.4,
+    "bindung_prozent": 56.8,
     "abos": 0
    },
    "facebook": {
@@ -943,11 +943,11 @@
     "aufrufe": 1012,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": 73.9,
+    "bindung_prozent": 73.8,
     "abos": 0
    },
    "facebook": {
-    "aufrufe": 5640,
+    "aufrufe": 5643,
     "follower": 3
    },
    "format": "Liste kurz (021-Muster)",
@@ -1133,7 +1133,7 @@
     "abos": 0
    },
    "facebook": {
-    "aufrufe": 221,
+    "aufrufe": 223,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
@@ -1219,14 +1219,14 @@
     "instagram": "https://www.instagram.com/reel/Dgse1I7Tx5X/"
    },
    "youtube": {
-    "aufrufe": 22,
+    "aufrufe": 23,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": 83.2,
     "abos": 0
    },
    "facebook": {
-    "aufrufe": 1,
+    "aufrufe": 2,
     "follower": 0
    },
    "format": "Sketch neu",
@@ -1284,8 +1284,8 @@
     "aufrufe": 41,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": null,
-    "abos": null
+    "bindung_prozent": 27.5,
+    "abos": 0
    },
    "facebook": {
     "aufrufe": 208,
@@ -1315,8 +1315,8 @@
     "aufrufe": 23,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": null,
-    "abos": null
+    "bindung_prozent": 90.8,
+    "abos": 0
    },
    "facebook": {
     "aufrufe": 255,
@@ -1346,8 +1346,8 @@
     "aufrufe": 97,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": null,
-    "abos": null
+    "bindung_prozent": 39.1,
+    "abos": 0
    },
    "facebook": {
     "aufrufe": 259,
@@ -1361,7 +1361,7 @@
     "kommentare": 1,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 5.0
+    "wiedergabe_s": 5.1
    }
   },
   {
@@ -1377,8 +1377,8 @@
     "aufrufe": 7,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": null,
-    "abos": null
+    "bindung_prozent": 91.2,
+    "abos": 0
    },
    "facebook": {
     "aufrufe": 463,
@@ -1408,8 +1408,8 @@
     "aufrufe": 13,
     "likes": 0,
     "kommentare": 0,
-    "bindung_prozent": null,
-    "abos": null
+    "bindung_prozent": 65,
+    "abos": 0
    },
    "facebook": {
     "aufrufe": 215,
@@ -1424,6 +1424,37 @@
     "gespeichert": 0,
     "geteilt": 0,
     "wiedergabe_s": 8.7
+   }
+  },
+  {
+   "id": "063_kurz_guetzli_biscuit",
+   "titel": "1 Guetzli, 2 Länder: biscuit oder cookie?",
+   "datum": "2026-12-11",
+   "links": {
+    "youtube": "https://youtube.com/shorts/ZJYot2ktLU4",
+    "facebook": "https://www.facebook.com/reel/1534571293066335",
+    "instagram": "https://www.instagram.com/reel/DgzPsRChQuU/"
+   },
+   "youtube": {
+    "aufrufe": 6,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 231,
+    "follower": 0
+   },
+   "format": "Liste kurz (021-Muster)",
+   "instagram": {
+    "aufrufe": 112,
+    "reichweite": 100,
+    "likes": 2,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 5.1
    }
   }
  ],
@@ -1656,42 +1687,47 @@
   {
    "id": "063_kurz_guetzli_biscuit",
    "zeit": "2026-12-11T07:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "064_schick_es_weiter_weihnachtsessen",
-   "zeit": "2026-12-11T10:00",
+   "zeit": "2026-12-13T07:00",
    "fertig": false
   },
   {
    "id": "065_7fehler_tag4_silvester",
-   "zeit": "2026-12-11T12:00",
+   "zeit": "2026-12-13T10:00",
    "fertig": false
   },
   {
    "id": "066_schweizerdeutsch_stephanstag",
-   "zeit": "2026-12-11T17:00",
+   "zeit": "2026-12-13T12:00",
    "fertig": false
   },
   {
    "id": "067_raetsel_serie_6_beat",
-   "zeit": "2026-12-11T19:00",
+   "zeit": "2026-12-13T19:00",
+   "fertig": false
+  },
+  {
+   "id": "068_kurz_finken_bettflasche",
+   "zeit": "2026-12-13T17:00",
    "fertig": false
   }
  ],
  "todos": [
-  "Meta-Schlüssel erneuern bis 27.02.2027 (noch 78 Tage)",
+  "Meta-Schlüssel erneuern bis 12.03.2027 (noch 89 Tage)",
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 5893,
-  "facebook": 11530,
-  "instagram": 4962
+  "youtube": 5906,
+  "facebook": 11768,
+  "instagram": 5074
  },
  "follower": {
   "instagram": 1,
   "youtube": 1,
-  "facebook": 7
+  "facebook": 9
  },
  "follower_verlauf": [
   {
@@ -1738,24 +1774,36 @@
   },
   {
    "datum": "2026-12-11",
+   "instagram": "1",
+   "youtube": "1",
+   "facebook": "7"
+  },
+  {
+   "datum": "2026-12-12",
+   "instagram": "1",
+   "youtube": "1",
+   "facebook": "8"
+  },
+  {
+   "datum": "2026-12-13",
    "instagram": 1,
    "youtube": 1,
-   "facebook": 7
+   "facebook": 9
   }
  ],
  "kennzahlen": {
-  "likes": 18,
+  "likes": 20,
   "kommentare": 1,
   "gespeichert": 1,
   "geteilt": 0,
-  "ig_wiedergabe_s": 5.8,
-  "yt_bindung": 56.5
+  "ig_wiedergabe_s": 5.7,
+  "yt_bindung": 57.1
  },
  "formate": [
   {
    "format": "Liste kurz (021-Muster)",
-   "videos": 10,
-   "schnitt": 1078
+   "videos": 11,
+   "schnitt": 1012
   },
   {
    "format": "Rätsel-Serie",
@@ -1770,7 +1818,7 @@
   {
    "format": "Liste (021-Muster)",
    "videos": 6,
-   "schnitt": 432
+   "schnitt": 433
   },
   {
    "format": "Wörtlich übersetzt vs. echt",
@@ -1785,12 +1833,12 @@
   {
    "format": "Quiz",
    "videos": 1,
-   "schnitt": 312
+   "schnitt": 314
   },
   {
    "format": "Vergleich (nur Stärken)",
    "videos": 1,
-   "schnitt": 299
+   "schnitt": 300
   },
   {
    "format": "Panne-Sketch",
@@ -1825,7 +1873,7 @@
   {
    "format": "Sketch neu",
    "videos": 1,
-   "schnitt": 161
+   "schnitt": 163
   },
   {
    "format": "Kontrolle: Dialog + Fehler + Lösung",
@@ -1941,9 +1989,21 @@
   },
   {
    "datum": "2026-12-11",
-   "youtube": 5893,
-   "facebook": 11530,
-   "instagram": 4962
+   "youtube": 5902,
+   "facebook": 11764,
+   "instagram": 5041
+  },
+  {
+   "datum": "2026-12-12",
+   "youtube": 5905,
+   "facebook": 11767,
+   "instagram": 5074
+  },
+  {
+   "datum": "2026-12-13",
+   "youtube": 5906,
+   "facebook": 11768,
+   "instagram": 5074
   }
  ]
 }
