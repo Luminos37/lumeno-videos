@@ -1,5 +1,5 @@
 {
- "stand": "13.12.2026 08:38",
+ "stand": "13.12.2026 12:53",
  "kontrolle": {
   "id": "kontrolle",
   "name": "Kontrolle",
@@ -104,10 +104,10 @@
    "zeit": "täglich 12:52",
    "aufgabe": "Arbeitet die Phasen-Checklisten ab, prüft Produkte und Lieferanten und führt den Stand nach.",
    "status": "ok",
-   "letzter": "11.12.2026 12:52",
-   "text": "Phase 0 seit 07.12. offen (Treuhänder). Namensprüfung: «Wohnglut» ohne Treffer bei Wohndeko-Shops, «Nordraum» frei, aber viele ähnliche «Nord»-Marken (House Nordic, Nordal, By Nord) – Wohnglut ist eindeutiger.",
+   "letzter": "13.12.2026 12:53",
+   "text": "Phase 0 seit 07.12. offen (Treuhänder). Produktidee laut Anbieter-Blog (Tradelle, ungeprüft): Kissenbezüge, Decken, Wandbilder haben wenig Bruchrisiko, Glas und Keramik mehr; EU-Lager noch prüfen.",
    "naechste": [
-    "Treuhänder anschreiben (E-Mail-Entwurf bereit)",
+    "Treuhänder anschreiben",
     "Shopname entscheiden, dann Domain und Social-Handles prüfen"
    ],
    "pruefung": "Lauftag: Trigger erfolgreich, Stand 11.12. aktuell.",
