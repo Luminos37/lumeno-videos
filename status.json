@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-13T04:57+00:00",
+ "stand": "2026-12-13T14:27+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1456,6 +1456,99 @@
     "geteilt": 0,
     "wiedergabe_s": 5.1
    }
+  },
+  {
+   "id": "064_schick_es_weiter_weihnachtsessen",
+   "titel": "Oma schöpft nach – und du sagst DAS?",
+   "datum": "2026-12-13",
+   "links": {
+    "youtube": "https://youtube.com/shorts/drKy30szdjg",
+    "facebook": "https://www.facebook.com/reel/2078042303524286",
+    "instagram": "https://www.instagram.com/reel/Dg4Zh9ToZE8/"
+   },
+   "youtube": {
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 202,
+    "follower": 0
+   },
+   "format": "Teilen-Challenge",
+   "instagram": {
+    "aufrufe": 48,
+    "reichweite": 46,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 3.6
+   }
+  },
+  {
+   "id": "065_7fehler_tag4_silvester",
+   "titel": "Silvester heisst auf Englisch NICHT Silvester",
+   "datum": "2026-12-13",
+   "links": {
+    "youtube": "https://youtube.com/shorts/nm6PUnBsPfU",
+    "facebook": "https://www.facebook.com/reel/1531392802141188",
+    "instagram": "https://www.instagram.com/reel/Dg4q3VFzou-/"
+   },
+   "youtube": {
+    "aufrufe": 43,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 0,
+    "follower": 0
+   },
+   "format": "Liste (021-Muster)",
+   "instagram": {
+    "aufrufe": 10,
+    "reichweite": 10,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 2.5
+   }
+  },
+  {
+   "id": "066_schweizerdeutsch_stephanstag",
+   "titel": "Stephanstag? In England heisst er ganz anders",
+   "datum": "2026-12-13",
+   "links": {
+    "youtube": "https://youtube.com/shorts/RUgmDGH6XX0",
+    "facebook": "https://www.facebook.com/reel/1818807189387141",
+    "instagram": "https://www.instagram.com/reel/Dg4z0EOtHUq/"
+   },
+   "youtube": {
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 1,
+    "follower": 0
+   },
+   "format": "Schweizerdeutsch → Englisch",
+   "instagram": {
+    "aufrufe": 4,
+    "reichweite": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": null
+   }
   }
  ],
  "zeitplan": [
@@ -1692,17 +1785,17 @@
   {
    "id": "064_schick_es_weiter_weihnachtsessen",
    "zeit": "2026-12-13T07:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "065_7fehler_tag4_silvester",
    "zeit": "2026-12-13T10:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "066_schweizerdeutsch_stephanstag",
    "zeit": "2026-12-13T12:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "067_raetsel_serie_6_beat",
@@ -1720,9 +1813,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 5906,
-  "facebook": 11768,
-  "instagram": 5074
+  "youtube": 5949,
+  "facebook": 11971,
+  "instagram": 5136
  },
  "follower": {
   "instagram": 1,
@@ -1796,7 +1889,7 @@
   "kommentare": 1,
   "gespeichert": 1,
   "geteilt": 0,
-  "ig_wiedergabe_s": 5.7,
+  "ig_wiedergabe_s": 5.6,
   "yt_bindung": 57.1
  },
  "formate": [
@@ -1812,13 +1905,8 @@
   },
   {
    "format": "Teilen-Challenge",
-   "videos": 10,
-   "schnitt": 437
-  },
-  {
-   "format": "Liste (021-Muster)",
-   "videos": 6,
-   "schnitt": 433
+   "videos": 11,
+   "schnitt": 420
   },
   {
    "format": "Wörtlich übersetzt vs. echt",
@@ -1829,6 +1917,11 @@
    "format": "Büro-Liste (021-Muster)",
    "videos": 1,
    "schnitt": 380
+  },
+  {
+   "format": "Liste (021-Muster)",
+   "videos": 7,
+   "schnitt": 378
   },
   {
    "format": "Quiz",
@@ -1881,6 +1974,11 @@
    "schnitt": 16
   },
   {
+   "format": "Schweizerdeutsch → Englisch",
+   "videos": 1,
+   "schnitt": 5
+  },
+  {
    "format": "Dialog-Sketch",
    "videos": 1,
    "schnitt": 3
@@ -1905,6 +2003,11 @@
   {
    "datum": "2026-12-06",
    "besuche": 17,
+   "verkaeufe": 0
+  },
+  {
+   "datum": "2026-12-13",
+   "besuche": 25,
    "verkaeufe": 0
   }
  ],
@@ -2001,9 +2104,9 @@
   },
   {
    "datum": "2026-12-13",
-   "youtube": 5906,
-   "facebook": 11768,
-   "instagram": 5074
+   "youtube": 5949,
+   "facebook": 11971,
+   "instagram": 5136
   }
  ]
 }
