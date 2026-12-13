@@ -1,5 +1,5 @@
 {
- "stand": "13.12.2026 05:57",
+ "stand": "13.12.2026 08:38",
  "kontrolle": {
   "id": "kontrolle",
   "name": "Kontrolle",
@@ -69,11 +69,11 @@
    "zeit": "täglich 08:37",
    "aufgabe": "Führt den Projektstand von Nova nach, bereitet den nächsten Bauschritt vor und sagt dir genau, was du am PC tun musst.",
    "status": "ok",
-   "letzter": "11.12.2026 08:38",
-   "text": "Stand geprüft: Phase 1, keine neuen Fortschritte. Nächste Schritte geordnet, Installationsbefehl für den ProBook bereit.",
+   "letzter": "13.12.2026 08:38",
+   "text": "Stand geprüft: Phase 1, keine neuen Fortschritte. Installationsbefehle und Versionsprüfung für den ProBook zum Kopieren bereitgestellt.",
    "naechste": [
-    "Entscheiden: Phase 1 mit Claude Code direkt am ProBook bauen",
-    "Am PC: winget install Python.Python.3.12 Git.Git Microsoft.VisualStudioCode"
+    "Entscheiden: Phase 1 mit Claude Code direkt am ProBook bauen (empfohlen)",
+    "Am PC: die winget-Befehle aus dem Nova-Bereich kopieren und ausführen"
    ],
    "pruefung": "Lauftag: Trigger erfolgreich, Stand 11.12. aktuell.",
    "geprueft": "11.12.2026 21:52"
