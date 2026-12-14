@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14T04:55+00:00",
+ "stand": "2026-12-14T08:54+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1479,8 +1479,8 @@
    },
    "format": "Teilen-Challenge",
    "instagram": {
-    "aufrufe": 65,
-    "reichweite": 62,
+    "aufrufe": 66,
+    "reichweite": 63,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
@@ -1536,13 +1536,13 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 169,
+    "aufrufe": 185,
     "follower": 1
    },
    "format": "Schweizerdeutsch → Englisch",
    "instagram": {
-    "aufrufe": 26,
-    "reichweite": 26,
+    "aufrufe": 42,
+    "reichweite": 29,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
@@ -1567,12 +1567,12 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 237,
+    "aufrufe": 239,
     "follower": 0
    },
    "format": "Rätsel-Serie",
    "instagram": {
-    "aufrufe": 121,
+    "aufrufe": 124,
     "reichweite": 111,
     "likes": 0,
     "kommentare": 0,
@@ -1598,18 +1598,48 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 213,
+    "aufrufe": 219,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 39,
-    "reichweite": 33,
+    "aufrufe": 42,
+    "reichweite": 36,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 3.0
+    "wiedergabe_s": 2.9
+   }
+  },
+  {
+   "id": "069_kurz_santa_baubles",
+   "titel": "UK vs. USA: Santa heisst anders",
+   "datum": "2026-12-14",
+   "links": {
+    "youtube": "https://youtube.com/shorts/cLAmdmuKMaY",
+    "instagram": "https://www.instagram.com/reel/Dg62x25SlrW/"
+   },
+   "youtube": {
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": null,
+    "follower": null
+   },
+   "format": "Liste kurz (021-Muster)",
+   "instagram": {
+    "aufrufe": 0,
+    "reichweite": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": null
    }
   }
  ],
@@ -1872,7 +1902,7 @@
   {
    "id": "069_kurz_santa_baubles",
    "zeit": "2026-12-14T07:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "070_schick_es_weiter_geschenke",
@@ -1891,8 +1921,8 @@
  ],
  "summen": {
   "youtube": 6503,
-  "facebook": 12592,
-  "instagram": 5454
+  "facebook": 12616,
+  "instagram": 5477
  },
  "follower": {
   "instagram": 1,
@@ -1978,13 +2008,13 @@
  "formate": [
   {
    "format": "Liste kurz (021-Muster)",
-   "videos": 12,
-   "schnitt": 957
+   "videos": 13,
+   "schnitt": 884
   },
   {
    "format": "Rätsel-Serie",
    "videos": 3,
-   "schnitt": 488
+   "schnitt": 490
   },
   {
    "format": "Teilen-Challenge",
@@ -2012,14 +2042,14 @@
    "schnitt": 314
   },
   {
+   "format": "Schweizerdeutsch → Englisch",
+   "videos": 1,
+   "schnitt": 307
+  },
+  {
    "format": "Vergleich (nur Stärken)",
    "videos": 1,
    "schnitt": 300
-  },
-  {
-   "format": "Schweizerdeutsch → Englisch",
-   "videos": 1,
-   "schnitt": 275
   },
   {
    "format": "Panne-Sketch",
@@ -2194,8 +2224,8 @@
   {
    "datum": "2026-12-14",
    "youtube": 6503,
-   "facebook": 12592,
-   "instagram": 5454
+   "facebook": 12616,
+   "instagram": 5477
   }
  ]
 }
