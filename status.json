@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14T13:07+00:00",
+ "stand": "2026-12-14T15:17+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1560,7 +1560,7 @@
     "instagram": "https://www.instagram.com/reel/Dg5moZPvnXg/"
    },
    "youtube": {
-    "aufrufe": 139,
+    "aufrufe": 134,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1591,7 +1591,7 @@
     "instagram": "https://www.instagram.com/reel/Dg5Y5Cloa0N/"
    },
    "youtube": {
-    "aufrufe": 96,
+    "aufrufe": 91,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1621,7 +1621,7 @@
     "instagram": "https://www.instagram.com/reel/Dg62x25SlrW/"
    },
    "youtube": {
-    "aufrufe": 9,
+    "aufrufe": 12,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1633,13 +1633,13 @@
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 5,
-    "reichweite": 4,
+    "aufrufe": 10,
+    "reichweite": 10,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 2.2
+    "wiedergabe_s": 4.6
    }
   },
   {
@@ -1651,7 +1651,7 @@
     "instagram": "https://www.instagram.com/reel/Dg7fLp8srlv/"
    },
    "youtube": {
-    "aufrufe": 0,
+    "aufrufe": 35,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1663,13 +1663,13 @@
    },
    "format": "Teilen-Challenge",
    "instagram": {
-    "aufrufe": 0,
-    "reichweite": 0,
+    "aufrufe": 2,
+    "reichweite": 1,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": null
+    "wiedergabe_s": 12.3
    }
   }
  ],
@@ -1950,9 +1950,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 6515,
+  "youtube": 6543,
   "facebook": 12623,
-  "instagram": 5665
+  "instagram": 5672
  },
  "follower": {
   "instagram": 1,
@@ -2032,7 +2032,7 @@
   "kommentare": 1,
   "gespeichert": 1,
   "geteilt": 1,
-  "ig_wiedergabe_s": 5.5,
+  "ig_wiedergabe_s": 5.7,
   "yt_bindung": 56.5
  },
  "formate": [
@@ -2044,7 +2044,7 @@
   {
    "format": "Rätsel-Serie",
    "videos": 3,
-   "schnitt": 491
+   "schnitt": 489
   },
   {
    "format": "Liste (021-Muster)",
@@ -2064,7 +2064,7 @@
   {
    "format": "Teilen-Challenge",
    "videos": 12,
-   "schnitt": 392
+   "schnitt": 395
   },
   {
    "format": "Büro-Liste (021-Muster)",
@@ -2253,9 +2253,9 @@
   },
   {
    "datum": "2026-12-14",
-   "youtube": 6515,
+   "youtube": 6543,
    "facebook": 12623,
-   "instagram": 5665
+   "instagram": 5672
   }
  ]
 }
