@@ -1,5 +1,5 @@
 {
- "stand": "13.12.2026 12:53",
+ "stand": "14.12.2026 05:55",
  "kontrolle": {
   "id": "kontrolle",
   "name": "Kontrolle",
@@ -22,10 +22,10 @@
    "zeit": "05:11 Analyse-Team · 05:41 Entscheid + Videos für heute",
    "aufgabe": "Holt die Zahlen, plant und rendert die Tagesvideos, lädt sie hoch und schickt dir eine Analyse mit einer Verbesserungsidee.",
    "status": "warnung",
-   "letzter": "13.12.2026 05:57",
-   "text": "5 Videos für heute geplant; Meta-Schlüssel zeigte auf falsche Seite (behoben), FB-Seite hat keinen Link.",
+   "letzter": "14.12.2026 05:55",
+   "text": "3 Videos für 14.12. bereit (07/12/19 Uhr); gestern alle 5 online, YouTube erholt. ChatGPT-Repo war nicht erreichbar.",
    "naechste": [
-    "Oskar: FB-Website-Link setzen, Beitrag auf ClipVault Clips löschen"
+    "Upload 07:00, morgen 7 Fehler Tag 5"
    ],
    "pruefung": "pausiert bis neue Video-KI",
    "geprueft": "11.12.2026 21:52"

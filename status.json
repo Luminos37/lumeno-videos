@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14T04:46+00:00",
+ "stand": "2026-12-14T04:55+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1868,6 +1868,21 @@
    "id": "068_kurz_finken_bettflasche",
    "zeit": "2026-12-13T17:00",
    "fertig": true
+  },
+  {
+   "id": "069_kurz_santa_baubles",
+   "zeit": "2026-12-14T07:00",
+   "fertig": false
+  },
+  {
+   "id": "070_schick_es_weiter_geschenke",
+   "zeit": "2026-12-14T12:00",
+   "fertig": false
+  },
+  {
+   "id": "071_raetsel_serie_7_game",
+   "zeit": "2026-12-14T19:00",
+   "fertig": false
   }
  ],
  "todos": [
