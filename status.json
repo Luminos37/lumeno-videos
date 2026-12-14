@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14T17:01+00:00",
+ "stand": "2026-12-14T18:44+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -544,7 +544,7 @@
     "abos": 0
    },
    "facebook": {
-    "aufrufe": 156,
+    "aufrufe": 157,
     "follower": 0
    },
    "format": "Büro-Liste (021-Muster)",
@@ -1319,7 +1319,7 @@
     "abos": 0
    },
    "facebook": {
-    "aufrufe": 255,
+    "aufrufe": 257,
     "follower": 0
    },
    "format": "Wörtlich übersetzt vs. echt",
@@ -1560,7 +1560,7 @@
     "instagram": "https://www.instagram.com/reel/Dg5moZPvnXg/"
    },
    "youtube": {
-    "aufrufe": 135,
+    "aufrufe": 137,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1568,7 +1568,7 @@
    },
    "facebook": {
     "aufrufe": 239,
-    "follower": null
+    "follower": 0
    },
    "format": "Rätsel-Serie",
    "instagram": {
@@ -1618,18 +1618,19 @@
    "datum": "2026-12-14",
    "links": {
     "youtube": "https://youtube.com/shorts/cLAmdmuKMaY",
-    "instagram": "https://www.instagram.com/reel/Dg62x25SlrW/"
+    "instagram": "https://www.instagram.com/reel/Dg62x25SlrW/",
+    "facebook": "https://www.facebook.com/reel/1675055904099451"
    },
    "youtube": {
-    "aufrufe": 9,
+    "aufrufe": 18,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": null,
-    "follower": null
+    "aufrufe": 14,
+    "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
@@ -1648,28 +1649,59 @@
    "datum": "2026-12-14",
    "links": {
     "youtube": "https://youtube.com/shorts/WboucjcqRtU",
-    "instagram": "https://www.instagram.com/reel/Dg7fLp8srlv/"
+    "instagram": "https://www.instagram.com/reel/Dg7fLp8srlv/",
+    "facebook": "https://www.facebook.com/reel/1044786991238365"
    },
    "youtube": {
-    "aufrufe": 37,
+    "aufrufe": 44,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": null,
-    "follower": null
+    "aufrufe": 31,
+    "follower": 0
    },
    "format": "Teilen-Challenge",
    "instagram": {
-    "aufrufe": 3,
-    "reichweite": 2,
+    "aufrufe": 4,
+    "reichweite": 3,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 6.0
+    "wiedergabe_s": 10.7
+   }
+  },
+  {
+   "id": "071_raetsel_serie_7_game",
+   "titel": "Teil 7: Team A oder Team B?",
+   "datum": null,
+   "links": {
+    "facebook": "https://www.facebook.com/reel/1164010769948827",
+    "instagram": "https://www.instagram.com/reel/Dg8DUOstlVY/"
+   },
+   "youtube": {
+    "aufrufe": null,
+    "likes": null,
+    "kommentare": null,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 1,
+    "follower": 0
+   },
+   "format": "Rätsel-Serie",
+   "instagram": {
+    "aufrufe": 1,
+    "reichweite": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": null
    }
   }
  ],
@@ -1950,9 +1982,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 6543,
-  "facebook": 12623,
-  "instagram": 5675
+  "youtube": 6561,
+  "facebook": 12672,
+  "instagram": 5677
  },
  "follower": {
   "instagram": 1,
@@ -2032,19 +2064,14 @@
   "kommentare": 1,
   "gespeichert": 1,
   "geteilt": 1,
-  "ig_wiedergabe_s": 5.6,
+  "ig_wiedergabe_s": 5.7,
   "yt_bindung": 56.5
  },
  "formate": [
   {
    "format": "Liste kurz (021-Muster)",
    "videos": 13,
-   "schnitt": 893
-  },
-  {
-   "format": "Rätsel-Serie",
-   "videos": 3,
-   "schnitt": 490
+   "schnitt": 895
   },
   {
    "format": "Liste (021-Muster)",
@@ -2054,7 +2081,12 @@
   {
    "format": "Wörtlich übersetzt vs. echt",
    "videos": 1,
-   "schnitt": 402
+   "schnitt": 404
+  },
+  {
+   "format": "Teilen-Challenge",
+   "videos": 12,
+   "schnitt": 399
   },
   {
    "format": "Schweizerdeutsch → Englisch",
@@ -2062,14 +2094,14 @@
    "schnitt": 396
   },
   {
-   "format": "Teilen-Challenge",
-   "videos": 12,
-   "schnitt": 395
-  },
-  {
    "format": "Büro-Liste (021-Muster)",
    "videos": 1,
-   "schnitt": 380
+   "schnitt": 381
+  },
+  {
+   "format": "Rätsel-Serie",
+   "videos": 4,
+   "schnitt": 368
   },
   {
    "format": "Quiz",
@@ -2253,9 +2285,9 @@
   },
   {
    "datum": "2026-12-14",
-   "youtube": 6543,
-   "facebook": 12623,
-   "instagram": 5675
+   "youtube": 6561,
+   "facebook": 12672,
+   "instagram": 5677
   }
  ]
 }
