@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-13T23:22+00:00",
+ "stand": "2026-12-14T04:42+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1871,7 +1871,7 @@
   }
  ],
  "todos": [
-  "Meta-Schlüssel erneuern bis 12.03.2027 (noch 89 Tage)",
+  "Meta-Schlüssel erneuern bis 12.03.2027 (noch 88 Tage)",
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
@@ -1941,6 +1941,12 @@
   },
   {
    "datum": "2026-12-13",
+   "instagram": "1",
+   "youtube": "1",
+   "facebook": "11"
+  },
+  {
+   "datum": "2026-12-14",
    "instagram": 1,
    "youtube": 1,
    "facebook": 11
@@ -2166,6 +2172,12 @@
   },
   {
    "datum": "2026-12-13",
+   "youtube": 6138,
+   "facebook": 12592,
+   "instagram": 5454
+  },
+  {
+   "datum": "2026-12-14",
    "youtube": 0,
    "facebook": 12592,
    "instagram": 5454
