@@ -1,15 +1,15 @@
 {
- "stand": "15.12.2026 05:55",
+ "stand": "15.12.2026 21:52",
  "kontrolle": {
   "id": "kontrolle",
   "name": "Kontrolle",
   "icon": "🛡️",
   "zeit": "täglich 21:47",
   "status": "warnung",
-  "letzter": "11.12.2026 21:52",
-  "text": "Trading hat heute wegen alter Kurse nicht gehandelt (Kurs-Automatik lief erst ab 15:44). Clipping-Workflows nicht prüfbar (kein Zugriff auf clipvault). Nova, Drop, Zahlen ok; Lumeno pausiert.",
+  "letzter": "15.12.2026 21:52",
+  "text": "Clipping-Agent seit 11.12. nicht mehr gelaufen; Nova und Dropshipping heute nicht gelaufen und einmal neu gestartet. Clipvault für Kontrolle nicht zugänglich.",
   "naechste": [
-   "Zugriff auf clipvault für die Kontrolle freigeben"
+   "Clipping-Trigger prüfen; Zugriff auf clipvault für die Kontrolle freigeben"
   ]
  },
  "agenten": [
@@ -21,14 +21,14 @@
    "bereich": "Lumeno",
    "zeit": "05:11 Analyse-Team · 05:41 Entscheid + Videos für heute",
    "aufgabe": "Holt die Zahlen, plant und rendert die Tagesvideos, lädt sie hoch und schickt dir eine Analyse mit einer Verbesserungsidee.",
-   "status": "warnung",
+   "status": "ok",
    "letzter": "15.12.2026 05:55",
    "text": "3 Videos für 15.12. gerendert und eingeplant; ChatGPT-Teil fiel aus (team-hub nicht erreichbar).",
    "naechste": [
     "07:00 Upload; 16.12. Auswertung Hook-Sperre"
    ],
-   "pruefung": "pausiert bis neue Video-KI",
-   "geprueft": "11.12.2026 21:52"
+   "pruefung": "Pausen-Hinweis überholt: Lumeno-Agent läuft wieder (05:41 ok, Videos hochgeladen); IG/FB-Upload 07:56 failure, 10:48 wieder success.",
+   "geprueft": "15.12.2026 21:52"
   },
   {
    "id": "lumeno-zahlen",
@@ -44,8 +44,8 @@
    "naechste": [
     "Nächster Lauf 22:17"
    ],
-   "pruefung": "Statistik holen lief zuletzt 20:45 erfolgreich (stündlich ok); Link-Check 06:18 ok.",
-   "geprueft": "11.12.2026 21:52"
+   "pruefung": "Statistik holen 20:37 UTC success, Link-Check 05:19 ok.",
+   "geprueft": "15.12.2026 21:52"
   },
   {
    "id": "trading",
@@ -55,10 +55,12 @@
    "bereich": "Trading",
    "zeit": "Wochenbericht im Trading-Chat",
    "aufgabe": "Chef mit 7 Abteilungen (Legalität, Wächter, Markt & News, Strategie & Backtest, Risiko & Kritiker, Buchhaltung & Bericht, Unabhängiger Prüfer).",
-   "status": "neu",
+   "status": "ok",
    "letzter": "",
-   "text": "Ersetzt das Paper-Trading (12.12.2026). Bot-Daten nur lokal auf dem ProBook.",
-   "naechste": []
+   "text": "Trading-Organisation läuft lokal auf dem ProBook; keine Cloud-Prüfung möglich.",
+   "naechste": [],
+   "pruefung": "Heute Di: kein Handelstag; Paper-Trading seit 12.12. durch Trading-Organisation ersetzt (kein Trigger mehr).",
+   "geprueft": "15.12.2026 21:52"
   },
   {
    "id": "nova",
@@ -68,15 +70,15 @@
    "bereich": "Nova",
    "zeit": "täglich 08:37",
    "aufgabe": "Führt den Projektstand von Nova nach, bereitet den nächsten Bauschritt vor und sagt dir genau, was du am PC tun musst.",
-   "status": "ok",
+   "status": "warnung",
    "letzter": "13.12.2026 08:38",
    "text": "Stand geprüft: Phase 1, keine neuen Fortschritte. Installationsbefehle und Versionsprüfung für den ProBook zum Kopieren bereitgestellt.",
    "naechste": [
     "Entscheiden: Phase 1 mit Claude Code direkt am ProBook bauen (empfohlen)",
     "Am PC: die winget-Befehle aus dem Nova-Bereich kopieren und ausführen"
    ],
-   "pruefung": "Lauftag: Trigger erfolgreich, Stand 11.12. aktuell.",
-   "geprueft": "11.12.2026 21:52"
+   "pruefung": "Heute (ungerader Tag) nicht gelaufen (letzter Lauf 13.12.); 21:52 einmal neu gestartet.",
+   "geprueft": "15.12.2026 21:52"
   },
   {
    "id": "clip",
@@ -86,14 +88,14 @@
    "bereich": "Clipping",
    "zeit": "täglich 10:23",
    "aufgabe": "Begleitet die Einrichtung von ClipVault, sucht die besten Content-Rewards-Kampagnen und führt den Stand nach.",
-   "status": "warnung",
+   "status": "fehler",
    "letzter": "11.12.2026 10:24",
    "text": "Lauf 11.12.: kein Zugriff auf Repo Luminos37/clipvault (nicht für diese Aufgabe freigegeben). Zahlen unverändert (3 Clips, 67 Aufrufe).",
    "naechste": [
     "Repo clipvault in neuer Aufgabe freigeben"
    ],
-   "pruefung": "Clipping-Agent lief (SUCCEEDED), aber Repo clipvault ist für die Kontrolle nicht freigegeben: Workflows 1 und 3 nicht prüfbar.",
-   "geprueft": "11.12.2026 21:52"
+   "pruefung": "Clipping-Trigger zuletzt 11.12. gelaufen (12.–15. kein Lauf); clipvault-Workflows nicht prüfbar (kein Zugriff).",
+   "geprueft": "15.12.2026 21:52"
   },
   {
    "id": "drop",
@@ -103,15 +105,15 @@
    "bereich": "Dropshipping",
    "zeit": "täglich 12:52",
    "aufgabe": "Arbeitet die Phasen-Checklisten ab, prüft Produkte und Lieferanten und führt den Stand nach.",
-   "status": "ok",
+   "status": "warnung",
    "letzter": "13.12.2026 12:53",
    "text": "Phase 0 seit 07.12. offen (Treuhänder). Produktidee laut Anbieter-Blog (Tradelle, ungeprüft): Kissenbezüge, Decken, Wandbilder haben wenig Bruchrisiko, Glas und Keramik mehr; EU-Lager noch prüfen.",
    "naechste": [
     "Treuhänder anschreiben",
     "Shopname entscheiden, dann Domain und Social-Handles prüfen"
    ],
-   "pruefung": "Lauftag: Trigger erfolgreich, Stand 11.12. aktuell.",
-   "geprueft": "11.12.2026 21:52"
+   "pruefung": "Heute (ungerader Tag) nicht gelaufen (letzter Lauf 13.12.); 21:52 einmal neu gestartet.",
+   "geprueft": "15.12.2026 21:52"
   }
  ]
 }
