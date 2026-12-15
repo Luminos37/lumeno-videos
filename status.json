@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-15T08:21+00:00",
+ "stand": "2026-12-15T11:01+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1560,7 +1560,7 @@
     "instagram": "https://www.instagram.com/reel/Dg5moZPvnXg/"
    },
    "youtube": {
-    "aufrufe": 143,
+    "aufrufe": 145,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1622,7 +1622,7 @@
     "facebook": "https://www.facebook.com/reel/1675055904099451"
    },
    "youtube": {
-    "aufrufe": 26,
+    "aufrufe": 27,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1653,7 +1653,7 @@
     "facebook": "https://www.facebook.com/reel/1044786991238365"
    },
    "youtube": {
-    "aufrufe": 63,
+    "aufrufe": 65,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1665,13 +1665,13 @@
    },
    "format": "Teilen-Challenge",
    "instagram": {
-    "aufrufe": 40,
-    "reichweite": 37,
+    "aufrufe": 41,
+    "reichweite": 38,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 7.6
+    "wiedergabe_s": 7.4
    }
   },
   {
@@ -1696,13 +1696,13 @@
    },
    "format": "Rätsel-Serie",
    "instagram": {
-    "aufrufe": 70,
-    "reichweite": 59,
+    "aufrufe": 97,
+    "reichweite": 83,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 6.6
+    "wiedergabe_s": 5.9
    }
   },
   {
@@ -1711,28 +1711,29 @@
    "datum": "2026-12-15",
    "links": {
     "youtube": "https://youtube.com/shorts/NzoMjdOtPGo",
-    "instagram": "https://www.instagram.com/reel/Dg9i34osn78/"
+    "instagram": "https://www.instagram.com/reel/Dg9i34osn78/",
+    "facebook": "https://www.facebook.com/reel/1202520445986249"
    },
    "youtube": {
-    "aufrufe": 0,
+    "aufrufe": 26,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": null,
-    "follower": null
+    "aufrufe": 0,
+    "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 0,
-    "reichweite": 0,
+    "aufrufe": 2,
+    "reichweite": 1,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": null
+    "wiedergabe_s": 2.5
    }
   }
  ],
@@ -2028,9 +2029,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 6656,
+  "youtube": 6687,
   "facebook": 13305,
-  "instagram": 5800
+  "instagram": 5830
  },
  "follower": {
   "instagram": 1,
@@ -2123,12 +2124,12 @@
   {
    "format": "Liste kurz (021-Muster)",
    "videos": 14,
-   "schnitt": 849
+   "schnitt": 852
   },
   {
    "format": "Rätsel-Serie",
    "videos": 4,
-   "schnitt": 454
+   "schnitt": 461
   },
   {
    "format": "Liste (021-Muster)",
@@ -2138,7 +2139,7 @@
   {
    "format": "Teilen-Challenge",
    "videos": 12,
-   "schnitt": 419
+   "schnitt": 420
   },
   {
    "format": "Wörtlich übersetzt vs. echt",
@@ -2343,9 +2344,9 @@
   },
   {
    "datum": "2026-12-15",
-   "youtube": 6656,
+   "youtube": 6687,
    "facebook": 13305,
-   "instagram": 5800
+   "instagram": 5830
   }
  ]
 }
