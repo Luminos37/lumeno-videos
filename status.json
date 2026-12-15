@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-15T04:43+00:00",
+ "stand": "2026-12-15T04:55+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1976,6 +1976,21 @@
    "id": "071_raetsel_serie_7_game",
    "zeit": "2026-12-14T19:00",
    "fertig": true
+  },
+  {
+   "id": "072_kurz_tinsel_wreath",
+   "zeit": "2026-12-15T07:00",
+   "fertig": false
+  },
+  {
+   "id": "073_7fehler_tag5_forward",
+   "zeit": "2026-12-15T12:00",
+   "fertig": false
+  },
+  {
+   "id": "074_raetsel_serie_8_off",
+   "zeit": "2026-12-15T19:00",
+   "fertig": false
   }
  ],
  "todos": [
