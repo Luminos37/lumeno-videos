@@ -1,5 +1,5 @@
 {
- "stand": "15.12.2026 21:52",
+ "stand": "15.12.2026 21:53",
  "kontrolle": {
   "id": "kontrolle",
   "name": "Kontrolle",
@@ -70,12 +70,14 @@
    "bereich": "Nova",
    "zeit": "täglich 08:37",
    "aufgabe": "Führt den Projektstand von Nova nach, bereitet den nächsten Bauschritt vor und sagt dir genau, was du am PC tun musst.",
-   "status": "warnung",
-   "letzter": "13.12.2026 08:38",
-   "text": "Stand geprüft: Phase 1, keine neuen Fortschritte. Installationsbefehle und Versionsprüfung für den ProBook zum Kopieren bereitgestellt.",
+   "status": "ok",
+   "letzter": "15.12.2026 21:53",
+   "text": "Projektstand geprüft: Phase 1 unverändert, keine neuen Entscheide. Schritte für Oskar bleiben bereit.",
    "naechste": [
-    "Entscheiden: Phase 1 mit Claude Code direkt am ProBook bauen (empfohlen)",
-    "Am PC: die winget-Befehle aus dem Nova-Bereich kopieren und ausführen"
+    "Entscheiden: Claude Code direkt am ProBook baut Phase 1 (empfohlen)",
+    "Am PC per PowerShell Python, Git, VS Code installieren (winget-Befehle)",
+    "PowerShell neu öffnen, Versionen prüfen",
+    "Systemcheck laufen lassen, Ergebnis an Claude schicken"
    ],
    "pruefung": "Heute (ungerader Tag) nicht gelaufen (letzter Lauf 13.12.); 21:52 einmal neu gestartet.",
    "geprueft": "15.12.2026 21:52"
