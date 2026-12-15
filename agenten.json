@@ -108,11 +108,12 @@
    "zeit": "täglich 12:52",
    "aufgabe": "Arbeitet die Phasen-Checklisten ab, prüft Produkte und Lieferanten und führt den Stand nach.",
    "status": "warnung",
-   "letzter": "13.12.2026 12:53",
-   "text": "Phase 0 seit 07.12. offen (Treuhänder). Produktidee laut Anbieter-Blog (Tradelle, ungeprüft): Kissenbezüge, Decken, Wandbilder haben wenig Bruchrisiko, Glas und Keramik mehr; EU-Lager noch prüfen.",
+   "letzter": "15.12.2026 21:53",
+   "text": "Phase 0 seit 07.12. offen (8 Tage), Treuhänder-Mail wartet auf Oskar. Websuche brachte keine belastbaren Produktdaten; keine Zahlen erfunden. Social-Doc: Text nicht lesbar, Bauplan genutzt.",
    "naechste": [
     "Treuhänder anschreiben",
-    "Shopname entscheiden, dann Domain und Social-Handles prüfen"
+    "Lehrbetrieb fragen, Volljährigkeit klären",
+    "Shopname entscheiden"
    ],
    "pruefung": "Heute (ungerader Tag) nicht gelaufen (letzter Lauf 13.12.); 21:52 einmal neu gestartet.",
    "geprueft": "15.12.2026 21:52"
