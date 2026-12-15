@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-15T15:08+00:00",
+ "stand": "2026-12-15T16:57+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1560,7 +1560,7 @@
     "instagram": "https://www.instagram.com/reel/Dg5moZPvnXg/"
    },
    "youtube": {
-    "aufrufe": 152,
+    "aufrufe": 155,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1591,7 +1591,7 @@
     "instagram": "https://www.instagram.com/reel/Dg5Y5Cloa0N/"
    },
    "youtube": {
-    "aufrufe": 92,
+    "aufrufe": 93,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1684,7 +1684,7 @@
     "instagram": "https://www.instagram.com/reel/Dg8DUOstlVY/"
    },
    "youtube": {
-    "aufrufe": 60,
+    "aufrufe": 61,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1715,25 +1715,25 @@
     "facebook": "https://www.facebook.com/reel/1202520445986249"
    },
    "youtube": {
-    "aufrufe": 43,
+    "aufrufe": 44,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 210,
+    "aufrufe": 211,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 7,
+    "aufrufe": 8,
     "reichweite": 3,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 2.2
+    "wiedergabe_s": 3.2
    }
   },
   {
@@ -1753,18 +1753,18 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 10,
+    "aufrufe": 48,
     "follower": 0
    },
    "format": "Liste (021-Muster)",
    "instagram": {
-    "aufrufe": 10,
-    "reichweite": 8,
+    "aufrufe": 11,
+    "reichweite": 9,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 2.9
+    "wiedergabe_s": 3.3
    }
   }
  ],
@@ -2060,9 +2060,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 6742,
-  "facebook": 13525,
-  "instagram": 5864
+  "youtube": 6748,
+  "facebook": 13564,
+  "instagram": 5866
  },
  "follower": {
   "instagram": 1,
@@ -2160,7 +2160,7 @@
   {
    "format": "Rätsel-Serie",
    "videos": 4,
-   "schnitt": 468
+   "schnitt": 469
   },
   {
    "format": "Teilen-Challenge",
@@ -2185,7 +2185,7 @@
   {
    "format": "Liste (021-Muster)",
    "videos": 8,
-   "schnitt": 374
+   "schnitt": 379
   },
   {
    "format": "Quiz",
@@ -2375,9 +2375,9 @@
   },
   {
    "datum": "2026-12-15",
-   "youtube": 6742,
-   "facebook": 13525,
-   "instagram": 5864
+   "youtube": 6748,
+   "facebook": 13564,
+   "instagram": 5866
   }
  ]
 }
