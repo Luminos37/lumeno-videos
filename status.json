@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-15T20:41+00:00",
+ "stand": "2026-12-15T22:39+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -81,7 +81,7 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 0,
+    "aufrufe": null,
     "follower": 0
    },
    "format": "Dialog-Sketch",
@@ -1727,13 +1727,13 @@
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 19,
-    "reichweite": 11,
+    "aufrufe": 23,
+    "reichweite": 14,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 3.7
+    "wiedergabe_s": 3.3
    }
   },
   {
@@ -1758,13 +1758,13 @@
    },
    "format": "Liste (021-Muster)",
    "instagram": {
-    "aufrufe": 14,
-    "reichweite": 12,
+    "aufrufe": 15,
+    "reichweite": 13,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 2.9
+    "wiedergabe_s": 3.4
    }
   },
   {
@@ -1777,25 +1777,25 @@
     "instagram": "https://www.instagram.com/reel/Dg-x7BbB_rS/"
    },
    "youtube": {
-    "aufrufe": 79,
+    "aufrufe": 82,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 29,
+    "aufrufe": 232,
     "follower": 0
    },
    "format": "Rätsel-Serie",
    "instagram": {
-    "aufrufe": 15,
-    "reichweite": 10,
+    "aufrufe": 28,
+    "reichweite": 24,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 2.1
+    "wiedergabe_s": 3.2
    }
   }
  ],
@@ -2091,9 +2091,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 6862,
-  "facebook": 13594,
-  "instagram": 5895
+  "youtube": 6865,
+  "facebook": 13797,
+  "instagram": 5913
  },
  "follower": {
   "instagram": 1,
@@ -2186,7 +2186,12 @@
   {
    "format": "Liste kurz (021-Muster)",
    "videos": 14,
-   "schnitt": 871
+   "schnitt": 872
+  },
+  {
+   "format": "Rätsel-Serie",
+   "videos": 5,
+   "schnitt": 444
   },
   {
    "format": "Teilen-Challenge",
@@ -2197,11 +2202,6 @@
    "format": "Wörtlich übersetzt vs. echt",
    "videos": 1,
    "schnitt": 404
-  },
-  {
-   "format": "Rätsel-Serie",
-   "videos": 5,
-   "schnitt": 400
   },
   {
    "format": "Schweizerdeutsch → Englisch",
@@ -2406,9 +2406,9 @@
   },
   {
    "datum": "2026-12-15",
-   "youtube": 6862,
-   "facebook": 13594,
-   "instagram": 5895
+   "youtube": 6865,
+   "facebook": 13797,
+   "instagram": 5913
   }
  ]
 }
