@@ -1,5 +1,5 @@
 {
- "stand": "11.12.2026 07:10",
+ "stand": "16.12.2026 10:29",
  "schritt": 7,
  "einrichtung": [
   "E-Mail und Name festlegen",
@@ -47,11 +47,11 @@
   ],
   [
    "Kampagnen",
-   "Marlon x Natural Diamonds, Overwatch Season 6, Kim Constable (Fan-Kanal)"
+   "Marlon (YouTube), Overwatch Season 6 (YouTube + Instagram)"
   ],
   [
    "Plattform",
-   "YouTube Shorts (Kampagne erlaubt nur YouTube)"
+   "YouTube Shorts + Instagram Reels (@clip.vaultch)"
   ],
   [
    "Menge",
@@ -79,10 +79,8 @@
   ]
  ],
  "naechste": [
-  "Clips 1–3 sind gepostet und bei Content Rewards eingereicht (10.12.)",
-  "Overwatch-Pipeline einrichten (Trailer schneiden)",
-  "Kim Constable: eigenen Fan-Kanal erstellen",
-  "GitHub-Limit: Runner auf dem Laptop oder Oracle Cloud"
+  "Neuen Chat auf claude.ai öffnen: Repos clipvault, lumeno-videos, lumeno-pipeline hinzufügen",
+  "Dort die Aufgabe «Clipping-Agent» ersetzen lassen"
  ],
  "links": {
   "anleitung": "https://claude.ai/artifact/Dg4ov6HkhV3tJD4QSEDzrm",
@@ -141,7 +139,7 @@
    "art": "Claude",
    "zeit": "10:23",
    "status": "ok",
-   "text": "Neu beigetreten: Overwatch Season 6 (bis $2/1000) und Kim Constable ($2/1000, eigener Fan-Kanal nötig)."
+   "text": "16.12.: 2 Kampagnen gesucht und verglichen, keine klar besser als Marlon/Overwatch (Restbudget der laufenden nicht geprüft)."
   },
   {
    "id": "finder",
@@ -149,8 +147,8 @@
    "icon": "🎞️",
    "art": "Claude",
    "zeit": "10:23",
-   "status": "ok",
-   "text": "7 erlaubte Diamanten-Stellen aus dem Transkript gesetzt."
+   "status": "fehler",
+   "text": "16.12.: nicht gelaufen, kein Zugriff auf Repo clipvault."
   },
   {
    "id": "analyse",
@@ -158,8 +156,8 @@
    "icon": "📊",
    "art": "Claude",
    "zeit": "10:23",
-   "status": "neu",
-   "text": "3 Clips online: Bildung (41) vor Wildlife (25) und Botswana (1) – noch zu wenig Daten."
+   "status": "fehler",
+   "text": "16.12.: nicht gelaufen, keine Zahlen (kein Zugriff auf clipvault)."
   },
   {
    "id": "schneider",
