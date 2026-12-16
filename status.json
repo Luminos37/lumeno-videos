@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-16T12:01+00:00",
+ "stand": "2026-12-16T13:20+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1758,13 +1758,13 @@
    },
    "format": "Liste (021-Muster)",
    "instagram": {
-    "aufrufe": 21,
-    "reichweite": 18,
+    "aufrufe": 22,
+    "reichweite": 19,
     "likes": 1,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 4.1
+    "wiedergabe_s": 3.9
    }
   },
   {
@@ -1789,8 +1789,8 @@
    },
    "format": "Rätsel-Serie",
    "instagram": {
-    "aufrufe": 37,
-    "reichweite": 34,
+    "aufrufe": 38,
+    "reichweite": 35,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
@@ -1815,7 +1815,7 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 204,
+    "aufrufe": 205,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
@@ -1839,25 +1839,25 @@
     "instagram": "https://www.instagram.com/reel/DhAiM9tydtB/"
    },
    "youtube": {
-    "aufrufe": 0,
-    "likes": 0,
+    "aufrufe": 44,
+    "likes": 1,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 0,
+    "aufrufe": 4,
     "follower": 0
    },
    "format": "Liste (021-Muster)",
    "instagram": {
-    "aufrufe": 0,
-    "reichweite": 0,
+    "aufrufe": 23,
+    "reichweite": 18,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": null
+    "wiedergabe_s": 4.1
    }
   }
  ],
@@ -2168,9 +2168,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 6902,
-  "facebook": 14009,
-  "instagram": 5930
+  "youtube": 6946,
+  "facebook": 14014,
+  "instagram": 5955
  },
  "follower": {
   "instagram": 1,
@@ -2258,7 +2258,7 @@
   }
  ],
  "kennzahlen": {
-  "likes": 22,
+  "likes": 23,
   "kommentare": 1,
   "gespeichert": 1,
   "geteilt": 1,
@@ -2299,7 +2299,7 @@
   {
    "format": "Liste (021-Muster)",
    "videos": 9,
-   "schnitt": 339
+   "schnitt": 347
   },
   {
    "format": "Quiz",
@@ -2495,9 +2495,9 @@
   },
   {
    "datum": "2026-12-16",
-   "youtube": 6902,
-   "facebook": 14009,
-   "instagram": 5930
+   "youtube": 6946,
+   "facebook": 14014,
+   "instagram": 5955
   }
  ]
 }
