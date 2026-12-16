@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-16T13:20+00:00",
+ "stand": "2026-12-16T15:08+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -105,7 +105,7 @@
     "instagram": "https://www.instagram.com/reel/DgSw-YyMfJQ/"
    },
    "youtube": {
-    "aufrufe": 0,
+    "aufrufe": 1,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": 0,
@@ -1684,7 +1684,7 @@
     "instagram": "https://www.instagram.com/reel/Dg8DUOstlVY/"
    },
    "youtube": {
-    "aufrufe": 59,
+    "aufrufe": 60,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1789,8 +1789,8 @@
    },
    "format": "Rätsel-Serie",
    "instagram": {
-    "aufrufe": 38,
-    "reichweite": 35,
+    "aufrufe": 39,
+    "reichweite": 36,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
@@ -1808,7 +1808,7 @@
     "instagram": "https://www.instagram.com/reel/DhAAy5qhVs6/"
    },
    "youtube": {
-    "aufrufe": 23,
+    "aufrufe": 32,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1839,25 +1839,25 @@
     "instagram": "https://www.instagram.com/reel/DhAiM9tydtB/"
    },
    "youtube": {
-    "aufrufe": 44,
+    "aufrufe": 116,
     "likes": 1,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 4,
+    "aufrufe": 55,
     "follower": 0
    },
    "format": "Liste (021-Muster)",
    "instagram": {
-    "aufrufe": 23,
-    "reichweite": 18,
+    "aufrufe": 27,
+    "reichweite": 22,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 4.1
+    "wiedergabe_s": 3.8
    }
   }
  ],
@@ -2168,9 +2168,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 6946,
-  "facebook": 14014,
-  "instagram": 5955
+  "youtube": 7029,
+  "facebook": 14065,
+  "instagram": 5960
  },
  "follower": {
   "instagram": 1,
@@ -2269,7 +2269,7 @@
   {
    "format": "Liste kurz (021-Muster)",
    "videos": 15,
-   "schnitt": 829
+   "schnitt": 830
   },
   {
    "format": "Rätsel-Serie",
@@ -2299,7 +2299,7 @@
   {
    "format": "Liste (021-Muster)",
    "videos": 9,
-   "schnitt": 347
+   "schnitt": 361
   },
   {
    "format": "Quiz",
@@ -2495,9 +2495,9 @@
   },
   {
    "datum": "2026-12-16",
-   "youtube": 6946,
-   "facebook": 14014,
-   "instagram": 5955
+   "youtube": 7029,
+   "facebook": 14065,
+   "instagram": 5960
   }
  ]
 }
