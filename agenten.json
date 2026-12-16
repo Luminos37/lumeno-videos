@@ -1,15 +1,16 @@
 {
- "stand": "16.12.2026 10:29",
+ "stand": "16.12.2026 21:52",
  "kontrolle": {
   "id": "kontrolle",
   "name": "Kontrolle",
   "icon": "🛡️",
   "zeit": "täglich 21:47",
-  "status": "warnung",
+  "status": "fehler",
   "letzter": "15.12.2026 21:52",
-  "text": "Clipping-Agent seit 11.12. nicht mehr gelaufen; Nova und Dropshipping heute nicht gelaufen und einmal neu gestartet. Clipvault für Kontrolle nicht zugänglich.",
+  "text": "Clipping ohne Zugriff auf clipvault, Dropshipping-Trigger ausgeschaltet, Lumeno ohne ChatGPT-Repo und bei 0 Umsatz.",
   "naechste": [
-   "Clipping-Trigger prüfen; Zugriff auf clipvault für die Kontrolle freigeben"
+   "Neuen Chat öffnen: Repos anhängen und Clipping-Aufgabe neu erstellen",
+   "Dropshipping-Aufgabe wieder einschalten, falls nicht absichtlich aus"
   ]
  },
  "agenten": [
@@ -27,8 +28,8 @@
    "naechste": [
     "07:00 Upload 075, Sonntag Klick-Prüfung"
    ],
-   "pruefung": "Pausen-Hinweis überholt: Lumeno-Agent läuft wieder (05:41 ok, Videos hochgeladen); IG/FB-Upload 07:56 failure, 10:48 wieder success.",
-   "geprueft": "15.12.2026 21:52"
+   "pruefung": "Lauf 05:41 ok, Uploads heute success; aber ChatGPT-Repo nicht angehängt, Umsatz 0 (Stand 13.12.), also 100 % unter dem 100'000-$-Ziel; Video-Pause gilt offenbar nicht mehr.",
+   "geprueft": "16.12.2026 21:52"
   },
   {
    "id": "lumeno-zahlen",
@@ -44,8 +45,8 @@
    "naechste": [
     "Nächster Lauf 21:17"
    ],
-   "pruefung": "Statistik holen 20:37 UTC success, Link-Check 05:19 ok.",
-   "geprueft": "15.12.2026 21:52"
+   "pruefung": "Zahlen von 20:55, Link-Check ok; Statistik-Fehler 05:41 durch spätere Läufe erledigt.",
+   "geprueft": "16.12.2026 21:52"
   },
   {
    "id": "trading",
@@ -59,8 +60,8 @@
    "letzter": "",
    "text": "Trading-Organisation läuft lokal auf dem ProBook; keine Cloud-Prüfung möglich.",
    "naechste": [],
-   "pruefung": "Heute Di: kein Handelstag; Paper-Trading seit 12.12. durch Trading-Organisation ersetzt (kein Trigger mehr).",
-   "geprueft": "15.12.2026 21:52"
+   "pruefung": "Kein Paper-Trading-Trigger mehr (seit 12.12. durch Trading-Organisation ersetzt).",
+   "geprueft": "16.12.2026 21:52"
   },
   {
    "id": "nova",
@@ -79,8 +80,8 @@
     "PowerShell neu öffnen, Versionen prüfen",
     "Systemcheck laufen lassen, Ergebnis an Claude schicken"
    ],
-   "pruefung": "Heute (ungerader Tag) nicht gelaufen (letzter Lauf 13.12.); 21:52 einmal neu gestartet.",
-   "geprueft": "15.12.2026 21:52"
+   "pruefung": "Heute planmässig kein Lauf.",
+   "geprueft": "16.12.2026 21:52"
   },
   {
    "id": "clip",
@@ -96,8 +97,8 @@
    "naechste": [
     "Neuen Chat auf claude.ai: Repos clipvault, lumeno-videos, lumeno-pipeline hinzufügen, Aufgabe ersetzen"
    ],
-   "pruefung": "Clipping-Trigger zuletzt 11.12. gelaufen (12.–15. kein Lauf); clipvault-Workflows nicht prüfbar (kein Zugriff).",
-   "geprueft": "15.12.2026 21:52"
+   "pruefung": "Lauf 10:23 ohne Zugriff auf clipvault: keine Zahlen, Clips oder Posts prüfbar; Freigabe-Agent und Kampagnen-Prüfer ausgesetzt (Computer nicht erreichbar).",
+   "geprueft": "16.12.2026 21:52"
   },
   {
    "id": "drop",
@@ -107,7 +108,7 @@
    "bereich": "Dropshipping",
    "zeit": "täglich 12:52",
    "aufgabe": "Arbeitet die Phasen-Checklisten ab, prüft Produkte und Lieferanten und führt den Stand nach.",
-   "status": "warnung",
+   "status": "fehler",
    "letzter": "15.12.2026 21:53",
    "text": "Phase 0 seit 07.12. offen (8 Tage), Treuhänder-Mail wartet auf Oskar. Websuche brachte keine belastbaren Produktdaten; keine Zahlen erfunden. Social-Doc gelesen, Video-Bauplan gilt.",
    "naechste": [
@@ -115,8 +116,8 @@
     "Lehrbetrieb fragen, Volljährigkeit klären",
     "Shopname entscheiden"
    ],
-   "pruefung": "Heute (ungerader Tag) nicht gelaufen (letzter Lauf 13.12.); 21:52 einmal neu gestartet.",
-   "geprueft": "15.12.2026 21:52"
+   "pruefung": "Heute planmässig kein Lauf, aber der Trigger ist seit 15.12. abends ausgeschaltet: morgen läuft er nicht.",
+   "geprueft": "16.12.2026 21:52"
   }
  ]
 }
