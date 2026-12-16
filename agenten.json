@@ -1,5 +1,5 @@
 {
- "stand": "15.12.2026 21:54",
+ "stand": "16.12.2026 05:47",
  "kontrolle": {
   "id": "kontrolle",
   "name": "Kontrolle",
@@ -21,11 +21,11 @@
    "bereich": "Lumeno",
    "zeit": "05:11 Analyse-Team · 05:41 Entscheid + Videos für heute",
    "aufgabe": "Holt die Zahlen, plant und rendert die Tagesvideos, lädt sie hoch und schickt dir eine Analyse mit einer Verbesserungsidee.",
-   "status": "ok",
-   "letzter": "15.12.2026 05:55",
-   "text": "3 Videos für 15.12. gerendert und eingeplant; ChatGPT-Teil fiel aus (team-hub nicht erreichbar).",
+   "status": "warnung",
+   "letzter": "16.12.2026 05:47",
+   "text": "16.12.: 3 Videos gerendert und geplant; Umsatz 0 (Stand 13.12.), ChatGPT-Repo nicht angehängt.",
    "naechste": [
-    "07:00 Upload; 16.12. Auswertung Hook-Sperre"
+    "07:00 Upload 075, Sonntag Klick-Prüfung"
    ],
    "pruefung": "Pausen-Hinweis überholt: Lumeno-Agent läuft wieder (05:41 ok, Videos hochgeladen); IG/FB-Upload 07:56 failure, 10:48 wieder success.",
    "geprueft": "15.12.2026 21:52"

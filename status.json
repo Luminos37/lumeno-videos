@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-16T04:44+00:00",
+ "stand": "2026-12-16T04:47+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -81,7 +81,7 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 0,
+    "aufrufe": null,
     "follower": 0
    },
    "format": "Dialog-Sketch",
@@ -1660,7 +1660,7 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 221,
+    "aufrufe": 220,
     "follower": 1
    },
    "format": "Teilen-Challenge",
@@ -1715,25 +1715,25 @@
     "facebook": "https://www.facebook.com/reel/1202520445986249"
    },
    "youtube": {
-    "aufrufe": 71,
+    "aufrufe": 68,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 212,
+    "aufrufe": 211,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 24,
-    "reichweite": 16,
+    "aufrufe": 23,
+    "reichweite": 14,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 3.4
+    "wiedergabe_s": 3.3
    }
   },
   {
@@ -1746,25 +1746,25 @@
     "instagram": "https://www.instagram.com/reel/Dg-CmOnhvMl/"
    },
    "youtube": {
-    "aufrufe": 30,
+    "aufrufe": 29,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 50,
+    "aufrufe": 49,
     "follower": 0
    },
    "format": "Liste (021-Muster)",
    "instagram": {
-    "aufrufe": 18,
-    "reichweite": 16,
+    "aufrufe": 15,
+    "reichweite": 13,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 3.8
+    "wiedergabe_s": 3.4
    }
   },
   {
@@ -1777,25 +1777,25 @@
     "instagram": "https://www.instagram.com/reel/Dg-x7BbB_rS/"
    },
    "youtube": {
-    "aufrufe": 87,
+    "aufrufe": 82,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 236,
+    "aufrufe": 232,
     "follower": 0
    },
    "format": "Rätsel-Serie",
    "instagram": {
-    "aufrufe": 35,
-    "reichweite": 31,
+    "aufrufe": 28,
+    "reichweite": 24,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 3.9
+    "wiedergabe_s": 3.2
    }
   }
  ],
@@ -2084,6 +2084,21 @@
    "id": "074_raetsel_serie_8_off",
    "zeit": "2026-12-15T19:00",
    "fertig": true
+  },
+  {
+   "id": "075_kurz_sparkler_gingerbread",
+   "zeit": "2026-12-16T07:00",
+   "fertig": false
+  },
+  {
+   "id": "076_7fehler_tag6_good_at",
+   "zeit": "2026-12-16T12:00",
+   "fertig": false
+  },
+  {
+   "id": "077_raetsel_serie_9_ears",
+   "zeit": "2026-12-16T19:00",
+   "fertig": false
   }
  ],
  "todos": [
@@ -2091,9 +2106,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 6874,
-  "facebook": 13804,
-  "instagram": 5924
+  "youtube": 6865,
+  "facebook": 13797,
+  "instagram": 5913
  },
  "follower": {
   "instagram": 1,
@@ -2197,7 +2212,7 @@
   {
    "format": "Rätsel-Serie",
    "videos": 5,
-   "schnitt": 447
+   "schnitt": 444
   },
   {
    "format": "Teilen-Challenge",
@@ -2418,9 +2433,9 @@
   },
   {
    "datum": "2026-12-16",
-   "youtube": 6874,
-   "facebook": 13804,
-   "instagram": 5924
+   "youtube": 6865,
+   "facebook": 13797,
+   "instagram": 5913
   }
  ]
 }
