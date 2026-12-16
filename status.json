@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-16T04:50+00:00",
+ "stand": "2026-12-16T07:24+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1715,25 +1715,25 @@
     "facebook": "https://www.facebook.com/reel/1202520445986249"
    },
    "youtube": {
-    "aufrufe": 71,
+    "aufrufe": 73,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 212,
+    "aufrufe": 213,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 24,
-    "reichweite": 16,
+    "aufrufe": 25,
+    "reichweite": 17,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 3.4
+    "wiedergabe_s": 3.5
    }
   },
   {
@@ -1758,13 +1758,13 @@
    },
    "format": "Liste (021-Muster)",
    "instagram": {
-    "aufrufe": 18,
-    "reichweite": 16,
-    "likes": 0,
+    "aufrufe": 21,
+    "reichweite": 17,
+    "likes": 1,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 3.8
+    "wiedergabe_s": 4.2
    }
   },
   {
@@ -1789,13 +1789,44 @@
    },
    "format": "Rätsel-Serie",
    "instagram": {
-    "aufrufe": 35,
-    "reichweite": 32,
+    "aufrufe": 36,
+    "reichweite": 33,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 3.9
+    "wiedergabe_s": 3.8
+   }
+  },
+  {
+   "id": "075_kurz_sparkler_gingerbread",
+   "titel": "Eine Wunderkerze ist keine «candle»",
+   "datum": "2026-12-16",
+   "links": {
+    "youtube": "https://youtube.com/shorts/kEEdxwa7EMg",
+    "facebook": "https://www.facebook.com/reel/2275691509655404",
+    "instagram": "https://www.instagram.com/reel/DhAAy5qhVs6/"
+   },
+   "youtube": {
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 0,
+    "follower": 0
+   },
+   "format": "Liste kurz (021-Muster)",
+   "instagram": {
+    "aufrufe": 0,
+    "reichweite": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": null
    }
   }
  ],
@@ -2088,7 +2119,7 @@
   {
    "id": "075_kurz_sparkler_gingerbread",
    "zeit": "2026-12-16T07:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "076_7fehler_tag6_good_at",
@@ -2106,9 +2137,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 6874,
-  "facebook": 13804,
-  "instagram": 5924
+  "youtube": 6876,
+  "facebook": 13805,
+  "instagram": 5929
  },
  "follower": {
   "instagram": 1,
@@ -2196,7 +2227,7 @@
   }
  ],
  "kennzahlen": {
-  "likes": 21,
+  "likes": 22,
   "kommentare": 1,
   "gespeichert": 1,
   "geteilt": 1,
@@ -2206,13 +2237,13 @@
  "formate": [
   {
    "format": "Liste kurz (021-Muster)",
-   "videos": 14,
-   "schnitt": 872
+   "videos": 15,
+   "schnitt": 814
   },
   {
    "format": "Rätsel-Serie",
    "videos": 5,
-   "schnitt": 447
+   "schnitt": 448
   },
   {
    "format": "Teilen-Challenge",
@@ -2237,7 +2268,7 @@
   {
    "format": "Liste (021-Muster)",
    "videos": 8,
-   "schnitt": 380
+   "schnitt": 381
   },
   {
    "format": "Quiz",
@@ -2433,9 +2464,9 @@
   },
   {
    "datum": "2026-12-16",
-   "youtube": 6874,
-   "facebook": 13804,
-   "instagram": 5924
+   "youtube": 6876,
+   "facebook": 13805,
+   "instagram": 5929
   }
  ]
 }
