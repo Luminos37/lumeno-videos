@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-16T17:54+00:00",
+ "stand": "2026-12-16T19:03+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1560,7 +1560,7 @@
     "instagram": "https://www.instagram.com/reel/Dg5moZPvnXg/"
    },
    "youtube": {
-    "aufrufe": 159,
+    "aufrufe": 160,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": 32.4,
@@ -1622,7 +1622,7 @@
     "facebook": "https://www.facebook.com/reel/1675055904099451"
    },
    "youtube": {
-    "aufrufe": 31,
+    "aufrufe": 32,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": 0,
@@ -1653,7 +1653,7 @@
     "facebook": "https://www.facebook.com/reel/1044786991238365"
    },
    "youtube": {
-    "aufrufe": 66,
+    "aufrufe": 67,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1684,7 +1684,7 @@
     "instagram": "https://www.instagram.com/reel/Dg8DUOstlVY/"
    },
    "youtube": {
-    "aufrufe": 60,
+    "aufrufe": 61,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1715,7 +1715,7 @@
     "facebook": "https://www.facebook.com/reel/1202520445986249"
    },
    "youtube": {
-    "aufrufe": 73,
+    "aufrufe": 75,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1777,7 +1777,7 @@
     "instagram": "https://www.instagram.com/reel/Dg-x7BbB_rS/"
    },
    "youtube": {
-    "aufrufe": 87,
+    "aufrufe": 82,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1789,7 +1789,7 @@
    },
    "format": "Rätsel-Serie",
    "instagram": {
-    "aufrufe": 45,
+    "aufrufe": 47,
     "reichweite": 43,
     "likes": 0,
     "kommentare": 0,
@@ -1808,7 +1808,7 @@
     "instagram": "https://www.instagram.com/reel/DhAAy5qhVs6/"
    },
    "youtube": {
-    "aufrufe": 32,
+    "aufrufe": 41,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1839,7 +1839,7 @@
     "instagram": "https://www.instagram.com/reel/DhAiM9tydtB/"
    },
    "youtube": {
-    "aufrufe": 116,
+    "aufrufe": 128,
     "likes": 1,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1851,13 +1851,44 @@
    },
    "format": "Liste (021-Muster)",
    "instagram": {
-    "aufrufe": 29,
-    "reichweite": 25,
+    "aufrufe": 30,
+    "reichweite": 26,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 3.4
+    "wiedergabe_s": 3.3
+   }
+  },
+  {
+   "id": "077_raetsel_serie_9_ears",
+   "titel": "Teil 9: Versteh «I'm off» nicht falsch",
+   "datum": "2026-12-16",
+   "links": {
+    "youtube": "https://youtube.com/shorts/tEg4PGf5DAg",
+    "facebook": "https://www.facebook.com/reel/2195178701373946",
+    "instagram": "https://www.instagram.com/reel/DhBSA2UC3xR/"
+   },
+   "youtube": {
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 1,
+    "follower": 0
+   },
+   "format": "Rätsel-Serie",
+   "instagram": {
+    "aufrufe": 0,
+    "reichweite": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": null
    }
   }
  ],
@@ -2160,7 +2191,7 @@
   {
    "id": "077_raetsel_serie_9_ears",
    "zeit": "2026-12-16T19:00",
-   "fertig": false
+   "fertig": true
   }
  ],
  "todos": [
@@ -2168,9 +2199,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 7030,
-  "facebook": 14067,
-  "instagram": 5971
+  "youtube": 7052,
+  "facebook": 14068,
+  "instagram": 5974
  },
  "follower": {
   "instagram": 1,
@@ -2269,12 +2300,7 @@
   {
    "format": "Liste kurz (021-Muster)",
    "videos": 15,
-   "schnitt": 830
-  },
-  {
-   "format": "Rätsel-Serie",
-   "videos": 5,
-   "schnitt": 450
+   "schnitt": 831
   },
   {
    "format": "Teilen-Challenge",
@@ -2297,9 +2323,14 @@
    "schnitt": 382
   },
   {
+   "format": "Rätsel-Serie",
+   "videos": 6,
+   "schnitt": 375
+  },
+  {
    "format": "Liste (021-Muster)",
    "videos": 9,
-   "schnitt": 361
+   "schnitt": 363
   },
   {
    "format": "Quiz",
@@ -2495,9 +2526,9 @@
   },
   {
    "datum": "2026-12-16",
-   "youtube": 7030,
-   "facebook": 14067,
-   "instagram": 5971
+   "youtube": 7052,
+   "facebook": 14068,
+   "instagram": 5974
   }
  ]
 }
