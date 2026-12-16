@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-16T07:24+00:00",
+ "stand": "2026-12-16T09:17+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1746,7 +1746,7 @@
     "instagram": "https://www.instagram.com/reel/Dg-CmOnhvMl/"
    },
    "youtube": {
-    "aufrufe": 30,
+    "aufrufe": 31,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1759,12 +1759,12 @@
    "format": "Liste (021-Muster)",
    "instagram": {
     "aufrufe": 21,
-    "reichweite": 17,
+    "reichweite": 18,
     "likes": 1,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 4.2
+    "wiedergabe_s": 4.1
    }
   },
   {
@@ -1789,13 +1789,13 @@
    },
    "format": "Rätsel-Serie",
    "instagram": {
-    "aufrufe": 36,
-    "reichweite": 33,
+    "aufrufe": 37,
+    "reichweite": 34,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 3.8
+    "wiedergabe_s": 4.0
    }
   },
   {
@@ -1808,14 +1808,14 @@
     "instagram": "https://www.instagram.com/reel/DhAAy5qhVs6/"
    },
    "youtube": {
-    "aufrufe": 0,
+    "aufrufe": 16,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 0,
+    "aufrufe": 177,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
@@ -2137,9 +2137,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 6876,
-  "facebook": 13805,
-  "instagram": 5929
+  "youtube": 6893,
+  "facebook": 13982,
+  "instagram": 5930
  },
  "follower": {
   "instagram": 1,
@@ -2238,7 +2238,7 @@
   {
    "format": "Liste kurz (021-Muster)",
    "videos": 15,
-   "schnitt": 814
+   "schnitt": 827
   },
   {
    "format": "Rätsel-Serie",
@@ -2464,9 +2464,9 @@
   },
   {
    "datum": "2026-12-16",
-   "youtube": 6876,
-   "facebook": 13805,
-   "instagram": 5929
+   "youtube": 6893,
+   "facebook": 13982,
+   "instagram": 5930
   }
  ]
 }
