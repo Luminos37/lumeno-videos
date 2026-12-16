@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-16T09:17+00:00",
+ "stand": "2026-12-16T10:13+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1095,7 +1095,7 @@
     "instagram": "https://www.instagram.com/reel/DgqUkCdhOJP/"
    },
    "youtube": {
-    "aufrufe": 51,
+    "aufrufe": 52,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": 38.5,
@@ -1746,7 +1746,7 @@
     "instagram": "https://www.instagram.com/reel/Dg-CmOnhvMl/"
    },
    "youtube": {
-    "aufrufe": 31,
+    "aufrufe": 32,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1808,14 +1808,14 @@
     "instagram": "https://www.instagram.com/reel/DhAAy5qhVs6/"
    },
    "youtube": {
-    "aufrufe": 16,
+    "aufrufe": 21,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 177,
+    "aufrufe": 204,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
@@ -2137,8 +2137,8 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 6893,
-  "facebook": 13982,
+  "youtube": 6900,
+  "facebook": 14009,
   "instagram": 5930
  },
  "follower": {
@@ -2238,7 +2238,7 @@
   {
    "format": "Liste kurz (021-Muster)",
    "videos": 15,
-   "schnitt": 827
+   "schnitt": 829
   },
   {
    "format": "Rätsel-Serie",
@@ -2464,8 +2464,8 @@
   },
   {
    "datum": "2026-12-16",
-   "youtube": 6893,
-   "facebook": 13982,
+   "youtube": 6900,
+   "facebook": 14009,
    "instagram": 5930
   }
  ]
