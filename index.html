@@ -558,7 +558,7 @@ S.addEventListener('click',end);
 S.insertAdjacentHTML('beforeend','<div class="sp-big" id="sp-big">'+LOGO+'<div class="sp-shine"><i></i></div></div>');
 const big=document.getElementById('sp-big');
 /* erst prüfen, ob eine neue App-Version da ist: dann bleibt es schwarz, bis neu geladen ist (keine alte Animation) */
-const APP_VERSION="202612121921";
+const APP_VERSION="202612160919";
 new Promise(res=>{const t=setTimeout(()=>res(true),900);
  fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();clearTimeout(t);res(!(v&&v!==APP_VERSION&&!location.search.includes('v='+v)))}).catch(()=>{clearTimeout(t);res(true)})
 }).then(ok=>{if(ok&&!done)start()});
@@ -668,7 +668,7 @@ setTimeout(end,6000);
     </section>
     <section><h2>Community</h2>
       <div class="kg" id="fol"></div>
-      <div class="vm" id="folnote">Ziel bis 18.12.: neue Follower jeden Tag.</div>
+      <div class="vm" id="folnote">Ziel: 100'000 $ Umsatz pro Monat · 100'000 neue Follower pro Monat und Kanal.</div>
     </section>
     <section><h2>Reaktionen</h2>
       <div class="kg" id="kz"></div>
@@ -842,7 +842,7 @@ setTimeout(end,6000);
 <div id="toast"></div>
 <script>
 {
-const APP_VERSION="202612121921";
+const APP_VERSION="202612160919";
 fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
   if(v&&v!==APP_VERSION&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+v+location.hash)}).catch(()=>{});
 const $=id=>document.getElementById(id);
@@ -914,7 +914,7 @@ function clRender(){const d=CL,st=d.schritt||1,E=d.einrichtung||[],z=d.zahlen||{
   const row=e=>`<div class="row"><span style="flex:none;width:6.2em">${esc(e[0])}</span><b style="text-align:right">${esc(e[1])}</b></div>`;
   $('cl-ablauf').innerHTML=(d.ablauf||[]).map(row).join('');$('cl-ent').innerHTML=(d.entscheide||[]).map(row).join('');
   const L=d.links||{};if(safe(L.anleitung))$('cl-open').href=L.anleitung;if(safe(L.rewards))$('cl-rw').href=L.rewards;
-  const T=d.team||[];$('cl-team').hidden=!T.length;if(T.length)$('cl-team').innerHTML=`<div class="ag-hd"><span class="ag-ic">👥</span><div class="ag-nm"><b>Clipping-Team · ${T.length} Unter-Agenten</b><small>Ziel: Clips über 10'000 Aufrufe (dann zahlt die Kampagne)</small></div></div>
+  const T=d.team||[];$('cl-team').hidden=!T.length;if(T.length)$('cl-team').innerHTML=`<div class="ag-hd"><span class="ag-ic">👥</span><div class="ag-nm"><b>Clipping-Team · ${T.length} Unter-Agenten</b><small>Ziel: 100'000 $ Umsatz pro Monat · Clips über 10'000 Aufrufe (dann zahlt die Kampagne)</small></div></div>
   <div class="tt-l">${T.map(t=>{const st=AG_ST[t.status]||AG_ST.neu;return `<div class="tt-r ag-${st[1]}"><span class="tt-ic">${esc(t.icon||'🤖')}</span><div><b>${esc(t.name)}</b> <small>${esc(t.art||'')}${t.zeit?' · '+esc(t.zeit):''}</small><div class="tt-t">${esc(t.text||'Noch kein Einsatz.')}</div></div><span class="ag-st"><i></i>${st[0]}</span></div>`}).join('')}</div>
   <div class="ag-ft"><span>Claude-Agenten 1× täglich, GitHub-Automatik ohne Nutzungslimit.</span><a href="#seite-stadt">Agentenstadt →</a></div>`;
   clZahlen(d);
@@ -1030,7 +1030,7 @@ function render(d){DATA=d;
   const fo=d.follower||{},fv=d.follower_verlauf||[],f0=fv[0]||{};
   const FD=p=>{const a=+f0[p]||0,b=fo[p];return b==null?'':(b-a>0?` <small style="color:var(--c-yt)">▲ +${b-a}</small>`:'')};
   $('fol').innerHTML=[['📷','Instagram','instagram'],['▶️','YouTube-Abos','youtube'],['📘','Facebook','facebook']].map(([i,l,p])=>`<div class="${fo[p]===0?'nul':''}"><span>${i}</span><b>${fo[p]==null?'–':n(fo[p])}${FD(p)}</b><em>${l}</em></div>`).join('');
-  if(fv.length>1)$('folnote').textContent=`Seit ${fv[0].datum.slice(8,10)}.${fv[0].datum.slice(5,7)}. – Ziel bis 18.12.: neue Follower jeden Tag.`;
+  if(fv.length>1)$('folnote').textContent=`Seit ${fv[0].datum.slice(8,10)}.${fv[0].datum.slice(5,7)}. – Ziel: 100'000 $ Umsatz pro Monat · 100'000 neue Follower pro Monat und Kanal.`;
   const kz=d.kennzahlen||{};
   const K=[['❤️','Likes',kz.likes],['💬','Kommentare',kz.kommentare],['📌','Gespeichert',kz.gespeichert],['📲','Geteilt',kz.geteilt],
     ['⏱','Ø Wiedergabe IG',kz.ig_wiedergabe_s!=null?kz.ig_wiedergabe_s.toLocaleString('de-CH')+' s':'–'],['📈','Ø Bindung YT',kz.yt_bindung!=null?kz.yt_bindung.toLocaleString('de-CH')+' %':'–']];
