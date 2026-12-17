@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17T11:00+00:00",
+ "stand": "2026-12-17T11:57+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1851,13 +1851,13 @@
    },
    "format": "Liste (021-Muster)",
    "instagram": {
-    "aufrufe": 97,
-    "reichweite": 80,
+    "aufrufe": 113,
+    "reichweite": 90,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 1,
-    "wiedergabe_s": 5.5
+    "wiedergabe_s": 5.4
    }
   },
   {
@@ -1882,13 +1882,13 @@
    },
    "format": "Rätsel-Serie",
    "instagram": {
-    "aufrufe": 20,
-    "reichweite": 18,
+    "aufrufe": 25,
+    "reichweite": 25,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 3.7
+    "wiedergabe_s": 3.2
    }
   },
   {
@@ -1908,18 +1908,49 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 212,
+    "aufrufe": 214,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 12,
-    "reichweite": 11,
+    "aufrufe": 13,
+    "reichweite": 12,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 5.1
+    "wiedergabe_s": 4.7
+   }
+  },
+  {
+   "id": "079_7fehler_tag7_party",
+   "titel": "Fehler 7/7: Du «machst» keine Party",
+   "datum": "2026-12-17",
+   "links": {
+    "youtube": "https://youtube.com/shorts/bPF-rAmNcUs",
+    "facebook": "https://www.facebook.com/reel/1865520971540425",
+    "instagram": "https://www.instagram.com/reel/DhDGGiExelu/"
+   },
+   "youtube": {
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 0,
+    "follower": 0
+   },
+   "format": "Liste (021-Muster)",
+   "instagram": {
+    "aufrufe": 0,
+    "reichweite": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": null
    }
   }
  ],
@@ -2232,7 +2263,7 @@
   {
    "id": "079_7fehler_tag7_party",
    "zeit": "2026-12-17T12:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "080_raetsel_serie_10_fence",
@@ -2246,8 +2277,8 @@
  ],
  "summen": {
   "youtube": 7232,
-  "facebook": 14523,
-  "instagram": 6074
+  "facebook": 14525,
+  "instagram": 6096
  },
  "follower": {
   "instagram": 1,
@@ -2345,7 +2376,7 @@
   "kommentare": 1,
   "gespeichert": 1,
   "geteilt": 2,
-  "ig_wiedergabe_s": 5.5,
+  "ig_wiedergabe_s": 5.4,
   "yt_bindung": 54.0
  },
  "formate": [
@@ -2357,7 +2388,7 @@
   {
    "format": "Rätsel-Serie",
    "videos": 6,
-   "schnitt": 433
+   "schnitt": 434
   },
   {
    "format": "Teilen-Challenge",
@@ -2381,8 +2412,8 @@
   },
   {
    "format": "Liste (021-Muster)",
-   "videos": 9,
-   "schnitt": 374
+   "videos": 10,
+   "schnitt": 338
   },
   {
    "format": "Quiz",
@@ -2585,8 +2616,8 @@
   {
    "datum": "2026-12-17",
    "youtube": 7232,
-   "facebook": 14523,
-   "instagram": 6074
+   "facebook": 14525,
+   "instagram": 6096
   }
  ]
 }
