@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17T04:48+00:00",
+ "stand": "2026-12-17T07:23+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1746,7 +1746,7 @@
     "instagram": "https://www.instagram.com/reel/Dg-CmOnhvMl/"
    },
    "youtube": {
-    "aufrufe": 35,
+    "aufrufe": 36,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1808,7 +1808,7 @@
     "instagram": "https://www.instagram.com/reel/DhAAy5qhVs6/"
    },
    "youtube": {
-    "aufrufe": 69,
+    "aufrufe": 71,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1839,7 +1839,7 @@
     "instagram": "https://www.instagram.com/reel/DhAiM9tydtB/"
    },
    "youtube": {
-    "aufrufe": 135,
+    "aufrufe": 136,
     "likes": 1,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1851,13 +1851,13 @@
    },
    "format": "Liste (021-Muster)",
    "instagram": {
-    "aufrufe": 53,
-    "reichweite": 45,
+    "aufrufe": 65,
+    "reichweite": 55,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 4.9
+    "wiedergabe_s": 4.5
    }
   },
   {
@@ -1877,18 +1877,49 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 218,
+    "aufrufe": 219,
     "follower": 0
    },
    "format": "Rätsel-Serie",
    "instagram": {
-    "aufrufe": 13,
-    "reichweite": 13,
+    "aufrufe": 14,
+    "reichweite": 14,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 2.9
+    "wiedergabe_s": 3.0
+   }
+  },
+  {
+   "id": "078_kurz_sledge_fairylights",
+   "titel": "UK vs. USA: Schlitten heisst anders",
+   "datum": "2026-12-17",
+   "links": {
+    "youtube": "https://youtube.com/shorts/ynrEZFP6dQw",
+    "facebook": "https://www.facebook.com/reel/2092448134767362",
+    "instagram": "https://www.instagram.com/reel/DhClrWLKYRs/"
+   },
+   "youtube": {
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 0,
+    "follower": 0
+   },
+   "format": "Liste kurz (021-Muster)",
+   "instagram": {
+    "aufrufe": 0,
+    "reichweite": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": null
    }
   }
  ],
@@ -2196,7 +2227,7 @@
   {
    "id": "078_kurz_sledge_fairylights",
    "zeit": "2026-12-17T07:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "079_7fehler_tag7_party",
@@ -2214,9 +2245,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 7200,
-  "facebook": 14306,
-  "instagram": 6011
+  "youtube": 7204,
+  "facebook": 14307,
+  "instagram": 6024
  },
  "follower": {
   "instagram": 1,
@@ -2320,8 +2351,8 @@
  "formate": [
   {
    "format": "Liste kurz (021-Muster)",
-   "videos": 15,
-   "schnitt": 833
+   "videos": 16,
+   "schnitt": 781
   },
   {
    "format": "Rätsel-Serie",
@@ -2351,7 +2382,7 @@
   {
    "format": "Liste (021-Muster)",
    "videos": 9,
-   "schnitt": 369
+   "schnitt": 370
   },
   {
    "format": "Quiz",
@@ -2553,9 +2584,9 @@
   },
   {
    "datum": "2026-12-17",
-   "youtube": 7200,
-   "facebook": 14306,
-   "instagram": 6011
+   "youtube": 7204,
+   "facebook": 14307,
+   "instagram": 6024
   }
  ]
 }
