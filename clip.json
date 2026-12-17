@@ -1,5 +1,5 @@
 {
- "stand": "16.12.2026 10:29",
+ "stand": "17.12.2026 10:24",
  "schritt": 7,
  "einrichtung": [
   "E-Mail und Name festlegen",
@@ -138,8 +138,8 @@
    "icon": "🔭",
    "art": "Claude",
    "zeit": "10:23",
-   "status": "ok",
-   "text": "16.12.: 2 Kampagnen gesucht und verglichen, keine klar besser als Marlon/Overwatch (Restbudget der laufenden nicht geprüft)."
+   "status": "warnung",
+   "text": "17.12.: kurze Suche, Seiten nicht geprüft, kein Vergleich möglich."
   },
   {
    "id": "finder",
@@ -148,7 +148,7 @@
    "art": "Claude",
    "zeit": "10:23",
    "status": "fehler",
-   "text": "16.12.: nicht gelaufen, kein Zugriff auf Repo clipvault."
+   "text": "17.12.: nicht gelaufen, kein Zugriff auf Repo clipvault."
   },
   {
    "id": "analyse",
@@ -157,7 +157,7 @@
    "art": "Claude",
    "zeit": "10:23",
    "status": "fehler",
-   "text": "16.12.: nicht gelaufen, keine Zahlen (kein Zugriff auf clipvault)."
+   "text": "17.12.: nicht gelaufen, keine neuen Zahlen (kein Zugriff auf clipvault)."
   },
   {
    "id": "schneider",

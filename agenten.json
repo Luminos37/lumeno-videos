@@ -1,5 +1,5 @@
 {
- "stand": "17.12.2026 08:38",
+ "stand": "17.12.2026 10:24",
  "kontrolle": {
   "id": "kontrolle",
   "name": "Kontrolle",
@@ -91,10 +91,10 @@
    "zeit": "täglich 10:23",
    "aufgabe": "Begleitet die Einrichtung von ClipVault, sucht die besten Content-Rewards-Kampagnen und führt den Stand nach.",
    "status": "fehler",
-   "letzter": "16.12.2026 10:29",
-   "text": "16.12.: wieder kein Zugriff auf clipvault, daher keine Zahlen, Clips oder Analyse (letzte Zahlen 11.12.); Abstand zu 100'000 $ aktuell unbekannt. Scout: keine klar bessere Kampagne.",
+   "letzter": "17.12.2026 10:24",
+   "text": "17.12.: erneut kein Zugriff auf clipvault, keine neuen Zahlen (letzte 11.12.: 3 Clips, 67 Aufrufe). Beste Kampagne und Abstand zu 100'000 $ aktuell unbekannt.",
    "naechste": [
-    "Neuen Chat auf claude.ai: Repos clipvault, lumeno-videos, lumeno-pipeline hinzufügen, Aufgabe ersetzen"
+    "Neuen Chat auf claude.ai: alle Repos hinzufügen und Aufgabe «Clipping-Agent» ersetzen lassen"
    ],
    "pruefung": "Lauf 10:23 ohne Zugriff auf clipvault: keine Zahlen, Clips oder Posts prüfbar; Freigabe-Agent und Kampagnen-Prüfer ausgesetzt (Computer nicht erreichbar).",
    "geprueft": "16.12.2026 21:52"
