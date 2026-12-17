@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17T17:54+00:00",
+ "stand": "2026-12-17T19:05+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1808,7 +1808,7 @@
     "instagram": "https://www.instagram.com/reel/DhAAy5qhVs6/"
    },
    "youtube": {
-    "aufrufe": 77,
+    "aufrufe": 80,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1839,7 +1839,7 @@
     "instagram": "https://www.instagram.com/reel/DhAiM9tydtB/"
    },
    "youtube": {
-    "aufrufe": 138,
+    "aufrufe": 139,
     "likes": 1,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1901,7 +1901,7 @@
     "instagram": "https://www.instagram.com/reel/DhClrWLKYRs/"
    },
    "youtube": {
-    "aufrufe": 50,
+    "aufrufe": 53,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1951,6 +1951,37 @@
     "gespeichert": 0,
     "geteilt": 0,
     "wiedergabe_s": 4.4
+   }
+  },
+  {
+   "id": "080_raetsel_serie_10_fence",
+   "titel": "Teil 10: «I'm all ears» = Ich höre zu",
+   "datum": "2026-12-17",
+   "links": {
+    "youtube": "https://youtube.com/shorts/mFA9S8HMbsY",
+    "facebook": "https://www.facebook.com/reel/1611972374024821",
+    "instagram": "https://www.instagram.com/reel/DhD2sfisH45/"
+   },
+   "youtube": {
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 0,
+    "follower": 0
+   },
+   "format": "Rätsel-Serie",
+   "instagram": {
+    "aufrufe": 0,
+    "reichweite": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": null
    }
   }
  ],
@@ -2268,7 +2299,7 @@
   {
    "id": "080_raetsel_serie_10_fence",
    "zeit": "2026-12-17T19:00",
-   "fertig": false
+   "fertig": true
   }
  ],
  "todos": [
@@ -2276,14 +2307,14 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 7317,
+  "youtube": 7324,
   "facebook": 14746,
   "instagram": 6129
  },
  "follower": {
   "instagram": 1,
   "youtube": 1,
-  "facebook": 13
+  "facebook": 14
  },
  "follower_verlauf": [
   {
@@ -2368,7 +2399,7 @@
    "datum": "2026-12-17",
    "instagram": 1,
    "youtube": 1,
-   "facebook": 13
+   "facebook": 14
   }
  ],
  "kennzahlen": {
@@ -2384,11 +2415,6 @@
    "format": "Liste kurz (021-Muster)",
    "videos": 16,
    "schnitt": 800
-  },
-  {
-   "format": "Rätsel-Serie",
-   "videos": 6,
-   "schnitt": 436
   },
   {
    "format": "Teilen-Challenge",
@@ -2409,6 +2435,11 @@
    "format": "Büro-Liste (021-Muster)",
    "videos": 1,
    "schnitt": 382
+  },
+  {
+   "format": "Rätsel-Serie",
+   "videos": 7,
+   "schnitt": 373
   },
   {
    "format": "Liste (021-Muster)",
@@ -2615,7 +2646,7 @@
   },
   {
    "datum": "2026-12-17",
-   "youtube": 7317,
+   "youtube": 7324,
    "facebook": 14746,
    "instagram": 6129
   }
