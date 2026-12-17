@@ -1,5 +1,5 @@
 {
- "stand": "16.12.2026 21:52",
+ "stand": "17.12.2026 05:47",
  "kontrolle": {
   "id": "kontrolle",
   "name": "Kontrolle",
@@ -22,11 +22,11 @@
    "bereich": "Lumeno",
    "zeit": "05:11 Analyse-Team · 05:41 Entscheid + Videos für heute",
    "aufgabe": "Holt die Zahlen, plant und rendert die Tagesvideos, lädt sie hoch und schickt dir eine Analyse mit einer Verbesserungsidee.",
-   "status": "warnung",
-   "letzter": "16.12.2026 05:47",
-   "text": "16.12.: 3 Videos gerendert und geplant; Umsatz 0 (Stand 13.12.), ChatGPT-Repo nicht angehängt.",
+   "status": "ok",
+   "letzter": "17.12.2026 05:47",
+   "text": "17.12.: 3 Videos gerendert und eingeplant (07, 12, 19 Uhr).",
    "naechste": [
-    "07:00 Upload 075, Sonntag Klick-Prüfung"
+    "Morgen 05:41: Bericht und neue Videos"
    ],
    "pruefung": "Lauf 05:41 ok, Uploads heute success; aber ChatGPT-Repo nicht angehängt, Umsatz 0 (Stand 13.12.), also 100 % unter dem 100'000-$-Ziel; Video-Pause gilt offenbar nicht mehr.",
    "geprueft": "16.12.2026 21:52"

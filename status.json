@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17T04:44+00:00",
+ "stand": "2026-12-17T04:48+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -2192,6 +2192,21 @@
    "id": "077_raetsel_serie_9_ears",
    "zeit": "2026-12-16T19:00",
    "fertig": true
+  },
+  {
+   "id": "078_kurz_sledge_fairylights",
+   "zeit": "2026-12-17T07:00",
+   "fertig": false
+  },
+  {
+   "id": "079_7fehler_tag7_party",
+   "zeit": "2026-12-17T12:00",
+   "fertig": false
+  },
+  {
+   "id": "080_raetsel_serie_10_fence",
+   "zeit": "2026-12-17T19:00",
+   "fertig": false
   }
  ],
  "todos": [
