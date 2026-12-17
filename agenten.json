@@ -40,10 +40,10 @@
    "zeit": "stündlich 07:17–23:17",
    "aufgabe": "Holt jede Stunde die Zahlen von YouTube, Instagram und Facebook und liefert sie in die App (GitHub-Automatik, braucht kein Nutzungslimit).",
    "status": "ok",
-   "letzter": "17.12.2026 12:58",
-   "text": "Zahlen geliefert: 27'853 Aufrufe gesamt (YouTube 7'232 · Instagram 6'096 · Facebook 14'525).",
+   "letzter": "17.12.2026 14:22",
+   "text": "Zahlen geliefert: 27'907 Aufrufe gesamt (YouTube 7'272 · Instagram 6'106 · Facebook 14'529).",
    "naechste": [
-    "Nächster Lauf 13:17"
+    "Nächster Lauf 15:17"
    ],
    "pruefung": "Zahlen von 20:55, Link-Check ok; Statistik-Fehler 05:41 durch spätere Läufe erledigt.",
    "geprueft": "16.12.2026 21:52"
