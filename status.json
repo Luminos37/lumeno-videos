@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-16T22:54+00:00",
+ "stand": "2026-12-17T04:44+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1629,7 +1629,7 @@
     "abos": 0
    },
    "facebook": {
-    "aufrufe": 249,
+    "aufrufe": 250,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
@@ -1746,7 +1746,7 @@
     "instagram": "https://www.instagram.com/reel/Dg-CmOnhvMl/"
    },
    "youtube": {
-    "aufrufe": 33,
+    "aufrufe": 35,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1808,7 +1808,7 @@
     "instagram": "https://www.instagram.com/reel/DhAAy5qhVs6/"
    },
    "youtube": {
-    "aufrufe": 43,
+    "aufrufe": 69,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1839,25 +1839,25 @@
     "instagram": "https://www.instagram.com/reel/DhAiM9tydtB/"
    },
    "youtube": {
-    "aufrufe": 130,
+    "aufrufe": 135,
     "likes": 1,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 72,
+    "aufrufe": 77,
     "follower": 0
    },
    "format": "Liste (021-Muster)",
    "instagram": {
-    "aufrufe": 43,
-    "reichweite": 37,
+    "aufrufe": 53,
+    "reichweite": 45,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 3.6
+    "wiedergabe_s": 4.9
    }
   },
   {
@@ -1870,25 +1870,25 @@
     "instagram": "https://www.instagram.com/reel/DhBSA2UC3xR/"
    },
    "youtube": {
-    "aufrufe": 60,
+    "aufrufe": 109,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 216,
+    "aufrufe": 218,
     "follower": 0
    },
    "format": "Rätsel-Serie",
    "instagram": {
-    "aufrufe": 12,
-    "reichweite": 12,
+    "aufrufe": 13,
+    "reichweite": 13,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 3.0
+    "wiedergabe_s": 2.9
    }
   }
  ],
@@ -2195,18 +2195,18 @@
   }
  ],
  "todos": [
-  "Meta-Schlüssel erneuern bis 12.03.2027 (noch 86 Tage)",
+  "Meta-Schlüssel erneuern bis 12.03.2027 (noch 85 Tage)",
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 7118,
-  "facebook": 14298,
-  "instagram": 6000
+  "youtube": 7200,
+  "facebook": 14306,
+  "instagram": 6011
  },
  "follower": {
   "instagram": 1,
   "youtube": 1,
-  "facebook": 12
+  "facebook": 13
  },
  "follower_verlauf": [
   {
@@ -2283,9 +2283,15 @@
   },
   {
    "datum": "2026-12-16",
+   "instagram": "1",
+   "youtube": "1",
+   "facebook": "12"
+  },
+  {
+   "datum": "2026-12-17",
    "instagram": 1,
    "youtube": 1,
-   "facebook": 12
+   "facebook": 13
   }
  ],
  "kennzahlen": {
@@ -2300,12 +2306,12 @@
   {
    "format": "Liste kurz (021-Muster)",
    "videos": 15,
-   "schnitt": 831
+   "schnitt": 833
   },
   {
    "format": "Rätsel-Serie",
    "videos": 6,
-   "schnitt": 423
+   "schnitt": 432
   },
   {
    "format": "Teilen-Challenge",
@@ -2330,7 +2336,7 @@
   {
    "format": "Liste (021-Muster)",
    "videos": 9,
-   "schnitt": 366
+   "schnitt": 369
   },
   {
    "format": "Quiz",
@@ -2529,6 +2535,12 @@
    "youtube": 7118,
    "facebook": 14298,
    "instagram": 6000
+  },
+  {
+   "datum": "2026-12-17",
+   "youtube": 7200,
+   "facebook": 14306,
+   "instagram": 6011
   }
  ]
 }
