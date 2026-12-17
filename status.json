@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17T21:57+00:00",
+ "stand": "2026-12-17T22:52+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1908,7 +1908,7 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 229,
+    "aufrufe": 231,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
@@ -1944,13 +1944,13 @@
    },
    "format": "Liste (021-Muster)",
    "instagram": {
-    "aufrufe": 20,
-    "reichweite": 16,
+    "aufrufe": 23,
+    "reichweite": 17,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 4.5
+    "wiedergabe_s": 5.0
    }
   },
   {
@@ -1975,13 +1975,13 @@
    },
    "format": "Rätsel-Serie",
    "instagram": {
-    "aufrufe": 35,
-    "reichweite": 33,
+    "aufrufe": 46,
+    "reichweite": 43,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 1.4
+    "wiedergabe_s": 1.6
    }
   }
  ],
@@ -2308,8 +2308,8 @@
  ],
  "summen": {
   "youtube": 7330,
-  "facebook": 14958,
-  "instagram": 6170
+  "facebook": 14960,
+  "instagram": 6184
  },
  "follower": {
   "instagram": 1,
@@ -2424,7 +2424,7 @@
   {
    "format": "Rätsel-Serie",
    "videos": 7,
-   "schnitt": 408
+   "schnitt": 410
   },
   {
    "format": "Wörtlich übersetzt vs. echt",
@@ -2444,7 +2444,7 @@
   {
    "format": "Liste (021-Muster)",
    "videos": 10,
-   "schnitt": 367
+   "schnitt": 368
   },
   {
    "format": "Quiz",
@@ -2647,8 +2647,8 @@
   {
    "datum": "2026-12-17",
    "youtube": 7330,
-   "facebook": 14958,
-   "instagram": 6170
+   "facebook": 14960,
+   "instagram": 6184
   }
  ]
 }
