@@ -1,5 +1,5 @@
 {
- "stand": "17.12.2026 05:47",
+ "stand": "17.12.2026 08:38",
  "kontrolle": {
   "id": "kontrolle",
   "name": "Kontrolle",
@@ -72,11 +72,10 @@
    "zeit": "täglich 08:37",
    "aufgabe": "Führt den Projektstand von Nova nach, bereitet den nächsten Bauschritt vor und sagt dir genau, was du am PC tun musst.",
    "status": "ok",
-   "letzter": "15.12.2026 21:53",
-   "text": "Projektstand geprüft: Phase 1 unverändert, keine neuen Entscheide. Schritte für Oskar bleiben bereit.",
+   "letzter": "17.12.2026 08:38",
+   "text": "Projektstand geprüft: Phase 1 unverändert. Offene Frage «wer baut» gestrichen, denn Claude Code am ProBook steht schon fest.",
    "naechste": [
-    "Entscheiden: Claude Code direkt am ProBook baut Phase 1 (empfohlen)",
-    "Am PC per PowerShell Python, Git, VS Code installieren (winget-Befehle)",
+    "Am ProBook Python, Git, VS Code installieren (winget-Befehle)",
     "PowerShell neu öffnen, Versionen prüfen",
     "Systemcheck laufen lassen, Ergebnis an Claude schicken"
    ],
