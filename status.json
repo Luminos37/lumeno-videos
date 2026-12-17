@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17T13:21+00:00",
+ "stand": "2026-12-17T15:03+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1746,7 +1746,7 @@
     "instagram": "https://www.instagram.com/reel/Dg-CmOnhvMl/"
    },
    "youtube": {
-    "aufrufe": 36,
+    "aufrufe": 37,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1882,13 +1882,13 @@
    },
    "format": "Rätsel-Serie",
    "instagram": {
-    "aufrufe": 26,
-    "reichweite": 26,
+    "aufrufe": 33,
+    "reichweite": 31,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 3.1
+    "wiedergabe_s": 3.3
    }
   },
   {
@@ -1901,25 +1901,25 @@
     "instagram": "https://www.instagram.com/reel/DhClrWLKYRs/"
    },
    "youtube": {
-    "aufrufe": 25,
+    "aufrufe": 33,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 216,
+    "aufrufe": 221,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 14,
-    "reichweite": 13,
+    "aufrufe": 19,
+    "reichweite": 14,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 4.4
+    "wiedergabe_s": 4.8
    }
   },
   {
@@ -1939,18 +1939,18 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 1,
+    "aufrufe": 195,
     "follower": 0
    },
    "format": "Liste (021-Muster)",
    "instagram": {
-    "aufrufe": 7,
-    "reichweite": 3,
+    "aufrufe": 12,
+    "reichweite": 8,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 3.3
+    "wiedergabe_s": 4.9
    }
   }
  ],
@@ -2276,9 +2276,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 7272,
-  "facebook": 14529,
-  "instagram": 6106
+  "youtube": 7281,
+  "facebook": 14728,
+  "instagram": 6123
  },
  "follower": {
   "instagram": 1,
@@ -2383,12 +2383,12 @@
   {
    "format": "Liste kurz (021-Muster)",
    "videos": 16,
-   "schnitt": 797
+   "schnitt": 798
   },
   {
    "format": "Rätsel-Serie",
    "videos": 6,
-   "schnitt": 434
+   "schnitt": 436
   },
   {
    "format": "Teilen-Challenge",
@@ -2413,7 +2413,7 @@
   {
    "format": "Liste (021-Muster)",
    "videos": 10,
-   "schnitt": 343
+   "schnitt": 363
   },
   {
    "format": "Quiz",
@@ -2615,9 +2615,9 @@
   },
   {
    "datum": "2026-12-17",
-   "youtube": 7272,
-   "facebook": 14529,
-   "instagram": 6106
+   "youtube": 7281,
+   "facebook": 14728,
+   "instagram": 6123
   }
  ]
 }
