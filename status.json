@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T15:02+00:00",
+ "stand": "2026-12-18T15:58+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1901,7 +1901,7 @@
     "instagram": "https://www.instagram.com/reel/DhClrWLKYRs/"
    },
    "youtube": {
-    "aufrufe": 75,
+    "aufrufe": 72,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1970,18 +1970,18 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 436,
+    "aufrufe": 437,
     "follower": 0
    },
    "format": "Rätsel-Serie",
    "instagram": {
-    "aufrufe": 54,
-    "reichweite": 52,
+    "aufrufe": 55,
+    "reichweite": 53,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 2.0
+    "wiedergabe_s": 2.1
    }
   },
   {
@@ -2007,7 +2007,7 @@
    "format": "Liste kurz (021-Muster)",
    "instagram": {
     "aufrufe": 10,
-    "reichweite": 7,
+    "reichweite": 9,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
@@ -2032,7 +2032,7 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 35,
+    "aufrufe": 36,
     "follower": 0
    },
    "format": "Teilen-Challenge",
@@ -2389,9 +2389,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 7356,
-  "facebook": 15445,
-  "instagram": 6346
+  "youtube": 7353,
+  "facebook": 15447,
+  "instagram": 6347
  },
  "follower": {
   "instagram": 1,
@@ -2507,7 +2507,7 @@
   {
    "format": "Rätsel-Serie",
    "videos": 7,
-   "schnitt": 443
+   "schnitt": 444
   },
   {
    "format": "Wörtlich übersetzt vs. echt",
@@ -2745,9 +2745,9 @@
   },
   {
    "datum": "2026-12-18",
-   "youtube": 7356,
-   "facebook": 15445,
-   "instagram": 6346
+   "youtube": 7353,
+   "facebook": 15447,
+   "instagram": 6347
   }
  ]
 }
