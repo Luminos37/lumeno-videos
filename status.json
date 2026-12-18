@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T07:27+00:00",
+ "stand": "2026-12-18T09:07+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1944,13 +1944,13 @@
    },
    "format": "Liste (021-Muster)",
    "instagram": {
-    "aufrufe": 140,
-    "reichweite": 78,
+    "aufrufe": 151,
+    "reichweite": 118,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 8.2
+    "wiedergabe_s": 8.1
    }
   },
   {
@@ -1970,18 +1970,18 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 355,
+    "aufrufe": 374,
     "follower": 0
    },
    "format": "Rätsel-Serie",
    "instagram": {
-    "aufrufe": 48,
-    "reichweite": 46,
+    "aufrufe": 50,
+    "reichweite": 48,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 1.8
+    "wiedergabe_s": 2.0
    }
   },
   {
@@ -2001,18 +2001,18 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 0,
+    "aufrufe": 130,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 0,
-    "reichweite": 0,
+    "aufrufe": 3,
+    "reichweite": 2,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": null
+    "wiedergabe_s": 3.2
    }
   }
  ],
@@ -2359,8 +2359,8 @@
  ],
  "summen": {
   "youtube": 7355,
-  "facebook": 15111,
-  "instagram": 6307
+  "facebook": 15260,
+  "instagram": 6323
  },
  "follower": {
   "instagram": 1,
@@ -2471,12 +2471,12 @@
   {
    "format": "Liste kurz (021-Muster)",
    "videos": 17,
-   "schnitt": 756
+   "schnitt": 763
   },
   {
    "format": "Rätsel-Serie",
    "videos": 7,
-   "schnitt": 431
+   "schnitt": 434
   },
   {
    "format": "Teilen-Challenge",
@@ -2501,7 +2501,7 @@
   {
    "format": "Liste (021-Muster)",
    "videos": 10,
-   "schnitt": 380
+   "schnitt": 381
   },
   {
    "format": "Quiz",
@@ -2710,8 +2710,8 @@
   {
    "datum": "2026-12-18",
    "youtube": 7355,
-   "facebook": 15111,
-   "instagram": 6307
+   "facebook": 15260,
+   "instagram": 6323
   }
  ]
 }
