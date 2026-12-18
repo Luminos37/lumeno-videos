@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T17:51+00:00",
+ "stand": "2026-12-18T19:09+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1591,7 +1591,7 @@
     "instagram": "https://www.instagram.com/reel/Dg5Y5Cloa0N/"
    },
    "youtube": {
-    "aufrufe": 95,
+    "aufrufe": 96,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": 49.3,
@@ -1901,7 +1901,7 @@
     "instagram": "https://www.instagram.com/reel/DhClrWLKYRs/"
    },
    "youtube": {
-    "aufrufe": 75,
+    "aufrufe": 72,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -2006,13 +2006,13 @@
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 13,
-    "reichweite": 11,
+    "aufrufe": 18,
+    "reichweite": 17,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 4.9
+    "wiedergabe_s": 4.6
    }
   },
   {
@@ -2047,6 +2047,37 @@
    }
   },
   {
+   "id": "083_raetsel_serie_11_swamped",
+   "titel": "Teil 11: Hast du A oder B getippt?",
+   "datum": "2026-12-18",
+   "links": {
+    "youtube": "https://youtube.com/shorts/l-AIVVBEJ8s",
+    "facebook": "https://www.facebook.com/reel/1017931988058374",
+    "instagram": "https://www.instagram.com/reel/DhGcBdRh_TQ/"
+   },
+   "youtube": {
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 1,
+    "follower": 0
+   },
+   "format": "Rätsel-Serie",
+   "instagram": {
+    "aufrufe": 0,
+    "reichweite": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": null
+   }
+  },
+  {
    "id": "084_pov_pudding",
    "titel": "POV: Weihnachtsessen in England",
    "datum": "2026-12-18",
@@ -2056,25 +2087,25 @@
     "instagram": "https://www.instagram.com/reel/DhGNHsZKNHe/"
    },
    "youtube": {
-    "aufrufe": 39,
+    "aufrufe": 138,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 15,
+    "aufrufe": 30,
     "follower": 0
    },
    "format": "POV-Sketch (neuer Look)",
    "instagram": {
-    "aufrufe": 8,
-    "reichweite": 3,
+    "aufrufe": 10,
+    "reichweite": 8,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 13.6
+    "wiedergabe_s": 5.8
    }
   }
  ],
@@ -2407,7 +2438,7 @@
   {
    "id": "083_raetsel_serie_11_swamped",
    "zeit": "2026-12-18T19:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "084_pov_pudding",
@@ -2420,9 +2451,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 7394,
-  "facebook": 15466,
-  "instagram": 6358
+  "youtube": 7491,
+  "facebook": 15482,
+  "instagram": 6365
  },
  "follower": {
   "instagram": 1,
@@ -2526,7 +2557,7 @@
   "kommentare": 1,
   "gespeichert": 1,
   "geteilt": 2,
-  "ig_wiedergabe_s": 5.5,
+  "ig_wiedergabe_s": 5.4,
   "yt_bindung": 54.8
  },
  "formate": [
@@ -2534,11 +2565,6 @@
    "format": "Liste kurz (021-Muster)",
    "videos": 17,
    "schnitt": 769
-  },
-  {
-   "format": "Rätsel-Serie",
-   "videos": 7,
-   "schnitt": 444
   },
   {
    "format": "Wörtlich übersetzt vs. echt",
@@ -2554,6 +2580,11 @@
    "format": "Teilen-Challenge",
    "videos": 13,
    "schnitt": 391
+  },
+  {
+   "format": "Rätsel-Serie",
+   "videos": 8,
+   "schnitt": 389
   },
   {
    "format": "Büro-Liste (021-Muster)",
@@ -2601,6 +2632,11 @@
    "schnitt": 181
   },
   {
+   "format": "POV-Sketch (neuer Look)",
+   "videos": 1,
+   "schnitt": 178
+  },
+  {
    "format": "Stil B: Fakten-Liste, ohne Figuren",
    "videos": 2,
    "schnitt": 164
@@ -2609,11 +2645,6 @@
    "format": "Sketch neu",
    "videos": 1,
    "schnitt": 163
-  },
-  {
-   "format": "POV-Sketch (neuer Look)",
-   "videos": 1,
-   "schnitt": 62
   },
   {
    "format": "Kontrolle: Dialog + Fehler + Lösung",
@@ -2781,9 +2812,9 @@
   },
   {
    "datum": "2026-12-18",
-   "youtube": 7394,
-   "facebook": 15466,
-   "instagram": 6358
+   "youtube": 7491,
+   "facebook": 15482,
+   "instagram": 6365
   }
  ]
 }
