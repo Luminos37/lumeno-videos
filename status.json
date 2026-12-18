@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T10:03+00:00",
+ "stand": "2026-12-18T11:00+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1970,7 +1970,7 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 387,
+    "aufrufe": 396,
     "follower": 0
    },
    "format": "Rätsel-Serie",
@@ -2001,7 +2001,7 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 132,
+    "aufrufe": 184,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
@@ -2359,7 +2359,7 @@
  ],
  "summen": {
   "youtube": 7355,
-  "facebook": 15277,
+  "facebook": 15338,
   "instagram": 6325
  },
  "follower": {
@@ -2471,12 +2471,12 @@
   {
    "format": "Liste kurz (021-Muster)",
    "videos": 17,
-   "schnitt": 764
+   "schnitt": 767
   },
   {
    "format": "Rätsel-Serie",
    "videos": 7,
-   "schnitt": 436
+   "schnitt": 437
   },
   {
    "format": "Teilen-Challenge",
@@ -2583,6 +2583,11 @@
   {
    "datum": "2026-12-13",
    "besuche": 25,
+   "verkaeufe": 0
+  },
+  {
+   "datum": "2026-12-18",
+   "besuche": 29,
    "verkaeufe": 0
   }
  ],
@@ -2710,7 +2715,7 @@
   {
    "datum": "2026-12-18",
    "youtube": 7355,
-   "facebook": 15277,
+   "facebook": 15338,
    "instagram": 6325
   }
  ]
