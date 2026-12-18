@@ -1,5 +1,5 @@
 {
- "stand": "17.12.2026 21:52",
+ "stand": "18.12.2026 05:48",
  "kontrolle": {
   "id": "kontrolle",
   "name": "Kontrolle",
@@ -22,11 +22,11 @@
    "bereich": "Lumeno",
    "zeit": "05:11 Analyse-Team · 05:41 Entscheid + Videos für heute",
    "aufgabe": "Holt die Zahlen, plant und rendert die Tagesvideos, lädt sie hoch und schickt dir eine Analyse mit einer Verbesserungsidee.",
-   "status": "warnung",
-   "letzter": "17.12.2026 05:47",
-   "text": "17.12.: 3 Videos gerendert und eingeplant (07, 12, 19 Uhr).",
+   "status": "ok",
+   "letzter": "18.12.2026 05:48",
+   "text": "18.12.: 3 Videos gerendert (07:00, 12:00, 19:00)",
    "naechste": [
-    "Morgen 05:41: Bericht und neue Videos"
+    "Upload 07:00"
    ],
    "pruefung": "Lauf 05:41 ok, Uploads heute success, aber Umsatz-Stand und Abstand zum 100'000-$-Ziel stehen nicht im Status (Umsatz zuletzt 0, unbekannt/riesiger Abstand).",
    "geprueft": "17.12.2026 21:52"

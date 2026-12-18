@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T04:46+00:00",
+ "stand": "2026-12-18T04:48+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -2300,6 +2300,21 @@
    "id": "080_raetsel_serie_10_fence",
    "zeit": "2026-12-17T19:00",
    "fertig": true
+  },
+  {
+   "id": "081_kurz_jumper_cracker",
+   "zeit": "2026-12-18T07:00",
+   "fertig": false
+  },
+  {
+   "id": "082_schick_es_weiter_flughafen",
+   "zeit": "2026-12-18T12:00",
+   "fertig": false
+  },
+  {
+   "id": "083_raetsel_serie_11_swamped",
+   "zeit": "2026-12-18T19:00",
+   "fertig": false
   }
  ],
  "todos": [
