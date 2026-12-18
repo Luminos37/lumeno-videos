@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T11:00+00:00",
+ "stand": "2026-12-18T11:59+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1970,7 +1970,7 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 396,
+    "aufrufe": 409,
     "follower": 0
    },
    "format": "Rätsel-Serie",
@@ -2001,18 +2001,49 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 184,
+    "aufrufe": 215,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 4,
-    "reichweite": 3,
+    "aufrufe": 5,
+    "reichweite": 4,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 3.5
+    "wiedergabe_s": 3.0
+   }
+  },
+  {
+   "id": "082_schick_es_weiter_flughafen",
+   "titel": "Am Check-in-Schalter: dieser Satz fällt auf",
+   "datum": "2026-12-18",
+   "links": {
+    "youtube": "https://youtube.com/shorts/75zrkd1x6Ts",
+    "facebook": "https://www.facebook.com/reel/30073296369021554",
+    "instagram": "https://www.instagram.com/reel/DhFq_m8s8ms/"
+   },
+   "youtube": {
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 0,
+    "follower": 0
+   },
+   "format": "Teilen-Challenge",
+   "instagram": {
+    "aufrufe": 0,
+    "reichweite": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": null
    }
   }
  ],
@@ -2340,7 +2371,7 @@
   {
    "id": "082_schick_es_weiter_flughafen",
    "zeit": "2026-12-18T12:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "083_raetsel_serie_11_swamped",
@@ -2359,8 +2390,8 @@
  ],
  "summen": {
   "youtube": 7355,
-  "facebook": 15338,
-  "instagram": 6325
+  "facebook": 15382,
+  "instagram": 6326
  },
  "follower": {
   "instagram": 1,
@@ -2471,17 +2502,12 @@
   {
    "format": "Liste kurz (021-Muster)",
    "videos": 17,
-   "schnitt": 767
+   "schnitt": 769
   },
   {
    "format": "Rätsel-Serie",
    "videos": 7,
-   "schnitt": 437
-  },
-  {
-   "format": "Teilen-Challenge",
-   "videos": 12,
-   "schnitt": 420
+   "schnitt": 439
   },
   {
    "format": "Wörtlich übersetzt vs. echt",
@@ -2492,6 +2518,11 @@
    "format": "Schweizerdeutsch → Englisch",
    "videos": 1,
    "schnitt": 398
+  },
+  {
+   "format": "Teilen-Challenge",
+   "videos": 13,
+   "schnitt": 388
   },
   {
    "format": "Büro-Liste (021-Muster)",
@@ -2715,8 +2746,8 @@
   {
    "datum": "2026-12-18",
    "youtube": 7355,
-   "facebook": 15338,
-   "instagram": 6325
+   "facebook": 15382,
+   "instagram": 6326
   }
  ]
 }
