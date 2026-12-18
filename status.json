@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T14:10+00:00",
+ "stand": "2026-12-18T15:02+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1970,13 +1970,13 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 432,
+    "aufrufe": 436,
     "follower": 0
    },
    "format": "Rätsel-Serie",
    "instagram": {
-    "aufrufe": 52,
-    "reichweite": 50,
+    "aufrufe": 54,
+    "reichweite": 52,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
@@ -2006,13 +2006,13 @@
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 8,
-    "reichweite": 5,
+    "aufrufe": 10,
+    "reichweite": 7,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 3.2
+    "wiedergabe_s": 5.2
    }
   },
   {
@@ -2032,7 +2032,7 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 25,
+    "aufrufe": 35,
     "follower": 0
    },
    "format": "Teilen-Challenge",
@@ -2390,8 +2390,8 @@
  ],
  "summen": {
   "youtube": 7356,
-  "facebook": 15431,
-  "instagram": 6342
+  "facebook": 15445,
+  "instagram": 6346
  },
  "follower": {
   "instagram": 1,
@@ -2522,7 +2522,7 @@
   {
    "format": "Teilen-Challenge",
    "videos": 13,
-   "schnitt": 390
+   "schnitt": 391
   },
   {
    "format": "Büro-Liste (021-Muster)",
@@ -2746,8 +2746,8 @@
   {
    "datum": "2026-12-18",
    "youtube": 7356,
-   "facebook": 15431,
-   "instagram": 6342
+   "facebook": 15445,
+   "instagram": 6346
   }
  ]
 }
