@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T06:16+00:00",
+ "stand": "2026-12-18T07:27+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1808,7 +1808,7 @@
     "instagram": "https://www.instagram.com/reel/DhAAy5qhVs6/"
    },
    "youtube": {
-    "aufrufe": 87,
+    "aufrufe": 88,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": 48.5,
@@ -1851,8 +1851,8 @@
    },
    "format": "Liste (021-Muster)",
    "instagram": {
-    "aufrufe": 114,
-    "reichweite": 95,
+    "aufrufe": 115,
+    "reichweite": 96,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
@@ -1882,8 +1882,8 @@
    },
    "format": "Rätsel-Serie",
    "instagram": {
-    "aufrufe": 37,
-    "reichweite": 37,
+    "aufrufe": 38,
+    "reichweite": 38,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
@@ -1901,7 +1901,7 @@
     "instagram": "https://www.instagram.com/reel/DhClrWLKYRs/"
    },
    "youtube": {
-    "aufrufe": 74,
+    "aufrufe": 75,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -1913,13 +1913,13 @@
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 20,
-    "reichweite": 20,
+    "aufrufe": 21,
+    "reichweite": 21,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 4.2
+    "wiedergabe_s": 4.1
    }
   },
   {
@@ -1944,13 +1944,13 @@
    },
    "format": "Liste (021-Muster)",
    "instagram": {
-    "aufrufe": 24,
-    "reichweite": 21,
+    "aufrufe": 140,
+    "reichweite": 78,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 4.9
+    "wiedergabe_s": 8.2
    }
   },
   {
@@ -1970,13 +1970,13 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 234,
+    "aufrufe": 355,
     "follower": 0
    },
    "format": "Rätsel-Serie",
    "instagram": {
-    "aufrufe": 47,
-    "reichweite": 45,
+    "aufrufe": 48,
+    "reichweite": 46,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
@@ -1989,27 +1989,29 @@
    "titel": "Wie heisst der Weihnachtspulli?",
    "datum": "2026-12-18",
    "links": {
-    "youtube": "https://youtube.com/shorts/60bHCCPAIXU"
+    "youtube": "https://youtube.com/shorts/60bHCCPAIXU",
+    "facebook": "https://www.facebook.com/reel/1589745746243247",
+    "instagram": "https://www.instagram.com/reel/DhFFaiuRkqX/"
    },
    "youtube": {
-    "aufrufe": null,
-    "likes": null,
-    "kommentare": null,
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": null,
-    "follower": null
+    "aufrufe": 0,
+    "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": null,
-    "reichweite": null,
-    "likes": null,
-    "kommentare": null,
-    "gespeichert": null,
-    "geteilt": null,
+    "aufrufe": 0,
+    "reichweite": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
     "wiedergabe_s": null
    }
   }
@@ -2356,9 +2358,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 7353,
-  "facebook": 14990,
-  "instagram": 6187
+  "youtube": 7355,
+  "facebook": 15111,
+  "instagram": 6307
  },
  "follower": {
   "instagram": 1,
@@ -2469,17 +2471,17 @@
   {
    "format": "Liste kurz (021-Muster)",
    "videos": 17,
-   "schnitt": 755
+   "schnitt": 756
+  },
+  {
+   "format": "Rätsel-Serie",
+   "videos": 7,
+   "schnitt": 431
   },
   {
    "format": "Teilen-Challenge",
    "videos": 12,
    "schnitt": 420
-  },
-  {
-   "format": "Rätsel-Serie",
-   "videos": 7,
-   "schnitt": 413
   },
   {
    "format": "Wörtlich übersetzt vs. echt",
@@ -2499,7 +2501,7 @@
   {
    "format": "Liste (021-Muster)",
    "videos": 10,
-   "schnitt": 368
+   "schnitt": 380
   },
   {
    "format": "Quiz",
@@ -2707,9 +2709,9 @@
   },
   {
    "datum": "2026-12-18",
-   "youtube": 7353,
-   "facebook": 14990,
-   "instagram": 6187
+   "youtube": 7355,
+   "facebook": 15111,
+   "instagram": 6307
   }
  ]
 }
