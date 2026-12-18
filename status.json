@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T15:58+00:00",
+ "stand": "2026-12-18T16:58+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1970,7 +1970,7 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 437,
+    "aufrufe": 439,
     "follower": 0
    },
    "format": "Rätsel-Serie",
@@ -2006,13 +2006,13 @@
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 10,
-    "reichweite": 9,
+    "aufrufe": 12,
+    "reichweite": 10,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 5.2
+    "wiedergabe_s": 4.9
    }
   },
   {
@@ -2032,7 +2032,7 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 36,
+    "aufrufe": 38,
     "follower": 0
    },
    "format": "Teilen-Challenge",
@@ -2044,6 +2044,37 @@
     "gespeichert": 0,
     "geteilt": 0,
     "wiedergabe_s": 6.0
+   }
+  },
+  {
+   "id": "084_pov_pudding",
+   "titel": "POV: Weihnachtsessen in England",
+   "datum": "2026-12-18",
+   "links": {
+    "youtube": "https://youtube.com/shorts/_EbDVzPxuxY",
+    "facebook": "https://www.facebook.com/reel/2300778200468048",
+    "instagram": "https://www.instagram.com/reel/DhGNHsZKNHe/"
+   },
+   "youtube": {
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 3,
+    "follower": 0
+   },
+   "format": "POV-Sketch (neuer Look)",
+   "instagram": {
+    "aufrufe": 0,
+    "reichweite": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": null
    }
   }
  ],
@@ -2381,7 +2412,7 @@
   {
    "id": "084_pov_pudding",
    "zeit": "2026-12-18T17:00",
-   "fertig": false
+   "fertig": true
   }
  ],
  "todos": [
@@ -2390,8 +2421,8 @@
  ],
  "summen": {
   "youtube": 7353,
-  "facebook": 15447,
-  "instagram": 6347
+  "facebook": 15454,
+  "instagram": 6349
  },
  "follower": {
   "instagram": 1,
@@ -2588,6 +2619,11 @@
    "format": "Dialog-Sketch",
    "videos": 1,
    "schnitt": 3
+  },
+  {
+   "format": "POV-Sketch (neuer Look)",
+   "videos": 1,
+   "schnitt": 3
   }
  ],
  "mosalingua": [
@@ -2746,8 +2782,8 @@
   {
    "datum": "2026-12-18",
    "youtube": 7353,
-   "facebook": 15447,
-   "instagram": 6347
+   "facebook": 15454,
+   "instagram": 6349
   }
  ]
 }
