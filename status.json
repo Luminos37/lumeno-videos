@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T04:48+00:00",
+ "stand": "2026-12-18T06:16+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1983,6 +1983,35 @@
     "geteilt": 0,
     "wiedergabe_s": 1.8
    }
+  },
+  {
+   "id": "081_kurz_jumper_cracker",
+   "titel": "Wie heisst der Weihnachtspulli?",
+   "datum": "2026-12-18",
+   "links": {
+    "youtube": "https://youtube.com/shorts/60bHCCPAIXU"
+   },
+   "youtube": {
+    "aufrufe": null,
+    "likes": null,
+    "kommentare": null,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": null,
+    "follower": null
+   },
+   "format": "Liste kurz (021-Muster)",
+   "instagram": {
+    "aufrufe": null,
+    "reichweite": null,
+    "likes": null,
+    "kommentare": null,
+    "gespeichert": null,
+    "geteilt": null,
+    "wiedergabe_s": null
+   }
   }
  ],
  "zeitplan": [
@@ -2304,7 +2333,7 @@
   {
    "id": "081_kurz_jumper_cracker",
    "zeit": "2026-12-18T07:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "082_schick_es_weiter_flughafen",
@@ -2314,6 +2343,11 @@
   {
    "id": "083_raetsel_serie_11_swamped",
    "zeit": "2026-12-18T19:00",
+   "fertig": false
+  },
+  {
+   "id": "084_pov_pudding",
+   "zeit": "2026-12-18T17:00",
    "fertig": false
   }
  ],
@@ -2434,8 +2468,8 @@
  "formate": [
   {
    "format": "Liste kurz (021-Muster)",
-   "videos": 16,
-   "schnitt": 803
+   "videos": 17,
+   "schnitt": 755
   },
   {
    "format": "Teilen-Challenge",
