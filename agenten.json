@@ -1,16 +1,16 @@
 {
- "stand": "18.12.2026 07:16",
+ "stand": "18.12.2026 21:52",
  "kontrolle": {
   "id": "kontrolle",
   "name": "Kontrolle",
   "icon": "🛡️",
   "zeit": "täglich 21:47",
   "status": "fehler",
-  "letzter": "17.12.2026 21:52",
-  "text": "Clipping ohne clipvault-Zugriff (auch ich kann clipvault nicht prüfen), Dropshipping-Trigger ausgeschaltet, Lumeno-Status ohne Umsatz-/Zielzahl (Umsatz zuletzt 0).",
+  "letzter": "18.12.2026 21:52",
+  "text": "Clipping-Trigger, Nova und Dropshipping ausgeschaltet; clipvault nicht pruefbar; Trading-Kurse seit 11.12. veraltet. Lumeno laeuft, alle Workflows heute success.",
   "naechste": [
-   "Neuen Chat: Clipping-Aufgabe mit clipvault-Zugriff neu erstellen",
-   "Dropshipping-Aufgabe einschalten oder bewusst aus lassen"
+   "Entscheiden: Clipping/Nova/Dropshipping wieder einschalten oder bewusst aus lassen",
+   "Neuen Chat: Kontrolle mit clipvault-Zugriff neu erstellen"
   ]
  },
  "agenten": [
@@ -28,8 +28,8 @@
    "naechste": [
     "Upload 07:00"
    ],
-   "pruefung": "Lauf 05:41 ok, Uploads heute success, aber Umsatz-Stand und Abstand zum 100'000-$-Ziel stehen nicht im Status (Umsatz zuletzt 0, unbekannt/riesiger Abstand).",
-   "geprueft": "17.12.2026 21:52"
+   "pruefung": "Lauf 05:41 SUCCEEDED, Uploads heute alle success (Pause scheint beendet); Umsatz/Abstand zum 100'000-$-Ziel im Status: Umsatz unbekannt, Abstand ca. 100 %.",
+   "geprueft": "18.12.2026 21:52"
   },
   {
    "id": "lumeno-zahlen",
@@ -45,8 +45,8 @@
    "naechste": [
     "Nächster Lauf 22:17"
    ],
-   "pruefung": "Zahlen von 20:55 (jünger als 2 Std.), keine fehlgeschlagenen Workflows heute.",
-   "geprueft": "17.12.2026 21:52"
+   "pruefung": "Letzter Lauf 20:56, keine fehlgeschlagenen Workflows heute in lumeno-pipeline.",
+   "geprueft": "18.12.2026 21:52"
   },
   {
    "id": "trading",
@@ -56,12 +56,12 @@
    "bereich": "Trading",
    "zeit": "Wochenbericht im Trading-Chat",
    "aufgabe": "Chef mit 7 Abteilungen (Legalität, Wächter, Markt & News, Strategie & Backtest, Risiko & Kritiker, Buchhaltung & Bericht, Unabhängiger Prüfer).",
-   "status": "ok",
+   "status": "warnung",
    "letzter": "",
-   "text": "Trading läuft lokal auf dem ProBook; heute Donnerstag, kein Cloud-Lauf geplant.",
+   "text": "Kein Cloud-Trigger; Trading laeuft lokal auf dem ProBook, heute Freitag kein Cloud-Eintrag.",
    "naechste": [],
-   "pruefung": "Kein Cloud-Trigger mehr; Kurse in der Cloud-Kopie veraltet (11.12.), lokal nicht prüfbar.",
-   "geprueft": "17.12.2026 21:52"
+   "pruefung": "Kurse in der Cloud-Kopie veraltet (11.12.), kein Lauf von heute in runs.json (letzter 11.12.); lokal nicht pruefbar.",
+   "geprueft": "18.12.2026 21:52"
   },
   {
    "id": "nova",
@@ -71,7 +71,7 @@
    "bereich": "Nova",
    "zeit": "täglich 08:37",
    "aufgabe": "Führt den Projektstand von Nova nach, bereitet den nächsten Bauschritt vor und sagt dir genau, was du am PC tun musst.",
-   "status": "ok",
+   "status": "warnung",
    "letzter": "17.12.2026 08:38",
    "text": "Projektstand geprüft: Phase 1 unverändert. Offene Frage «wer baut» gestrichen, denn Claude Code am ProBook steht schon fest.",
    "naechste": [
@@ -79,8 +79,8 @@
     "PowerShell neu öffnen, Versionen prüfen",
     "Systemcheck laufen lassen, Ergebnis an Claude schicken"
    ],
-   "pruefung": "Heute 08:37 SUCCEEDED, nova.json Stand 17.12.",
-   "geprueft": "17.12.2026 21:52"
+   "pruefung": "Heute planmaessig kein Lauf (gerader Tag), aber Trigger seit 18.12. 06:32 ausgeschaltet: der Lauf am 19.12. faellt aus.",
+   "geprueft": "18.12.2026 21:52"
   },
   {
    "id": "clip",
@@ -96,8 +96,8 @@
    "naechste": [
     "Neuen Chat auf claude.ai: alle Repos hinzufügen und Aufgabe «Clipping-Agent» ersetzen lassen"
    ],
-   "pruefung": "Trigger 10:23 SUCCEEDED, aber ohne Zugriff auf clipvault: keine Zahlen/Workflows prüfbar; Freigabe-Agent und Kampagnen-Prüfer ausgeschaltet (Computer nicht erreichbar); Umsatz/Abstand zu 100'000 $ unbekannt.",
-   "geprueft": "17.12.2026 21:52"
+   "pruefung": "Trigger seit 18.12. 06:32 ausgeschaltet, kein Lauf heute; clipvault fuer die Kontrolle nicht zugaenglich (Workflows ungeprueft); Umsatz/Abstand zu 100'000 $ unbekannt.",
+   "geprueft": "18.12.2026 21:52"
   },
   {
    "id": "drop",
@@ -115,8 +115,8 @@
     "Lehrbetrieb fragen, Volljährigkeit klären",
     "Shopname entscheiden"
    ],
-   "pruefung": "Heute Lauftag, Trigger seit 15.12. ausgeschaltet: kein Lauf, dropship.json Stand 15.12.",
-   "geprueft": "17.12.2026 21:52"
+   "pruefung": "Trigger seit 15.12. ausgeschaltet, dropship.json Stand 15.12. (heute planmaessig kein Lauf, sonst Ausfall).",
+   "geprueft": "18.12.2026 21:52"
   }
  ]
 }
