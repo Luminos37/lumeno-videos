@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T16:56+00:00",
+ "stand": "2026-12-19T17:48+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1908,7 +1908,7 @@
     "abos": 0
    },
    "facebook": {
-    "aufrufe": 235,
+    "aufrufe": 236,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
@@ -2087,7 +2087,7 @@
     "instagram": "https://www.instagram.com/reel/DhGNHsZKNHe/"
    },
    "youtube": {
-    "aufrufe": 138,
+    "aufrufe": 107,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -2118,7 +2118,7 @@
     "instagram": "https://www.instagram.com/reel/DhHuiUusbMo/"
    },
    "youtube": {
-    "aufrufe": 81,
+    "aufrufe": 102,
     "likes": 1,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -2156,7 +2156,7 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 54,
+    "aufrufe": 61,
     "follower": 0
    },
    "format": "Sketch (neuer Look, Café)",
@@ -2180,25 +2180,25 @@
     "instagram": "https://www.instagram.com/reel/DhIxxRCO7pE/"
    },
    "youtube": {
-    "aufrufe": 0,
+    "aufrufe": 93,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 0,
+    "aufrufe": 7,
     "follower": 0
    },
    "format": "Sketch (neuer Look, Korrektur-Hook)",
    "instagram": {
-    "aufrufe": 0,
-    "reichweite": 0,
+    "aufrufe": 10,
+    "reichweite": 9,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": null
+    "wiedergabe_s": 3.8
    }
   }
  ],
@@ -2564,14 +2564,14 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 7826,
-  "facebook": 16038,
-  "instagram": 6765
+  "youtube": 7909,
+  "facebook": 16053,
+  "instagram": 6775
  },
  "follower": {
   "instagram": 1,
   "youtube": 1,
-  "facebook": 15
+  "facebook": 16
  },
  "follower_verlauf": [
   {
@@ -2668,7 +2668,7 @@
    "datum": "2026-12-19",
    "instagram": 1,
    "youtube": 1,
-   "facebook": 15
+   "facebook": 16
   }
  ],
  "kennzahlen": {
@@ -2683,7 +2683,7 @@
   {
    "format": "Liste kurz (021-Muster)",
    "videos": 18,
-   "schnitt": 746
+   "schnitt": 747
   },
   {
    "format": "Rätsel-Serie",
@@ -2716,14 +2716,14 @@
    "schnitt": 381
   },
   {
-   "format": "POV-Sketch (neuer Look)",
-   "videos": 1,
-   "schnitt": 353
-  },
-  {
    "format": "Sketch (neuer Look, Café)",
    "videos": 1,
-   "schnitt": 342
+   "schnitt": 349
+  },
+  {
+   "format": "POV-Sketch (neuer Look)",
+   "videos": 1,
+   "schnitt": 322
   },
   {
    "format": "Quiz",
@@ -2771,6 +2771,11 @@
    "schnitt": 163
   },
   {
+   "format": "Sketch (neuer Look, Korrektur-Hook)",
+   "videos": 1,
+   "schnitt": 110
+  },
+  {
    "format": "Kontrolle: Dialog + Fehler + Lösung",
    "videos": 2,
    "schnitt": 16
@@ -2779,11 +2784,6 @@
    "format": "Dialog-Sketch",
    "videos": 1,
    "schnitt": 3
-  },
-  {
-   "format": "Sketch (neuer Look, Korrektur-Hook)",
-   "videos": 1,
-   "schnitt": 0
   }
  ],
  "mosalingua": [
@@ -2947,9 +2947,9 @@
   },
   {
    "datum": "2026-12-19",
-   "youtube": 7826,
-   "facebook": 16038,
-   "instagram": 6765
+   "youtube": 7909,
+   "facebook": 16053,
+   "instagram": 6775
   }
  ]
 }
