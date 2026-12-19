@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T13:56+00:00",
+ "stand": "2026-12-19T14:52+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -2156,18 +2156,18 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 26,
+    "aufrufe": 31,
     "follower": 0
    },
    "format": "Sketch (neuer Look, Café)",
    "instagram": {
-    "aufrufe": 118,
-    "reichweite": 101,
+    "aufrufe": 119,
+    "reichweite": 105,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 6.4
+    "wiedergabe_s": 6.5
    }
   }
  ],
@@ -2534,8 +2534,8 @@
  ],
  "summen": {
   "youtube": 7837,
-  "facebook": 16009,
-  "instagram": 6762
+  "facebook": 16014,
+  "instagram": 6763
  },
  "follower": {
   "instagram": 1,
@@ -2690,14 +2690,14 @@
    "schnitt": 353
   },
   {
+   "format": "Sketch (neuer Look, Café)",
+   "videos": 1,
+   "schnitt": 318
+  },
+  {
    "format": "Quiz",
    "videos": 1,
    "schnitt": 314
-  },
-  {
-   "format": "Sketch (neuer Look, Café)",
-   "videos": 1,
-   "schnitt": 312
   },
   {
    "format": "Vergleich (nur Stärken)",
@@ -2912,8 +2912,8 @@
   {
    "datum": "2026-12-19",
    "youtube": 7837,
-   "facebook": 16009,
-   "instagram": 6762
+   "facebook": 16014,
+   "instagram": 6763
   }
  ]
 }
