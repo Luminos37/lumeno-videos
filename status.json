@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T10:50+00:00",
+ "stand": "2026-12-19T11:51+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -327,7 +327,7 @@
     "abos": 0
    },
    "facebook": {
-    "aufrufe": 0,
+    "aufrufe": 1,
     "follower": 0
    },
    "format": "Warte-auf-Auflösung",
@@ -2037,13 +2037,13 @@
    },
    "format": "Teilen-Challenge",
    "instagram": {
-    "aufrufe": 17,
-    "reichweite": 16,
+    "aufrufe": 21,
+    "reichweite": 18,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 5.8
+    "wiedergabe_s": 7.5
    }
   },
   {
@@ -2119,7 +2119,7 @@
    },
    "youtube": {
     "aufrufe": 78,
-    "likes": 0,
+    "likes": 1,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
@@ -2130,13 +2130,44 @@
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 17,
-    "reichweite": 17,
+    "aufrufe": 19,
+    "reichweite": 19,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 2.2
+    "wiedergabe_s": 2.4
+   }
+  },
+  {
+   "id": "086_look_cafe_to_go",
+   "titel": "Don't say «yes» im Café",
+   "datum": "2026-12-19",
+   "links": {
+    "youtube": "https://youtube.com/shorts/JQe0yX15KcM",
+    "facebook": "https://www.facebook.com/reel/1849494229425022",
+    "instagram": "https://www.instagram.com/reel/DhIPEofAXcU/"
+   },
+   "youtube": {
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 1,
+    "follower": 0
+   },
+   "format": "Sketch (neuer Look, Café)",
+   "instagram": {
+    "aufrufe": 0,
+    "reichweite": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": null
    }
   }
  ],
@@ -2484,7 +2515,7 @@
   {
    "id": "086_look_cafe_to_go",
    "zeit": "2026-12-19T12:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "087_look_more_good_better",
@@ -2503,8 +2534,8 @@
  ],
  "summen": {
   "youtube": 7666,
-  "facebook": 15981,
-  "instagram": 6637
+  "facebook": 15983,
+  "instagram": 6643
  },
  "follower": {
   "instagram": 1,
@@ -2610,11 +2641,11 @@
   }
  ],
  "kennzahlen": {
-  "likes": 23,
+  "likes": 24,
   "kommentare": 1,
   "gespeichert": 1,
   "geteilt": 2,
-  "ig_wiedergabe_s": 5.3,
+  "ig_wiedergabe_s": 5.4,
   "yt_bindung": 55.9
  },
  "formate": [
@@ -2691,7 +2722,7 @@
   {
    "format": "Warte-auf-Auflösung",
    "videos": 1,
-   "schnitt": 181
+   "schnitt": 182
   },
   {
    "format": "Stil B: Fakten-Liste, ohne Figuren",
@@ -2712,6 +2743,11 @@
    "format": "Dialog-Sketch",
    "videos": 1,
    "schnitt": 3
+  },
+  {
+   "format": "Sketch (neuer Look, Café)",
+   "videos": 1,
+   "schnitt": 1
   }
  ],
  "mosalingua": [
@@ -2876,8 +2912,8 @@
   {
    "datum": "2026-12-19",
    "youtube": 7666,
-   "facebook": 15981,
-   "instagram": 6637
+   "facebook": 15983,
+   "instagram": 6643
   }
  ]
 }
