@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T13:07+00:00",
+ "stand": "2026-12-19T13:56+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -2130,8 +2130,8 @@
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 19,
-    "reichweite": 19,
+    "aufrufe": 20,
+    "reichweite": 20,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
@@ -2149,25 +2149,25 @@
     "instagram": "https://www.instagram.com/reel/DhIPEofAXcU/"
    },
    "youtube": {
-    "aufrufe": 106,
+    "aufrufe": 168,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 12,
+    "aufrufe": 26,
     "follower": 0
    },
    "format": "Sketch (neuer Look, Café)",
    "instagram": {
-    "aufrufe": 64,
-    "reichweite": 36,
+    "aufrufe": 118,
+    "reichweite": 101,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 7.6
+    "wiedergabe_s": 6.4
    }
   }
  ],
@@ -2533,9 +2533,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 7775,
-  "facebook": 15995,
-  "instagram": 6707
+  "youtube": 7837,
+  "facebook": 16009,
+  "instagram": 6762
  },
  "follower": {
   "instagram": 1,
@@ -2695,6 +2695,11 @@
    "schnitt": 314
   },
   {
+   "format": "Sketch (neuer Look, Café)",
+   "videos": 1,
+   "schnitt": 312
+  },
+  {
    "format": "Vergleich (nur Stärken)",
    "videos": 1,
    "schnitt": 300
@@ -2721,11 +2726,6 @@
   },
   {
    "format": "Warte-auf-Auflösung",
-   "videos": 1,
-   "schnitt": 182
-  },
-  {
-   "format": "Sketch (neuer Look, Café)",
    "videos": 1,
    "schnitt": 182
   },
@@ -2911,9 +2911,9 @@
   },
   {
    "datum": "2026-12-19",
-   "youtube": 7775,
-   "facebook": 15995,
-   "instagram": 6707
+   "youtube": 7837,
+   "facebook": 16009,
+   "instagram": 6762
   }
  ]
 }
