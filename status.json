@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T09:56+00:00",
+ "stand": "2026-12-19T10:50+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -2125,7 +2125,7 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 177,
+    "aufrufe": 220,
     "follower": 1
    },
    "format": "Liste kurz (021-Muster)",
@@ -2503,7 +2503,7 @@
  ],
  "summen": {
   "youtube": 7666,
-  "facebook": 15938,
+  "facebook": 15981,
   "instagram": 6637
  },
  "follower": {
@@ -2621,7 +2621,7 @@
   {
    "format": "Liste kurz (021-Muster)",
    "videos": 18,
-   "schnitt": 743
+   "schnitt": 746
   },
   {
    "format": "Rätsel-Serie",
@@ -2876,7 +2876,7 @@
   {
    "datum": "2026-12-19",
    "youtube": 7666,
-   "facebook": 15938,
+   "facebook": 15981,
    "instagram": 6637
   }
  ]
