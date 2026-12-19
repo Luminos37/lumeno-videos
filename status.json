@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T05:10+00:00",
+ "stand": "2026-12-19T07:14+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -2001,13 +2001,13 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 216,
+    "aufrufe": 217,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 39,
-    "reichweite": 38,
+    "aufrufe": 42,
+    "reichweite": 41,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
@@ -2106,6 +2106,37 @@
     "gespeichert": 0,
     "geteilt": 0,
     "wiedergabe_s": 6.5
+   }
+  },
+  {
+   "id": "085_kurz_stocking_mistletoe",
+   "titel": "2 Weihnachtswörter, die du nie gelernt hast",
+   "datum": "2026-12-19",
+   "links": {
+    "youtube": "https://youtube.com/shorts/dFe_VznXLng",
+    "facebook": "https://www.facebook.com/reel/1490397112534574",
+    "instagram": "https://www.instagram.com/reel/DhHuiUusbMo/"
+   },
+   "youtube": {
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 0,
+    "follower": 0
+   },
+   "format": "Liste kurz (021-Muster)",
+   "instagram": {
+    "aufrufe": 0,
+    "reichweite": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": null
    }
   }
  ],
@@ -2448,7 +2479,7 @@
   {
    "id": "085_kurz_stocking_mistletoe",
    "zeit": "2026-12-19T07:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "086_look_cafe_to_go",
@@ -2472,8 +2503,8 @@
  ],
  "summen": {
   "youtube": 7588,
-  "facebook": 15757,
-  "instagram": 6612
+  "facebook": 15758,
+  "instagram": 6615
  },
  "follower": {
   "instagram": 1,
@@ -2589,8 +2620,8 @@
  "formate": [
   {
    "format": "Liste kurz (021-Muster)",
-   "videos": 17,
-   "schnitt": 771
+   "videos": 18,
+   "schnitt": 728
   },
   {
    "format": "Rätsel-Serie",
@@ -2845,8 +2876,8 @@
   {
    "datum": "2026-12-19",
    "youtube": 7588,
-   "facebook": 15757,
-   "instagram": 6612
+   "facebook": 15758,
+   "instagram": 6615
   }
  ]
 }
