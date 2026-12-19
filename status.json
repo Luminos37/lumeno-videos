@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T17:48+00:00",
+ "stand": "2026-12-19T19:01+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1598,7 +1598,7 @@
     "abos": 0
    },
    "facebook": {
-    "aufrufe": 229,
+    "aufrufe": 230,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
@@ -2118,7 +2118,7 @@
     "instagram": "https://www.instagram.com/reel/DhHuiUusbMo/"
    },
    "youtube": {
-    "aufrufe": 102,
+    "aufrufe": 108,
     "likes": 1,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -2156,7 +2156,7 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 61,
+    "aufrufe": 62,
     "follower": 0
    },
    "format": "Sketch (neuer Look, Café)",
@@ -2180,25 +2180,56 @@
     "instagram": "https://www.instagram.com/reel/DhIxxRCO7pE/"
    },
    "youtube": {
-    "aufrufe": 93,
+    "aufrufe": 159,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 7,
+    "aufrufe": 33,
     "follower": 0
    },
    "format": "Sketch (neuer Look, Korrektur-Hook)",
    "instagram": {
-    "aufrufe": 10,
-    "reichweite": 9,
+    "aufrufe": 14,
+    "reichweite": 12,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 3.8
+    "wiedergabe_s": 5.2
+   }
+  },
+  {
+   "id": "088_raetsel_serie_12_moon",
+   "titel": "Teil 12: Hast du A oder B getippt?",
+   "datum": "2026-12-19",
+   "links": {
+    "youtube": "https://youtube.com/shorts/i7Do46RpDgE",
+    "facebook": "https://www.facebook.com/reel/2226035508342524",
+    "instagram": "https://www.instagram.com/reel/DhI_tLetICz/"
+   },
+   "youtube": {
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 15,
+    "follower": 0
+   },
+   "format": "Rätsel-Serie",
+   "instagram": {
+    "aufrufe": 0,
+    "reichweite": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": null
    }
   }
  ],
@@ -2556,7 +2587,7 @@
   {
    "id": "088_raetsel_serie_12_moon",
    "zeit": "2026-12-19T19:00",
-   "fertig": false
+   "fertig": true
   }
  ],
  "todos": [
@@ -2564,9 +2595,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 7909,
-  "facebook": 16053,
-  "instagram": 6775
+  "youtube": 7981,
+  "facebook": 16096,
+  "instagram": 6779
  },
  "follower": {
   "instagram": 1,
@@ -2683,12 +2714,7 @@
   {
    "format": "Liste kurz (021-Muster)",
    "videos": 18,
-   "schnitt": 747
-  },
-  {
-   "format": "Rätsel-Serie",
-   "videos": 8,
-   "schnitt": 439
+   "schnitt": 748
   },
   {
    "format": "Wörtlich übersetzt vs. echt",
@@ -2706,6 +2732,11 @@
    "schnitt": 392
   },
   {
+   "format": "Rätsel-Serie",
+   "videos": 9,
+   "schnitt": 392
+  },
+  {
    "format": "Büro-Liste (021-Muster)",
    "videos": 1,
    "schnitt": 382
@@ -2718,7 +2749,7 @@
   {
    "format": "Sketch (neuer Look, Café)",
    "videos": 1,
-   "schnitt": 349
+   "schnitt": 350
   },
   {
    "format": "POV-Sketch (neuer Look)",
@@ -2751,6 +2782,11 @@
    "schnitt": 216
   },
   {
+   "format": "Sketch (neuer Look, Korrektur-Hook)",
+   "videos": 1,
+   "schnitt": 206
+  },
+  {
    "format": "Sag nicht / sag lieber + Dialog",
    "videos": 2,
    "schnitt": 202
@@ -2769,11 +2805,6 @@
    "format": "Sketch neu",
    "videos": 1,
    "schnitt": 163
-  },
-  {
-   "format": "Sketch (neuer Look, Korrektur-Hook)",
-   "videos": 1,
-   "schnitt": 110
   },
   {
    "format": "Kontrolle: Dialog + Fehler + Lösung",
@@ -2947,9 +2978,9 @@
   },
   {
    "datum": "2026-12-19",
-   "youtube": 7909,
-   "facebook": 16053,
-   "instagram": 6775
+   "youtube": 7981,
+   "facebook": 16096,
+   "instagram": 6779
   }
  ]
 }
