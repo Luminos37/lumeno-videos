@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T15:53+00:00",
+ "stand": "2026-12-19T16:56+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -2056,7 +2056,7 @@
     "instagram": "https://www.instagram.com/reel/DhGcBdRh_TQ/"
    },
    "youtube": {
-    "aufrufe": 90,
+    "aufrufe": 79,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -2118,25 +2118,25 @@
     "instagram": "https://www.instagram.com/reel/DhHuiUusbMo/"
    },
    "youtube": {
-    "aufrufe": 91,
+    "aufrufe": 81,
     "likes": 1,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 221,
+    "aufrufe": 222,
     "follower": 1
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 20,
-    "reichweite": 20,
+    "aufrufe": 21,
+    "reichweite": 21,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 2.4
+    "wiedergabe_s": 2.6
    }
   },
   {
@@ -2156,7 +2156,7 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 44,
+    "aufrufe": 54,
     "follower": 0
    },
    "format": "Sketch (neuer Look, Café)",
@@ -2168,6 +2168,37 @@
     "gespeichert": 0,
     "geteilt": 0,
     "wiedergabe_s": 6.4
+   }
+  },
+  {
+   "id": "087_look_more_good_better",
+   "titel": "POV: Du sagst «more good»",
+   "datum": "2026-12-19",
+   "links": {
+    "youtube": "https://youtube.com/shorts/Snun_vnhtII",
+    "facebook": "https://www.facebook.com/reel/1433456771934153",
+    "instagram": "https://www.instagram.com/reel/DhIxxRCO7pE/"
+   },
+   "youtube": {
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 0,
+    "follower": 0
+   },
+   "format": "Sketch (neuer Look, Korrektur-Hook)",
+   "instagram": {
+    "aufrufe": 0,
+    "reichweite": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": null
    }
   }
  ],
@@ -2520,7 +2551,7 @@
   {
    "id": "087_look_more_good_better",
    "zeit": "2026-12-19T17:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "088_raetsel_serie_12_moon",
@@ -2533,9 +2564,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 7847,
-  "facebook": 16027,
-  "instagram": 6764
+  "youtube": 7826,
+  "facebook": 16038,
+  "instagram": 6765
  },
  "follower": {
   "instagram": 1,
@@ -2657,7 +2688,7 @@
   {
    "format": "Rätsel-Serie",
    "videos": 8,
-   "schnitt": 441
+   "schnitt": 439
   },
   {
    "format": "Wörtlich übersetzt vs. echt",
@@ -2692,7 +2723,7 @@
   {
    "format": "Sketch (neuer Look, Café)",
    "videos": 1,
-   "schnitt": 332
+   "schnitt": 342
   },
   {
    "format": "Quiz",
@@ -2748,6 +2779,11 @@
    "format": "Dialog-Sketch",
    "videos": 1,
    "schnitt": 3
+  },
+  {
+   "format": "Sketch (neuer Look, Korrektur-Hook)",
+   "videos": 1,
+   "schnitt": 0
   }
  ],
  "mosalingua": [
@@ -2911,9 +2947,9 @@
   },
   {
    "datum": "2026-12-19",
-   "youtube": 7847,
-   "facebook": 16027,
-   "instagram": 6764
+   "youtube": 7826,
+   "facebook": 16038,
+   "instagram": 6765
   }
  ]
 }
