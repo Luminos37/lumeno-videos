@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T20:56+00:00",
+ "stand": "2026-12-19T21:50+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -2130,13 +2130,13 @@
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 21,
-    "reichweite": 21,
+    "aufrufe": 24,
+    "reichweite": 22,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 2.6
+    "wiedergabe_s": 3.9
    }
   },
   {
@@ -2156,7 +2156,7 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 62,
+    "aufrufe": 65,
     "follower": 0
    },
    "format": "Sketch (neuer Look, Café)",
@@ -2187,18 +2187,18 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 90,
+    "aufrufe": 115,
     "follower": 0
    },
    "format": "Sketch (neuer Look, Korrektur-Hook)",
    "instagram": {
-    "aufrufe": 17,
-    "reichweite": 17,
+    "aufrufe": 20,
+    "reichweite": 18,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 4.3
+    "wiedergabe_s": 4.1
    }
   },
   {
@@ -2218,18 +2218,18 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 167,
+    "aufrufe": 209,
     "follower": 0
    },
    "format": "Rätsel-Serie",
    "instagram": {
-    "aufrufe": 9,
-    "reichweite": 7,
+    "aufrufe": 10,
+    "reichweite": 9,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 1.1
+    "wiedergabe_s": 1.7
    }
   }
  ],
@@ -2596,8 +2596,8 @@
  ],
  "summen": {
   "youtube": 8054,
-  "facebook": 16305,
-  "instagram": 6791
+  "facebook": 16375,
+  "instagram": 6798
  },
  "follower": {
   "instagram": 1,
@@ -2719,7 +2719,7 @@
   {
    "format": "Rätsel-Serie",
    "videos": 9,
-   "schnitt": 418
+   "schnitt": 423
   },
   {
    "format": "Wörtlich übersetzt vs. echt",
@@ -2749,7 +2749,7 @@
   {
    "format": "Sketch (neuer Look, Café)",
    "videos": 1,
-   "schnitt": 350
+   "schnitt": 353
   },
   {
    "format": "POV-Sketch (neuer Look)",
@@ -2769,7 +2769,7 @@
   {
    "format": "Sketch (neuer Look, Korrektur-Hook)",
    "videos": 1,
-   "schnitt": 266
+   "schnitt": 294
   },
   {
    "format": "Panne-Sketch",
@@ -2979,8 +2979,8 @@
   {
    "datum": "2026-12-19",
    "youtube": 8054,
-   "facebook": 16305,
-   "instagram": 6791
+   "facebook": 16375,
+   "instagram": 6798
   }
  ]
 }
