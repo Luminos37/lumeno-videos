@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T11:51+00:00",
+ "stand": "2026-12-19T13:07+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -2118,14 +2118,14 @@
     "instagram": "https://www.instagram.com/reel/DhHuiUusbMo/"
    },
    "youtube": {
-    "aufrufe": 78,
+    "aufrufe": 81,
     "likes": 1,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 220,
+    "aufrufe": 221,
     "follower": 1
    },
    "format": "Liste kurz (021-Muster)",
@@ -2149,25 +2149,25 @@
     "instagram": "https://www.instagram.com/reel/DhIPEofAXcU/"
    },
    "youtube": {
-    "aufrufe": 0,
+    "aufrufe": 106,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 1,
+    "aufrufe": 12,
     "follower": 0
    },
    "format": "Sketch (neuer Look, Café)",
    "instagram": {
-    "aufrufe": 0,
-    "reichweite": 0,
+    "aufrufe": 64,
+    "reichweite": 36,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": null
+    "wiedergabe_s": 7.6
    }
   }
  ],
@@ -2533,9 +2533,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 7666,
-  "facebook": 15983,
-  "instagram": 6643
+  "youtube": 7775,
+  "facebook": 15995,
+  "instagram": 6707
  },
  "follower": {
   "instagram": 1,
@@ -2725,6 +2725,11 @@
    "schnitt": 182
   },
   {
+   "format": "Sketch (neuer Look, Café)",
+   "videos": 1,
+   "schnitt": 182
+  },
+  {
    "format": "Stil B: Fakten-Liste, ohne Figuren",
    "videos": 2,
    "schnitt": 164
@@ -2743,11 +2748,6 @@
    "format": "Dialog-Sketch",
    "videos": 1,
    "schnitt": 3
-  },
-  {
-   "format": "Sketch (neuer Look, Café)",
-   "videos": 1,
-   "schnitt": 1
   }
  ],
  "mosalingua": [
@@ -2911,9 +2911,9 @@
   },
   {
    "datum": "2026-12-19",
-   "youtube": 7666,
-   "facebook": 15983,
-   "instagram": 6643
+   "youtube": 7775,
+   "facebook": 15995,
+   "instagram": 6707
   }
  ]
 }
