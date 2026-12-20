@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20T13:14+00:00",
+ "stand": "2026-12-20T14:07+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -2249,7 +2249,7 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 217,
+    "aufrufe": 220,
     "follower": 0
    },
    "format": "Liste kurz (045-Muster, Verständnis-Frust)",
@@ -2273,25 +2273,25 @@
     "instagram": "https://www.instagram.com/reel/DhKz5NVh46L/"
    },
    "youtube": {
-    "aufrufe": 33,
+    "aufrufe": 0,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 19,
+    "aufrufe": 35,
     "follower": 1
    },
    "format": "Rollenspiel (neuer Look, Weihnachtsfeier)",
    "instagram": {
-    "aufrufe": 1,
-    "reichweite": 1,
+    "aufrufe": 4,
+    "reichweite": 2,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 0.6
+    "wiedergabe_s": 0.5
    }
   }
  ],
@@ -2677,9 +2677,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 8161,
-  "facebook": 16704,
-  "instagram": 7276
+  "youtube": 8128,
+  "facebook": 16723,
+  "instagram": 7279
  },
  "follower": {
   "instagram": 1,
@@ -2820,12 +2820,12 @@
    "schnitt": 406
   },
   {
-   "format": "Schweizerdeutsch → Englisch",
+   "format": "Liste kurz (045-Muster, Verständnis-Frust)",
    "videos": 1,
-   "schnitt": 398
+   "schnitt": 401
   },
   {
-   "format": "Liste kurz (045-Muster, Verständnis-Frust)",
+   "format": "Schweizerdeutsch → Englisch",
    "videos": 1,
    "schnitt": 398
   },
@@ -2902,7 +2902,7 @@
   {
    "format": "Rollenspiel (neuer Look, Weihnachtsfeier)",
    "videos": 1,
-   "schnitt": 53
+   "schnitt": 39
   },
   {
    "format": "Kontrolle: Dialog + Fehler + Lösung",
@@ -3087,9 +3087,9 @@
   },
   {
    "datum": "2026-12-20",
-   "youtube": 8161,
-   "facebook": 16704,
-   "instagram": 7276
+   "youtube": 8128,
+   "facebook": 16723,
+   "instagram": 7279
   }
  ]
 }
