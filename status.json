@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20T09:55+00:00",
+ "stand": "2026-12-20T10:54+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -2223,8 +2223,8 @@
    },
    "format": "Rätsel-Serie",
    "instagram": {
-    "aufrufe": 106,
-    "reichweite": 101,
+    "aufrufe": 107,
+    "reichweite": 102,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
@@ -2242,14 +2242,14 @@
     "instagram": "https://www.instagram.com/reel/DhKTeCjA1Ma/"
    },
    "youtube": {
-    "aufrufe": 53,
+    "aufrufe": 56,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 213,
+    "aufrufe": 216,
     "follower": 0
    },
    "format": "Liste kurz (045-Muster, Verständnis-Frust)",
@@ -2646,9 +2646,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 8125,
-  "facebook": 16680,
-  "instagram": 7274
+  "youtube": 8128,
+  "facebook": 16683,
+  "instagram": 7275
  },
  "follower": {
   "instagram": 1,
@@ -2794,14 +2794,14 @@
    "schnitt": 398
   },
   {
+   "format": "Liste kurz (045-Muster, Verständnis-Frust)",
+   "videos": 1,
+   "schnitt": 397
+  },
+  {
    "format": "Teilen-Challenge",
    "videos": 13,
    "schnitt": 392
-  },
-  {
-   "format": "Liste kurz (045-Muster, Verständnis-Frust)",
-   "videos": 1,
-   "schnitt": 391
   },
   {
    "format": "Büro-Liste (021-Muster)",
@@ -3051,9 +3051,9 @@
   },
   {
    "datum": "2026-12-20",
-   "youtube": 8125,
-   "facebook": 16680,
-   "instagram": 7274
+   "youtube": 8128,
+   "facebook": 16683,
+   "instagram": 7275
   }
  ]
 }
