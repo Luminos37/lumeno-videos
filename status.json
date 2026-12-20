@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20T18:05+00:00",
+ "stand": "2026-12-20T19:06+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1598,7 +1598,7 @@
     "abos": 0
    },
    "facebook": {
-    "aufrufe": 230,
+    "aufrufe": 231,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
@@ -2063,7 +2063,7 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 212,
+    "aufrufe": 213,
     "follower": 0
    },
    "format": "Rätsel-Serie",
@@ -2118,7 +2118,7 @@
     "instagram": "https://www.instagram.com/reel/DhHuiUusbMo/"
    },
    "youtube": {
-    "aufrufe": 128,
+    "aufrufe": 129,
     "likes": 1,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -2242,14 +2242,14 @@
     "instagram": "https://www.instagram.com/reel/DhKTeCjA1Ma/"
    },
    "youtube": {
-    "aufrufe": 65,
+    "aufrufe": 70,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 229,
+    "aufrufe": 236,
     "follower": 0
    },
    "format": "Liste kurz (045-Muster, Verständnis-Frust)",
@@ -2280,18 +2280,18 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 105,
+    "aufrufe": 106,
     "follower": 1
    },
    "format": "Rollenspiel (neuer Look, Weihnachtsfeier)",
    "instagram": {
-    "aufrufe": 6,
-    "reichweite": 6,
+    "aufrufe": 7,
+    "reichweite": 7,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 1.1
+    "wiedergabe_s": 1.0
    }
   },
   {
@@ -2304,19 +2304,50 @@
     "instagram": "https://www.instagram.com/reel/DhLYwt5h-RX/"
    },
    "youtube": {
-    "aufrufe": 4,
+    "aufrufe": 12,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 3,
+    "aufrufe": 22,
     "follower": 0
    },
    "format": "Rollenspiel (neuer Look, Vorstellungsgespräch)",
    "instagram": {
-    "aufrufe": 2,
+    "aufrufe": 4,
+    "reichweite": 3,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": 6.9
+   }
+  },
+  {
+   "id": "092_raetsel_serie_13_raining",
+   "titel": "«I'm over the moon» war B",
+   "datum": "2026-12-20",
+   "links": {
+    "youtube": "https://youtube.com/shorts/GWF38RLD4Aw",
+    "facebook": "https://www.facebook.com/reel/1709800133877375",
+    "instagram": "https://www.instagram.com/reel/DhLmsAQTTi8/"
+   },
+   "youtube": {
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 0,
+    "follower": 0
+   },
+   "format": "Rätsel-Serie",
+   "instagram": {
+    "aufrufe": 0,
     "reichweite": 0,
     "likes": 0,
     "kommentare": 0,
@@ -2700,7 +2731,7 @@
   {
    "id": "092_raetsel_serie_13_raining",
    "zeit": "2026-12-20T19:00",
-   "fertig": false
+   "fertig": true
   }
  ],
  "todos": [
@@ -2708,9 +2739,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 8105,
-  "facebook": 16806,
-  "instagram": 7283
+  "youtube": 8119,
+  "facebook": 16835,
+  "instagram": 7286
  },
  "follower": {
   "instagram": 1,
@@ -2841,14 +2872,9 @@
    "schnitt": 473
   },
   {
-   "format": "Rätsel-Serie",
-   "videos": 9,
-   "schnitt": 432
-  },
-  {
    "format": "Liste kurz (045-Muster, Verständnis-Frust)",
    "videos": 1,
-   "schnitt": 419
+   "schnitt": 431
   },
   {
    "format": "Wörtlich übersetzt vs. echt",
@@ -2864,6 +2890,11 @@
    "format": "Teilen-Challenge",
    "videos": 13,
    "schnitt": 392
+  },
+  {
+   "format": "Rätsel-Serie",
+   "videos": 10,
+   "schnitt": 389
   },
   {
    "format": "Liste (021-Muster)",
@@ -2933,17 +2964,17 @@
   {
    "format": "Rollenspiel (neuer Look, Weihnachtsfeier)",
    "videos": 1,
-   "schnitt": 149
+   "schnitt": 151
+  },
+  {
+   "format": "Rollenspiel (neuer Look, Vorstellungsgespräch)",
+   "videos": 1,
+   "schnitt": 38
   },
   {
    "format": "Kontrolle: Dialog + Fehler + Lösung",
    "videos": 2,
    "schnitt": 16
-  },
-  {
-   "format": "Rollenspiel (neuer Look, Vorstellungsgespräch)",
-   "videos": 1,
-   "schnitt": 9
   },
   {
    "format": "Dialog-Sketch",
@@ -3123,9 +3154,9 @@
   },
   {
    "datum": "2026-12-20",
-   "youtube": 8105,
-   "facebook": 16806,
-   "instagram": 7283
+   "youtube": 8119,
+   "facebook": 16835,
+   "instagram": 7286
   }
  ]
 }
