@@ -40,10 +40,10 @@
    "zeit": "stündlich 07:17–23:17",
    "aufgabe": "Holt jede Stunde die Zahlen von YouTube, Instagram und Facebook und liefert sie in die App (GitHub-Automatik, braucht kein Nutzungslimit).",
    "status": "ok",
-   "letzter": "20.12.2026 08:18",
-   "text": "Zahlen geliefert: 31'690 Aufrufe gesamt (YouTube 8'072 · Instagram 7'148 · Facebook 16'470).",
+   "letzter": "20.12.2026 09:04",
+   "text": "Zahlen geliefert: 31'942 Aufrufe gesamt (YouTube 8'080 · Instagram 7'257 · Facebook 16'605).",
    "naechste": [
-    "Nächster Lauf 09:17"
+    "Nächster Lauf 10:17"
    ],
    "pruefung": "Letzter Lauf 20:52, heute keine fehlgeschlagenen Workflows in lumeno-pipeline.",
    "geprueft": "19.12.2026 21:52"

@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20T07:17+00:00",
+ "stand": "2026-12-20T08:04+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -2130,7 +2130,7 @@
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 160,
+    "aufrufe": 161,
     "reichweite": 143,
     "likes": 1,
     "kommentare": 0,
@@ -2224,12 +2224,12 @@
    "format": "Rätsel-Serie",
    "instagram": {
     "aufrufe": 106,
-    "reichweite": 100,
+    "reichweite": 101,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 2.5
+    "wiedergabe_s": 2.7
    }
   },
   {
@@ -2242,25 +2242,25 @@
     "instagram": "https://www.instagram.com/reel/DhKTeCjA1Ma/"
    },
    "youtube": {
-    "aufrufe": 0,
+    "aufrufe": 8,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 3,
+    "aufrufe": 138,
     "follower": 0
    },
    "format": "Liste kurz (045-Muster, Verständnis-Frust)",
    "instagram": {
-    "aufrufe": 0,
-    "reichweite": 0,
+    "aufrufe": 108,
+    "reichweite": 59,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": null
+    "wiedergabe_s": 5.9
    }
   }
  ],
@@ -2646,9 +2646,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 8072,
-  "facebook": 16470,
-  "instagram": 7148
+  "youtube": 8080,
+  "facebook": 16605,
+  "instagram": 7257
  },
  "follower": {
   "instagram": 1,
@@ -2829,6 +2829,11 @@
    "schnitt": 300
   },
   {
+   "format": "Liste kurz (045-Muster, Verständnis-Frust)",
+   "videos": 1,
+   "schnitt": 254
+  },
+  {
    "format": "Panne-Sketch",
    "videos": 2,
    "schnitt": 248
@@ -2870,11 +2875,6 @@
   },
   {
    "format": "Dialog-Sketch",
-   "videos": 1,
-   "schnitt": 3
-  },
-  {
-   "format": "Liste kurz (045-Muster, Verständnis-Frust)",
    "videos": 1,
    "schnitt": 3
   }
@@ -3051,9 +3051,9 @@
   },
   {
    "datum": "2026-12-20",
-   "youtube": 8072,
-   "facebook": 16470,
-   "instagram": 7148
+   "youtube": 8080,
+   "facebook": 16605,
+   "instagram": 7257
   }
  ]
 }
