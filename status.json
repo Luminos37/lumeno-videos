@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T22:50+00:00",
+ "stand": "2026-12-20T04:45+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -754,7 +754,7 @@
     "instagram": "https://www.instagram.com/reel/DgkOjzfQAtj/"
    },
    "youtube": {
-    "aufrufe": 156,
+    "aufrufe": 158,
     "likes": 1,
     "kommentare": 0,
     "bindung_prozent": 60.1,
@@ -1312,7 +1312,7 @@
     "instagram": "https://www.instagram.com/reel/DgvI6lCh2p7/"
    },
    "youtube": {
-    "aufrufe": 23,
+    "aufrufe": 24,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": 90.8,
@@ -1343,7 +1343,7 @@
     "instagram": "https://www.instagram.com/reel/DgvTUjqgCbC/"
    },
    "youtube": {
-    "aufrufe": 97,
+    "aufrufe": 98,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": 39.1,
@@ -1839,7 +1839,7 @@
     "instagram": "https://www.instagram.com/reel/DhAiM9tydtB/"
    },
    "youtube": {
-    "aufrufe": 141,
+    "aufrufe": 140,
     "likes": 1,
     "kommentare": 0,
     "bindung_prozent": 87.3,
@@ -1901,7 +1901,7 @@
     "instagram": "https://www.instagram.com/reel/DhClrWLKYRs/"
    },
    "youtube": {
-    "aufrufe": 72,
+    "aufrufe": 73,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": 45.6,
@@ -2118,7 +2118,7 @@
     "instagram": "https://www.instagram.com/reel/DhHuiUusbMo/"
    },
    "youtube": {
-    "aufrufe": 112,
+    "aufrufe": 124,
     "likes": 1,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -2130,13 +2130,13 @@
    },
    "format": "Liste kurz (021-Muster)",
    "instagram": {
-    "aufrufe": 33,
-    "reichweite": 26,
-    "likes": 0,
+    "aufrufe": 160,
+    "reichweite": 143,
+    "likes": 1,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 5.0
+    "wiedergabe_s": 7.3
    }
   },
   {
@@ -2156,7 +2156,7 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 67,
+    "aufrufe": 69,
     "follower": 0
    },
    "format": "Sketch (neuer Look, Café)",
@@ -2187,18 +2187,18 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 136,
-    "follower": 0
+    "aufrufe": 202,
+    "follower": 1
    },
    "format": "Sketch (neuer Look, Korrektur-Hook)",
    "instagram": {
-    "aufrufe": 100,
-    "reichweite": 58,
+    "aufrufe": 138,
+    "reichweite": 121,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 5.1
+    "wiedergabe_s": 5.6
    }
   },
   {
@@ -2223,13 +2223,13 @@
    },
    "format": "Rätsel-Serie",
    "instagram": {
-    "aufrufe": 25,
-    "reichweite": 23,
+    "aufrufe": 97,
+    "reichweite": 89,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": 1.9
+    "wiedergabe_s": 2.6
    }
   }
  ],
@@ -2591,18 +2591,18 @@
   }
  ],
  "todos": [
-  "Meta-Schlüssel erneuern bis 12.03.2027 (noch 83 Tage)",
+  "Meta-Schlüssel erneuern bis 12.03.2027 (noch 82 Tage)",
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 8053,
-  "facebook": 16398,
-  "instagram": 6902
+  "youtube": 8069,
+  "facebook": 16466,
+  "instagram": 7139
  },
  "follower": {
   "instagram": 1,
   "youtube": 1,
-  "facebook": 16
+  "facebook": 17
  },
  "follower_verlauf": [
   {
@@ -2697,13 +2697,19 @@
   },
   {
    "datum": "2026-12-19",
+   "instagram": "1",
+   "youtube": "1",
+   "facebook": "16"
+  },
+  {
+   "datum": "2026-12-20",
    "instagram": 1,
    "youtube": 1,
-   "facebook": 16
+   "facebook": 17
   }
  ],
  "kennzahlen": {
-  "likes": 24,
+  "likes": 25,
   "kommentare": 1,
   "gespeichert": 1,
   "geteilt": 2,
@@ -2714,27 +2720,27 @@
   {
    "format": "Liste kurz (021-Muster)",
    "videos": 18,
-   "schnitt": 749
+   "schnitt": 756
+  },
+  {
+   "format": "Sketch (neuer Look, Korrektur-Hook)",
+   "videos": 1,
+   "schnitt": 499
   },
   {
    "format": "Rätsel-Serie",
    "videos": 9,
-   "schnitt": 424
+   "schnitt": 432
   },
   {
    "format": "Wörtlich übersetzt vs. echt",
    "videos": 1,
-   "schnitt": 405
+   "schnitt": 406
   },
   {
    "format": "Schweizerdeutsch → Englisch",
    "videos": 1,
    "schnitt": 398
-  },
-  {
-   "format": "Sketch (neuer Look, Korrektur-Hook)",
-   "videos": 1,
-   "schnitt": 395
   },
   {
    "format": "Teilen-Challenge",
@@ -2754,7 +2760,7 @@
   {
    "format": "Sketch (neuer Look, Café)",
    "videos": 1,
-   "schnitt": 355
+   "schnitt": 357
   },
   {
    "format": "POV-Sketch (neuer Look)",
@@ -2986,6 +2992,12 @@
    "youtube": 8053,
    "facebook": 16398,
    "instagram": 6902
+  },
+  {
+   "datum": "2026-12-20",
+   "youtube": 8069,
+   "facebook": 16466,
+   "instagram": 7139
   }
  ]
 }
