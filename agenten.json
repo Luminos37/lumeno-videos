@@ -1,16 +1,16 @@
 {
- "stand": "20.12.2026 05:46",
+ "stand": "20.12.2026 21:52",
  "kontrolle": {
   "id": "kontrolle",
   "name": "Kontrolle",
   "icon": "🛡️",
   "zeit": "täglich 21:47",
   "status": "fehler",
-  "letzter": "19.12.2026 21:52",
-  "text": "Lumeno laeuft normal (alle Workflows success). Clipping, Nova und Dropshipping sind ausgeschaltet, Trading hat keinen Cloud-Lauf, clipvault ist fuer die Kontrolle nicht zugaenglich.",
+  "letzter": "20.12.2026 21:52",
+  "text": "Lumeno läuft normal. Clipping: Freigabe-Agent heute (18:17) wegen Nutzungslimit ausgefallen, Zahlen seit 17.12. veraltet. Nova, Dropshipping, Thronn-Clipping-Agent und Trading weiter ausgeschaltet/ohne Trigger.",
   "naechste": [
-   "Entscheiden: Clipping/Nova/Dropshipping wieder einschalten oder bewusst aus lassen",
-   "Neuen Chat: Kontrolle mit clipvault-Zugriff neu erstellen"
+   "Entscheiden: Nova/Dropshipping/Trading bewusst aus lassen oder wieder einschalten",
+   "Clipping: prüfen, ob heutiger Clip online ist; Nutzungslimit beachten"
   ]
  },
  "agenten": [
@@ -28,8 +28,8 @@
    "naechste": [
     "Upload laufend, Klick-Pruefung Sonntag"
    ],
-   "pruefung": "Lauf 05:41 SUCCEEDED, Uploads heute alle success, Firmen-Rollen (Trend-Scout bis Backtester) alle gelaufen; Umsatz unbekannt, Abstand ca. 100 % zum 100'000-$-Ziel (Followerziel/Umsatz nicht im Statustext).",
-   "geprueft": "19.12.2026 21:52"
+   "pruefung": "Lumeno läuft normal (nicht pausiert): Lauf 05:41 SUCCEEDED, alle Upload-Workflows heute success. Umsatz unbekannt, Abstand ca. 100 % zum 100'000-$-Ziel (Zahl fehlt im Status).",
+   "geprueft": "20.12.2026 21:52"
   },
   {
    "id": "lumeno-zahlen",
@@ -45,8 +45,8 @@
    "naechste": [
     "Nächster Lauf 21:17"
    ],
-   "pruefung": "Letzter Lauf 20:52, heute keine fehlgeschlagenen Workflows in lumeno-pipeline.",
-   "geprueft": "19.12.2026 21:52"
+   "pruefung": "Letzter Lauf 20:52, Statistik-Workflows heute alle success.",
+   "geprueft": "20.12.2026 21:52"
   },
   {
    "id": "trading",
@@ -58,10 +58,10 @@
    "aufgabe": "Chef mit 7 Abteilungen (Legalität, Wächter, Markt & News, Strategie & Backtest, Risiko & Kritiker, Buchhaltung & Bericht, Unabhängiger Prüfer).",
    "status": "warnung",
    "letzter": "",
-   "text": "Kein Cloud-Trigger; Trading laeuft lokal auf dem ProBook, heute Freitag kein Cloud-Eintrag.",
+   "text": "Sonntag: kein Trading-Lauf; kein Paper-Trading-Trigger in der Cloud.",
    "naechste": [],
-   "pruefung": "Samstag: kein Wochenbericht-Trigger in der Cloud, Kurse in der Cloud-Kopie veraltet (11.12.); lokal nicht pruefbar.",
-   "geprueft": "19.12.2026 21:52"
+   "pruefung": "Kurse in der Cloud-Kopie veraltet (11.12.), kein Trading-Trigger vorhanden; lokal nicht prüfbar.",
+   "geprueft": "20.12.2026 21:52"
   },
   {
    "id": "nova",
@@ -79,8 +79,8 @@
     "PowerShell neu öffnen, Versionen prüfen",
     "Systemcheck laufen lassen, Ergebnis an Claude schicken"
    ],
-   "pruefung": "Lauftag (19.), aber Trigger seit 18.12. ausgeschaltet: kein Lauf, nova.json Stand 17.12.",
-   "geprueft": "19.12.2026 21:52"
+   "pruefung": "Heute (20.) kein Lauftag; Trigger seit 18.12. ausgeschaltet, nova.json Stand 17.12.",
+   "geprueft": "20.12.2026 21:52"
   },
   {
    "id": "clip",
@@ -96,8 +96,8 @@
    "naechste": [
     "Neuen Chat auf claude.ai: alle Repos hinzufügen und Aufgabe «Clipping-Agent» ersetzen lassen"
    ],
-   "pruefung": "Trigger seit 18.12. ausgeschaltet, kein Lauf heute; clipvault fuer die Kontrolle nicht zugaenglich (Workflows ungeprueft); Umsatz/Abstand zu 100'000 $ unbekannt.",
-   "geprueft": "19.12.2026 21:52"
+   "pruefung": "Thronn-Clipping-Agent seit 18.12. aus; ClipVault-Freigabe-Agent (18:17) heute mit USAGE_LIMIT_REACHED ausgefallen; clipvault für Kontrolle nicht zugänglich; clip.json Stand 17.12; Umsatz/Abstand zu 100'000 $ unbekannt.",
+   "geprueft": "20.12.2026 21:52"
   },
   {
    "id": "drop",
@@ -115,8 +115,8 @@
     "Lehrbetrieb fragen, Volljährigkeit klären",
     "Shopname entscheiden"
    ],
-   "pruefung": "Trigger seit 15.12. ausgeschaltet; Lauftag (19.) ohne Lauf, dropship.json Stand 15.12.",
-   "geprueft": "19.12.2026 21:52"
+   "pruefung": "Trigger seit 15.12. ausgeschaltet; dropship.json Stand 15.12., Treuhänder-Mail wartet auf Oskar.",
+   "geprueft": "20.12.2026 21:52"
   }
  ]
 }
