@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20T04:45+00:00",
+ "stand": "2026-12-20T04:46+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -2588,6 +2588,26 @@
    "id": "088_raetsel_serie_12_moon",
    "zeit": "2026-12-19T19:00",
    "fertig": true
+  },
+  {
+   "id": "089_kurz_kamin_rentier",
+   "zeit": "2026-12-20T07:00",
+   "fertig": false
+  },
+  {
+   "id": "090_look_cheers_weihnachtsfeier",
+   "zeit": "2026-12-20T12:00",
+   "fertig": false
+  },
+  {
+   "id": "091_look_actually_interview",
+   "zeit": "2026-12-20T17:00",
+   "fertig": false
+  },
+  {
+   "id": "092_raetsel_serie_13_raining",
+   "zeit": "2026-12-20T19:00",
+   "fertig": false
   }
  ],
  "todos": [
