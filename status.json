@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20T15:05+00:00",
+ "stand": "2026-12-20T15:57+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -2118,7 +2118,7 @@
     "instagram": "https://www.instagram.com/reel/DhHuiUusbMo/"
    },
    "youtube": {
-    "aufrufe": 127,
+    "aufrufe": 128,
     "likes": 1,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -2149,7 +2149,7 @@
     "instagram": "https://www.instagram.com/reel/DhIPEofAXcU/"
    },
    "youtube": {
-    "aufrufe": 168,
+    "aufrufe": 127,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -2180,7 +2180,7 @@
     "instagram": "https://www.instagram.com/reel/DhIxxRCO7pE/"
    },
    "youtube": {
-    "aufrufe": 159,
+    "aufrufe": 132,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -2242,14 +2242,14 @@
     "instagram": "https://www.instagram.com/reel/DhKTeCjA1Ma/"
    },
    "youtube": {
-    "aufrufe": 59,
+    "aufrufe": 65,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 221,
+    "aufrufe": 222,
     "follower": 0
    },
    "format": "Liste kurz (045-Muster, Verständnis-Frust)",
@@ -2280,7 +2280,7 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 49,
+    "aufrufe": 62,
     "follower": 1
    },
    "format": "Rollenspiel (neuer Look, Weihnachtsfeier)",
@@ -2677,8 +2677,8 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 8169,
-  "facebook": 16738,
+  "youtube": 8108,
+  "facebook": 16752,
   "instagram": 7280
  },
  "follower": {
@@ -2807,7 +2807,7 @@
   {
    "format": "Sketch (neuer Look, Korrektur-Hook)",
    "videos": 1,
-   "schnitt": 499
+   "schnitt": 472
   },
   {
    "format": "Rätsel-Serie",
@@ -2815,14 +2815,14 @@
    "schnitt": 433
   },
   {
+   "format": "Liste kurz (045-Muster, Verständnis-Frust)",
+   "videos": 1,
+   "schnitt": 412
+  },
+  {
    "format": "Wörtlich übersetzt vs. echt",
    "videos": 1,
    "schnitt": 406
-  },
-  {
-   "format": "Liste kurz (045-Muster, Verständnis-Frust)",
-   "videos": 1,
-   "schnitt": 405
   },
   {
    "format": "Schweizerdeutsch → Englisch",
@@ -2845,14 +2845,14 @@
    "schnitt": 381
   },
   {
-   "format": "Sketch (neuer Look, Café)",
-   "videos": 1,
-   "schnitt": 357
-  },
-  {
    "format": "POV-Sketch (neuer Look)",
    "videos": 1,
    "schnitt": 322
+  },
+  {
+   "format": "Sketch (neuer Look, Café)",
+   "videos": 1,
+   "schnitt": 316
   },
   {
    "format": "Quiz",
@@ -2902,7 +2902,7 @@
   {
    "format": "Rollenspiel (neuer Look, Weihnachtsfeier)",
    "videos": 1,
-   "schnitt": 92
+   "schnitt": 105
   },
   {
    "format": "Kontrolle: Dialog + Fehler + Lösung",
@@ -3087,8 +3087,8 @@
   },
   {
    "datum": "2026-12-20",
-   "youtube": 8169,
-   "facebook": 16738,
+   "youtube": 8108,
+   "facebook": 16752,
    "instagram": 7280
   }
  ]
