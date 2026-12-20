@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20T11:51+00:00",
+ "stand": "2026-12-20T13:14+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -2242,7 +2242,7 @@
     "instagram": "https://www.instagram.com/reel/DhKTeCjA1Ma/"
    },
    "youtube": {
-    "aufrufe": 48,
+    "aufrufe": 56,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -2273,25 +2273,25 @@
     "instagram": "https://www.instagram.com/reel/DhKz5NVh46L/"
    },
    "youtube": {
-    "aufrufe": 0,
+    "aufrufe": 33,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 0,
-    "follower": 0
+    "aufrufe": 19,
+    "follower": 1
    },
    "format": "Rollenspiel (neuer Look, Weihnachtsfeier)",
    "instagram": {
-    "aufrufe": 0,
-    "reichweite": 0,
+    "aufrufe": 1,
+    "reichweite": 1,
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
     "geteilt": 0,
-    "wiedergabe_s": null
+    "wiedergabe_s": 0.6
    }
   }
  ],
@@ -2677,14 +2677,14 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 8120,
-  "facebook": 16685,
-  "instagram": 7275
+  "youtube": 8161,
+  "facebook": 16704,
+  "instagram": 7276
  },
  "follower": {
   "instagram": 1,
   "youtube": 1,
-  "facebook": 17
+  "facebook": 18
  },
  "follower_verlauf": [
   {
@@ -2787,7 +2787,7 @@
    "datum": "2026-12-20",
    "instagram": 1,
    "youtube": 1,
-   "facebook": 17
+   "facebook": 18
   }
  ],
  "kennzahlen": {
@@ -2825,14 +2825,14 @@
    "schnitt": 398
   },
   {
+   "format": "Liste kurz (045-Muster, Verständnis-Frust)",
+   "videos": 1,
+   "schnitt": 398
+  },
+  {
    "format": "Teilen-Challenge",
    "videos": 13,
    "schnitt": 392
-  },
-  {
-   "format": "Liste kurz (045-Muster, Verständnis-Frust)",
-   "videos": 1,
-   "schnitt": 390
   },
   {
    "format": "Büro-Liste (021-Muster)",
@@ -2900,6 +2900,11 @@
    "schnitt": 163
   },
   {
+   "format": "Rollenspiel (neuer Look, Weihnachtsfeier)",
+   "videos": 1,
+   "schnitt": 53
+  },
+  {
    "format": "Kontrolle: Dialog + Fehler + Lösung",
    "videos": 2,
    "schnitt": 16
@@ -2908,11 +2913,6 @@
    "format": "Dialog-Sketch",
    "videos": 1,
    "schnitt": 3
-  },
-  {
-   "format": "Rollenspiel (neuer Look, Weihnachtsfeier)",
-   "videos": 1,
-   "schnitt": 0
   }
  ],
  "mosalingua": [
@@ -3087,9 +3087,9 @@
   },
   {
    "datum": "2026-12-20",
-   "youtube": 8120,
-   "facebook": 16685,
-   "instagram": 7275
+   "youtube": 8161,
+   "facebook": 16704,
+   "instagram": 7276
   }
  ]
 }
