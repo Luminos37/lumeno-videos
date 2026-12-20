@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20T08:59+00:00",
+ "stand": "2026-12-20T09:55+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -2242,14 +2242,14 @@
     "instagram": "https://www.instagram.com/reel/DhKTeCjA1Ma/"
    },
    "youtube": {
-    "aufrufe": 33,
+    "aufrufe": 53,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 210,
+    "aufrufe": 213,
     "follower": 0
    },
    "format": "Liste kurz (045-Muster, Verständnis-Frust)",
@@ -2259,7 +2259,7 @@
     "likes": 0,
     "kommentare": 0,
     "gespeichert": 0,
-    "geteilt": 0,
+    "geteilt": 2,
     "wiedergabe_s": 6.0
    }
   }
@@ -2646,8 +2646,8 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 8105,
-  "facebook": 16677,
+  "youtube": 8125,
+  "facebook": 16680,
   "instagram": 7274
  },
  "follower": {
@@ -2763,7 +2763,7 @@
   "likes": 25,
   "kommentare": 1,
   "gespeichert": 1,
-  "geteilt": 2,
+  "geteilt": 4,
   "ig_wiedergabe_s": 5.4,
   "yt_bindung": 55.0
  },
@@ -2799,6 +2799,11 @@
    "schnitt": 392
   },
   {
+   "format": "Liste kurz (045-Muster, Verständnis-Frust)",
+   "videos": 1,
+   "schnitt": 391
+  },
+  {
    "format": "Büro-Liste (021-Muster)",
    "videos": 1,
    "schnitt": 382
@@ -2807,11 +2812,6 @@
    "format": "Liste (021-Muster)",
    "videos": 10,
    "schnitt": 381
-  },
-  {
-   "format": "Liste kurz (045-Muster, Verständnis-Frust)",
-   "videos": 1,
-   "schnitt": 368
   },
   {
    "format": "Sketch (neuer Look, Café)",
@@ -3051,8 +3051,8 @@
   },
   {
    "datum": "2026-12-20",
-   "youtube": 8105,
-   "facebook": 16677,
+   "youtube": 8125,
+   "facebook": 16680,
    "instagram": 7274
   }
  ]
