@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20T17:19+00:00",
+ "stand": "2026-12-20T18:05+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -1498,7 +1498,7 @@
     "instagram": "https://www.instagram.com/reel/Dg4q3VFzou-/"
    },
    "youtube": {
-    "aufrufe": 226,
+    "aufrufe": 231,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": 49.9,
@@ -2118,7 +2118,7 @@
     "instagram": "https://www.instagram.com/reel/DhHuiUusbMo/"
    },
    "youtube": {
-    "aufrufe": 127,
+    "aufrufe": 128,
     "likes": 1,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -2211,7 +2211,7 @@
     "instagram": "https://www.instagram.com/reel/DhI_tLetICz/"
    },
    "youtube": {
-    "aufrufe": 69,
+    "aufrufe": 57,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
@@ -2242,14 +2242,14 @@
     "instagram": "https://www.instagram.com/reel/DhKTeCjA1Ma/"
    },
    "youtube": {
-    "aufrufe": 67,
+    "aufrufe": 65,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 227,
+    "aufrufe": 229,
     "follower": 0
    },
    "format": "Liste kurz (045-Muster, Verständnis-Frust)",
@@ -2280,7 +2280,7 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 93,
+    "aufrufe": 105,
     "follower": 1
    },
    "format": "Rollenspiel (neuer Look, Weihnachtsfeier)",
@@ -2304,19 +2304,19 @@
     "instagram": "https://www.instagram.com/reel/DhLYwt5h-RX/"
    },
    "youtube": {
-    "aufrufe": 0,
+    "aufrufe": 4,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 0,
+    "aufrufe": 3,
     "follower": 0
    },
    "format": "Rollenspiel (neuer Look, Vorstellungsgespräch)",
    "instagram": {
-    "aufrufe": 0,
+    "aufrufe": 2,
     "reichweite": 0,
     "likes": 0,
     "kommentare": 0,
@@ -2708,9 +2708,9 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 8109,
-  "facebook": 16789,
-  "instagram": 7281
+  "youtube": 8105,
+  "facebook": 16806,
+  "instagram": 7283
  },
  "follower": {
   "instagram": 1,
@@ -2843,7 +2843,7 @@
   {
    "format": "Rätsel-Serie",
    "videos": 9,
-   "schnitt": 433
+   "schnitt": 432
   },
   {
    "format": "Liste kurz (045-Muster, Verständnis-Frust)",
@@ -2866,14 +2866,14 @@
    "schnitt": 392
   },
   {
-   "format": "Büro-Liste (021-Muster)",
-   "videos": 1,
+   "format": "Liste (021-Muster)",
+   "videos": 10,
    "schnitt": 382
   },
   {
-   "format": "Liste (021-Muster)",
-   "videos": 10,
-   "schnitt": 381
+   "format": "Büro-Liste (021-Muster)",
+   "videos": 1,
+   "schnitt": 382
   },
   {
    "format": "POV-Sketch (neuer Look)",
@@ -2933,7 +2933,7 @@
   {
    "format": "Rollenspiel (neuer Look, Weihnachtsfeier)",
    "videos": 1,
-   "schnitt": 137
+   "schnitt": 149
   },
   {
    "format": "Kontrolle: Dialog + Fehler + Lösung",
@@ -2941,14 +2941,14 @@
    "schnitt": 16
   },
   {
+   "format": "Rollenspiel (neuer Look, Vorstellungsgespräch)",
+   "videos": 1,
+   "schnitt": 9
+  },
+  {
    "format": "Dialog-Sketch",
    "videos": 1,
    "schnitt": 3
-  },
-  {
-   "format": "Rollenspiel (neuer Look, Vorstellungsgespräch)",
-   "videos": 1,
-   "schnitt": 0
   }
  ],
  "mosalingua": [
@@ -3123,9 +3123,9 @@
   },
   {
    "datum": "2026-12-20",
-   "youtube": 8109,
-   "facebook": 16789,
-   "instagram": 7281
+   "youtube": 8105,
+   "facebook": 16806,
+   "instagram": 7283
   }
  ]
 }
