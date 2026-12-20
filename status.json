@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20T10:54+00:00",
+ "stand": "2026-12-20T11:51+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -2001,7 +2001,7 @@
     "abos": null
    },
    "facebook": {
-    "aufrufe": 217,
+    "aufrufe": 218,
     "follower": 0
    },
    "format": "Liste kurz (021-Muster)",
@@ -2242,14 +2242,14 @@
     "instagram": "https://www.instagram.com/reel/DhKTeCjA1Ma/"
    },
    "youtube": {
-    "aufrufe": 56,
+    "aufrufe": 48,
     "likes": 0,
     "kommentare": 0,
     "bindung_prozent": null,
     "abos": null
    },
    "facebook": {
-    "aufrufe": 216,
+    "aufrufe": 217,
     "follower": 0
    },
    "format": "Liste kurz (045-Muster, Verständnis-Frust)",
@@ -2261,6 +2261,37 @@
     "gespeichert": 0,
     "geteilt": 2,
     "wiedergabe_s": 6.0
+   }
+  },
+  {
+   "id": "090_look_cheers_weihnachtsfeier",
+   "titel": "POV: Du sagst «Prost» auf Englisch",
+   "datum": "2026-12-20",
+   "links": {
+    "youtube": "https://youtube.com/shorts/beqR1er24W4",
+    "facebook": "https://www.facebook.com/reel/1210036954703218",
+    "instagram": "https://www.instagram.com/reel/DhKz5NVh46L/"
+   },
+   "youtube": {
+    "aufrufe": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "bindung_prozent": null,
+    "abos": null
+   },
+   "facebook": {
+    "aufrufe": 0,
+    "follower": 0
+   },
+   "format": "Rollenspiel (neuer Look, Weihnachtsfeier)",
+   "instagram": {
+    "aufrufe": 0,
+    "reichweite": 0,
+    "likes": 0,
+    "kommentare": 0,
+    "gespeichert": 0,
+    "geteilt": 0,
+    "wiedergabe_s": null
    }
   }
  ],
@@ -2628,7 +2659,7 @@
   {
    "id": "090_look_cheers_weihnachtsfeier",
    "zeit": "2026-12-20T12:00",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "091_look_actually_interview",
@@ -2646,8 +2677,8 @@
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
-  "youtube": 8128,
-  "facebook": 16683,
+  "youtube": 8120,
+  "facebook": 16685,
   "instagram": 7275
  },
  "follower": {
@@ -2794,14 +2825,14 @@
    "schnitt": 398
   },
   {
-   "format": "Liste kurz (045-Muster, Verständnis-Frust)",
-   "videos": 1,
-   "schnitt": 397
-  },
-  {
    "format": "Teilen-Challenge",
    "videos": 13,
    "schnitt": 392
+  },
+  {
+   "format": "Liste kurz (045-Muster, Verständnis-Frust)",
+   "videos": 1,
+   "schnitt": 390
   },
   {
    "format": "Büro-Liste (021-Muster)",
@@ -2877,6 +2908,11 @@
    "format": "Dialog-Sketch",
    "videos": 1,
    "schnitt": 3
+  },
+  {
+   "format": "Rollenspiel (neuer Look, Weihnachtsfeier)",
+   "videos": 1,
+   "schnitt": 0
   }
  ],
  "mosalingua": [
@@ -3051,8 +3087,8 @@
   },
   {
    "datum": "2026-12-20",
-   "youtube": 8128,
-   "facebook": 16683,
+   "youtube": 8120,
+   "facebook": 16685,
    "instagram": 7275
   }
  ]
