@@ -1,16 +1,16 @@
 {
- "stand": "21.12.2026 05:44",
+ "stand": "21.12.2026 21:52",
  "kontrolle": {
   "id": "kontrolle",
   "name": "Kontrolle",
   "icon": "🛡️",
   "zeit": "täglich 21:47",
   "status": "fehler",
-  "letzter": "20.12.2026 21:52",
-  "text": "Lumeno läuft normal. Clipping: Freigabe-Agent heute (18:17) wegen Nutzungslimit ausgefallen, Zahlen seit 17.12. veraltet. Nova, Dropshipping, Thronn-Clipping-Agent und Trading weiter ausgeschaltet/ohne Trigger.",
+  "letzter": "21.12.2026 21:52",
+  "text": "GitHub Actions blockiert (Zahlung/Spending-Limit): seit 07:04 keine Lumeno-Uploads, keine Zahlen. Trading, Nova, Dropshipping, Clipping-Agent weiter ausgeschaltet.",
   "naechste": [
-   "Entscheiden: Nova/Dropshipping/Trading bewusst aus lassen oder wieder einschalten",
-   "Clipping: prüfen, ob heutiger Clip online ist; Nutzungslimit beachten"
+   "GitHub Billing & plans prüfen: Zahlung/Spending-Limit",
+   "Entscheiden: ausgeschaltete Agenten bewusst aus lassen oder einschalten"
   ]
  },
  "agenten": [
@@ -22,14 +22,14 @@
    "bereich": "Lumeno",
    "zeit": "05:11 Analyse-Team · 05:41 Entscheid + Videos für heute",
    "aufgabe": "Holt die Zahlen, plant und rendert die Tagesvideos, lädt sie hoch und schickt dir eine Analyse mit einer Verbesserungsidee.",
-   "status": "ok",
+   "status": "fehler",
    "letzter": "21.12.2026 05:44",
    "text": "21.12.: 4 Videos geplant (07/12/17/19), Zahlen weiter klein",
    "naechste": [
     "Look-Wertung 22.12."
    ],
-   "pruefung": "Lumeno läuft normal (nicht pausiert): Lauf 05:41 SUCCEEDED, alle Upload-Workflows heute success. Umsatz unbekannt, Abstand ca. 100 % zum 100'000-$-Ziel (Zahl fehlt im Status).",
-   "geprueft": "20.12.2026 21:52"
+   "pruefung": "Lauf 05:41 ok, aber alle Upload-/Statistik-Workflows seit 07:04 fehlgeschlagen: GitHub-Actions-Zahlung/Limit blockiert. Umsatz unbekannt, Abstand ca. 100 % zu 100'000 $.",
+   "geprueft": "21.12.2026 21:52"
   },
   {
    "id": "lumeno-zahlen",
@@ -39,14 +39,14 @@
    "bereich": "Lumeno",
    "zeit": "stündlich 07:17–23:17",
    "aufgabe": "Holt jede Stunde die Zahlen von YouTube, Instagram und Facebook und liefert sie in die App (GitHub-Automatik, braucht kein Nutzungslimit).",
-   "status": "ok",
+   "status": "fehler",
    "letzter": "21.12.2026 00:02",
    "text": "Zahlen geliefert: 33'045 Aufrufe gesamt (YouTube 8'157 · Instagram 7'747 · Facebook 17'141).",
    "naechste": [
     "Nächster Lauf 01:17"
    ],
-   "pruefung": "Letzter Lauf 20:52, Statistik-Workflows heute alle success.",
-   "geprueft": "20.12.2026 21:52"
+   "pruefung": "Statistik-Workflow seit 04:43 jeden Lauf failure (Job startet nicht: Zahlung/Spending-Limit bei GitHub).",
+   "geprueft": "21.12.2026 21:52"
   },
   {
    "id": "trading",
@@ -56,12 +56,12 @@
    "bereich": "Trading",
    "zeit": "Wochenbericht im Trading-Chat",
    "aufgabe": "Chef mit 7 Abteilungen (Legalität, Wächter, Markt & News, Strategie & Backtest, Risiko & Kritiker, Buchhaltung & Bericht, Unabhängiger Prüfer).",
-   "status": "warnung",
+   "status": "fehler",
    "letzter": "",
-   "text": "Sonntag: kein Trading-Lauf; kein Paper-Trading-Trigger in der Cloud.",
+   "text": "Montag: kein Trading-Lauf, kein Paper-Trading-Trigger vorhanden, Kurse in der Cloud-Kopie vom 11.12.",
    "naechste": [],
-   "pruefung": "Kurse in der Cloud-Kopie veraltet (11.12.), kein Trading-Trigger vorhanden; lokal nicht prüfbar.",
-   "geprueft": "20.12.2026 21:52"
+   "pruefung": "Mo = Lauftag, aber kein Trigger und kein runs.json-Eintrag von heute.",
+   "geprueft": "21.12.2026 21:52"
   },
   {
    "id": "nova",
@@ -71,7 +71,7 @@
    "bereich": "Nova",
    "zeit": "täglich 08:37",
    "aufgabe": "Führt den Projektstand von Nova nach, bereitet den nächsten Bauschritt vor und sagt dir genau, was du am PC tun musst.",
-   "status": "warnung",
+   "status": "fehler",
    "letzter": "17.12.2026 08:38",
    "text": "Projektstand geprüft: Phase 1 unverändert. Offene Frage «wer baut» gestrichen, denn Claude Code am ProBook steht schon fest.",
    "naechste": [
@@ -79,8 +79,8 @@
     "PowerShell neu öffnen, Versionen prüfen",
     "Systemcheck laufen lassen, Ergebnis an Claude schicken"
    ],
-   "pruefung": "Heute (20.) kein Lauftag; Trigger seit 18.12. ausgeschaltet, nova.json Stand 17.12.",
-   "geprueft": "20.12.2026 21:52"
+   "pruefung": "21.12. = Lauftag, aber Trigger seit 18.12. ausgeschaltet; nova.json Stand 17.12.",
+   "geprueft": "21.12.2026 21:52"
   },
   {
    "id": "clip",
@@ -96,8 +96,8 @@
    "naechste": [
     "Neuen Chat auf claude.ai: alle Repos hinzufügen und Aufgabe «Clipping-Agent» ersetzen lassen"
    ],
-   "pruefung": "Thronn-Clipping-Agent seit 18.12. aus; ClipVault-Freigabe-Agent (18:17) heute mit USAGE_LIMIT_REACHED ausgefallen; clipvault für Kontrolle nicht zugänglich; clip.json Stand 17.12; Umsatz/Abstand zu 100'000 $ unbekannt.",
-   "geprueft": "20.12.2026 21:52"
+   "pruefung": "Thronn-Clipping-Agent seit 18.12. aus, clip.json Stand 17.12; clipvault in dieser Kontrolle nicht zugänglich (Workflows nicht prüfbar). Freigabe-Agent 18:50 SUCCEEDED. Umsatz/Abstand zu 100'000 $ unbekannt.",
+   "geprueft": "21.12.2026 21:52"
   },
   {
    "id": "drop",
@@ -115,8 +115,8 @@
     "Lehrbetrieb fragen, Volljährigkeit klären",
     "Shopname entscheiden"
    ],
-   "pruefung": "Trigger seit 15.12. ausgeschaltet; dropship.json Stand 15.12., Treuhänder-Mail wartet auf Oskar.",
-   "geprueft": "20.12.2026 21:52"
+   "pruefung": "21.12. = Lauftag, aber Trigger seit 15.12. ausgeschaltet; dropship.json Stand 15.12.",
+   "geprueft": "21.12.2026 21:52"
   }
  ]
 }
