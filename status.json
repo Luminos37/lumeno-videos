@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20T23:01+00:00",
+ "stand": "2026-12-21T04:43+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -2732,10 +2732,30 @@
    "id": "092_raetsel_serie_13_raining",
    "zeit": "2026-12-20T19:00",
    "fertig": true
+  },
+  {
+   "id": "093_kurz_fireworks_midnight",
+   "zeit": "2026-12-21T07:00",
+   "fertig": false
+  },
+  {
+   "id": "094_look_exchange_refund",
+   "zeit": "2026-12-21T12:00",
+   "fertig": false
+  },
+  {
+   "id": "095_look_keep_the_change",
+   "zeit": "2026-12-21T17:00",
+   "fertig": false
+  },
+  {
+   "id": "096_raetsel_serie_14_cake",
+   "zeit": "2026-12-21T19:00",
+   "fertig": false
   }
  ],
  "todos": [
-  "Meta-Schlüssel erneuern bis 12.03.2027 (noch 82 Tage)",
+  "Meta-Schlüssel erneuern bis 12.03.2027 (noch 81 Tage)",
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
@@ -2847,6 +2867,12 @@
   },
   {
    "datum": "2026-12-20",
+   "instagram": "1",
+   "youtube": "1",
+   "facebook": "18"
+  },
+  {
+   "datum": "2026-12-21",
    "instagram": 1,
    "youtube": 1,
    "facebook": 18
@@ -3154,6 +3180,12 @@
   },
   {
    "datum": "2026-12-20",
+   "youtube": 8157,
+   "facebook": 17141,
+   "instagram": 7747
+  },
+  {
+   "datum": "2026-12-21",
    "youtube": 8157,
    "facebook": 17141,
    "instagram": 7747
