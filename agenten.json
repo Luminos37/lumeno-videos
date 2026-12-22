@@ -1,16 +1,17 @@
 {
- "stand": "21.12.2026 21:52",
+ "stand": "22.12.2026 21:53",
  "kontrolle": {
   "id": "kontrolle",
   "name": "Kontrolle",
   "icon": "🛡️",
   "zeit": "täglich 21:47",
   "status": "fehler",
-  "letzter": "21.12.2026 21:52",
-  "text": "GitHub Actions blockiert (Zahlung/Spending-Limit): seit 07:04 keine Lumeno-Uploads, keine Zahlen. Trading, Nova, Dropshipping, Clipping-Agent weiter ausgeschaltet.",
+  "letzter": "22.12.2026 21:53",
+  "text": "GitHub blockiert weiter (Zahlung/Spending-Limit): keine Uploads, keine Zahlen. ClipVault-Posten steht, Trading/Nova/Drop/Clipping-Agent aus.",
   "naechste": [
    "GitHub Billing & plans prüfen: Zahlung/Spending-Limit",
-   "Entscheiden: ausgeschaltete Agenten bewusst aus lassen oder einschalten"
+   "ClipVault-Freigabe: ProBook anschalten oder «Require this computer» ausschalten",
+   "Ausgeschaltete Agenten: bewusst aus lassen oder einschalten"
   ]
  },
  "agenten": [
@@ -28,8 +29,8 @@
    "naechste": [
     "Look-Wertung 22.12."
    ],
-   "pruefung": "Lauf 05:41 ok, aber alle Upload-/Statistik-Workflows seit 07:04 fehlgeschlagen: GitHub-Actions-Zahlung/Limit blockiert. Umsatz unbekannt, Abstand ca. 100 % zu 100'000 $.",
-   "geprueft": "21.12.2026 21:52"
+   "pruefung": "Lumeno läuft wieder (neue Rollen), aber alle Workflows inkl. Rendern und Uploads scheitern: GitHub-Zahlung/Spending-Limit. Umsatz unbekannt, Abstand zu 100'000 $ riesig.",
+   "geprueft": "22.12.2026 21:53"
   },
   {
    "id": "lumeno-zahlen",
@@ -45,8 +46,8 @@
    "naechste": [
     "Nächster Lauf 01:17"
    ],
-   "pruefung": "Statistik-Workflow seit 04:43 jeden Lauf failure (Job startet nicht: Zahlung/Spending-Limit bei GitHub).",
-   "geprueft": "21.12.2026 21:52"
+   "pruefung": "stats.yml scheitert weiter (Zahlung/Spending-Limit); 1 Neustart um 21:5x ebenfalls fehlgeschlagen.",
+   "geprueft": "22.12.2026 21:53"
   },
   {
    "id": "trading",
@@ -58,10 +59,10 @@
    "aufgabe": "Chef mit 7 Abteilungen (Legalität, Wächter, Markt & News, Strategie & Backtest, Risiko & Kritiker, Buchhaltung & Bericht, Unabhängiger Prüfer).",
    "status": "fehler",
    "letzter": "",
-   "text": "Montag: kein Trading-Lauf, kein Paper-Trading-Trigger vorhanden, Kurse in der Cloud-Kopie vom 11.12.",
+   "text": "Dienstag: kein Lauftag, aber Kurse stehen seit 11.12.",
    "naechste": [],
-   "pruefung": "Mo = Lauftag, aber kein Trigger und kein runs.json-Eintrag von heute.",
-   "geprueft": "21.12.2026 21:52"
+   "pruefung": "Kurse vom 11.12. 22:08 UTC; kein Trading-Trigger (Lauf und Wochenbericht) vorhanden.",
+   "geprueft": "22.12.2026 21:53"
   },
   {
    "id": "nova",
@@ -79,8 +80,8 @@
     "PowerShell neu öffnen, Versionen prüfen",
     "Systemcheck laufen lassen, Ergebnis an Claude schicken"
    ],
-   "pruefung": "21.12. = Lauftag, aber Trigger seit 18.12. ausgeschaltet; nova.json Stand 17.12.",
-   "geprueft": "21.12.2026 21:52"
+   "pruefung": "Heute planmässig kein Lauf, aber der Trigger ist ausgeschaltet (letzter Lauf 17.12.).",
+   "geprueft": "22.12.2026 21:53"
   },
   {
    "id": "clip",
@@ -96,8 +97,8 @@
    "naechste": [
     "Neuen Chat auf claude.ai: alle Repos hinzufügen und Aufgabe «Clipping-Agent» ersetzen lassen"
    ],
-   "pruefung": "Thronn-Clipping-Agent seit 18.12. aus, clip.json Stand 17.12; clipvault in dieser Kontrolle nicht zugänglich (Workflows nicht prüfbar). Freigabe-Agent 18:50 SUCCEEDED. Umsatz/Abstand zu 100'000 $ unbekannt.",
-   "geprueft": "21.12.2026 21:52"
+   "pruefung": "Clipping-Agent ausgeschaltet; Freigabe-Agent und Kampagnen-Prüfer angehalten (Computer nicht erreichbar); clipvault nicht zugänglich. Umsatz/Abstand zu 100'000 $ unbekannt.",
+   "geprueft": "22.12.2026 21:53"
   },
   {
    "id": "drop",
@@ -115,8 +116,8 @@
     "Lehrbetrieb fragen, Volljährigkeit klären",
     "Shopname entscheiden"
    ],
-   "pruefung": "21.12. = Lauftag, aber Trigger seit 15.12. ausgeschaltet; dropship.json Stand 15.12.",
-   "geprueft": "21.12.2026 21:52"
+   "pruefung": "Heute planmässig kein Lauf, aber der Trigger ist ausgeschaltet (letzter Lauf 15.12.).",
+   "geprueft": "22.12.2026 21:53"
   }
  ]
 }
