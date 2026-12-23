@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-21T04:43+00:00",
+ "stand": "2026-12-23T04:51+00:00",
  "modus": "Test aktiv · Format-Rotation",
  "videos": [
   {
@@ -2734,28 +2734,58 @@
    "fertig": true
   },
   {
-   "id": "093_kurz_fireworks_midnight",
-   "zeit": "2026-12-21T07:00",
+   "id": "097_kurz_kicker_talkmaster",
+   "zeit": "2026-12-23T07:00",
    "fertig": false
   },
   {
    "id": "094_look_exchange_refund",
-   "zeit": "2026-12-21T12:00",
-   "fertig": false
-  },
-  {
-   "id": "095_look_keep_the_change",
-   "zeit": "2026-12-21T17:00",
+   "zeit": "2026-12-23T12:00",
    "fertig": false
   },
   {
    "id": "096_raetsel_serie_14_cake",
-   "zeit": "2026-12-21T19:00",
+   "zeit": "2026-12-23T19:00",
+   "fertig": false
+  },
+  {
+   "id": "101_kurz_tramper_shootingstar",
+   "zeit": "2026-12-24T07:00",
+   "fertig": false
+  },
+  {
+   "id": "098_look_brief_letter",
+   "zeit": "2026-12-24T12:00",
+   "fertig": false
+  },
+  {
+   "id": "100_raetsel_serie_15_tea",
+   "zeit": "2026-12-24T19:00",
+   "fertig": false
+  },
+  {
+   "id": "093_kurz_fireworks_midnight",
+   "zeit": "2026-12-25T07:00",
+   "fertig": false
+  },
+  {
+   "id": "095_look_keep_the_change",
+   "zeit": "2026-12-25T12:00",
+   "fertig": false
+  },
+  {
+   "id": "104_raetsel_serie_16_leg",
+   "zeit": "2026-12-25T19:00",
+   "fertig": false
+  },
+  {
+   "id": "102_look_spill_the_beans",
+   "zeit": "2026-12-26T12:00",
    "fertig": false
   }
  ],
  "todos": [
-  "Meta-Schlüssel erneuern bis 12.03.2027 (noch 81 Tage)",
+  "Meta-Schlüssel erneuern bis 12.03.2027 (noch 79 Tage)",
   "Sonntags: Screenshot MosaLingua-Klicks an Claude schicken"
  ],
  "summen": {
@@ -2873,6 +2903,12 @@
   },
   {
    "datum": "2026-12-21",
+   "instagram": "1",
+   "youtube": "1",
+   "facebook": "18"
+  },
+  {
+   "datum": "2026-12-23",
    "instagram": 1,
    "youtube": 1,
    "facebook": 18
@@ -3185,7 +3221,7 @@
    "instagram": 7747
   },
   {
-   "datum": "2026-12-21",
+   "datum": "2026-12-23",
    "youtube": 8157,
    "facebook": 17141,
    "instagram": 7747

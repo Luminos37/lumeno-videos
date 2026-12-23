@@ -1,5 +1,5 @@
 {
- "stand": "22.12.2026 21:53",
+ "stand": "23.12.2026 05:52",
  "kontrolle": {
   "id": "kontrolle",
   "name": "Kontrolle",
@@ -24,10 +24,10 @@
    "zeit": "05:11 Analyse-Team · 05:41 Entscheid + Videos für heute",
    "aufgabe": "Holt die Zahlen, plant und rendert die Tagesvideos, lädt sie hoch und schickt dir eine Analyse mit einer Verbesserungsidee.",
    "status": "fehler",
-   "letzter": "21.12.2026 05:44",
-   "text": "21.12.: 4 Videos geplant (07/12/17/19), Zahlen weiter klein",
+   "letzter": "23.12.2026 05:52",
+   "text": "GitHub-Actions gesperrt (Billing): keine automatischen Uploads, Videos liegen bereit.",
    "naechste": [
-    "Look-Wertung 22.12."
+    "Oskar: Billing beheben oder von Hand posten (heute.html)"
    ],
    "pruefung": "Lumeno läuft wieder (neue Rollen), aber alle Workflows inkl. Rendern und Uploads scheitern: GitHub-Zahlung/Spending-Limit. Umsatz unbekannt, Abstand zu 100'000 $ riesig.",
    "geprueft": "22.12.2026 21:53"
